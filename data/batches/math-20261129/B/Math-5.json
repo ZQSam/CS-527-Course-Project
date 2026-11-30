@@ -1,0 +1,432 @@
+{
+  "schema_version": "1.0",
+  "artifact_kind": "model_input",
+  "bug_id": "Math-5",
+  "project": "Math",
+  "bug_number": 5,
+  "status": "complete",
+  "provenance": {
+    "benchmark": "Defects4J",
+    "version": "5b",
+    "checkout_head": "93a4309cde262d8f2e4ed4115f5e703c04c9099f",
+    "original_buggy_revision": "f5bcba812fb8bc59ff5e4bc055811039b610aa2b",
+    "coverage_run_id": "20261130T064019935270Z",
+    "baseline_run_id": "20261130T062009757917Z",
+    "defects4j_release": "v2.0.0",
+    "defects4j_commit": "01f13c69425fb8a0db290d12b1d48da1641bf6a9",
+    "java_version": "openjdk version \"1.8.0_504\"\nOpenJDK Runtime Environment (Temurin)(build 1.8.0_504-b01)\nOpenJDK 64-Bit Server VM (Temurin)(build 25.504-b01, mixed mode)",
+    "gzoltar_version": "v1.7.3.202203230322",
+    "tree_sitter_version": "0.25.2",
+    "tree_sitter_java_version": "0.23.5"
+  },
+  "candidate_limit": 20,
+  "candidate_count": 20,
+  "candidates": [
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+      "source_path": "src/main/java/org/apache/commons/math3/complex/Complex.java",
+      "qualified_class": "org.apache.commons.math3.complex.Complex",
+      "method_name": "reciprocal",
+      "parameter_types": [],
+      "start_line": 299,
+      "end_line": 321,
+      "source": "public Complex reciprocal() {\n        if (isNaN) {\n            return NaN;\n        }\n\n        if (real == 0.0 && imaginary == 0.0) {\n            return NaN;\n        }\n\n        if (isInfinite) {\n            return ZERO;\n        }\n\n        if (FastMath.abs(real) < FastMath.abs(imaginary)) {\n            double q = real / imaginary;\n            double scale = 1. / (real * q + imaginary);\n            return createComplex(scale * q, -scale);\n        } else {\n            double q = imaginary / real;\n            double scale = 1. / (imaginary * q + real);\n            return createComplex(scale, -scale * q);\n        }\n    }",
+      "source_sha256": "5a68ae18056509d77d662e7bb8835c6533455fe72f7d4d6af1e7abdff7321246",
+      "method_sha256": "6da768568bd58310ee6952aa39cb9944119f886afc8a2425ab689dafa17c4f0d",
+      "ochiai_score": 1.0,
+      "sbfl_rank": 1,
+      "rank_min": 1,
+      "rank_max": 2,
+      "tie_size": 2
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+      "source_path": "src/main/java/org/apache/commons/math3/complex/Complex.java",
+      "qualified_class": "org.apache.commons.math3.complex.Complex",
+      "method_name": "toString",
+      "parameter_types": [],
+      "start_line": 1226,
+      "end_line": 1229,
+      "source": "@Override\n    public String toString() {\n        return \"(\" + real + \", \" + imaginary + \")\";\n    }",
+      "source_sha256": "5a68ae18056509d77d662e7bb8835c6533455fe72f7d4d6af1e7abdff7321246",
+      "method_sha256": "e8db729f07138f0df93bf184b4e16ea40eb7c1b06651e45858499b4c33a9857d",
+      "ochiai_score": 1.0,
+      "sbfl_rank": 2,
+      "rank_min": 1,
+      "rank_max": 2,
+      "tie_size": 2
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+      "source_path": "src/main/java/org/apache/commons/math3/complex/Complex.java",
+      "qualified_class": "org.apache.commons.math3.complex.Complex",
+      "method_name": "equals",
+      "parameter_types": [
+        "Object"
+      ],
+      "start_line": 338,
+      "end_line": 352,
+      "source": "@Override\n    public boolean equals(Object other) {\n        if (this == other) {\n            return true;\n        }\n        if (other instanceof Complex){\n            Complex c = (Complex)other;\n            if (c.isNaN) {\n                return isNaN;\n            } else {\n                return (real == c.real) && (imaginary == c.imaginary);\n            }\n        }\n        return false;\n    }",
+      "source_sha256": "5a68ae18056509d77d662e7bb8835c6533455fe72f7d4d6af1e7abdff7321246",
+      "method_sha256": "23446001e226f88b1909be60bc6815f08b04e59b853f019d2fa9e7672ed7e9cb",
+      "ochiai_score": 0.1543033499620919,
+      "sbfl_rank": 3,
+      "rank_min": 3,
+      "rank_max": 3,
+      "tie_size": 1
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+      "source_path": "src/main/java/org/apache/commons/math3/complex/Complex.java",
+      "qualified_class": "org.apache.commons.math3.complex.Complex",
+      "method_name": "<init>",
+      "parameter_types": [
+        "double",
+        "double"
+      ],
+      "start_line": 98,
+      "end_line": 105,
+      "source": "public Complex(double real, double imaginary) {\n        this.real = real;\n        this.imaginary = imaginary;\n\n        isNaN = Double.isNaN(real) || Double.isNaN(imaginary);\n        isInfinite = !isNaN &&\n            (Double.isInfinite(real) || Double.isInfinite(imaginary));\n    }",
+      "source_sha256": "5a68ae18056509d77d662e7bb8835c6533455fe72f7d4d6af1e7abdff7321246",
+      "method_sha256": "19154ed0599f0b9526e69fc954f635e531621c517b4e1e3c36d84a1459fdfe4f",
+      "ochiai_score": 0.06835859270246633,
+      "sbfl_rank": 4,
+      "rank_min": 4,
+      "rank_max": 4,
+      "tie_size": 1
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "<init>",
+      "parameter_types": [],
+      "start_line": 40,
+      "end_line": 40,
+      "source": "private FunctionUtils() {}",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "4e79f0935b9eda062d77e0ba3fc74188d2665c62e85cebeeff32e4facd8963d7",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 5,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "DifferentiableUnivariateFunction[]"
+      ],
+      "start_line": 197,
+      "end_line": 223,
+      "source": "@Deprecated\n    public static DifferentiableUnivariateFunction add(final DifferentiableUnivariateFunction ... f) {\n        return new DifferentiableUnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                double r = f[0].value(x);\n                for (int i = 1; i < f.length; i++) {\n                    r += f[i].value(x);\n                }\n                return r;\n            }\n\n            /** {@inheritDoc} */\n            public UnivariateFunction derivative() {\n                return new UnivariateFunction() {\n                    /** {@inheritDoc} */\n                    public double value(double x) {\n                        double r = f[0].derivative().value(x);\n                        for (int i = 1; i < f.length; i++) {\n                            r += f[i].derivative().value(x);\n                        }\n                        return r;\n                    }\n                };\n            }\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "6f842771e9440f16b6a7994be792f5aa141e201a31d2865e815d01c2eff96743",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 6,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "UnivariateDifferentiableFunction[]"
+      ],
+      "start_line": 163,
+      "end_line": 188,
+      "source": "public static UnivariateDifferentiableFunction add(final UnivariateDifferentiableFunction ... f) {\n        return new UnivariateDifferentiableFunction() {\n\n            /** {@inheritDoc} */\n            public double value(final double t) {\n                double r = f[0].value(t);\n                for (int i = 1; i < f.length; i++) {\n                    r += f[i].value(t);\n                }\n                return r;\n            }\n\n            /** {@inheritDoc}\n             * @throws DimensionMismatchException if functions are not consistent with each other\n             */\n            public DerivativeStructure value(final DerivativeStructure t)\n                throws DimensionMismatchException {\n                DerivativeStructure r = f[0].value(t);\n                for (int i = 1; i < f.length; i++) {\n                    r = r.add(f[i].value(t));\n                }\n                return r;\n            }\n\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "ebcf206f01eab45d0d6f2c7210b23e0f247676d502b5e57cd90916acf55e9500",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 7,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "UnivariateFunction[]"
+      ],
+      "start_line": 143,
+      "end_line": 154,
+      "source": "public static UnivariateFunction add(final UnivariateFunction ... f) {\n        return new UnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                double r = f[0].value(x);\n                for (int i = 1; i < f.length; i++) {\n                    r += f[i].value(x);\n                }\n                return r;\n            }\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "4d2d0b16990397a31bc74450520737b629e2f0ff83fd86723ffcacb0ab8b13ba",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 8,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "collector",
+      "parameter_types": [
+        "BivariateFunction",
+        "UnivariateFunction",
+        "double"
+      ],
+      "start_line": 345,
+      "end_line": 358,
+      "source": "public static MultivariateFunction collector(final BivariateFunction combiner,\n                                                 final UnivariateFunction f,\n                                                 final double initialValue) {\n        return new MultivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double[] point) {\n                double result = combiner.value(initialValue, f.value(point[0]));\n                for (int i = 1; i < point.length; i++) {\n                    result = combiner.value(result, f.value(point[i]));\n                }\n                return result;\n            }\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "bb27c40a947c0be5bf1085b5ed822e56e6fd854b8506fa7d5c624d94e31bcde3",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 9,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "collector",
+      "parameter_types": [
+        "BivariateFunction",
+        "double"
+      ],
+      "start_line": 369,
+      "end_line": 372,
+      "source": "public static MultivariateFunction collector(final BivariateFunction combiner,\n                                                 final double initialValue) {\n        return collector(combiner, new Identity(), initialValue);\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "7c8692294eaf569b6d28dbce1730c8fc73ddede9f735338cb1a286d83872bba7",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 10,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "combine",
+      "parameter_types": [
+        "BivariateFunction",
+        "UnivariateFunction",
+        "UnivariateFunction"
+      ],
+      "start_line": 324,
+      "end_line": 333,
+      "source": "public static UnivariateFunction combine(final BivariateFunction combiner,\n                                             final UnivariateFunction f,\n                                             final UnivariateFunction g) {\n        return new UnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                return combiner.value(f.value(x), g.value(x));\n            }\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "531b49102e1a6a41d17f2dd1587fd170c49ff5ab6612be86f1706206fd81a82f",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 11,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "compose",
+      "parameter_types": [
+        "DifferentiableUnivariateFunction[]"
+      ],
+      "start_line": 108,
+      "end_line": 135,
+      "source": "public static DifferentiableUnivariateFunction compose(final DifferentiableUnivariateFunction ... f) {\n        return new DifferentiableUnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                double r = x;\n                for (int i = f.length - 1; i >= 0; i--) {\n                    r = f[i].value(r);\n                }\n                return r;\n            }\n\n            /** {@inheritDoc} */\n            public UnivariateFunction derivative() {\n                return new UnivariateFunction() {\n                    /** {@inheritDoc} */\n                    public double value(double x) {\n                        double p = 1;\n                        double r = x;\n                        for (int i = f.length - 1; i >= 0; i--) {\n                            p *= f[i].derivative().value(r);\n                            r = f[i].value(r);\n                        }\n                        return p;\n                    }\n                };\n            }\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "8647e2412f95629a4a62e4b992e652e775481a74fd325ec71d4a3dfed9c8cd36",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 12,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "compose",
+      "parameter_types": [
+        "UnivariateDifferentiableFunction[]"
+      ],
+      "start_line": 74,
+      "end_line": 96,
+      "source": "public static UnivariateDifferentiableFunction compose(final UnivariateDifferentiableFunction ... f) {\n        return new UnivariateDifferentiableFunction() {\n\n            /** {@inheritDoc} */\n            public double value(final double t) {\n                double r = t;\n                for (int i = f.length - 1; i >= 0; i--) {\n                    r = f[i].value(r);\n                }\n                return r;\n            }\n\n            /** {@inheritDoc} */\n            public DerivativeStructure value(final DerivativeStructure t) {\n                DerivativeStructure r = t;\n                for (int i = f.length - 1; i >= 0; i--) {\n                    r = f[i].value(r);\n                }\n                return r;\n            }\n\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "9f9bf7c1221a93e5421d38a22fa424b15bd4d03569675bc336f4876bb212c17e",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 13,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "compose",
+      "parameter_types": [
+        "UnivariateFunction[]"
+      ],
+      "start_line": 51,
+      "end_line": 62,
+      "source": "public static UnivariateFunction compose(final UnivariateFunction ... f) {\n        return new UnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                double r = x;\n                for (int i = f.length - 1; i >= 0; i--) {\n                    r = f[i].value(r);\n                }\n                return r;\n            }\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "4bbbd8180ce6d9f04a372ed54580e7a01c145686ae2cf1728e5c2579e460316c",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 14,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "fix1stArgument",
+      "parameter_types": [
+        "BivariateFunction",
+        "double"
+      ],
+      "start_line": 381,
+      "end_line": 389,
+      "source": "public static UnivariateFunction fix1stArgument(final BivariateFunction f,\n                                                    final double fixed) {\n        return new UnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                return f.value(fixed, x);\n            }\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "93efd8783331595d6bd8376357eda9296f76b563d876220d1c72b51ab8c57bab",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 15,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "fix2ndArgument",
+      "parameter_types": [
+        "BivariateFunction",
+        "double"
+      ],
+      "start_line": 397,
+      "end_line": 405,
+      "source": "public static UnivariateFunction fix2ndArgument(final BivariateFunction f,\n                                                    final double fixed) {\n        return new UnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                return f.value(x, fixed);\n            }\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "55eac3c3e4de815a914825a34fdd0fbf105f0f00b31fda7b3c945351b535245f",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 16,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "multiply",
+      "parameter_types": [
+        "DifferentiableUnivariateFunction[]"
+      ],
+      "start_line": 282,
+      "end_line": 313,
+      "source": "public static DifferentiableUnivariateFunction multiply(final DifferentiableUnivariateFunction ... f) {\n        return new DifferentiableUnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                double r = f[0].value(x);\n                for (int i = 1; i < f.length; i++) {\n                    r *= f[i].value(x);\n                }\n                return r;\n            }\n\n            /** {@inheritDoc} */\n            public UnivariateFunction derivative() {\n                return new UnivariateFunction() {\n                    /** {@inheritDoc} */\n                    public double value(double x) {\n                        double sum = 0;\n                        for (int i = 0; i < f.length; i++) {\n                            double prod = f[i].derivative().value(x);\n                            for (int j = 0; j < f.length; j++) {\n                                if (i != j) {\n                                    prod *= f[j].value(x);\n                                }\n                            }\n                            sum += prod;\n                        }\n                        return sum;\n                    }\n                };\n            }\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "9f3242de995b2f8b495fe4b1a2939f4a5bb764bc67d5a0618cd10f371476ba27",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 17,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "multiply",
+      "parameter_types": [
+        "UnivariateDifferentiableFunction[]"
+      ],
+      "start_line": 251,
+      "end_line": 273,
+      "source": "public static UnivariateDifferentiableFunction multiply(final UnivariateDifferentiableFunction ... f) {\n        return new UnivariateDifferentiableFunction() {\n\n            /** {@inheritDoc} */\n            public double value(final double t) {\n                double r = f[0].value(t);\n                for (int i = 1; i < f.length; i++) {\n                    r  *= f[i].value(t);\n                }\n                return r;\n            }\n\n            /** {@inheritDoc} */\n            public DerivativeStructure value(final DerivativeStructure t) {\n                DerivativeStructure r = f[0].value(t);\n                for (int i = 1; i < f.length; i++) {\n                    r = r.multiply(f[i].value(t));\n                }\n                return r;\n            }\n\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "e906227d2faaeb8fc2882081adb2a4807b04ca95b292e452c6b23efb661e31cf",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 18,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "multiply",
+      "parameter_types": [
+        "UnivariateFunction[]"
+      ],
+      "start_line": 231,
+      "end_line": 242,
+      "source": "public static UnivariateFunction multiply(final UnivariateFunction ... f) {\n        return new UnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                double r = f[0].value(x);\n                for (int i = 1; i < f.length; i++) {\n                    r *= f[i].value(x);\n                }\n                return r;\n            }\n        };\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "c93368da90113ce130545b0a5554244905df0ce93a94beadc1bd6436e6179751",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 19,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "sample",
+      "parameter_types": [
+        "UnivariateFunction",
+        "double",
+        "double",
+        "int"
+      ],
+      "start_line": 424,
+      "end_line": 442,
+      "source": "public static double[] sample(UnivariateFunction f, double min, double max, int n)\n       throws NumberIsTooLargeException, NotStrictlyPositiveException {\n\n        if (n <= 0) {\n            throw new NotStrictlyPositiveException(\n                    LocalizedFormats.NOT_POSITIVE_NUMBER_OF_SAMPLES,\n                    Integer.valueOf(n));\n        }\n        if (min >= max) {\n            throw new NumberIsTooLargeException(min, max, false);\n        }\n\n        final double[] s = new double[n];\n        final double h = (max - min) / n;\n        for (int i = 0; i < n; i++) {\n            s[i] = f.value(min + i * h);\n        }\n        return s;\n    }",
+      "source_sha256": "db81aa7db89f5351d2938a8fe3be6a87134f8a75419d083a43b3c2f8c5ee4504",
+      "method_sha256": "d316298786faad9dc6990bae188a0153d2d36336bac1c828891aaad407643137",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 20,
+      "rank_min": 5,
+      "rank_max": 6426,
+      "tie_size": 6422
+    }
+  ],
+  "failing_tests": [
+    {
+      "test_id": "org.apache.commons.math3.complex.ComplexTest::testReciprocalZero",
+      "executed_class": "org.apache.commons.math3.complex.ComplexTest",
+      "declaring_class": "org.apache.commons.math3.complex.ComplexTest",
+      "source_method_id": "src/test/java/org/apache/commons/math3/complex/ComplexTest.java::org.apache.commons.math3.complex.ComplexTest#testReciprocalZero()",
+      "source_path": "src/test/java/org/apache/commons/math3/complex/ComplexTest.java",
+      "start_line": 332,
+      "end_line": 335,
+      "source": "@Test\n    public void testReciprocalZero() {\n        Assert.assertEquals(Complex.ZERO.reciprocal(), Complex.INF);\n    }",
+      "source_file_text": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */\n\npackage org.apache.commons.math3.complex;\n\nimport org.apache.commons.math3.TestUtils;\nimport org.apache.commons.math3.exception.NullArgumentException;\nimport org.apache.commons.math3.util.FastMath;\nimport org.junit.Assert;\nimport org.junit.Test;\n\nimport java.util.List;\n\n\n/**\n * @version $Id$\n */\npublic class ComplexTest {\n\n\n    private double inf = Double.POSITIVE_INFINITY;\n    private double neginf = Double.NEGATIVE_INFINITY;\n    private double nan = Double.NaN;\n    private double pi = FastMath.PI;\n    private Complex oneInf = new Complex(1, inf);\n    private Complex oneNegInf = new Complex(1, neginf);\n    private Complex infOne = new Complex(inf, 1);\n    private Complex infZero = new Complex(inf, 0);\n    private Complex infNaN = new Complex(inf, nan);\n    private Complex infNegInf = new Complex(inf, neginf);\n    private Complex infInf = new Complex(inf, inf);\n    private Complex negInfInf = new Complex(neginf, inf);\n    private Complex negInfZero = new Complex(neginf, 0);\n    private Complex negInfOne = new Complex(neginf, 1);\n    private Complex negInfNaN = new Complex(neginf, nan);\n    private Complex negInfNegInf = new Complex(neginf, neginf);\n    private Complex oneNaN = new Complex(1, nan);\n    private Complex zeroInf = new Complex(0, inf);\n    private Complex zeroNaN = new Complex(0, nan);\n    private Complex nanInf = new Complex(nan, inf);\n    private Complex nanNegInf = new Complex(nan, neginf);\n    private Complex nanZero = new Complex(nan, 0);\n\n    @Test\n    public void testConstructor() {\n        Complex z = new Complex(3.0, 4.0);\n        Assert.assertEquals(3.0, z.getReal(), 1.0e-5);\n        Assert.assertEquals(4.0, z.getImaginary(), 1.0e-5);\n    }\n\n    @Test\n    public void testConstructorNaN() {\n        Complex z = new Complex(3.0, Double.NaN);\n        Assert.assertTrue(z.isNaN());\n\n        z = new Complex(nan, 4.0);\n        Assert.assertTrue(z.isNaN());\n\n        z = new Complex(3.0, 4.0);\n        Assert.assertFalse(z.isNaN());\n    }\n\n    @Test\n    public void testAbs() {\n        Complex z = new Complex(3.0, 4.0);\n        Assert.assertEquals(5.0, z.abs(), 1.0e-5);\n    }\n\n    @Test\n    public void testAbsNaN() {\n        Assert.assertTrue(Double.isNaN(Complex.NaN.abs()));\n        Complex z = new Complex(inf, nan);\n        Assert.assertTrue(Double.isNaN(z.abs()));\n    }\n\n    @Test\n    public void testAbsInfinite() {\n        Complex z = new Complex(inf, 0);\n        Assert.assertEquals(inf, z.abs(), 0);\n        z = new Complex(0, neginf);\n        Assert.assertEquals(inf, z.abs(), 0);\n        z = new Complex(inf, neginf);\n        Assert.assertEquals(inf, z.abs(), 0);\n    }\n\n    @Test\n    public void testAdd() {\n        Complex x = new Complex(3.0, 4.0);\n        Complex y = new Complex(5.0, 6.0);\n        Complex z = x.add(y);\n        Assert.assertEquals(8.0, z.getReal(), 1.0e-5);\n        Assert.assertEquals(10.0, z.getImaginary(), 1.0e-5);\n    }\n\n    @Test\n    public void testAddNaN() {\n        Complex x = new Complex(3.0, 4.0);\n        Complex z = x.add(Complex.NaN);\n        Assert.assertSame(Complex.NaN, z);\n        z = new Complex(1, nan);\n        Complex w = x.add(z);\n        Assert.assertSame(Complex.NaN, w);\n    }\n\n    @Test\n    public void testAddInf() {\n        Complex x = new Complex(1, 1);\n        Complex z = new Complex(inf, 0);\n        Complex w = x.add(z);\n        Assert.assertEquals(w.getImaginary(), 1, 0);\n        Assert.assertEquals(inf, w.getReal(), 0);\n\n        x = new Complex(neginf, 0);\n        Assert.assertTrue(Double.isNaN(x.add(z).getReal()));\n    }\n\n\n    @Test\n    public void testScalarAdd() {\n        Complex x = new Complex(3.0, 4.0);\n        double yDouble = 2.0;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.add(yComplex), x.add(yDouble));\n    }\n\n    @Test\n    public void testScalarAddNaN() {\n        Complex x = new Complex(3.0, 4.0);\n        double yDouble = Double.NaN;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.add(yComplex), x.add(yDouble));\n    }\n\n    @Test\n    public void testScalarAddInf() {\n        Complex x = new Complex(1, 1);\n        double yDouble = Double.POSITIVE_INFINITY;\n\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.add(yComplex), x.add(yDouble));\n\n        x = new Complex(neginf, 0);\n        Assert.assertEquals(x.add(yComplex), x.add(yDouble));\n    }\n\n    @Test\n    public void testConjugate() {\n        Complex x = new Complex(3.0, 4.0);\n        Complex z = x.conjugate();\n        Assert.assertEquals(3.0, z.getReal(), 1.0e-5);\n        Assert.assertEquals(-4.0, z.getImaginary(), 1.0e-5);\n    }\n\n    @Test\n    public void testConjugateNaN() {\n        Complex z = Complex.NaN.conjugate();\n        Assert.assertTrue(z.isNaN());\n    }\n\n    @Test\n    public void testConjugateInfiinite() {\n        Complex z = new Complex(0, inf);\n        Assert.assertEquals(neginf, z.conjugate().getImaginary(), 0);\n        z = new Complex(0, neginf);\n        Assert.assertEquals(inf, z.conjugate().getImaginary(), 0);\n    }\n\n    @Test\n    public void testDivide() {\n        Complex x = new Complex(3.0, 4.0);\n        Complex y = new Complex(5.0, 6.0);\n        Complex z = x.divide(y);\n        Assert.assertEquals(39.0 / 61.0, z.getReal(), 1.0e-5);\n        Assert.assertEquals(2.0 / 61.0, z.getImaginary(), 1.0e-5);\n    }\n\n    @Test\n    public void testDivideReal() {\n        Complex x = new Complex(2d, 3d);\n        Complex y = new Complex(2d, 0d);\n        Assert.assertEquals(new Complex(1d, 1.5), x.divide(y));\n\n    }\n\n    @Test\n    public void testDivideImaginary() {\n        Complex x = new Complex(2d, 3d);\n        Complex y = new Complex(0d, 2d);\n        Assert.assertEquals(new Complex(1.5d, -1d), x.divide(y));\n    }\n\n    @Test\n    public void testDivideInf() {\n        Complex x = new Complex(3, 4);\n        Complex w = new Complex(neginf, inf);\n        Assert.assertTrue(x.divide(w).equals(Complex.ZERO));\n\n        Complex z = w.divide(x);\n        Assert.assertTrue(Double.isNaN(z.getReal()));\n        Assert.assertEquals(inf, z.getImaginary(), 0);\n\n        w = new Complex(inf, inf);\n        z = w.divide(x);\n        Assert.assertTrue(Double.isNaN(z.getImaginary()));\n        Assert.assertEquals(inf, z.getReal(), 0);\n\n        w = new Complex(1, inf);\n        z = w.divide(w);\n        Assert.assertTrue(Double.isNaN(z.getReal()));\n        Assert.assertTrue(Double.isNaN(z.getImaginary()));\n    }\n\n    @Test\n    public void testDivideZero() {\n        Complex x = new Complex(3.0, 4.0);\n        Complex z = x.divide(Complex.ZERO);\n        // Assert.assertEquals(z, Complex.INF); // See MATH-657\n        Assert.assertEquals(z, Complex.NaN);\n    }\n\n    @Test\n    public void testDivideZeroZero() {\n        Complex x = new Complex(0.0, 0.0);\n        Complex z = x.divide(Complex.ZERO);\n        Assert.assertEquals(z, Complex.NaN);\n    }\n\n    @Test\n    public void testDivideNaN() {\n        Complex x = new Complex(3.0, 4.0);\n        Complex z = x.divide(Complex.NaN);\n        Assert.assertTrue(z.isNaN());\n    }\n\n    @Test\n    public void testDivideNaNInf() {\n       Complex z = oneInf.divide(Complex.ONE);\n       Assert.assertTrue(Double.isNaN(z.getReal()));\n       Assert.assertEquals(inf, z.getImaginary(), 0);\n\n       z = negInfNegInf.divide(oneNaN);\n       Assert.assertTrue(Double.isNaN(z.getReal()));\n       Assert.assertTrue(Double.isNaN(z.getImaginary()));\n\n       z = negInfInf.divide(Complex.ONE);\n       Assert.assertTrue(Double.isNaN(z.getReal()));\n       Assert.assertTrue(Double.isNaN(z.getImaginary()));\n    }\n\n    @Test\n    public void testScalarDivide() {\n        Complex x = new Complex(3.0, 4.0);\n        double yDouble = 2.0;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.divide(yComplex), x.divide(yDouble));\n    }\n\n    @Test\n    public void testScalarDivideNaN() {\n        Complex x = new Complex(3.0, 4.0);\n        double yDouble = Double.NaN;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.divide(yComplex), x.divide(yDouble));\n    }\n\n    @Test\n    public void testScalarDivideInf() {\n        Complex x = new Complex(1,1);\n        double yDouble = Double.POSITIVE_INFINITY;\n        Complex yComplex = new Complex(yDouble);\n        TestUtils.assertEquals(x.divide(yComplex), x.divide(yDouble), 0);\n\n        yDouble = Double.NEGATIVE_INFINITY;\n        yComplex = new Complex(yDouble);\n        TestUtils.assertEquals(x.divide(yComplex), x.divide(yDouble), 0);\n\n        x = new Complex(1, Double.NEGATIVE_INFINITY);\n        TestUtils.assertEquals(x.divide(yComplex), x.divide(yDouble), 0);\n    }\n\n    @Test\n    public void testScalarDivideZero() {\n        Complex x = new Complex(1,1);\n        TestUtils.assertEquals(x.divide(Complex.ZERO), x.divide(0), 0);\n    }\n\n    @Test\n    public void testReciprocal() {\n        Complex z = new Complex(5.0, 6.0);\n        Complex act = z.reciprocal();\n        double expRe = 5.0 / 61.0;\n        double expIm = -6.0 / 61.0;\n        Assert.assertEquals(expRe, act.getReal(), FastMath.ulp(expRe));\n        Assert.assertEquals(expIm, act.getImaginary(), FastMath.ulp(expIm));\n    }\n\n    @Test\n    public void testReciprocalReal() {\n        Complex z = new Complex(-2.0, 0.0);\n        Assert.assertEquals(new Complex(-0.5, 0.0), z.reciprocal());\n    }\n\n    @Test\n    public void testReciprocalImaginary() {\n        Complex z = new Complex(0.0, -2.0);\n        Assert.assertEquals(new Complex(0.0, 0.5), z.reciprocal());\n    }\n\n    @Test\n    public void testReciprocalInf() {\n        Complex z = new Complex(neginf, inf);\n        Assert.assertTrue(z.reciprocal().equals(Complex.ZERO));\n\n        z = new Complex(1, inf).reciprocal();\n        Assert.assertEquals(z, Complex.ZERO);\n    }\n\n    @Test\n    public void testReciprocalZero() {\n        Assert.assertEquals(Complex.ZERO.reciprocal(), Complex.INF);\n    }\n\n    @Test\n    public void testReciprocalNaN() {\n        Assert.assertTrue(Complex.NaN.reciprocal().isNaN());\n    }\n\n    @Test\n    public void testMultiply() {\n        Complex x = new Complex(3.0, 4.0);\n        Complex y = new Complex(5.0, 6.0);\n        Complex z = x.multiply(y);\n        Assert.assertEquals(-9.0, z.getReal(), 1.0e-5);\n        Assert.assertEquals(38.0, z.getImaginary(), 1.0e-5);\n    }\n\n    @Test\n    public void testMultiplyNaN() {\n        Complex x = new Complex(3.0, 4.0);\n        Complex z = x.multiply(Complex.NaN);\n        Assert.assertSame(Complex.NaN, z);\n        z = Complex.NaN.multiply(5);\n        Assert.assertSame(Complex.NaN, z);\n    }\n\n    @Test\n    public void testMultiplyInfInf() {\n        // Assert.assertTrue(infInf.multiply(infInf).isNaN()); // MATH-620\n        Assert.assertTrue(infInf.multiply(infInf).isInfinite());\n    }\n\n    @Test\n    public void testMultiplyNaNInf() {\n        Complex z = new Complex(1,1);\n        Complex w = z.multiply(infOne);\n        Assert.assertEquals(w.getReal(), inf, 0);\n        Assert.assertEquals(w.getImaginary(), inf, 0);\n\n        // [MATH-164]\n        Assert.assertTrue(new Complex( 1,0).multiply(infInf).equals(Complex.INF));\n        Assert.assertTrue(new Complex(-1,0).multiply(infInf).equals(Complex.INF));\n        Assert.assertTrue(new Complex( 1,0).multiply(negInfZero).equals(Complex.INF));\n\n        w = oneInf.multiply(oneNegInf);\n        Assert.assertEquals(w.getReal(), inf, 0);\n        Assert.assertEquals(w.getImaginary(), inf, 0);\n\n        w = negInfNegInf.multiply(oneNaN);\n        Assert.assertTrue(Double.isNaN(w.getReal()));\n        Assert.assertTrue(Double.isNaN(w.getImaginary()));\n\n        z = new Complex(1, neginf);\n        Assert.assertSame(Complex.INF, z.multiply(z));\n    }\n\n    @Test\n    public void testScalarMultiply() {\n        Complex x = new Complex(3.0, 4.0);\n        double yDouble = 2.0;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.multiply(yComplex), x.multiply(yDouble));\n        int zInt = -5;\n        Complex zComplex = new Complex(zInt);\n        Assert.assertEquals(x.multiply(zComplex), x.multiply(zInt));\n    }\n\n    @Test\n    public void testScalarMultiplyNaN() {\n        Complex x = new Complex(3.0, 4.0);\n        double yDouble = Double.NaN;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.multiply(yComplex), x.multiply(yDouble));\n    }\n\n    @Test\n    public void testScalarMultiplyInf() {\n        Complex x = new Complex(1, 1);\n        double yDouble = Double.POSITIVE_INFINITY;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.multiply(yComplex), x.multiply(yDouble));\n\n        yDouble = Double.NEGATIVE_INFINITY;\n        yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.multiply(yComplex), x.multiply(yDouble));\n    }\n\n    @Test\n    public void testNegate() {\n        Complex x = new Complex(3.0, 4.0);\n        Complex z = x.negate();\n        Assert.assertEquals(-3.0, z.getReal(), 1.0e-5);\n        Assert.assertEquals(-4.0, z.getImaginary(), 1.0e-5);\n    }\n\n    @Test\n    public void testNegateNaN() {\n        Complex z = Complex.NaN.negate();\n        Assert.assertTrue(z.isNaN());\n    }\n\n    @Test\n    public void testSubtract() {\n        Complex x = new Complex(3.0, 4.0);\n        Complex y = new Complex(5.0, 6.0);\n        Complex z = x.subtract(y);\n        Assert.assertEquals(-2.0, z.getReal(), 1.0e-5);\n        Assert.assertEquals(-2.0, z.getImaginary(), 1.0e-5);\n    }\n\n    @Test\n    public void testSubtractNaN() {\n        Complex x = new Complex(3.0, 4.0);\n        Complex z = x.subtract(Complex.NaN);\n        Assert.assertSame(Complex.NaN, z);\n        z = new Complex(1, nan);\n        Complex w = x.subtract(z);\n        Assert.assertSame(Complex.NaN, w);\n    }\n\n    @Test\n    public void testSubtractInf() {\n        Complex x = new Complex(1, 1);\n        Complex z = new Complex(neginf, 0);\n        Complex w = x.subtract(z);\n        Assert.assertEquals(w.getImaginary(), 1, 0);\n        Assert.assertEquals(inf, w.getReal(), 0);\n\n        x = new Complex(neginf, 0);\n        Assert.assertTrue(Double.isNaN(x.subtract(z).getReal()));\n    }\n\n    @Test\n    public void testScalarSubtract() {\n        Complex x = new Complex(3.0, 4.0);\n        double yDouble = 2.0;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.subtract(yComplex), x.subtract(yDouble));\n    }\n\n    @Test\n    public void testScalarSubtractNaN() {\n        Complex x = new Complex(3.0, 4.0);\n        double yDouble = Double.NaN;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.subtract(yComplex), x.subtract(yDouble));\n    }\n\n    @Test\n    public void testScalarSubtractInf() {\n        Complex x = new Complex(1, 1);\n        double yDouble = Double.POSITIVE_INFINITY;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.subtract(yComplex), x.subtract(yDouble));\n\n        x = new Complex(neginf, 0);\n        Assert.assertEquals(x.subtract(yComplex), x.subtract(yDouble));\n    }\n\n\n    @Test\n    public void testEqualsNull() {\n        Complex x = new Complex(3.0, 4.0);\n        Assert.assertFalse(x.equals(null));\n    }\n\n    @Test\n    public void testEqualsClass() {\n        Complex x = new Complex(3.0, 4.0);\n        Assert.assertFalse(x.equals(this));\n    }\n\n    @Test\n    public void testEqualsSame() {\n        Complex x = new Complex(3.0, 4.0);\n        Assert.assertTrue(x.equals(x));\n    }\n\n    @Test\n    public void testEqualsTrue() {\n        Complex x = new Complex(3.0, 4.0);\n        Complex y = new Complex(3.0, 4.0);\n        Assert.assertTrue(x.equals(y));\n    }\n\n    @Test\n    public void testEqualsRealDifference() {\n        Complex x = new Complex(0.0, 0.0);\n        Complex y = new Complex(0.0 + Double.MIN_VALUE, 0.0);\n        Assert.assertFalse(x.equals(y));\n    }\n\n    @Test\n    public void testEqualsImaginaryDifference() {\n        Complex x = new Complex(0.0, 0.0);\n        Complex y = new Complex(0.0, 0.0 + Double.MIN_VALUE);\n        Assert.assertFalse(x.equals(y));\n    }\n\n    @Test\n    public void testEqualsNaN() {\n        Complex realNaN = new Complex(Double.NaN, 0.0);\n        Complex imaginaryNaN = new Complex(0.0, Double.NaN);\n        Complex complexNaN = Complex.NaN;\n        Assert.assertTrue(realNaN.equals(imaginaryNaN));\n        Assert.assertTrue(imaginaryNaN.equals(complexNaN));\n        Assert.assertTrue(realNaN.equals(complexNaN));\n    }\n\n    @Test\n    public void testHashCode() {\n        Complex x = new Complex(0.0, 0.0);\n        Complex y = new Complex(0.0, 0.0 + Double.MIN_VALUE);\n        Assert.assertFalse(x.hashCode()==y.hashCode());\n        y = new Complex(0.0 + Double.MIN_VALUE, 0.0);\n        Assert.assertFalse(x.hashCode()==y.hashCode());\n        Complex realNaN = new Complex(Double.NaN, 0.0);\n        Complex imaginaryNaN = new Complex(0.0, Double.NaN);\n        Assert.assertEquals(realNaN.hashCode(), imaginaryNaN.hashCode());\n        Assert.assertEquals(imaginaryNaN.hashCode(), Complex.NaN.hashCode());\n    }\n\n    @Test\n    public void testAcos() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(0.936812, -2.30551);\n        TestUtils.assertEquals(expected, z.acos(), 1.0e-5);\n        TestUtils.assertEquals(new Complex(FastMath.acos(0), 0),\n                Complex.ZERO.acos(), 1.0e-12);\n    }\n\n    @Test\n    public void testAcosInf() {\n        TestUtils.assertSame(Complex.NaN, oneInf.acos());\n        TestUtils.assertSame(Complex.NaN, oneNegInf.acos());\n        TestUtils.assertSame(Complex.NaN, infOne.acos());\n        TestUtils.assertSame(Complex.NaN, negInfOne.acos());\n        TestUtils.assertSame(Complex.NaN, infInf.acos());\n        TestUtils.assertSame(Complex.NaN, infNegInf.acos());\n        TestUtils.assertSame(Complex.NaN, negInfInf.acos());\n        TestUtils.assertSame(Complex.NaN, negInfNegInf.acos());\n    }\n\n    @Test\n    public void testAcosNaN() {\n        Assert.assertTrue(Complex.NaN.acos().isNaN());\n    }\n\n    @Test\n    public void testAsin() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(0.633984, 2.30551);\n        TestUtils.assertEquals(expected, z.asin(), 1.0e-5);\n    }\n\n    @Test\n    public void testAsinNaN() {\n        Assert.assertTrue(Complex.NaN.asin().isNaN());\n    }\n\n    @Test\n    public void testAsinInf() {\n        TestUtils.assertSame(Complex.NaN, oneInf.asin());\n        TestUtils.assertSame(Complex.NaN, oneNegInf.asin());\n        TestUtils.assertSame(Complex.NaN, infOne.asin());\n        TestUtils.assertSame(Complex.NaN, negInfOne.asin());\n        TestUtils.assertSame(Complex.NaN, infInf.asin());\n        TestUtils.assertSame(Complex.NaN, infNegInf.asin());\n        TestUtils.assertSame(Complex.NaN, negInfInf.asin());\n        TestUtils.assertSame(Complex.NaN, negInfNegInf.asin());\n    }\n\n\n    @Test\n    public void testAtan() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(1.44831, 0.158997);\n        TestUtils.assertEquals(expected, z.atan(), 1.0e-5);\n    }\n\n    @Test\n    public void testAtanInf() {\n        TestUtils.assertSame(Complex.NaN, oneInf.atan());\n        TestUtils.assertSame(Complex.NaN, oneNegInf.atan());\n        TestUtils.assertSame(Complex.NaN, infOne.atan());\n        TestUtils.assertSame(Complex.NaN, negInfOne.atan());\n        TestUtils.assertSame(Complex.NaN, infInf.atan());\n        TestUtils.assertSame(Complex.NaN, infNegInf.atan());\n        TestUtils.assertSame(Complex.NaN, negInfInf.atan());\n        TestUtils.assertSame(Complex.NaN, negInfNegInf.atan());\n    }\n\n    @Test\n    public void testAtanI() {\n        Assert.assertTrue(Complex.I.atan().isNaN());\n    }\n\n    @Test\n    public void testAtanNaN() {\n        Assert.assertTrue(Complex.NaN.atan().isNaN());\n    }\n\n    @Test\n    public void testCos() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(-27.03495, -3.851153);\n        TestUtils.assertEquals(expected, z.cos(), 1.0e-5);\n    }\n\n    @Test\n    public void testCosNaN() {\n        Assert.assertTrue(Complex.NaN.cos().isNaN());\n    }\n\n    @Test\n    public void testCosInf() {\n        TestUtils.assertSame(infNegInf, oneInf.cos());\n        TestUtils.assertSame(infInf, oneNegInf.cos());\n        TestUtils.assertSame(Complex.NaN, infOne.cos());\n        TestUtils.assertSame(Complex.NaN, negInfOne.cos());\n        TestUtils.assertSame(Complex.NaN, infInf.cos());\n        TestUtils.assertSame(Complex.NaN, infNegInf.cos());\n        TestUtils.assertSame(Complex.NaN, negInfInf.cos());\n        TestUtils.assertSame(Complex.NaN, negInfNegInf.cos());\n    }\n\n    @Test\n    public void testCosh() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(-6.58066, -7.58155);\n        TestUtils.assertEquals(expected, z.cosh(), 1.0e-5);\n    }\n\n    @Test\n    public void testCoshNaN() {\n        Assert.assertTrue(Complex.NaN.cosh().isNaN());\n    }\n\n    @Test\n    public void testCoshInf() {\n        TestUtils.assertSame(Complex.NaN, oneInf.cosh());\n        TestUtils.assertSame(Complex.NaN, oneNegInf.cosh());\n        TestUtils.assertSame(infInf, infOne.cosh());\n        TestUtils.assertSame(infNegInf, negInfOne.cosh());\n        TestUtils.assertSame(Complex.NaN, infInf.cosh());\n        TestUtils.assertSame(Complex.NaN, infNegInf.cosh());\n        TestUtils.assertSame(Complex.NaN, negInfInf.cosh());\n        TestUtils.assertSame(Complex.NaN, negInfNegInf.cosh());\n    }\n\n    @Test\n    public void testExp() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(-13.12878, -15.20078);\n        TestUtils.assertEquals(expected, z.exp(), 1.0e-5);\n        TestUtils.assertEquals(Complex.ONE,\n                Complex.ZERO.exp(), 10e-12);\n        Complex iPi = Complex.I.multiply(new Complex(pi,0));\n        TestUtils.assertEquals(Complex.ONE.negate(),\n                iPi.exp(), 10e-12);\n    }\n\n    @Test\n    public void testExpNaN() {\n        Assert.assertTrue(Complex.NaN.exp().isNaN());\n    }\n\n    @Test\n    public void testExpInf() {\n        TestUtils.assertSame(Complex.NaN, oneInf.exp());\n        TestUtils.assertSame(Complex.NaN, oneNegInf.exp());\n        TestUtils.assertSame(infInf, infOne.exp());\n        TestUtils.assertSame(Complex.ZERO, negInfOne.exp());\n        TestUtils.assertSame(Complex.NaN, infInf.exp());\n        TestUtils.assertSame(Complex.NaN, infNegInf.exp());\n        TestUtils.assertSame(Complex.NaN, negInfInf.exp());\n        TestUtils.assertSame(Complex.NaN, negInfNegInf.exp());\n    }\n\n    @Test\n    public void testLog() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(1.60944, 0.927295);\n        TestUtils.assertEquals(expected, z.log(), 1.0e-5);\n    }\n\n    @Test\n    public void testLogNaN() {\n        Assert.assertTrue(Complex.NaN.log().isNaN());\n    }\n\n    @Test\n    public void testLogInf() {\n        TestUtils.assertEquals(new Complex(inf, pi / 2),\n                oneInf.log(), 10e-12);\n        TestUtils.assertEquals(new Complex(inf, -pi / 2),\n                oneNegInf.log(), 10e-12);\n        TestUtils.assertEquals(infZero, infOne.log(), 10e-12);\n        TestUtils.assertEquals(new Complex(inf, pi),\n                negInfOne.log(), 10e-12);\n        TestUtils.assertEquals(new Complex(inf, pi / 4),\n                infInf.log(), 10e-12);\n        TestUtils.assertEquals(new Complex(inf, -pi / 4),\n                infNegInf.log(), 10e-12);\n        TestUtils.assertEquals(new Complex(inf, 3d * pi / 4),\n                negInfInf.log(), 10e-12);\n        TestUtils.assertEquals(new Complex(inf, - 3d * pi / 4),\n                negInfNegInf.log(), 10e-12);\n    }\n\n    @Test\n    public void testLogZero() {\n        TestUtils.assertSame(negInfZero, Complex.ZERO.log());\n    }\n\n    @Test\n    public void testPow() {\n        Complex x = new Complex(3, 4);\n        Complex y = new Complex(5, 6);\n        Complex expected = new Complex(-1.860893, 11.83677);\n        TestUtils.assertEquals(expected, x.pow(y), 1.0e-5);\n    }\n\n    @Test\n    public void testPowNaNBase() {\n        Complex x = new Complex(3, 4);\n        Assert.assertTrue(Complex.NaN.pow(x).isNaN());\n    }\n\n    @Test\n    public void testPowNaNExponent() {\n        Complex x = new Complex(3, 4);\n        Assert.assertTrue(x.pow(Complex.NaN).isNaN());\n    }\n\n   @Test\n   public void testPowInf() {\n       TestUtils.assertSame(Complex.NaN,Complex.ONE.pow(oneInf));\n       TestUtils.assertSame(Complex.NaN,Complex.ONE.pow(oneNegInf));\n       TestUtils.assertSame(Complex.NaN,Complex.ONE.pow(infOne));\n       TestUtils.assertSame(Complex.NaN,Complex.ONE.pow(infInf));\n       TestUtils.assertSame(Complex.NaN,Complex.ONE.pow(infNegInf));\n       TestUtils.assertSame(Complex.NaN,Complex.ONE.pow(negInfInf));\n       TestUtils.assertSame(Complex.NaN,Complex.ONE.pow(negInfNegInf));\n       TestUtils.assertSame(Complex.NaN,infOne.pow(Complex.ONE));\n       TestUtils.assertSame(Complex.NaN,negInfOne.pow(Complex.ONE));\n       TestUtils.assertSame(Complex.NaN,infInf.pow(Complex.ONE));\n       TestUtils.assertSame(Complex.NaN,infNegInf.pow(Complex.ONE));\n       TestUtils.assertSame(Complex.NaN,negInfInf.pow(Complex.ONE));\n       TestUtils.assertSame(Complex.NaN,negInfNegInf.pow(Complex.ONE));\n       TestUtils.assertSame(Complex.NaN,negInfNegInf.pow(infNegInf));\n       TestUtils.assertSame(Complex.NaN,negInfNegInf.pow(negInfNegInf));\n       TestUtils.assertSame(Complex.NaN,negInfNegInf.pow(infInf));\n       TestUtils.assertSame(Complex.NaN,infInf.pow(infNegInf));\n       TestUtils.assertSame(Complex.NaN,infInf.pow(negInfNegInf));\n       TestUtils.assertSame(Complex.NaN,infInf.pow(infInf));\n       TestUtils.assertSame(Complex.NaN,infNegInf.pow(infNegInf));\n       TestUtils.assertSame(Complex.NaN,infNegInf.pow(negInfNegInf));\n       TestUtils.assertSame(Complex.NaN,infNegInf.pow(infInf));\n   }\n\n   @Test\n   public void testPowZero() {\n       TestUtils.assertSame(Complex.NaN,\n               Complex.ZERO.pow(Complex.ONE));\n       TestUtils.assertSame(Complex.NaN,\n               Complex.ZERO.pow(Complex.ZERO));\n       TestUtils.assertSame(Complex.NaN,\n               Complex.ZERO.pow(Complex.I));\n       TestUtils.assertEquals(Complex.ONE,\n               Complex.ONE.pow(Complex.ZERO), 10e-12);\n       TestUtils.assertEquals(Complex.ONE,\n               Complex.I.pow(Complex.ZERO), 10e-12);\n       TestUtils.assertEquals(Complex.ONE,\n               new Complex(-1, 3).pow(Complex.ZERO), 10e-12);\n   }\n\n    @Test\n    public void testScalarPow() {\n        Complex x = new Complex(3, 4);\n        double yDouble = 5.0;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.pow(yComplex), x.pow(yDouble));\n    }\n\n    @Test\n    public void testScalarPowNaNBase() {\n        Complex x = Complex.NaN;\n        double yDouble = 5.0;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.pow(yComplex), x.pow(yDouble));\n    }\n\n    @Test\n    public void testScalarPowNaNExponent() {\n        Complex x = new Complex(3, 4);\n        double yDouble = Double.NaN;\n        Complex yComplex = new Complex(yDouble);\n        Assert.assertEquals(x.pow(yComplex), x.pow(yDouble));\n    }\n\n   @Test\n   public void testScalarPowInf() {\n       TestUtils.assertSame(Complex.NaN,Complex.ONE.pow(Double.POSITIVE_INFINITY));\n       TestUtils.assertSame(Complex.NaN,Complex.ONE.pow(Double.NEGATIVE_INFINITY));\n       TestUtils.assertSame(Complex.NaN,infOne.pow(1.0));\n       TestUtils.assertSame(Complex.NaN,negInfOne.pow(1.0));\n       TestUtils.assertSame(Complex.NaN,infInf.pow(1.0));\n       TestUtils.assertSame(Complex.NaN,infNegInf.pow(1.0));\n       TestUtils.assertSame(Complex.NaN,negInfInf.pow(10));\n       TestUtils.assertSame(Complex.NaN,negInfNegInf.pow(1.0));\n       TestUtils.assertSame(Complex.NaN,negInfNegInf.pow(Double.POSITIVE_INFINITY));\n       TestUtils.assertSame(Complex.NaN,negInfNegInf.pow(Double.POSITIVE_INFINITY));\n       TestUtils.assertSame(Complex.NaN,infInf.pow(Double.POSITIVE_INFINITY));\n       TestUtils.assertSame(Complex.NaN,infInf.pow(Double.NEGATIVE_INFINITY));\n       TestUtils.assertSame(Complex.NaN,infNegInf.pow(Double.NEGATIVE_INFINITY));\n       TestUtils.assertSame(Complex.NaN,infNegInf.pow(Double.POSITIVE_INFINITY));\n   }\n\n   @Test\n   public void testScalarPowZero() {\n       TestUtils.assertSame(Complex.NaN, Complex.ZERO.pow(1.0));\n       TestUtils.assertSame(Complex.NaN, Complex.ZERO.pow(0.0));\n       TestUtils.assertEquals(Complex.ONE, Complex.ONE.pow(0.0), 10e-12);\n       TestUtils.assertEquals(Complex.ONE, Complex.I.pow(0.0), 10e-12);\n       TestUtils.assertEquals(Complex.ONE, new Complex(-1, 3).pow(0.0), 10e-12);\n   }\n\n    @Test(expected=NullArgumentException.class)\n    public void testpowNull() {\n        Complex.ONE.pow(null);\n    }\n\n    @Test\n    public void testSin() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(3.853738, -27.01681);\n        TestUtils.assertEquals(expected, z.sin(), 1.0e-5);\n    }\n\n    @Test\n    public void testSinInf() {\n        TestUtils.assertSame(infInf, oneInf.sin());\n        TestUtils.assertSame(infNegInf, oneNegInf.sin());\n        TestUtils.assertSame(Complex.NaN, infOne.sin());\n        TestUtils.assertSame(Complex.NaN, negInfOne.sin());\n        TestUtils.assertSame(Complex.NaN, infInf.sin());\n        TestUtils.assertSame(Complex.NaN, infNegInf.sin());\n        TestUtils.assertSame(Complex.NaN, negInfInf.sin());\n        TestUtils.assertSame(Complex.NaN, negInfNegInf.sin());\n    }\n\n    @Test\n    public void testSinNaN() {\n        Assert.assertTrue(Complex.NaN.sin().isNaN());\n    }\n\n    @Test\n    public void testSinh() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(-6.54812, -7.61923);\n        TestUtils.assertEquals(expected, z.sinh(), 1.0e-5);\n    }\n\n    @Test\n    public void testSinhNaN() {\n        Assert.assertTrue(Complex.NaN.sinh().isNaN());\n    }\n\n    @Test\n    public void testSinhInf() {\n        TestUtils.assertSame(Complex.NaN, oneInf.sinh());\n        TestUtils.assertSame(Complex.NaN, oneNegInf.sinh());\n        TestUtils.assertSame(infInf, infOne.sinh());\n        TestUtils.assertSame(negInfInf, negInfOne.sinh());\n        TestUtils.assertSame(Complex.NaN, infInf.sinh());\n        TestUtils.assertSame(Complex.NaN, infNegInf.sinh());\n        TestUtils.assertSame(Complex.NaN, negInfInf.sinh());\n        TestUtils.assertSame(Complex.NaN, negInfNegInf.sinh());\n    }\n\n    @Test\n    public void testSqrtRealPositive() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(2, 1);\n        TestUtils.assertEquals(expected, z.sqrt(), 1.0e-5);\n    }\n\n    @Test\n    public void testSqrtRealZero() {\n        Complex z = new Complex(0.0, 4);\n        Complex expected = new Complex(1.41421, 1.41421);\n        TestUtils.assertEquals(expected, z.sqrt(), 1.0e-5);\n    }\n\n    @Test\n    public void testSqrtRealNegative() {\n        Complex z = new Complex(-3.0, 4);\n        Complex expected = new Complex(1, 2);\n        TestUtils.assertEquals(expected, z.sqrt(), 1.0e-5);\n    }\n\n    @Test\n    public void testSqrtImaginaryZero() {\n        Complex z = new Complex(-3.0, 0.0);\n        Complex expected = new Complex(0.0, 1.73205);\n        TestUtils.assertEquals(expected, z.sqrt(), 1.0e-5);\n    }\n\n    @Test\n    public void testSqrtImaginaryNegative() {\n        Complex z = new Complex(-3.0, -4.0);\n        Complex expected = new Complex(1.0, -2.0);\n        TestUtils.assertEquals(expected, z.sqrt(), 1.0e-5);\n    }\n\n    @Test\n    public void testSqrtPolar() {\n        double r = 1;\n        for (int i = 0; i < 5; i++) {\n            r += i;\n            double theta = 0;\n            for (int j =0; j < 11; j++) {\n                theta += pi /12;\n                Complex z = ComplexUtils.polar2Complex(r, theta);\n                Complex sqrtz = ComplexUtils.polar2Complex(FastMath.sqrt(r), theta / 2);\n                TestUtils.assertEquals(sqrtz, z.sqrt(), 10e-12);\n            }\n        }\n    }\n\n    @Test\n    public void testSqrtNaN() {\n        Assert.assertTrue(Complex.NaN.sqrt().isNaN());\n    }\n\n    @Test\n    public void testSqrtInf() {\n        TestUtils.assertSame(infNaN, oneInf.sqrt());\n        TestUtils.assertSame(infNaN, oneNegInf.sqrt());\n        TestUtils.assertSame(infZero, infOne.sqrt());\n        TestUtils.assertSame(zeroInf, negInfOne.sqrt());\n        TestUtils.assertSame(infNaN, infInf.sqrt());\n        TestUtils.assertSame(infNaN, infNegInf.sqrt());\n        TestUtils.assertSame(nanInf, negInfInf.sqrt());\n        TestUtils.assertSame(nanNegInf, negInfNegInf.sqrt());\n    }\n\n    @Test\n    public void testSqrt1z() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(4.08033, -2.94094);\n        TestUtils.assertEquals(expected, z.sqrt1z(), 1.0e-5);\n    }\n\n    @Test\n    public void testSqrt1zNaN() {\n        Assert.assertTrue(Complex.NaN.sqrt1z().isNaN());\n    }\n\n    @Test\n    public void testTan() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(-0.000187346, 0.999356);\n        TestUtils.assertEquals(expected, z.tan(), 1.0e-5);\n        /* Check that no overflow occurs (MATH-722) */\n        Complex actual = new Complex(3.0, 1E10).tan();\n        expected = new Complex(0, 1);\n        TestUtils.assertEquals(expected, actual, 1.0e-5);\n        actual = new Complex(3.0, -1E10).tan();\n        expected = new Complex(0, -1);\n        TestUtils.assertEquals(expected, actual, 1.0e-5);\n    }\n\n    @Test\n    public void testTanNaN() {\n        Assert.assertTrue(Complex.NaN.tan().isNaN());\n    }\n\n    @Test\n    public void testTanInf() {\n        TestUtils.assertSame(Complex.valueOf(0.0, 1.0), oneInf.tan());\n        TestUtils.assertSame(Complex.valueOf(0.0, -1.0), oneNegInf.tan());\n        TestUtils.assertSame(Complex.NaN, infOne.tan());\n        TestUtils.assertSame(Complex.NaN, negInfOne.tan());\n        TestUtils.assertSame(Complex.NaN, infInf.tan());\n        TestUtils.assertSame(Complex.NaN, infNegInf.tan());\n        TestUtils.assertSame(Complex.NaN, negInfInf.tan());\n        TestUtils.assertSame(Complex.NaN, negInfNegInf.tan());\n    }\n\n   @Test\n   public void testTanCritical() {\n        TestUtils.assertSame(infNaN, new Complex(pi/2, 0).tan());\n        TestUtils.assertSame(negInfNaN, new Complex(-pi/2, 0).tan());\n    }\n\n    @Test\n    public void testTanh() {\n        Complex z = new Complex(3, 4);\n        Complex expected = new Complex(1.00071, 0.00490826);\n        TestUtils.assertEquals(expected, z.tanh(), 1.0e-5);\n        /* Check that no overflow occurs (MATH-722) */\n        Complex actual = new Complex(1E10, 3.0).tanh();\n        expected = new Complex(1, 0);\n        TestUtils.assertEquals(expected, actual, 1.0e-5);\n        actual = new Complex(-1E10, 3.0).tanh();\n        expected = new Complex(-1, 0);\n        TestUtils.assertEquals(expected, actual, 1.0e-5);\n    }\n\n    @Test\n    public void testTanhNaN() {\n        Assert.assertTrue(Complex.NaN.tanh().isNaN());\n    }\n\n    @Test\n    public void testTanhInf() {\n        TestUtils.assertSame(Complex.NaN, oneInf.tanh());\n        TestUtils.assertSame(Complex.NaN, oneNegInf.tanh());\n        TestUtils.assertSame(Complex.valueOf(1.0, 0.0), infOne.tanh());\n        TestUtils.assertSame(Complex.valueOf(-1.0, 0.0), negInfOne.tanh());\n        TestUtils.assertSame(Complex.NaN, infInf.tanh());\n        TestUtils.assertSame(Complex.NaN, infNegInf.tanh());\n        TestUtils.assertSame(Complex.NaN, negInfInf.tanh());\n        TestUtils.assertSame(Complex.NaN, negInfNegInf.tanh());\n    }\n\n    @Test\n    public void testTanhCritical() {\n        TestUtils.assertSame(nanInf, new Complex(0, pi/2).tanh());\n    }\n\n    /** test issue MATH-221 */\n    @Test\n    public void testMath221() {\n        Assert.assertEquals(new Complex(0,-1), new Complex(0,1).multiply(new Complex(-1,0)));\n    }\n\n    /**\n     * Test: computing <b>third roots</b> of z.\n     * <pre>\n     * <code>\n     * <b>z = -2 + 2 * i</b>\n     *   => z_0 =  1      +          i\n     *   => z_1 = -1.3660 + 0.3660 * i\n     *   => z_2 =  0.3660 - 1.3660 * i\n     * </code>\n     * </pre>\n     */\n    @Test\n    public void testNthRoot_normal_thirdRoot() {\n        // The complex number we want to compute all third-roots for.\n        Complex z = new Complex(-2,2);\n        // The List holding all third roots\n        Complex[] thirdRootsOfZ = z.nthRoot(3).toArray(new Complex[0]);\n        // Returned Collection must not be empty!\n        Assert.assertEquals(3, thirdRootsOfZ.length);\n        // test z_0\n        Assert.assertEquals(1.0,                  thirdRootsOfZ[0].getReal(),      1.0e-5);\n        Assert.assertEquals(1.0,                  thirdRootsOfZ[0].getImaginary(), 1.0e-5);\n        // test z_1\n        Assert.assertEquals(-1.3660254037844386,  thirdRootsOfZ[1].getReal(),      1.0e-5);\n        Assert.assertEquals(0.36602540378443843,  thirdRootsOfZ[1].getImaginary(), 1.0e-5);\n        // test z_2\n        Assert.assertEquals(0.366025403784439,    thirdRootsOfZ[2].getReal(),      1.0e-5);\n        Assert.assertEquals(-1.3660254037844384,  thirdRootsOfZ[2].getImaginary(), 1.0e-5);\n    }\n\n\n    /**\n     * Test: computing <b>fourth roots</b> of z.\n     * <pre>\n     * <code>\n     * <b>z = 5 - 2 * i</b>\n     *   => z_0 =  1.5164 - 0.1446 * i\n     *   => z_1 =  0.1446 + 1.5164 * i\n     *   => z_2 = -1.5164 + 0.1446 * i\n     *   => z_3 = -1.5164 - 0.1446 * i\n     * </code>\n     * </pre>\n     */\n    @Test\n    public void testNthRoot_normal_fourthRoot() {\n        // The complex number we want to compute all third-roots for.\n        Complex z = new Complex(5,-2);\n        // The List holding all fourth roots\n        Complex[] fourthRootsOfZ = z.nthRoot(4).toArray(new Complex[0]);\n        // Returned Collection must not be empty!\n        Assert.assertEquals(4, fourthRootsOfZ.length);\n        // test z_0\n        Assert.assertEquals(1.5164629308487783,     fourthRootsOfZ[0].getReal(),      1.0e-5);\n        Assert.assertEquals(-0.14469266210702247,   fourthRootsOfZ[0].getImaginary(), 1.0e-5);\n        // test z_1\n        Assert.assertEquals(0.14469266210702256,    fourthRootsOfZ[1].getReal(),      1.0e-5);\n        Assert.assertEquals(1.5164629308487783,     fourthRootsOfZ[1].getImaginary(), 1.0e-5);\n        // test z_2\n        Assert.assertEquals(-1.5164629308487783,    fourthRootsOfZ[2].getReal(),      1.0e-5);\n        Assert.assertEquals(0.14469266210702267,    fourthRootsOfZ[2].getImaginary(), 1.0e-5);\n        // test z_3\n        Assert.assertEquals(-0.14469266210702275,   fourthRootsOfZ[3].getReal(),      1.0e-5);\n        Assert.assertEquals(-1.5164629308487783,    fourthRootsOfZ[3].getImaginary(), 1.0e-5);\n    }\n\n    /**\n     * Test: computing <b>third roots</b> of z.\n     * <pre>\n     * <code>\n     * <b>z = 8</b>\n     *   => z_0 =  2\n     *   => z_1 = -1 + 1.73205 * i\n     *   => z_2 = -1 - 1.73205 * i\n     * </code>\n     * </pre>\n     */\n    @Test\n    public void testNthRoot_cornercase_thirdRoot_imaginaryPartEmpty() {\n        // The number 8 has three third roots. One we all already know is the number 2.\n        // But there are two more complex roots.\n        Complex z = new Complex(8,0);\n        // The List holding all third roots\n        Complex[] thirdRootsOfZ = z.nthRoot(3).toArray(new Complex[0]);\n        // Returned Collection must not be empty!\n        Assert.assertEquals(3, thirdRootsOfZ.length);\n        // test z_0\n        Assert.assertEquals(2.0,                thirdRootsOfZ[0].getReal(),      1.0e-5);\n        Assert.assertEquals(0.0,                thirdRootsOfZ[0].getImaginary(), 1.0e-5);\n        // test z_1\n        Assert.assertEquals(-1.0,               thirdRootsOfZ[1].getReal(),      1.0e-5);\n        Assert.assertEquals(1.7320508075688774, thirdRootsOfZ[1].getImaginary(), 1.0e-5);\n        // test z_2\n        Assert.assertEquals(-1.0,               thirdRootsOfZ[2].getReal(),      1.0e-5);\n        Assert.assertEquals(-1.732050807568877, thirdRootsOfZ[2].getImaginary(), 1.0e-5);\n    }\n\n\n    /**\n     * Test: computing <b>third roots</b> of z with real part 0.\n     * <pre>\n     * <code>\n     * <b>z = 2 * i</b>\n     *   => z_0 =  1.0911 + 0.6299 * i\n     *   => z_1 = -1.0911 + 0.6299 * i\n     *   => z_2 = -2.3144 - 1.2599 * i\n     * </code>\n     * </pre>\n     */\n    @Test\n    public void testNthRoot_cornercase_thirdRoot_realPartZero() {\n        // complex number with only imaginary part\n        Complex z = new Complex(0,2);\n        // The List holding all third roots\n        Complex[] thirdRootsOfZ = z.nthRoot(3).toArray(new Complex[0]);\n        // Returned Collection must not be empty!\n        Assert.assertEquals(3, thirdRootsOfZ.length);\n        // test z_0\n        Assert.assertEquals(1.0911236359717216,      thirdRootsOfZ[0].getReal(),      1.0e-5);\n        Assert.assertEquals(0.6299605249474365,      thirdRootsOfZ[0].getImaginary(), 1.0e-5);\n        // test z_1\n        Assert.assertEquals(-1.0911236359717216,     thirdRootsOfZ[1].getReal(),      1.0e-5);\n        Assert.assertEquals(0.6299605249474365,      thirdRootsOfZ[1].getImaginary(), 1.0e-5);\n        // test z_2\n        Assert.assertEquals(-2.3144374213981936E-16, thirdRootsOfZ[2].getReal(),      1.0e-5);\n        Assert.assertEquals(-1.2599210498948732,     thirdRootsOfZ[2].getImaginary(), 1.0e-5);\n    }\n\n    /**\n     * Test cornercases with NaN and Infinity.\n     */\n    @Test\n    public void testNthRoot_cornercase_NAN_Inf() {\n        // NaN + finite -> NaN\n        List<Complex> roots = oneNaN.nthRoot(3);\n        Assert.assertEquals(1,roots.size());\n        Assert.assertEquals(Complex.NaN, roots.get(0));\n\n        roots = nanZero.nthRoot(3);\n        Assert.assertEquals(1,roots.size());\n        Assert.assertEquals(Complex.NaN, roots.get(0));\n\n        // NaN + infinite -> NaN\n        roots = nanInf.nthRoot(3);\n        Assert.assertEquals(1,roots.size());\n        Assert.assertEquals(Complex.NaN, roots.get(0));\n\n        // finite + infinite -> Inf\n        roots = oneInf.nthRoot(3);\n        Assert.assertEquals(1,roots.size());\n        Assert.assertEquals(Complex.INF, roots.get(0));\n\n        // infinite + infinite -> Inf\n        roots = negInfInf.nthRoot(3);\n        Assert.assertEquals(1,roots.size());\n        Assert.assertEquals(Complex.INF, roots.get(0));\n    }\n\n    /**\n     * Test standard values\n     */\n    @Test\n    public void testGetArgument() {\n        Complex z = new Complex(1, 0);\n        Assert.assertEquals(0.0, z.getArgument(), 1.0e-12);\n\n        z = new Complex(1, 1);\n        Assert.assertEquals(FastMath.PI/4, z.getArgument(), 1.0e-12);\n\n        z = new Complex(0, 1);\n        Assert.assertEquals(FastMath.PI/2, z.getArgument(), 1.0e-12);\n\n        z = new Complex(-1, 1);\n        Assert.assertEquals(3 * FastMath.PI/4, z.getArgument(), 1.0e-12);\n\n        z = new Complex(-1, 0);\n        Assert.assertEquals(FastMath.PI, z.getArgument(), 1.0e-12);\n\n        z = new Complex(-1, -1);\n        Assert.assertEquals(-3 * FastMath.PI/4, z.getArgument(), 1.0e-12);\n\n        z = new Complex(0, -1);\n        Assert.assertEquals(-FastMath.PI/2, z.getArgument(), 1.0e-12);\n\n        z = new Complex(1, -1);\n        Assert.assertEquals(-FastMath.PI/4, z.getArgument(), 1.0e-12);\n\n    }\n\n    /**\n     * Verify atan2-style handling of infinite parts\n     */\n    @Test\n    public void testGetArgumentInf() {\n        Assert.assertEquals(FastMath.PI/4, infInf.getArgument(), 1.0e-12);\n        Assert.assertEquals(FastMath.PI/2, oneInf.getArgument(), 1.0e-12);\n        Assert.assertEquals(0.0, infOne.getArgument(), 1.0e-12);\n        Assert.assertEquals(FastMath.PI/2, zeroInf.getArgument(), 1.0e-12);\n        Assert.assertEquals(0.0, infZero.getArgument(), 1.0e-12);\n        Assert.assertEquals(FastMath.PI, negInfOne.getArgument(), 1.0e-12);\n        Assert.assertEquals(-3.0*FastMath.PI/4, negInfNegInf.getArgument(), 1.0e-12);\n        Assert.assertEquals(-FastMath.PI/2, oneNegInf.getArgument(), 1.0e-12);\n    }\n\n    /**\n     * Verify that either part NaN results in NaN\n     */\n    @Test\n    public void testGetArgumentNaN() {\n        Assert.assertTrue(Double.isNaN(nanZero.getArgument()));\n        Assert.assertTrue(Double.isNaN(zeroNaN.getArgument()));\n        Assert.assertTrue(Double.isNaN(Complex.NaN.getArgument()));\n    }\n\n    @Test\n    public void testSerial() {\n        Complex z = new Complex(3.0, 4.0);\n        Assert.assertEquals(z, TestUtils.serializeAndRecover(z));\n        Complex ncmplx = (Complex)TestUtils.serializeAndRecover(oneNaN);\n        Assert.assertEquals(nanZero, ncmplx);\n        Assert.assertTrue(ncmplx.isNaN());\n        Complex infcmplx = (Complex)TestUtils.serializeAndRecover(infInf);\n        Assert.assertEquals(infInf, infcmplx);\n        Assert.assertTrue(infcmplx.isInfinite());\n        TestComplex tz = new TestComplex(3.0, 4.0);\n        Assert.assertEquals(tz, TestUtils.serializeAndRecover(tz));\n        TestComplex ntcmplx = (TestComplex)TestUtils.serializeAndRecover(new TestComplex(oneNaN));\n        Assert.assertEquals(nanZero, ntcmplx);\n        Assert.assertTrue(ntcmplx.isNaN());\n        TestComplex inftcmplx = (TestComplex)TestUtils.serializeAndRecover(new TestComplex(infInf));\n        Assert.assertEquals(infInf, inftcmplx);\n        Assert.assertTrue(inftcmplx.isInfinite());\n    }\n\n    /**\n     * Class to test extending Complex\n     */\n    public static class TestComplex extends Complex {\n\n        /**\n         * Serialization identifier.\n         */\n        private static final long serialVersionUID = 3268726724160389237L;\n\n        public TestComplex(double real, double imaginary) {\n            super(real, imaginary);\n        }\n\n        public TestComplex(Complex other){\n            this(other.getReal(), other.getImaginary());\n        }\n\n        @Override\n        protected TestComplex createComplex(double real, double imaginary){\n            return new TestComplex(real, imaginary);\n        }\n\n    }\n}\n",
+      "source_encoding": "utf-8",
+      "source_sha256": "93c24e54828c479a67f598c91c1eb2b3b7d50d19b39c78c8423070c32aa714c9",
+      "method_sha256": "2fd7e7ce4072330642d0b150134e1c71b49e58988a3f37b159f21c41783e2c86",
+      "source_resolution": "declared",
+      "error_message": "junit.framework.AssertionFailedError: expected:<(NaN, NaN)> but was:<(Infinity, Infinity)>",
+      "stack_trace": "junit.framework.AssertionFailedError: expected:<(NaN, NaN)> but was:<(Infinity, Infinity)>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:118)\n\tat org.junit.Assert.assertEquals(Assert.java:144)\n\tat org.apache.commons.math3.complex.ComplexTest.testReciprocalZero(ComplexTest.java:334)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:309)\n\tat junit.framework.JUnit4TestAdapter.run(JUnit4TestAdapter.java:38)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.run(JUnitTestRunner.java:520)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeInVM(JUnitTask.java:1484)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:872)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeOrQueue(JUnitTask.java:1972)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute1(JUnitTask.java:824)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:2277)\n\tat org.apache.tools.ant.UnknownElement.execute(UnknownElement.java:291)\n\tat sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.apache.tools.ant.dispatch.DispatchUtils.execute(DispatchUtils.java:106)\n\tat org.apache.tools.ant.Task.perform(Task.java:348)\n\tat org.apache.tools.ant.Target.execute(Target.java:392)\n\tat org.apache.tools.ant.Target.performTasks(Target.java:413)\n\tat org.apache.tools.ant.Project.executeSortedTargets(Project.java:1399)\n\tat org.apache.tools.ant.Project.executeTarget(Project.java:1368)\n\tat org.apache.tools.ant.helper.DefaultExecutor.executeTargets(DefaultExecutor.java:41)\n\tat org.apache.tools.ant.Project.executeTargets(Project.java:1251)\n\tat org.apache.tools.ant.Main.runBuild(Main.java:811)\n\tat org.apache.tools.ant.Main.startAnt(Main.java:217)\n\tat org.apache.tools.ant.launch.Launcher.run(Launcher.java:280)\n\tat org.apache.tools.ant.launch.Launcher.main(Launcher.java:109)",
+      "raw_output": "junit.framework.AssertionFailedError: expected:<(NaN, NaN)> but was:<(Infinity, Infinity)>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:118)\n\tat org.junit.Assert.assertEquals(Assert.java:144)\n\tat org.apache.commons.math3.complex.ComplexTest.testReciprocalZero(ComplexTest.java:334)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:309)\n\tat junit.framework.JUnit4TestAdapter.run(JUnit4TestAdapter.java:38)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.run(JUnitTestRunner.java:520)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeInVM(JUnitTask.java:1484)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:872)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeOrQueue(JUnitTask.java:1972)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute1(JUnitTask.java:824)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:2277)\n\tat org.apache.tools.ant.UnknownElement.execute(UnknownElement.java:291)\n\tat sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.apache.tools.ant.dispatch.DispatchUtils.execute(DispatchUtils.java:106)\n\tat org.apache.tools.ant.Task.perform(Task.java:348)\n\tat org.apache.tools.ant.Target.execute(Target.java:392)\n\tat org.apache.tools.ant.Target.performTasks(Target.java:413)\n\tat org.apache.tools.ant.Project.executeSortedTargets(Project.java:1399)\n\tat org.apache.tools.ant.Project.executeTarget(Project.java:1368)\n\tat org.apache.tools.ant.helper.DefaultExecutor.executeTargets(DefaultExecutor.java:41)\n\tat org.apache.tools.ant.Project.executeTargets(Project.java:1251)\n\tat org.apache.tools.ant.Main.runBuild(Main.java:811)\n\tat org.apache.tools.ant.Main.startAnt(Main.java:217)\n\tat org.apache.tools.ant.launch.Launcher.run(Launcher.java:280)\n\tat org.apache.tools.ant.launch.Launcher.main(Launcher.java:109)"
+    }
+  ],
+  "warnings": []
+}
