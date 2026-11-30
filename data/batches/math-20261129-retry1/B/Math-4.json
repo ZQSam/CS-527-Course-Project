@@ -1,0 +1,458 @@
+{
+  "schema_version": "1.0",
+  "artifact_kind": "model_input",
+  "bug_id": "Math-4",
+  "project": "Math",
+  "bug_number": 4,
+  "status": "complete",
+  "provenance": {
+    "benchmark": "Defects4J",
+    "version": "4b",
+    "checkout_head": "aac57b3b61c2bae31ee505602c0d7c23b07342ec",
+    "original_buggy_revision": "d609e65f7bfb38c66e2a8670242e72108b3d0e98",
+    "coverage_run_id": "20261130T064019935270Z",
+    "baseline_run_id": "20261130T062009757917Z",
+    "defects4j_release": "v2.0.0",
+    "defects4j_commit": "01f13c69425fb8a0db290d12b1d48da1641bf6a9",
+    "java_version": "openjdk version \"1.8.0_504\"\nOpenJDK Runtime Environment (Temurin)(build 1.8.0_504-b01)\nOpenJDK 64-Bit Server VM (Temurin)(build 25.504-b01, mixed mode)",
+    "gzoltar_version": "v1.7.3.202203230322",
+    "tree_sitter_version": "0.25.2",
+    "tree_sitter_java_version": "0.23.5"
+  },
+  "candidate_limit": 20,
+  "candidate_count": 20,
+  "candidates": [
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.threed.SubLine",
+      "method_name": "<init>",
+      "parameter_types": [
+        "Vector3D",
+        "Vector3D"
+      ],
+      "start_line": 54,
+      "end_line": 57,
+      "source": "public SubLine(final Vector3D start, final Vector3D end)\n        throws MathIllegalArgumentException {\n        this(new Line(start, end), buildIntervalSet(start, end));\n    }",
+      "source_sha256": "82ed65c1cf37bfb7c177c71d184428fafccdce123a32e68d119e2eec279e9444",
+      "method_sha256": "55a476ecb7edcbaadd8e148bbd3e5dee7bfd1c940730f8d88013f0494224ac6f",
+      "ochiai_score": 0.2672612419124244,
+      "sbfl_rank": 1,
+      "rank_min": 1,
+      "rank_max": 3,
+      "tie_size": 3
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.threed.SubLine",
+      "method_name": "intersection",
+      "parameter_types": [
+        "SubLine",
+        "boolean"
+      ],
+      "start_line": 110,
+      "end_line": 127,
+      "source": "public Vector3D intersection(final SubLine subLine, final boolean includeEndPoints) {\n\n        // compute the intersection on infinite line\n        Vector3D v1D = line.intersection(subLine.line);\n\n        // check location of point with respect to first sub-line\n        Location loc1 = remainingRegion.checkPoint(line.toSubSpace(v1D));\n\n        // check location of point with respect to second sub-line\n        Location loc2 = subLine.remainingRegion.checkPoint(subLine.line.toSubSpace(v1D));\n\n        if (includeEndPoints) {\n            return ((loc1 != Location.OUTSIDE) && (loc2 != Location.OUTSIDE)) ? v1D : null;\n        } else {\n            return ((loc1 == Location.INSIDE) && (loc2 == Location.INSIDE)) ? v1D : null;\n        }\n\n    }",
+      "source_sha256": "82ed65c1cf37bfb7c177c71d184428fafccdce123a32e68d119e2eec279e9444",
+      "method_sha256": "537734190857e637a6e0fcb21790b683afb461424b1bcc5bf63dc68a1113a708",
+      "ochiai_score": 0.2672612419124244,
+      "sbfl_rank": 2,
+      "rank_min": 1,
+      "rank_max": 3,
+      "tie_size": 3
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.twod.SubLine",
+      "method_name": "intersection",
+      "parameter_types": [
+        "SubLine",
+        "boolean"
+      ],
+      "start_line": 110,
+      "end_line": 131,
+      "source": "public Vector2D intersection(final SubLine subLine, final boolean includeEndPoints) {\n\n        // retrieve the underlying lines\n        Line line1 = (Line) getHyperplane();\n        Line line2 = (Line) subLine.getHyperplane();\n\n        // compute the intersection on infinite line\n        Vector2D v2D = line1.intersection(line2);\n\n        // check location of point with respect to first sub-line\n        Location loc1 = getRemainingRegion().checkPoint(line1.toSubSpace(v2D));\n\n        // check location of point with respect to second sub-line\n        Location loc2 = subLine.getRemainingRegion().checkPoint(line2.toSubSpace(v2D));\n\n        if (includeEndPoints) {\n            return ((loc1 != Location.OUTSIDE) && (loc2 != Location.OUTSIDE)) ? v2D : null;\n        } else {\n            return ((loc1 == Location.INSIDE) && (loc2 == Location.INSIDE)) ? v2D : null;\n        }\n\n    }",
+      "source_sha256": "c7f6264c55f119522d0be3fa1f98bd7af3cb67ad93127e2d22edf6eb394fe67c",
+      "method_sha256": "c53b70b23e6a21a70ffebebcc8f23e0eb3a2203fa9ad1fc8d9a71e85b21f4159",
+      "ochiai_score": 0.2672612419124244,
+      "sbfl_rank": 3,
+      "rank_min": 1,
+      "rank_max": 3,
+      "tie_size": 3
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.threed.Line",
+      "method_name": "getAbscissa",
+      "parameter_types": [
+        "Vector3D"
+      ],
+      "start_line": 113,
+      "end_line": 115,
+      "source": "public double getAbscissa(final Vector3D point) {\n        return point.subtract(zero).dotProduct(direction);\n    }",
+      "source_sha256": "c89b23b07417c83311253c928ab9ddd3c7ca2984f85508fbcfbcd4dc590fe7c6",
+      "method_sha256": "681c1e517e443e95e888b99d4d5d980806d4cbe8806e2739b927918848860a26",
+      "ochiai_score": 0.25,
+      "sbfl_rank": 4,
+      "rank_min": 4,
+      "rank_max": 8,
+      "tie_size": 5
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.threed.Line",
+      "method_name": "intersection",
+      "parameter_types": [
+        "Line"
+      ],
+      "start_line": 215,
+      "end_line": 218,
+      "source": "public Vector3D intersection(final Line line) {\n        final Vector3D closest = closestPoint(line);\n        return line.contains(closest) ? closest : null;\n    }",
+      "source_sha256": "c89b23b07417c83311253c928ab9ddd3c7ca2984f85508fbcfbcd4dc590fe7c6",
+      "method_sha256": "9af7cb029ae23672316b0afc2b58a0e65d7431f0a739d4d3555c42be24deee8d",
+      "ochiai_score": 0.25,
+      "sbfl_rank": 5,
+      "rank_min": 4,
+      "rank_max": 8,
+      "tie_size": 5
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.threed.Line",
+      "method_name": "toSubSpace",
+      "parameter_types": [
+        "Vector"
+      ],
+      "start_line": 128,
+      "end_line": 130,
+      "source": "public Vector1D toSubSpace(final Vector<Euclidean3D> point) {\n        return new Vector1D(getAbscissa((Vector3D) point));\n    }",
+      "source_sha256": "c89b23b07417c83311253c928ab9ddd3c7ca2984f85508fbcfbcd4dc590fe7c6",
+      "method_sha256": "db26ac6ba4ca8b30fa42f9a14cd92c3dcaf117e6a119182e467cd54e3fc76e34",
+      "ochiai_score": 0.25,
+      "sbfl_rank": 6,
+      "rank_min": 4,
+      "rank_max": 8,
+      "tie_size": 5
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.threed.SubLine",
+      "method_name": "buildIntervalSet",
+      "parameter_types": [
+        "Vector3D",
+        "Vector3D"
+      ],
+      "start_line": 135,
+      "end_line": 140,
+      "source": "private static IntervalsSet buildIntervalSet(final Vector3D start, final Vector3D end)\n        throws MathIllegalArgumentException {\n        final Line line = new Line(start, end);\n        return new IntervalsSet(line.toSubSpace(start).getX(),\n                                line.toSubSpace(end).getX());\n    }",
+      "source_sha256": "82ed65c1cf37bfb7c177c71d184428fafccdce123a32e68d119e2eec279e9444",
+      "method_sha256": "c060b951808ff79fbe9c22df4b0f5417f6fb0ca2fd46f589a719ef58575a23f1",
+      "ochiai_score": 0.25,
+      "sbfl_rank": 7,
+      "rank_min": 4,
+      "rank_max": 8,
+      "tie_size": 5
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.twod.SubLine",
+      "method_name": "<init>",
+      "parameter_types": [
+        "Vector2D",
+        "Vector2D"
+      ],
+      "start_line": 55,
+      "end_line": 57,
+      "source": "public SubLine(final Vector2D start, final Vector2D end) {\n        super(new Line(start, end), buildIntervalSet(start, end));\n    }",
+      "source_sha256": "c7f6264c55f119522d0be3fa1f98bd7af3cb67ad93127e2d22edf6eb394fe67c",
+      "method_sha256": "95163f041ad2bff1673aa889a7abafc1bc135e67e797e158433b0fb729b15bf7",
+      "ochiai_score": 0.25,
+      "sbfl_rank": 8,
+      "rank_min": 4,
+      "rank_max": 8,
+      "tie_size": 5
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.threed.Line",
+      "method_name": "closestPoint",
+      "parameter_types": [
+        "Line"
+      ],
+      "start_line": 193,
+      "end_line": 208,
+      "source": "public Vector3D closestPoint(final Line line) {\n\n        final double cos = direction.dotProduct(line.direction);\n        final double n = 1 - cos * cos;\n        if (n < Precision.EPSILON) {\n            // the lines are parallel\n            return zero;\n        }\n\n        final Vector3D delta0 = line.zero.subtract(zero);\n        final double a        = delta0.dotProduct(direction);\n        final double b        = delta0.dotProduct(line.direction);\n\n        return new Vector3D(1, zero, (a - b * cos) / n, direction);\n\n    }",
+      "source_sha256": "c89b23b07417c83311253c928ab9ddd3c7ca2984f85508fbcfbcd4dc590fe7c6",
+      "method_sha256": "842b6d5c8f5f2b8c8c784ecc61a3c680f37d33d54edb62a1cfe1a708926fe0f6",
+      "ochiai_score": 0.23570226039551587,
+      "sbfl_rank": 9,
+      "rank_min": 9,
+      "rank_max": 10,
+      "tie_size": 2
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.twod.SubLine",
+      "method_name": "buildIntervalSet",
+      "parameter_types": [
+        "Vector2D",
+        "Vector2D"
+      ],
+      "start_line": 138,
+      "end_line": 142,
+      "source": "private static IntervalsSet buildIntervalSet(final Vector2D start, final Vector2D end) {\n        final Line line = new Line(start, end);\n        return new IntervalsSet(line.toSubSpace(start).getX(),\n                                line.toSubSpace(end).getX());\n    }",
+      "source_sha256": "c7f6264c55f119522d0be3fa1f98bd7af3cb67ad93127e2d22edf6eb394fe67c",
+      "method_sha256": "b218cde293d318d7da51f43118251f99bde3b65653ae225167914453e9bf242a",
+      "ochiai_score": 0.23570226039551587,
+      "sbfl_rank": 10,
+      "rank_min": 9,
+      "rank_max": 10,
+      "tie_size": 2
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet",
+      "method_name": "buildTree",
+      "parameter_types": [
+        "double",
+        "double"
+      ],
+      "start_line": 93,
+      "end_line": 128,
+      "source": "private static BSPTree<Euclidean1D> buildTree(final double lower, final double upper) {\n        if (Double.isInfinite(lower) && (lower < 0)) {\n            if (Double.isInfinite(upper) && (upper > 0)) {\n                // the tree must cover the whole real line\n                return new BSPTree<Euclidean1D>(Boolean.TRUE);\n            }\n            // the tree must be open on the negative infinity side\n            final SubHyperplane<Euclidean1D> upperCut =\n                new OrientedPoint(new Vector1D(upper), true).wholeHyperplane();\n            return new BSPTree<Euclidean1D>(upperCut,\n                               new BSPTree<Euclidean1D>(Boolean.FALSE),\n                               new BSPTree<Euclidean1D>(Boolean.TRUE),\n                               null);\n        }\n        final SubHyperplane<Euclidean1D> lowerCut =\n            new OrientedPoint(new Vector1D(lower), false).wholeHyperplane();\n        if (Double.isInfinite(upper) && (upper > 0)) {\n            // the tree must be open on the positive infinity side\n            return new BSPTree<Euclidean1D>(lowerCut,\n                                            new BSPTree<Euclidean1D>(Boolean.FALSE),\n                                            new BSPTree<Euclidean1D>(Boolean.TRUE),\n                                            null);\n        }\n\n        // the tree must be bounded on the two sides\n        final SubHyperplane<Euclidean1D> upperCut =\n            new OrientedPoint(new Vector1D(upper), true).wholeHyperplane();\n        return new BSPTree<Euclidean1D>(lowerCut,\n                                        new BSPTree<Euclidean1D>(Boolean.FALSE),\n                                        new BSPTree<Euclidean1D>(upperCut,\n                                                                 new BSPTree<Euclidean1D>(Boolean.FALSE),\n                                                                 new BSPTree<Euclidean1D>(Boolean.TRUE),\n                                                                 null),\n                                        null);\n\n    }",
+      "source_sha256": "28c4a9c78dfd79694d65c8ea8e698e59aa8a84b1fbfa2f438762cc976017ba70",
+      "method_sha256": "93ae9e4a737b6efb731ad9364d8d199adc76b90d25fcbfe9b226cd84779492b7",
+      "ochiai_score": 0.22941573387056174,
+      "sbfl_rank": 11,
+      "rank_min": 11,
+      "rank_max": 11,
+      "tie_size": 1
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet",
+      "method_name": "<init>",
+      "parameter_types": [
+        "double",
+        "double"
+      ],
+      "start_line": 46,
+      "end_line": 48,
+      "source": "public IntervalsSet(final double lower, final double upper) {\n        super(buildTree(lower, upper));\n    }",
+      "source_sha256": "28c4a9c78dfd79694d65c8ea8e698e59aa8a84b1fbfa2f438762cc976017ba70",
+      "method_sha256": "b2b9c7efb1e3ce8181c07b53926b741c3a2193029a1bb13a696ff0fcbb9061eb",
+      "ochiai_score": 0.21566554640687682,
+      "sbfl_rank": 12,
+      "rank_min": 12,
+      "rank_max": 12,
+      "tie_size": 1
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.threed.Line",
+      "method_name": "contains",
+      "parameter_types": [
+        "Vector3D"
+      ],
+      "start_line": 155,
+      "end_line": 157,
+      "source": "public boolean contains(final Vector3D p) {\n        return distance(p) < 1.0e-10;\n    }",
+      "source_sha256": "c89b23b07417c83311253c928ab9ddd3c7ca2984f85508fbcfbcd4dc590fe7c6",
+      "method_sha256": "1b7dd4eb34ecf9fd0eba5068b1f520ecba245793fbe3fd793ad8430e1b85e54d",
+      "ochiai_score": 0.20412414523193154,
+      "sbfl_rank": 13,
+      "rank_min": 13,
+      "rank_max": 13,
+      "tie_size": 1
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint",
+      "method_name": "<init>",
+      "parameter_types": [
+        "Vector1D",
+        "boolean"
+      ],
+      "start_line": 42,
+      "end_line": 45,
+      "source": "public OrientedPoint(final Vector1D location, final boolean direct) {\n        this.location = location;\n        this.direct   = direct;\n    }",
+      "source_sha256": "0a363422162f9d963b8af2a179fd4933d7ba2083c92005ec196a56a49c92f76b",
+      "method_sha256": "f3476b11c2af49f6a9a9b33052540b0b69e233637c9c3f6ffa633559e4decdde",
+      "ochiai_score": 0.19611613513818404,
+      "sbfl_rank": 14,
+      "rank_min": 14,
+      "rank_max": 18,
+      "tie_size": 5
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint",
+      "method_name": "wholeHyperplane",
+      "parameter_types": [],
+      "start_line": 73,
+      "end_line": 75,
+      "source": "public SubOrientedPoint wholeHyperplane() {\n        return new SubOrientedPoint(this, null);\n    }",
+      "source_sha256": "0a363422162f9d963b8af2a179fd4933d7ba2083c92005ec196a56a49c92f76b",
+      "method_sha256": "dba67d03691ceb37d89c02a3bb1c0cdb55cd9be97e445ce9e146512ca7ee1499",
+      "ochiai_score": 0.19611613513818404,
+      "sbfl_rank": 15,
+      "rank_min": 14,
+      "rank_max": 18,
+      "tie_size": 5
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint",
+      "method_name": "<init>",
+      "parameter_types": [
+        "Hyperplane",
+        "Region"
+      ],
+      "start_line": 37,
+      "end_line": 40,
+      "source": "public SubOrientedPoint(final Hyperplane<Euclidean1D> hyperplane,\n                            final Region<Euclidean1D> remainingRegion) {\n        super(hyperplane, remainingRegion);\n    }",
+      "source_sha256": "5eadc47f8f1aa18bff1ab2a4e669a807379f950a6e472e9bb8499cbafa19e789",
+      "method_sha256": "9a02433f6afe713d74292a2474bac460e2ba904a8fed2a2a1ad748525d2c45be",
+      "ochiai_score": 0.19611613513818404,
+      "sbfl_rank": 16,
+      "rank_min": 14,
+      "rank_max": 18,
+      "tie_size": 5
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java",
+      "qualified_class": "org.apache.commons.math3.geometry.euclidean.threed.SubLine",
+      "method_name": "<init>",
+      "parameter_types": [
+        "Line",
+        "IntervalsSet"
+      ],
+      "start_line": 44,
+      "end_line": 47,
+      "source": "public SubLine(final Line line, final IntervalsSet remainingRegion) {\n        this.line            = line;\n        this.remainingRegion = remainingRegion;\n    }",
+      "source_sha256": "82ed65c1cf37bfb7c177c71d184428fafccdce123a32e68d119e2eec279e9444",
+      "method_sha256": "a2964e10635e5de87b963e8f7d86f30c9aa4e2fd9a5bb7c0cd76aa0719681d40",
+      "ochiai_score": 0.19611613513818404,
+      "sbfl_rank": 17,
+      "rank_min": 14,
+      "rank_max": 18,
+      "tie_size": 5
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java",
+      "qualified_class": "org.apache.commons.math3.geometry.partitioning.BSPTree",
+      "method_name": "<init>",
+      "parameter_types": [
+        "SubHyperplane",
+        "BSPTree",
+        "BSPTree",
+        "Object"
+      ],
+      "start_line": 114,
+      "end_line": 123,
+      "source": "public BSPTree(final SubHyperplane<S> cut, final BSPTree<S> plus, final BSPTree<S> minus,\n                   final Object attribute) {\n        this.cut       = cut;\n        this.plus      = plus;\n        this.minus     = minus;\n        this.parent    = null;\n        this.attribute = attribute;\n        plus.parent    = this;\n        minus.parent   = this;\n    }",
+      "source_sha256": "bf8edc52dd701ef180b7d278313ec5290da6f5b28c7112681e2b2305ededb4fa",
+      "method_sha256": "853074c43d08d9f1d8bf1462337d6315b01f557ad71301a67a608f3ac2c60506",
+      "ochiai_score": 0.19611613513818404,
+      "sbfl_rank": 18,
+      "rank_min": 14,
+      "rank_max": 18,
+      "tie_size": 5
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java",
+      "qualified_class": "org.apache.commons.math3.geometry.partitioning.AbstractRegion",
+      "method_name": "<init>",
+      "parameter_types": [
+        "BSPTree"
+      ],
+      "start_line": 67,
+      "end_line": 69,
+      "source": "protected AbstractRegion(final BSPTree<S> tree) {\n        this.tree = tree;\n    }",
+      "source_sha256": "3de0c6b03213fcaa87d70dd3c2fde17ff7b77cbfa49fc03a04334075efa648d9",
+      "method_sha256": "53a23fcdc54efba402a7b2daab5e4306964c5af91e22a24be0301752da81a683",
+      "ochiai_score": 0.19245008972987526,
+      "sbfl_rank": 19,
+      "rank_min": 19,
+      "rank_max": 20,
+      "tie_size": 2
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+      "source_path": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java",
+      "qualified_class": "org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane",
+      "method_name": "<init>",
+      "parameter_types": [
+        "Hyperplane",
+        "Region"
+      ],
+      "start_line": 49,
+      "end_line": 53,
+      "source": "protected AbstractSubHyperplane(final Hyperplane<S> hyperplane,\n                                    final Region<T> remainingRegion) {\n        this.hyperplane      = hyperplane;\n        this.remainingRegion = remainingRegion;\n    }",
+      "source_sha256": "917a3831081ee859be61c602bb028f1a3b2555a58a8e6ac04ce12ad346d187ee",
+      "method_sha256": "a2e084fbfe3fa8b1828939528076cdfdfa7faab6f65bbe56da29374bdbc241be",
+      "ochiai_score": 0.19245008972987526,
+      "sbfl_rank": 20,
+      "rank_min": 19,
+      "rank_max": 20,
+      "tie_size": 2
+    }
+  ],
+  "failing_tests": [
+    {
+      "test_id": "org.apache.commons.math3.geometry.euclidean.threed.SubLineTest::testIntersectionNotIntersecting",
+      "executed_class": "org.apache.commons.math3.geometry.euclidean.threed.SubLineTest",
+      "declaring_class": "org.apache.commons.math3.geometry.euclidean.threed.SubLineTest",
+      "source_method_id": "src/test/java/org/apache/commons/math3/geometry/euclidean/threed/SubLineTest.java::org.apache.commons.math3.geometry.euclidean.threed.SubLineTest#testIntersectionNotIntersecting()",
+      "source_path": "src/test/java/org/apache/commons/math3/geometry/euclidean/threed/SubLineTest.java",
+      "start_line": 156,
+      "end_line": 162,
+      "source": "@Test\n    public void testIntersectionNotIntersecting() throws MathIllegalArgumentException {\n        SubLine sub1 = new SubLine(new Vector3D(1, 1, 1), new Vector3D(1.5, 1, 1));\n        SubLine sub2 = new SubLine(new Vector3D(2, 3, 0), new Vector3D(2, 3, 0.5));\n        Assert.assertNull(sub1.intersection(sub2, true));\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }",
+      "source_file_text": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */\npackage org.apache.commons.math3.geometry.euclidean.threed;\n\nimport java.util.List;\n\nimport org.apache.commons.math3.exception.MathIllegalArgumentException;\nimport org.apache.commons.math3.geometry.euclidean.oned.Euclidean1D;\nimport org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet;\nimport org.apache.commons.math3.geometry.partitioning.RegionFactory;\nimport org.junit.Assert;\nimport org.junit.Test;\n\npublic class SubLineTest {\n\n    @Test\n    public void testEndPoints() throws MathIllegalArgumentException {\n        Vector3D p1 = new Vector3D(-1, -7, 2);\n        Vector3D p2 = new Vector3D(7, -1, 0);\n        Segment segment = new Segment(p1, p2, new Line(p1, p2));\n        SubLine sub = new SubLine(segment);\n        List<Segment> segments = sub.getSegments();\n        Assert.assertEquals(1, segments.size());\n        Assert.assertEquals(0.0, new Vector3D(-1, -7, 2).distance(segments.get(0).getStart()), 1.0e-10);\n        Assert.assertEquals(0.0, new Vector3D( 7, -1, 0).distance(segments.get(0).getEnd()), 1.0e-10);\n    }\n\n    @Test\n    public void testNoEndPoints() throws MathIllegalArgumentException {\n        SubLine wholeLine = new Line(new Vector3D(-1, 7, 2), new Vector3D(7, 1, 0)).wholeLine();\n        List<Segment> segments = wholeLine.getSegments();\n        Assert.assertEquals(1, segments.size());\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getStart().getX()) &&\n                          segments.get(0).getStart().getX() < 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getStart().getY()) &&\n                          segments.get(0).getStart().getY() > 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getStart().getZ()) &&\n                          segments.get(0).getStart().getZ() > 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getEnd().getX()) &&\n                          segments.get(0).getEnd().getX() > 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getEnd().getY()) &&\n                          segments.get(0).getEnd().getY() < 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getEnd().getZ()) &&\n                          segments.get(0).getEnd().getZ() < 0);\n    }\n\n    @Test\n    public void testNoSegments() throws MathIllegalArgumentException {\n        SubLine empty = new SubLine(new Line(new Vector3D(-1, -7, 2), new Vector3D(7, -1, 0)),\n                                    (IntervalsSet) new RegionFactory<Euclidean1D>().getComplement(new IntervalsSet()));\n        List<Segment> segments = empty.getSegments();\n        Assert.assertEquals(0, segments.size());\n    }\n\n    @Test\n    public void testSeveralSegments() throws MathIllegalArgumentException {\n        SubLine twoSubs = new SubLine(new Line(new Vector3D(-1, -7, 2), new Vector3D(7, -1, 0)),\n                                      (IntervalsSet) new RegionFactory<Euclidean1D>().union(new IntervalsSet(1, 2),\n                                                                                            new IntervalsSet(3, 4)));\n        List<Segment> segments = twoSubs.getSegments();\n        Assert.assertEquals(2, segments.size());\n    }\n\n    @Test\n    public void testHalfInfiniteNeg() throws MathIllegalArgumentException {\n        SubLine empty = new SubLine(new Line(new Vector3D(-1, -7, 2), new Vector3D(7, -1, -2)),\n                                    new IntervalsSet(Double.NEGATIVE_INFINITY, 0.0));\n        List<Segment> segments = empty.getSegments();\n        Assert.assertEquals(1, segments.size());\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getStart().getX()) &&\n                          segments.get(0).getStart().getX() < 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getStart().getY()) &&\n                          segments.get(0).getStart().getY() < 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getStart().getZ()) &&\n                          segments.get(0).getStart().getZ() > 0);\n        Assert.assertEquals(0.0, new Vector3D(3, -4, 0).distance(segments.get(0).getEnd()), 1.0e-10);\n    }\n\n    @Test\n    public void testHalfInfinitePos() throws MathIllegalArgumentException {\n        SubLine empty = new SubLine(new Line(new Vector3D(-1, -7, 2), new Vector3D(7, -1, -2)),\n                                    new IntervalsSet(0.0, Double.POSITIVE_INFINITY));\n        List<Segment> segments = empty.getSegments();\n        Assert.assertEquals(1, segments.size());\n        Assert.assertEquals(0.0, new Vector3D(3, -4, 0).distance(segments.get(0).getStart()), 1.0e-10);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getEnd().getX()) &&\n                          segments.get(0).getEnd().getX() > 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getEnd().getY()) &&\n                          segments.get(0).getEnd().getY() > 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getEnd().getZ()) &&\n                          segments.get(0).getEnd().getZ() < 0);\n    }\n\n    @Test\n    public void testIntersectionInsideInside() throws MathIllegalArgumentException {\n        SubLine sub1 = new SubLine(new Vector3D(1, 1, 1), new Vector3D(3, 1, 1));\n        SubLine sub2 = new SubLine(new Vector3D(2, 0, 0), new Vector3D(2, 2, 2));\n        Assert.assertEquals(0.0, new Vector3D(2, 1, 1).distance(sub1.intersection(sub2, true)),  1.0e-12);\n        Assert.assertEquals(0.0, new Vector3D(2, 1, 1).distance(sub1.intersection(sub2, false)), 1.0e-12);\n    }\n\n    @Test\n    public void testIntersectionInsideBoundary() throws MathIllegalArgumentException {\n        SubLine sub1 = new SubLine(new Vector3D(1, 1, 1), new Vector3D(3, 1, 1));\n        SubLine sub2 = new SubLine(new Vector3D(2, 0, 0), new Vector3D(2, 1, 1));\n        Assert.assertEquals(0.0, new Vector3D(2, 1, 1).distance(sub1.intersection(sub2, true)),  1.0e-12);\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }\n\n    @Test\n    public void testIntersectionInsideOutside() throws MathIllegalArgumentException {\n        SubLine sub1 = new SubLine(new Vector3D(1, 1, 1), new Vector3D(3, 1, 1));\n        SubLine sub2 = new SubLine(new Vector3D(2, 0, 0), new Vector3D(2, 0.5, 0.5));\n        Assert.assertNull(sub1.intersection(sub2, true));\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }\n\n    @Test\n    public void testIntersectionBoundaryBoundary() throws MathIllegalArgumentException {\n        SubLine sub1 = new SubLine(new Vector3D(1, 1, 1), new Vector3D(2, 1, 1));\n        SubLine sub2 = new SubLine(new Vector3D(2, 0, 0), new Vector3D(2, 1, 1));\n        Assert.assertEquals(0.0, new Vector3D(2, 1, 1).distance(sub1.intersection(sub2, true)),  1.0e-12);\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }\n\n    @Test\n    public void testIntersectionBoundaryOutside() throws MathIllegalArgumentException {\n        SubLine sub1 = new SubLine(new Vector3D(1, 1, 1), new Vector3D(2, 1, 1));\n        SubLine sub2 = new SubLine(new Vector3D(2, 0, 0), new Vector3D(2, 0.5, 0.5));\n        Assert.assertNull(sub1.intersection(sub2, true));\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }\n\n    @Test\n    public void testIntersectionOutsideOutside() throws MathIllegalArgumentException {\n        SubLine sub1 = new SubLine(new Vector3D(1, 1, 1), new Vector3D(1.5, 1, 1));\n        SubLine sub2 = new SubLine(new Vector3D(2, 0, 0), new Vector3D(2, 0.5, 0.5));\n        Assert.assertNull(sub1.intersection(sub2, true));\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }\n    \n    @Test\n    public void testIntersectionNotIntersecting() throws MathIllegalArgumentException {\n        SubLine sub1 = new SubLine(new Vector3D(1, 1, 1), new Vector3D(1.5, 1, 1));\n        SubLine sub2 = new SubLine(new Vector3D(2, 3, 0), new Vector3D(2, 3, 0.5));\n        Assert.assertNull(sub1.intersection(sub2, true));\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }\n\n}\n",
+      "source_encoding": "utf-8",
+      "source_sha256": "e89fc50eeff86f18b25fb4db35f1aea406b0035396550c397203d1453cf07a7d",
+      "method_sha256": "0ff0d0288ad746a801e308dff013cc44f917b2e2125b5ad7993c05b1a60277d7",
+      "source_resolution": "declared",
+      "error_message": "java.lang.NullPointerException",
+      "stack_trace": "java.lang.NullPointerException\n\tat org.apache.commons.math3.geometry.euclidean.threed.Line.getAbscissa(Line.java:114)\n\tat org.apache.commons.math3.geometry.euclidean.threed.Line.toSubSpace(Line.java:129)\n\tat org.apache.commons.math3.geometry.euclidean.threed.SubLine.intersection(SubLine.java:116)\n\tat org.apache.commons.math3.geometry.euclidean.threed.SubLineTest.testIntersectionNotIntersecting(SubLineTest.java:160)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:309)\n\tat junit.framework.JUnit4TestAdapter.run(JUnit4TestAdapter.java:38)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.run(JUnitTestRunner.java:520)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeInVM(JUnitTask.java:1484)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:872)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeOrQueue(JUnitTask.java:1972)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute1(JUnitTask.java:824)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:2277)\n\tat org.apache.tools.ant.UnknownElement.execute(UnknownElement.java:291)\n\tat sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.apache.tools.ant.dispatch.DispatchUtils.execute(DispatchUtils.java:106)\n\tat org.apache.tools.ant.Task.perform(Task.java:348)\n\tat org.apache.tools.ant.Target.execute(Target.java:392)\n\tat org.apache.tools.ant.Target.performTasks(Target.java:413)\n\tat org.apache.tools.ant.Project.executeSortedTargets(Project.java:1399)\n\tat org.apache.tools.ant.Project.executeTarget(Project.java:1368)\n\tat org.apache.tools.ant.helper.DefaultExecutor.executeTargets(DefaultExecutor.java:41)\n\tat org.apache.tools.ant.Project.executeTargets(Project.java:1251)\n\tat org.apache.tools.ant.Main.runBuild(Main.java:811)\n\tat org.apache.tools.ant.Main.startAnt(Main.java:217)\n\tat org.apache.tools.ant.launch.Launcher.run(Launcher.java:280)\n\tat org.apache.tools.ant.launch.Launcher.main(Launcher.java:109)",
+      "raw_output": "java.lang.NullPointerException\n\tat org.apache.commons.math3.geometry.euclidean.threed.Line.getAbscissa(Line.java:114)\n\tat org.apache.commons.math3.geometry.euclidean.threed.Line.toSubSpace(Line.java:129)\n\tat org.apache.commons.math3.geometry.euclidean.threed.SubLine.intersection(SubLine.java:116)\n\tat org.apache.commons.math3.geometry.euclidean.threed.SubLineTest.testIntersectionNotIntersecting(SubLineTest.java:160)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:309)\n\tat junit.framework.JUnit4TestAdapter.run(JUnit4TestAdapter.java:38)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.run(JUnitTestRunner.java:520)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeInVM(JUnitTask.java:1484)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:872)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeOrQueue(JUnitTask.java:1972)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute1(JUnitTask.java:824)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:2277)\n\tat org.apache.tools.ant.UnknownElement.execute(UnknownElement.java:291)\n\tat sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.apache.tools.ant.dispatch.DispatchUtils.execute(DispatchUtils.java:106)\n\tat org.apache.tools.ant.Task.perform(Task.java:348)\n\tat org.apache.tools.ant.Target.execute(Target.java:392)\n\tat org.apache.tools.ant.Target.performTasks(Target.java:413)\n\tat org.apache.tools.ant.Project.executeSortedTargets(Project.java:1399)\n\tat org.apache.tools.ant.Project.executeTarget(Project.java:1368)\n\tat org.apache.tools.ant.helper.DefaultExecutor.executeTargets(DefaultExecutor.java:41)\n\tat org.apache.tools.ant.Project.executeTargets(Project.java:1251)\n\tat org.apache.tools.ant.Main.runBuild(Main.java:811)\n\tat org.apache.tools.ant.Main.startAnt(Main.java:217)\n\tat org.apache.tools.ant.launch.Launcher.run(Launcher.java:280)\n\tat org.apache.tools.ant.launch.Launcher.main(Launcher.java:109)"
+    },
+    {
+      "test_id": "org.apache.commons.math3.geometry.euclidean.twod.SubLineTest::testIntersectionParallel",
+      "executed_class": "org.apache.commons.math3.geometry.euclidean.twod.SubLineTest",
+      "declaring_class": "org.apache.commons.math3.geometry.euclidean.twod.SubLineTest",
+      "source_method_id": "src/test/java/org/apache/commons/math3/geometry/euclidean/twod/SubLineTest.java::org.apache.commons.math3.geometry.euclidean.twod.SubLineTest#testIntersectionParallel()",
+      "source_path": "src/test/java/org/apache/commons/math3/geometry/euclidean/twod/SubLineTest.java",
+      "start_line": 147,
+      "end_line": 153,
+      "source": "@Test\n    public void testIntersectionParallel() {\n        final SubLine sub1 = new SubLine(new Vector2D(0, 1), new Vector2D(0, 2));\n        final SubLine sub2 = new SubLine(new Vector2D(66, 3), new Vector2D(66, 4));\n        Assert.assertNull(sub1.intersection(sub2, true));\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }",
+      "source_file_text": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */\npackage org.apache.commons.math3.geometry.euclidean.twod;\n\nimport java.util.List;\n\nimport org.apache.commons.math3.geometry.euclidean.oned.Euclidean1D;\nimport org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet;\nimport org.apache.commons.math3.geometry.partitioning.RegionFactory;\nimport org.junit.Assert;\nimport org.junit.Test;\n\npublic class SubLineTest {\n\n    @Test\n    public void testEndPoints() {\n        Vector2D p1 = new Vector2D(-1, -7);\n        Vector2D p2 = new Vector2D(7, -1);\n        Segment segment = new Segment(p1, p2, new Line(p1, p2));\n        SubLine sub = new SubLine(segment);\n        List<Segment> segments = sub.getSegments();\n        Assert.assertEquals(1, segments.size());\n        Assert.assertEquals(0.0, new Vector2D(-1, -7).distance(segments.get(0).getStart()), 1.0e-10);\n        Assert.assertEquals(0.0, new Vector2D( 7, -1).distance(segments.get(0).getEnd()), 1.0e-10);\n    }\n\n    @Test\n    public void testNoEndPoints() {\n        SubLine wholeLine = new Line(new Vector2D(-1, 7), new Vector2D(7, 1)).wholeHyperplane();\n        List<Segment> segments = wholeLine.getSegments();\n        Assert.assertEquals(1, segments.size());\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getStart().getX()) &&\n                          segments.get(0).getStart().getX() < 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getStart().getY()) &&\n                          segments.get(0).getStart().getY() > 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getEnd().getX()) &&\n                          segments.get(0).getEnd().getX() > 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getEnd().getY()) &&\n                          segments.get(0).getEnd().getY() < 0);\n    }\n\n    @Test\n    public void testNoSegments() {\n        SubLine empty = new SubLine(new Line(new Vector2D(-1, -7), new Vector2D(7, -1)),\n                                    new RegionFactory<Euclidean1D>().getComplement(new IntervalsSet()));\n        List<Segment> segments = empty.getSegments();\n        Assert.assertEquals(0, segments.size());\n    }\n\n    @Test\n    public void testSeveralSegments() {\n        SubLine twoSubs = new SubLine(new Line(new Vector2D(-1, -7), new Vector2D(7, -1)),\n                                    new RegionFactory<Euclidean1D>().union(new IntervalsSet(1, 2),\n                                                                           new IntervalsSet(3, 4)));\n        List<Segment> segments = twoSubs.getSegments();\n        Assert.assertEquals(2, segments.size());\n    }\n\n    @Test\n    public void testHalfInfiniteNeg() {\n        SubLine empty = new SubLine(new Line(new Vector2D(-1, -7), new Vector2D(7, -1)),\n                                    new IntervalsSet(Double.NEGATIVE_INFINITY, 0.0));\n        List<Segment> segments = empty.getSegments();\n        Assert.assertEquals(1, segments.size());\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getStart().getX()) &&\n                          segments.get(0).getStart().getX() < 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getStart().getY()) &&\n                          segments.get(0).getStart().getY() < 0);\n        Assert.assertEquals(0.0, new Vector2D(3, -4).distance(segments.get(0).getEnd()), 1.0e-10);\n    }\n\n    @Test\n    public void testHalfInfinitePos() {\n        SubLine empty = new SubLine(new Line(new Vector2D(-1, -7), new Vector2D(7, -1)),\n                                    new IntervalsSet(0.0, Double.POSITIVE_INFINITY));\n        List<Segment> segments = empty.getSegments();\n        Assert.assertEquals(1, segments.size());\n        Assert.assertEquals(0.0, new Vector2D(3, -4).distance(segments.get(0).getStart()), 1.0e-10);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getEnd().getX()) &&\n                          segments.get(0).getEnd().getX() > 0);\n        Assert.assertTrue(Double.isInfinite(segments.get(0).getEnd().getY()) &&\n                          segments.get(0).getEnd().getY() > 0);\n    }\n\n    @Test\n    public void testIntersectionInsideInside() {\n        SubLine sub1 = new SubLine(new Vector2D(1, 1), new Vector2D(3, 1));\n        SubLine sub2 = new SubLine(new Vector2D(2, 0), new Vector2D(2, 2));\n        Assert.assertEquals(0.0, new Vector2D(2, 1).distance(sub1.intersection(sub2, true)),  1.0e-12);\n        Assert.assertEquals(0.0, new Vector2D(2, 1).distance(sub1.intersection(sub2, false)), 1.0e-12);\n    }\n\n    @Test\n    public void testIntersectionInsideBoundary() {\n        SubLine sub1 = new SubLine(new Vector2D(1, 1), new Vector2D(3, 1));\n        SubLine sub2 = new SubLine(new Vector2D(2, 0), new Vector2D(2, 1));\n        Assert.assertEquals(0.0, new Vector2D(2, 1).distance(sub1.intersection(sub2, true)),  1.0e-12);\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }\n\n    @Test\n    public void testIntersectionInsideOutside() {\n        SubLine sub1 = new SubLine(new Vector2D(1, 1), new Vector2D(3, 1));\n        SubLine sub2 = new SubLine(new Vector2D(2, 0), new Vector2D(2, 0.5));\n        Assert.assertNull(sub1.intersection(sub2, true));\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }\n\n    @Test\n    public void testIntersectionBoundaryBoundary() {\n        SubLine sub1 = new SubLine(new Vector2D(1, 1), new Vector2D(2, 1));\n        SubLine sub2 = new SubLine(new Vector2D(2, 0), new Vector2D(2, 1));\n        Assert.assertEquals(0.0, new Vector2D(2, 1).distance(sub1.intersection(sub2, true)),  1.0e-12);\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }\n\n    @Test\n    public void testIntersectionBoundaryOutside() {\n        SubLine sub1 = new SubLine(new Vector2D(1, 1), new Vector2D(2, 1));\n        SubLine sub2 = new SubLine(new Vector2D(2, 0), new Vector2D(2, 0.5));\n        Assert.assertNull(sub1.intersection(sub2, true));\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }\n\n    @Test\n    public void testIntersectionOutsideOutside() {\n        SubLine sub1 = new SubLine(new Vector2D(1, 1), new Vector2D(1.5, 1));\n        SubLine sub2 = new SubLine(new Vector2D(2, 0), new Vector2D(2, 0.5));\n        Assert.assertNull(sub1.intersection(sub2, true));\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }\n\n    @Test\n    public void testIntersectionParallel() {\n        final SubLine sub1 = new SubLine(new Vector2D(0, 1), new Vector2D(0, 2));\n        final SubLine sub2 = new SubLine(new Vector2D(66, 3), new Vector2D(66, 4));\n        Assert.assertNull(sub1.intersection(sub2, true));\n        Assert.assertNull(sub1.intersection(sub2, false));\n    }\n\n}\n",
+      "source_encoding": "utf-8",
+      "source_sha256": "68933ef4c88847470d5b2477f5ad63a662809d79b99aa0a56b9c1043653259ea",
+      "method_sha256": "0cbecd24f667e6c136d560fc4b174ec88a56b6fcd1436c7a72759a58815a67e2",
+      "source_resolution": "declared",
+      "error_message": "java.lang.NullPointerException",
+      "stack_trace": "java.lang.NullPointerException\n\tat org.apache.commons.math3.geometry.euclidean.twod.Line.toSubSpace(Line.java:182)\n\tat org.apache.commons.math3.geometry.euclidean.twod.SubLine.intersection(SubLine.java:120)\n\tat org.apache.commons.math3.geometry.euclidean.twod.SubLineTest.testIntersectionParallel(SubLineTest.java:151)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:309)\n\tat junit.framework.JUnit4TestAdapter.run(JUnit4TestAdapter.java:38)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.run(JUnitTestRunner.java:520)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeInVM(JUnitTask.java:1484)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:872)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeOrQueue(JUnitTask.java:1972)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute1(JUnitTask.java:824)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:2277)\n\tat org.apache.tools.ant.UnknownElement.execute(UnknownElement.java:291)\n\tat sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.apache.tools.ant.dispatch.DispatchUtils.execute(DispatchUtils.java:106)\n\tat org.apache.tools.ant.Task.perform(Task.java:348)\n\tat org.apache.tools.ant.Target.execute(Target.java:392)\n\tat org.apache.tools.ant.Target.performTasks(Target.java:413)\n\tat org.apache.tools.ant.Project.executeSortedTargets(Project.java:1399)\n\tat org.apache.tools.ant.Project.executeTarget(Project.java:1368)\n\tat org.apache.tools.ant.helper.DefaultExecutor.executeTargets(DefaultExecutor.java:41)\n\tat org.apache.tools.ant.Project.executeTargets(Project.java:1251)\n\tat org.apache.tools.ant.Main.runBuild(Main.java:811)\n\tat org.apache.tools.ant.Main.startAnt(Main.java:217)\n\tat org.apache.tools.ant.launch.Launcher.run(Launcher.java:280)\n\tat org.apache.tools.ant.launch.Launcher.main(Launcher.java:109)",
+      "raw_output": "java.lang.NullPointerException\n\tat org.apache.commons.math3.geometry.euclidean.twod.Line.toSubSpace(Line.java:182)\n\tat org.apache.commons.math3.geometry.euclidean.twod.SubLine.intersection(SubLine.java:120)\n\tat org.apache.commons.math3.geometry.euclidean.twod.SubLineTest.testIntersectionParallel(SubLineTest.java:151)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:309)\n\tat junit.framework.JUnit4TestAdapter.run(JUnit4TestAdapter.java:38)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.run(JUnitTestRunner.java:520)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeInVM(JUnitTask.java:1484)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:872)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeOrQueue(JUnitTask.java:1972)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute1(JUnitTask.java:824)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:2277)\n\tat org.apache.tools.ant.UnknownElement.execute(UnknownElement.java:291)\n\tat sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.apache.tools.ant.dispatch.DispatchUtils.execute(DispatchUtils.java:106)\n\tat org.apache.tools.ant.Task.perform(Task.java:348)\n\tat org.apache.tools.ant.Target.execute(Target.java:392)\n\tat org.apache.tools.ant.Target.performTasks(Target.java:413)\n\tat org.apache.tools.ant.Project.executeSortedTargets(Project.java:1399)\n\tat org.apache.tools.ant.Project.executeTarget(Project.java:1368)\n\tat org.apache.tools.ant.helper.DefaultExecutor.executeTargets(DefaultExecutor.java:41)\n\tat org.apache.tools.ant.Project.executeTargets(Project.java:1251)\n\tat org.apache.tools.ant.Main.runBuild(Main.java:811)\n\tat org.apache.tools.ant.Main.startAnt(Main.java:217)\n\tat org.apache.tools.ant.launch.Launcher.run(Launcher.java:280)\n\tat org.apache.tools.ant.launch.Launcher.main(Launcher.java:109)"
+    }
+  ],
+  "warnings": []
+}

@@ -23,11 +23,11 @@ Selection was frozen before collection. All registered bugs remain in the status
 | Math-15 | reproduced | complete | ready | 3544 | 1 | 5568 |
 | Math-16 | reproduced | complete | ready | 3541 | 2 | 5568 |
 | Math-17 | reproduced | complete | ready | 3459 | 1 | 5435 |
-| Math-18 | failed | failed | failed | - | - | - |
-| Math-19 | failed | failed | failed | - | - | - |
-| Math-20 | failed | failed | failed | - | - | - |
+| Math-18 | reproduced | complete | ready | 3454 | 1 | 5415 |
+| Math-19 | reproduced | complete | ready | 3448 | 1 | 5409 |
+| Math-20 | reproduced | complete | ready | 3447 | 1 | 5409 |
 
-[B inputs](../../data/batches/math-20261129/B/index.json) · [C ZIP](../../data/batches/math-20261129/person-a-math-C.zip)
+[B inputs](../../data/batches/math-20261129-retry1/B/index.json) · [C ZIP](../../data/batches/math-20261129-retry1/person-a-math-C.zip)
 
 [Preregistration](preregistration.json) · [Versions](versions.json) · [Failures](failures.jsonl) · [Artifact audit](artifact-audit.json)
 

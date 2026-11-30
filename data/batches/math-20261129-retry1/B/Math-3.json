@@ -1,0 +1,436 @@
+{
+  "schema_version": "1.0",
+  "artifact_kind": "model_input",
+  "bug_id": "Math-3",
+  "project": "Math",
+  "bug_number": 3,
+  "status": "complete",
+  "provenance": {
+    "benchmark": "Defects4J",
+    "version": "3b",
+    "checkout_head": "47c6dfcbf6d641e21de7a8be1d0165b2452b57ce",
+    "original_buggy_revision": "de4209544270def43e39db0d214d1564939f8e40",
+    "coverage_run_id": "20261130T064019935270Z",
+    "baseline_run_id": "20261130T062009757917Z",
+    "defects4j_release": "v2.0.0",
+    "defects4j_commit": "01f13c69425fb8a0db290d12b1d48da1641bf6a9",
+    "java_version": "openjdk version \"1.8.0_504\"\nOpenJDK Runtime Environment (Temurin)(build 1.8.0_504-b01)\nOpenJDK 64-Bit Server VM (Temurin)(build 25.504-b01, mixed mode)",
+    "gzoltar_version": "v1.7.3.202203230322",
+    "tree_sitter_version": "0.25.2",
+    "tree_sitter_java_version": "0.23.5"
+  },
+  "candidate_limit": 20,
+  "candidate_count": 20,
+  "candidates": [
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double[],double[])",
+      "source_path": "src/main/java/org/apache/commons/math3/util/MathArrays.java",
+      "qualified_class": "org.apache.commons.math3.util.MathArrays",
+      "method_name": "linearCombination",
+      "parameter_types": [
+        "double[]",
+        "double[]"
+      ],
+      "start_line": 814,
+      "end_line": 872,
+      "source": "public static double linearCombination(final double[] a, final double[] b)\n        throws DimensionMismatchException {\n        final int len = a.length;\n        if (len != b.length) {\n            throw new DimensionMismatchException(len, b.length);\n        }\n\n            // Revert to scalar multiplication.\n\n        final double[] prodHigh = new double[len];\n        double prodLowSum = 0;\n\n        for (int i = 0; i < len; i++) {\n            final double ai = a[i];\n            final double ca = SPLIT_FACTOR * ai;\n            final double aHigh = ca - (ca - ai);\n            final double aLow = ai - aHigh;\n\n            final double bi = b[i];\n            final double cb = SPLIT_FACTOR * bi;\n            final double bHigh = cb - (cb - bi);\n            final double bLow = bi - bHigh;\n            prodHigh[i] = ai * bi;\n            final double prodLow = aLow * bLow - (((prodHigh[i] -\n                                                    aHigh * bHigh) -\n                                                   aLow * bHigh) -\n                                                  aHigh * bLow);\n            prodLowSum += prodLow;\n        }\n\n\n        final double prodHighCur = prodHigh[0];\n        double prodHighNext = prodHigh[1];\n        double sHighPrev = prodHighCur + prodHighNext;\n        double sPrime = sHighPrev - prodHighNext;\n        double sLowSum = (prodHighNext - (sHighPrev - sPrime)) + (prodHighCur - sPrime);\n\n        final int lenMinusOne = len - 1;\n        for (int i = 1; i < lenMinusOne; i++) {\n            prodHighNext = prodHigh[i + 1];\n            final double sHighCur = sHighPrev + prodHighNext;\n            sPrime = sHighCur - prodHighNext;\n            sLowSum += (prodHighNext - (sHighCur - sPrime)) + (sHighPrev - sPrime);\n            sHighPrev = sHighCur;\n        }\n\n        double result = sHighPrev + (prodLowSum + sLowSum);\n\n        if (Double.isNaN(result)) {\n            // either we have split infinite numbers or some coefficients were NaNs,\n            // just rely on the naive implementation and let IEEE754 handle this\n            result = 0;\n            for (int i = 0; i < len; ++i) {\n                result += a[i] * b[i];\n            }\n        }\n\n        return result;\n    }",
+      "source_sha256": "95f1823f17e2072be75bb0c376b683936d4bde145dd944b62161785cdb277ddf",
+      "method_sha256": "60a8b486ccbb74db9d77477866c1a2ea2d6cac0c113dc6436aab9dea27a4f5a0",
+      "ochiai_score": 0.2886751345948129,
+      "sbfl_rank": 1,
+      "rank_min": 1,
+      "rank_max": 1,
+      "tie_size": 1
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "<init>",
+      "parameter_types": [],
+      "start_line": 40,
+      "end_line": 40,
+      "source": "private FunctionUtils() {}",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "4e79f0935b9eda062d77e0ba3fc74188d2665c62e85cebeeff32e4facd8963d7",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 2,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "DifferentiableUnivariateFunction[]"
+      ],
+      "start_line": 198,
+      "end_line": 224,
+      "source": "@Deprecated\n    public static DifferentiableUnivariateFunction add(final DifferentiableUnivariateFunction ... f) {\n        return new DifferentiableUnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                double r = f[0].value(x);\n                for (int i = 1; i < f.length; i++) {\n                    r += f[i].value(x);\n                }\n                return r;\n            }\n\n            /** {@inheritDoc} */\n            public UnivariateFunction derivative() {\n                return new UnivariateFunction() {\n                    /** {@inheritDoc} */\n                    public double value(double x) {\n                        double r = f[0].derivative().value(x);\n                        for (int i = 1; i < f.length; i++) {\n                            r += f[i].derivative().value(x);\n                        }\n                        return r;\n                    }\n                };\n            }\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "6f842771e9440f16b6a7994be792f5aa141e201a31d2865e815d01c2eff96743",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 3,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "UnivariateDifferentiableFunction[]"
+      ],
+      "start_line": 164,
+      "end_line": 189,
+      "source": "public static UnivariateDifferentiableFunction add(final UnivariateDifferentiableFunction ... f) {\n        return new UnivariateDifferentiableFunction() {\n\n            /** {@inheritDoc} */\n            public double value(final double t) {\n                double r = f[0].value(t);\n                for (int i = 1; i < f.length; i++) {\n                    r += f[i].value(t);\n                }\n                return r;\n            }\n\n            /** {@inheritDoc}\n             * @throws DimensionMismatchException if functions are not consistent with each other\n             */\n            public DerivativeStructure value(final DerivativeStructure t)\n                throws DimensionMismatchException {\n                DerivativeStructure r = f[0].value(t);\n                for (int i = 1; i < f.length; i++) {\n                    r = r.add(f[i].value(t));\n                }\n                return r;\n            }\n\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "ebcf206f01eab45d0d6f2c7210b23e0f247676d502b5e57cd90916acf55e9500",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 4,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "UnivariateFunction[]"
+      ],
+      "start_line": 144,
+      "end_line": 155,
+      "source": "public static UnivariateFunction add(final UnivariateFunction ... f) {\n        return new UnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                double r = f[0].value(x);\n                for (int i = 1; i < f.length; i++) {\n                    r += f[i].value(x);\n                }\n                return r;\n            }\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "4d2d0b16990397a31bc74450520737b629e2f0ff83fd86723ffcacb0ab8b13ba",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 5,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "collector",
+      "parameter_types": [
+        "BivariateFunction",
+        "UnivariateFunction",
+        "double"
+      ],
+      "start_line": 347,
+      "end_line": 360,
+      "source": "public static MultivariateFunction collector(final BivariateFunction combiner,\n                                                 final UnivariateFunction f,\n                                                 final double initialValue) {\n        return new MultivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double[] point) {\n                double result = combiner.value(initialValue, f.value(point[0]));\n                for (int i = 1; i < point.length; i++) {\n                    result = combiner.value(result, f.value(point[i]));\n                }\n                return result;\n            }\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "bb27c40a947c0be5bf1085b5ed822e56e6fd854b8506fa7d5c624d94e31bcde3",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 6,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "collector",
+      "parameter_types": [
+        "BivariateFunction",
+        "double"
+      ],
+      "start_line": 371,
+      "end_line": 374,
+      "source": "public static MultivariateFunction collector(final BivariateFunction combiner,\n                                                 final double initialValue) {\n        return collector(combiner, new Identity(), initialValue);\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "7c8692294eaf569b6d28dbce1730c8fc73ddede9f735338cb1a286d83872bba7",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 7,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "combine",
+      "parameter_types": [
+        "BivariateFunction",
+        "UnivariateFunction",
+        "UnivariateFunction"
+      ],
+      "start_line": 326,
+      "end_line": 335,
+      "source": "public static UnivariateFunction combine(final BivariateFunction combiner,\n                                             final UnivariateFunction f,\n                                             final UnivariateFunction g) {\n        return new UnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                return combiner.value(f.value(x), g.value(x));\n            }\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "531b49102e1a6a41d17f2dd1587fd170c49ff5ab6612be86f1706206fd81a82f",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 8,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "compose",
+      "parameter_types": [
+        "DifferentiableUnivariateFunction[]"
+      ],
+      "start_line": 108,
+      "end_line": 136,
+      "source": "@Deprecated\n    public static DifferentiableUnivariateFunction compose(final DifferentiableUnivariateFunction ... f) {\n        return new DifferentiableUnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                double r = x;\n                for (int i = f.length - 1; i >= 0; i--) {\n                    r = f[i].value(r);\n                }\n                return r;\n            }\n\n            /** {@inheritDoc} */\n            public UnivariateFunction derivative() {\n                return new UnivariateFunction() {\n                    /** {@inheritDoc} */\n                    public double value(double x) {\n                        double p = 1;\n                        double r = x;\n                        for (int i = f.length - 1; i >= 0; i--) {\n                            p *= f[i].derivative().value(r);\n                            r = f[i].value(r);\n                        }\n                        return p;\n                    }\n                };\n            }\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "6b32a46e8b3c877d66e9a87ce7d77e63455bce3045910e7e748d38d32c717648",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 9,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "compose",
+      "parameter_types": [
+        "UnivariateDifferentiableFunction[]"
+      ],
+      "start_line": 74,
+      "end_line": 96,
+      "source": "public static UnivariateDifferentiableFunction compose(final UnivariateDifferentiableFunction ... f) {\n        return new UnivariateDifferentiableFunction() {\n\n            /** {@inheritDoc} */\n            public double value(final double t) {\n                double r = t;\n                for (int i = f.length - 1; i >= 0; i--) {\n                    r = f[i].value(r);\n                }\n                return r;\n            }\n\n            /** {@inheritDoc} */\n            public DerivativeStructure value(final DerivativeStructure t) {\n                DerivativeStructure r = t;\n                for (int i = f.length - 1; i >= 0; i--) {\n                    r = f[i].value(r);\n                }\n                return r;\n            }\n\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "9f9bf7c1221a93e5421d38a22fa424b15bd4d03569675bc336f4876bb212c17e",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 10,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "compose",
+      "parameter_types": [
+        "UnivariateFunction[]"
+      ],
+      "start_line": 51,
+      "end_line": 62,
+      "source": "public static UnivariateFunction compose(final UnivariateFunction ... f) {\n        return new UnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                double r = x;\n                for (int i = f.length - 1; i >= 0; i--) {\n                    r = f[i].value(r);\n                }\n                return r;\n            }\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "4bbbd8180ce6d9f04a372ed54580e7a01c145686ae2cf1728e5c2579e460316c",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 11,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "fix1stArgument",
+      "parameter_types": [
+        "BivariateFunction",
+        "double"
+      ],
+      "start_line": 383,
+      "end_line": 391,
+      "source": "public static UnivariateFunction fix1stArgument(final BivariateFunction f,\n                                                    final double fixed) {\n        return new UnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                return f.value(fixed, x);\n            }\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "93efd8783331595d6bd8376357eda9296f76b563d876220d1c72b51ab8c57bab",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 12,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "fix2ndArgument",
+      "parameter_types": [
+        "BivariateFunction",
+        "double"
+      ],
+      "start_line": 399,
+      "end_line": 407,
+      "source": "public static UnivariateFunction fix2ndArgument(final BivariateFunction f,\n                                                    final double fixed) {\n        return new UnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                return f.value(x, fixed);\n            }\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "55eac3c3e4de815a914825a34fdd0fbf105f0f00b31fda7b3c945351b535245f",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 13,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "multiply",
+      "parameter_types": [
+        "DifferentiableUnivariateFunction[]"
+      ],
+      "start_line": 283,
+      "end_line": 315,
+      "source": "@Deprecated\n    public static DifferentiableUnivariateFunction multiply(final DifferentiableUnivariateFunction ... f) {\n        return new DifferentiableUnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                double r = f[0].value(x);\n                for (int i = 1; i < f.length; i++) {\n                    r *= f[i].value(x);\n                }\n                return r;\n            }\n\n            /** {@inheritDoc} */\n            public UnivariateFunction derivative() {\n                return new UnivariateFunction() {\n                    /** {@inheritDoc} */\n                    public double value(double x) {\n                        double sum = 0;\n                        for (int i = 0; i < f.length; i++) {\n                            double prod = f[i].derivative().value(x);\n                            for (int j = 0; j < f.length; j++) {\n                                if (i != j) {\n                                    prod *= f[j].value(x);\n                                }\n                            }\n                            sum += prod;\n                        }\n                        return sum;\n                    }\n                };\n            }\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "7b79fc297b6d4584e7ce956161bba54fa6c8cb2b6ba07de05bb19c154f4df38b",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 14,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "multiply",
+      "parameter_types": [
+        "UnivariateDifferentiableFunction[]"
+      ],
+      "start_line": 252,
+      "end_line": 274,
+      "source": "public static UnivariateDifferentiableFunction multiply(final UnivariateDifferentiableFunction ... f) {\n        return new UnivariateDifferentiableFunction() {\n\n            /** {@inheritDoc} */\n            public double value(final double t) {\n                double r = f[0].value(t);\n                for (int i = 1; i < f.length; i++) {\n                    r  *= f[i].value(t);\n                }\n                return r;\n            }\n\n            /** {@inheritDoc} */\n            public DerivativeStructure value(final DerivativeStructure t) {\n                DerivativeStructure r = f[0].value(t);\n                for (int i = 1; i < f.length; i++) {\n                    r = r.multiply(f[i].value(t));\n                }\n                return r;\n            }\n\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "e906227d2faaeb8fc2882081adb2a4807b04ca95b292e452c6b23efb661e31cf",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 15,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "multiply",
+      "parameter_types": [
+        "UnivariateFunction[]"
+      ],
+      "start_line": 232,
+      "end_line": 243,
+      "source": "public static UnivariateFunction multiply(final UnivariateFunction ... f) {\n        return new UnivariateFunction() {\n            /** {@inheritDoc} */\n            public double value(double x) {\n                double r = f[0].value(x);\n                for (int i = 1; i < f.length; i++) {\n                    r *= f[i].value(x);\n                }\n                return r;\n            }\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "c93368da90113ce130545b0a5554244905df0ce93a94beadc1bd6436e6179751",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 16,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "sample",
+      "parameter_types": [
+        "UnivariateFunction",
+        "double",
+        "double",
+        "int"
+      ],
+      "start_line": 426,
+      "end_line": 444,
+      "source": "public static double[] sample(UnivariateFunction f, double min, double max, int n)\n       throws NumberIsTooLargeException, NotStrictlyPositiveException {\n\n        if (n <= 0) {\n            throw new NotStrictlyPositiveException(\n                    LocalizedFormats.NOT_POSITIVE_NUMBER_OF_SAMPLES,\n                    Integer.valueOf(n));\n        }\n        if (min >= max) {\n            throw new NumberIsTooLargeException(min, max, false);\n        }\n\n        final double[] s = new double[n];\n        final double h = (max - min) / n;\n        for (int i = 0; i < n; i++) {\n            s[i] = f.value(min + i * h);\n        }\n        return s;\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "d316298786faad9dc6990bae188a0153d2d36336bac1c828891aaad407643137",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 17,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateFunction(MultivariateDifferentiableFunction)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "toDifferentiableMultivariateFunction",
+      "parameter_types": [
+        "MultivariateDifferentiableFunction"
+      ],
+      "start_line": 528,
+      "end_line": 593,
+      "source": "@Deprecated\n    public static DifferentiableMultivariateFunction toDifferentiableMultivariateFunction(final MultivariateDifferentiableFunction f) {\n        return new DifferentiableMultivariateFunction() {\n\n            /** {@inheritDoc} */\n            public double value(final double[] x) {\n                return f.value(x);\n            }\n\n            /** {@inheritDoc} */\n            public MultivariateFunction partialDerivative(final int k) {\n                return new MultivariateFunction() {\n                    /** {@inheritDoc} */\n                    public double value(final double[] x) {\n\n                        final int n = x.length;\n\n                        // delegate computation to underlying function\n                        final DerivativeStructure[] dsX = new DerivativeStructure[n];\n                        for (int i = 0; i < n; ++i) {\n                            if (i == k) {\n                                dsX[i] = new DerivativeStructure(1, 1, 0, x[i]);\n                            } else {\n                                dsX[i] = new DerivativeStructure(1, 1, x[i]);\n                            }\n                        }\n                        final DerivativeStructure y = f.value(dsX);\n\n                        // extract partial derivative\n                        return y.getPartialDerivative(1);\n\n                    }\n                };\n            }\n\n            public MultivariateVectorFunction gradient() {\n                return new MultivariateVectorFunction() {\n                    /** {@inheritDoc} */\n                    public double[] value(final double[] x) {\n\n                        final int n = x.length;\n\n                        // delegate computation to underlying function\n                        final DerivativeStructure[] dsX = new DerivativeStructure[n];\n                        for (int i = 0; i < n; ++i) {\n                            dsX[i] = new DerivativeStructure(n, 1, i, x[i]);\n                        }\n                        final DerivativeStructure y = f.value(dsX);\n\n                        // extract gradient\n                        final double[] gradient = new double[n];\n                        final int[] orders = new int[n];\n                        for (int i = 0; i < n; ++i) {\n                            orders[i]   = 1;\n                            gradient[i] = y.getPartialDerivative(orders);\n                            orders[i]   = 0;\n                        }\n\n                        return gradient;\n\n                    }\n                };\n            }\n\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "083f79d7cd34a397cd4d0f7a9cd20c968304965c40ae59856b2a70480abb9717",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 18,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "toDifferentiableMultivariateVectorFunction",
+      "parameter_types": [
+        "MultivariateDifferentiableVectorFunction"
+      ],
+      "start_line": 675,
+      "end_line": 716,
+      "source": "@Deprecated\n    public static DifferentiableMultivariateVectorFunction toDifferentiableMultivariateVectorFunction(final MultivariateDifferentiableVectorFunction f) {\n        return new DifferentiableMultivariateVectorFunction() {\n\n            /** {@inheritDoc} */\n            public double[] value(final double[] x) {\n                return f.value(x);\n            }\n\n            public MultivariateMatrixFunction jacobian() {\n                return new MultivariateMatrixFunction() {\n                    /** {@inheritDoc} */\n                    public double[][] value(final double[] x) {\n\n                        final int n = x.length;\n\n                        // delegate computation to underlying function\n                        final DerivativeStructure[] dsX = new DerivativeStructure[n];\n                        for (int i = 0; i < n; ++i) {\n                            dsX[i] = new DerivativeStructure(n, 1, i, x[i]);\n                        }\n                        final DerivativeStructure[] y = f.value(dsX);\n\n                        // extract Jacobian\n                        final double[][] jacobian = new double[y.length][n];\n                        final int[] orders = new int[n];\n                        for (int i = 0; i < y.length; ++i) {\n                            for (int j = 0; j < n; ++j) {\n                                orders[j]      = 1;\n                                jacobian[i][j] = y[i].getPartialDerivative(orders);\n                                orders[j]      = 0;\n                            }\n                        }\n\n                        return jacobian;\n\n                    }\n                };\n            }\n\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "16b34f617a44ff8799ab61b68d881836bc9191418bc368c444494c254e290b0b",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 19,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableUnivariateFunction(UnivariateDifferentiableFunction)",
+      "source_path": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java",
+      "qualified_class": "org.apache.commons.math3.analysis.FunctionUtils",
+      "method_name": "toDifferentiableUnivariateFunction",
+      "parameter_types": [
+        "UnivariateDifferentiableFunction"
+      ],
+      "start_line": 452,
+      "end_line": 472,
+      "source": "@Deprecated\n    public static DifferentiableUnivariateFunction toDifferentiableUnivariateFunction(final UnivariateDifferentiableFunction f) {\n        return new DifferentiableUnivariateFunction() {\n\n            /** {@inheritDoc} */\n            public double value(final double x) {\n                return f.value(x);\n            }\n\n            /** {@inheritDoc} */\n            public UnivariateFunction derivative() {\n                return new UnivariateFunction() {\n                    /** {@inheritDoc} */\n                    public double value(final double x) {\n                        return f.value(new DerivativeStructure(1, 1, 0, x)).getPartialDerivative(1);\n                    }\n                };\n            }\n\n        };\n    }",
+      "source_sha256": "87c9943c06d4f46a5a06293272de2e61019a8c8510651cbecaa2162f2db21509",
+      "method_sha256": "717faf7372e74406b516ce2a2207edcc6a62504113017939cd3477882a2a9466",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 20,
+      "rank_min": 2,
+      "rank_max": 6556,
+      "tie_size": 6555
+    }
+  ],
+  "failing_tests": [
+    {
+      "test_id": "org.apache.commons.math3.util.MathArraysTest::testLinearCombinationWithSingleElementArray",
+      "executed_class": "org.apache.commons.math3.util.MathArraysTest",
+      "declaring_class": "org.apache.commons.math3.util.MathArraysTest",
+      "source_method_id": "src/test/java/org/apache/commons/math3/util/MathArraysTest.java::org.apache.commons.math3.util.MathArraysTest#testLinearCombinationWithSingleElementArray()",
+      "source_path": "src/test/java/org/apache/commons/math3/util/MathArraysTest.java",
+      "start_line": 586,
+      "end_line": 592,
+      "source": "@Test\n    public void testLinearCombinationWithSingleElementArray() {\n        final double[] a = { 1.23456789 };\n        final double[] b = { 98765432.1 };\n\n        Assert.assertEquals(a[0] * b[0], MathArrays.linearCombination(a, b), 0d);\n    }",
+      "source_file_text": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements. See the NOTICE file distributed with this\n * work for additional information regarding copyright ownership. The ASF\n * licenses this file to You under the Apache License, Version 2.0 (the\n * \"License\"); you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n * http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law\n * or agreed to in writing, software distributed under the License is\n * distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY\n * KIND, either express or implied. See the License for the specific language\n * governing permissions and limitations under the License.\n */\npackage org.apache.commons.math3.util;\n\nimport java.util.Arrays;\n\nimport org.apache.commons.math3.TestUtils;\nimport org.apache.commons.math3.exception.DimensionMismatchException;\nimport org.apache.commons.math3.exception.MathArithmeticException;\nimport org.apache.commons.math3.exception.MathIllegalArgumentException;\nimport org.apache.commons.math3.exception.NoDataException;\nimport org.apache.commons.math3.exception.NonMonotonicSequenceException;\nimport org.apache.commons.math3.exception.NotPositiveException;\nimport org.apache.commons.math3.exception.NotStrictlyPositiveException;\nimport org.apache.commons.math3.exception.NullArgumentException;\nimport org.apache.commons.math3.random.Well1024a;\nimport org.junit.Assert;\nimport org.junit.Test;\n\n/**\n * Test cases for the {@link MathArrays} class.\n *\n * @version $Id$\n */\npublic class MathArraysTest {\n    \n    @Test\n    public void testScale() {\n        final double[] test = new double[] { -2.5, -1, 0, 1, 2.5 };\n        final double[] correctTest = MathArrays.copyOf(test);\n        final double[] correctScaled = new double[]{5.25, 2.1, 0, -2.1, -5.25};\n        \n        final double[] scaled = MathArrays.scale(-2.1, test);\n\n        // Make sure test has not changed\n        for (int i = 0; i < test.length; i++) {\n            Assert.assertEquals(correctTest[i], test[i], 0);\n        }\n\n        // Test scaled values\n        for (int i = 0; i < scaled.length; i++) {\n            Assert.assertEquals(correctScaled[i], scaled[i], 0);\n        }\n    }\n    \n    @Test\n    public void testScaleInPlace() {\n        final double[] test = new double[] { -2.5, -1, 0, 1, 2.5 };\n        final double[] correctScaled = new double[]{5.25, 2.1, 0, -2.1, -5.25};\n        MathArrays.scaleInPlace(-2.1, test);\n\n        // Make sure test has changed\n        for (int i = 0; i < test.length; i++) {\n            Assert.assertEquals(correctScaled[i], test[i], 0);\n        }\n    }\n    \n    @Test(expected=DimensionMismatchException.class)\n    public void testEbeAddPrecondition() {\n        MathArrays.ebeAdd(new double[3], new double[4]);\n    }\n    @Test(expected=DimensionMismatchException.class)\n    public void testEbeSubtractPrecondition() {\n        MathArrays.ebeSubtract(new double[3], new double[4]);\n    }\n    @Test(expected=DimensionMismatchException.class)\n    public void testEbeMultiplyPrecondition() {\n        MathArrays.ebeMultiply(new double[3], new double[4]);\n    }\n    @Test(expected=DimensionMismatchException.class)\n    public void testEbeDividePrecondition() {\n        MathArrays.ebeDivide(new double[3], new double[4]);\n    }\n\n    @Test\n    public void testEbeAdd() {\n        final double[] a = { 0, 1, 2 };\n        final double[] b = { 3, 5, 7 };\n        final double[] r = MathArrays.ebeAdd(a, b);\n\n        for (int i = 0; i < a.length; i++) {\n            Assert.assertEquals(a[i] + b[i], r[i], 0);\n        }\n    }\n    @Test\n    public void testEbeSubtract() {\n        final double[] a = { 0, 1, 2 };\n        final double[] b = { 3, 5, 7 };\n        final double[] r = MathArrays.ebeSubtract(a, b);\n\n        for (int i = 0; i < a.length; i++) {\n            Assert.assertEquals(a[i] - b[i], r[i], 0);\n        }\n    }\n    @Test\n    public void testEbeMultiply() {\n        final double[] a = { 0, 1, 2 };\n        final double[] b = { 3, 5, 7 };\n        final double[] r = MathArrays.ebeMultiply(a, b);\n\n        for (int i = 0; i < a.length; i++) {\n            Assert.assertEquals(a[i] * b[i], r[i], 0);\n        }\n    }\n    @Test\n    public void testEbeDivide() {\n        final double[] a = { 0, 1, 2 };\n        final double[] b = { 3, 5, 7 };\n        final double[] r = MathArrays.ebeDivide(a, b);\n\n        for (int i = 0; i < a.length; i++) {\n            Assert.assertEquals(a[i] / b[i], r[i], 0);\n        }\n    }\n\n    @Test\n    public void testL1DistanceDouble() {\n        double[] p1 = { 2.5,  0.0 };\n        double[] p2 = { -0.5, 4.0 };\n        Assert.assertTrue(Precision.equals(7.0, MathArrays.distance1(p1, p2), 1));\n    }\n\n    @Test\n    public void testL1DistanceInt() {\n        int[] p1 = { 3, 0 };\n        int[] p2 = { 0, 4 };\n        Assert.assertEquals(7, MathArrays.distance1(p1, p2));\n    }\n\n    @Test\n    public void testL2DistanceDouble() {\n        double[] p1 = { 2.5,  0.0 };\n        double[] p2 = { -0.5, 4.0 };\n        Assert.assertTrue(Precision.equals(5.0, MathArrays.distance(p1, p2), 1));\n    }\n\n    @Test\n    public void testL2DistanceInt() {\n        int[] p1 = { 3, 0 };\n        int[] p2 = { 0, 4 };\n        Assert.assertTrue(Precision.equals(5, MathArrays.distance(p1, p2), 1));\n    }\n\n    @Test\n    public void testLInfDistanceDouble() {\n        double[] p1 = { 2.5,  0.0 };\n        double[] p2 = { -0.5, 4.0 };\n        Assert.assertTrue(Precision.equals(4.0, MathArrays.distanceInf(p1, p2), 1));\n    }\n\n    @Test\n    public void testLInfDistanceInt() {\n        int[] p1 = { 3, 0 };\n        int[] p2 = { 0, 4 };\n        Assert.assertEquals(4, MathArrays.distanceInf(p1, p2));\n    }\n\n    @Test\n    public void testCheckOrder() {\n        MathArrays.checkOrder(new double[] {-15, -5.5, -1, 2, 15},\n                             MathArrays.OrderDirection.INCREASING, true);\n        MathArrays.checkOrder(new double[] {-15, -5.5, -1, 2, 2},\n                             MathArrays.OrderDirection.INCREASING, false);\n        MathArrays.checkOrder(new double[] {3, -5.5, -11, -27.5},\n                             MathArrays.OrderDirection.DECREASING, true);\n        MathArrays.checkOrder(new double[] {3, 0, 0, -5.5, -11, -27.5},\n                             MathArrays.OrderDirection.DECREASING, false);\n\n        try {\n            MathArrays.checkOrder(new double[] {-15, -5.5, -1, -1, 2, 15},\n                                 MathArrays.OrderDirection.INCREASING, true);\n            Assert.fail(\"an exception should have been thrown\");\n        } catch (NonMonotonicSequenceException e) {\n            // Expected\n        }\n        try {\n            MathArrays.checkOrder(new double[] {-15, -5.5, -1, -2, 2},\n                                 MathArrays.OrderDirection.INCREASING, false);\n            Assert.fail(\"an exception should have been thrown\");\n        } catch (NonMonotonicSequenceException e) {\n            // Expected\n        }\n        try {\n            MathArrays.checkOrder(new double[] {3, 3, -5.5, -11, -27.5},\n                                 MathArrays.OrderDirection.DECREASING, true);\n            Assert.fail(\"an exception should have been thrown\");\n        } catch (NonMonotonicSequenceException e) {\n            // Expected\n        }\n        try {\n            MathArrays.checkOrder(new double[] {3, -1, 0, -5.5, -11, -27.5},\n                                 MathArrays.OrderDirection.DECREASING, false);\n            Assert.fail(\"an exception should have been thrown\");\n        } catch (NonMonotonicSequenceException e) {\n            // Expected\n        }\n        try {\n            MathArrays.checkOrder(new double[] {3, 0, -5.5, -11, -10},\n                                 MathArrays.OrderDirection.DECREASING, false);\n            Assert.fail(\"an exception should have been thrown\");\n        } catch (NonMonotonicSequenceException e) {\n            // Expected\n        }\n    }\n\n    @Test\n    public void testIsMonotonic() {\n        Assert.assertFalse(MathArrays.isMonotonic(new double[] { -15, -5.5, -1, -1, 2, 15 },\n                                                  MathArrays.OrderDirection.INCREASING, true));\n        Assert.assertTrue(MathArrays.isMonotonic(new double[] { -15, -5.5, -1, 0, 2, 15 },\n                                                 MathArrays.OrderDirection.INCREASING, true));\n        Assert.assertFalse(MathArrays.isMonotonic(new double[] { -15, -5.5, -1, -2, 2 },\n                                                  MathArrays.OrderDirection.INCREASING, false));\n        Assert.assertTrue(MathArrays.isMonotonic(new double[] { -15, -5.5, -1, -1, 2 },\n                                                 MathArrays.OrderDirection.INCREASING, false));\n        Assert.assertFalse(MathArrays.isMonotonic(new double[] { 3, 3, -5.5, -11, -27.5 },\n                                                  MathArrays.OrderDirection.DECREASING, true));\n        Assert.assertTrue(MathArrays.isMonotonic(new double[] { 3, 2, -5.5, -11, -27.5 },\n                                                 MathArrays.OrderDirection.DECREASING, true));\n        Assert.assertFalse(MathArrays.isMonotonic(new double[] { 3, -1, 0, -5.5, -11, -27.5 },\n                                                  MathArrays.OrderDirection.DECREASING, false));\n        Assert.assertTrue(MathArrays.isMonotonic(new double[] { 3, 0, 0, -5.5, -11, -27.5 },\n                                                 MathArrays.OrderDirection.DECREASING, false));\n    }\n\n    @Test\n    public void testIsMonotonicComparable() {\n        Assert.assertFalse(MathArrays.isMonotonic(new Double[] { new Double(-15),\n                                                                 new Double(-5.5),\n                                                                 new Double(-1),\n                                                                 new Double(-1),\n                                                                 new Double(2),\n                                                                 new Double(15) },\n                MathArrays.OrderDirection.INCREASING, true));\n        Assert.assertTrue(MathArrays.isMonotonic(new Double[] { new Double(-15),\n                                                                new Double(-5.5),\n                                                                new Double(-1),\n                                                                new Double(0),\n                                                                new Double(2),\n                                                                new Double(15) },\n                MathArrays.OrderDirection.INCREASING, true));\n        Assert.assertFalse(MathArrays.isMonotonic(new Double[] { new Double(-15),\n                                                                 new Double(-5.5),\n                                                                 new Double(-1),\n                                                                 new Double(-2),\n                                                                 new Double(2) },\n                MathArrays.OrderDirection.INCREASING, false));\n        Assert.assertTrue(MathArrays.isMonotonic(new Double[] { new Double(-15),\n                                                                new Double(-5.5),\n                                                                new Double(-1),\n                                                                new Double(-1),\n                                                                new Double(2) },\n                MathArrays.OrderDirection.INCREASING, false));\n        Assert.assertFalse(MathArrays.isMonotonic(new Double[] { new Double(3),\n                                                                 new Double(3),\n                                                                 new Double(-5.5),\n                                                                 new Double(-11),\n                                                                 new Double(-27.5) },\n                MathArrays.OrderDirection.DECREASING, true));\n        Assert.assertTrue(MathArrays.isMonotonic(new Double[] { new Double(3),\n                                                                new Double(2),\n                                                                new Double(-5.5),\n                                                                new Double(-11),\n                                                                new Double(-27.5) },\n                MathArrays.OrderDirection.DECREASING, true));\n        Assert.assertFalse(MathArrays.isMonotonic(new Double[] { new Double(3),\n                                                                 new Double(-1),\n                                                                 new Double(0),\n                                                                 new Double(-5.5),\n                                                                 new Double(-11),\n                                                                 new Double(-27.5) },\n                MathArrays.OrderDirection.DECREASING, false));\n        Assert.assertTrue(MathArrays.isMonotonic(new Double[] { new Double(3),\n                                                                new Double(0),\n                                                                new Double(0),\n                                                                new Double(-5.5),\n                                                                new Double(-11),\n                                                                new Double(-27.5) },\n                MathArrays.OrderDirection.DECREASING, false));\n    }\n    \n    @Test\n    public void testCheckRectangular() {\n        final long[][] rect = new long[][] {{0, 1}, {2, 3}};\n        final long[][] ragged = new long[][] {{0, 1}, {2}};\n        final long[][] nullArray = null;\n        final long[][] empty = new long[][] {};\n        MathArrays.checkRectangular(rect);\n        MathArrays.checkRectangular(empty);\n        try {\n            MathArrays.checkRectangular(ragged);\n            Assert.fail(\"Expecting DimensionMismatchException\");\n        } catch (DimensionMismatchException ex) {\n            // Expected\n        }\n        try {\n            MathArrays.checkRectangular(nullArray);\n            Assert.fail(\"Expecting NullArgumentException\");\n        } catch (NullArgumentException ex) {\n            // Expected\n        } \n    }\n    \n    @Test\n    public void testCheckPositive() {\n        final double[] positive = new double[] {1, 2, 3};\n        final double[] nonNegative = new double[] {0, 1, 2};\n        final double[] nullArray = null;\n        final double[] empty = new double[] {};\n        MathArrays.checkPositive(positive);\n        MathArrays.checkPositive(empty);\n        try {\n            MathArrays.checkPositive(nullArray);\n            Assert.fail(\"Expecting NullPointerException\");\n        } catch (NullPointerException ex) {\n            // Expected\n        }\n        try {\n            MathArrays.checkPositive(nonNegative);\n            Assert.fail(\"Expecting NotStrictlyPositiveException\");\n        } catch (NotStrictlyPositiveException ex) {\n            // Expected\n        }\n    }\n    \n    @Test\n    public void testCheckNonNegative() {\n        final long[] nonNegative = new long[] {0, 1};\n        final long[] hasNegative = new long[] {-1};\n        final long[] nullArray = null;\n        final long[] empty = new long[] {};\n        MathArrays.checkNonNegative(nonNegative);\n        MathArrays.checkNonNegative(empty);\n        try {\n            MathArrays.checkNonNegative(nullArray);\n            Assert.fail(\"Expecting NullPointerException\");\n        } catch (NullPointerException ex) {\n            // Expected\n        }\n        try {\n            MathArrays.checkNonNegative(hasNegative);\n            Assert.fail(\"Expecting NotPositiveException\");\n        } catch (NotPositiveException ex) {\n            // Expected\n        }\n    }\n    \n    @Test\n    public void testCheckNonNegative2D() {\n        final long[][] nonNegative = new long[][] {{0, 1}, {1, 0}};\n        final long[][] hasNegative = new long[][] {{-1}, {0}};\n        final long[][] nullArray = null;\n        final long[][] empty = new long[][] {};\n        MathArrays.checkNonNegative(nonNegative);\n        MathArrays.checkNonNegative(empty);\n        try {\n            MathArrays.checkNonNegative(nullArray);\n            Assert.fail(\"Expecting NullPointerException\");\n        } catch (NullPointerException ex) {\n            // Expected\n        }\n        try {\n            MathArrays.checkNonNegative(hasNegative);\n            Assert.fail(\"Expecting NotPositiveException\");\n        } catch (NotPositiveException ex) {\n            // Expected\n        }\n    }\n\n    @Test\n    public void testSortInPlace() {\n        final double[] x1 = {2,   5,  -3, 1,  4};\n        final double[] x2 = {4,  25,   9, 1, 16};\n        final double[] x3 = {8, 125, -27, 1, 64};\n\n        MathArrays.sortInPlace(x1, x2, x3);\n\n        Assert.assertEquals(-3,  x1[0], Math.ulp(1d));\n        Assert.assertEquals(9,   x2[0], Math.ulp(1d));\n        Assert.assertEquals(-27, x3[0], Math.ulp(1d));\n\n        Assert.assertEquals(1, x1[1], Math.ulp(1d));\n        Assert.assertEquals(1, x2[1], Math.ulp(1d));\n        Assert.assertEquals(1, x3[1], Math.ulp(1d));\n\n        Assert.assertEquals(2, x1[2], Math.ulp(1d));\n        Assert.assertEquals(4, x2[2], Math.ulp(1d));\n        Assert.assertEquals(8, x3[2], Math.ulp(1d));\n\n        Assert.assertEquals(4,  x1[3], Math.ulp(1d));\n        Assert.assertEquals(16, x2[3], Math.ulp(1d));\n        Assert.assertEquals(64, x3[3], Math.ulp(1d));\n\n        Assert.assertEquals(5,   x1[4], Math.ulp(1d));\n        Assert.assertEquals(25,  x2[4], Math.ulp(1d));\n        Assert.assertEquals(125, x3[4], Math.ulp(1d));\n    }\n\n    @Test\n    public void testSortInPlaceDecresasingOrder() {\n        final double[] x1 = {2,   5,  -3, 1,  4};\n        final double[] x2 = {4,  25,   9, 1, 16};\n        final double[] x3 = {8, 125, -27, 1, 64};\n\n        MathArrays.sortInPlace(x1,\n                               MathArrays.OrderDirection.DECREASING,\n                               x2, x3);\n\n        Assert.assertEquals(-3,  x1[4], Math.ulp(1d));\n        Assert.assertEquals(9,   x2[4], Math.ulp(1d));\n        Assert.assertEquals(-27, x3[4], Math.ulp(1d));\n\n        Assert.assertEquals(1, x1[3], Math.ulp(1d));\n        Assert.assertEquals(1, x2[3], Math.ulp(1d));\n        Assert.assertEquals(1, x3[3], Math.ulp(1d));\n\n        Assert.assertEquals(2, x1[2], Math.ulp(1d));\n        Assert.assertEquals(4, x2[2], Math.ulp(1d));\n        Assert.assertEquals(8, x3[2], Math.ulp(1d));\n\n        Assert.assertEquals(4,  x1[1], Math.ulp(1d));\n        Assert.assertEquals(16, x2[1], Math.ulp(1d));\n        Assert.assertEquals(64, x3[1], Math.ulp(1d));\n\n        Assert.assertEquals(5,   x1[0], Math.ulp(1d));\n        Assert.assertEquals(25,  x2[0], Math.ulp(1d));\n        Assert.assertEquals(125, x3[0], Math.ulp(1d));\n    }\n    \n    @Test\n    /** Example in javadoc */\n    public void testSortInPlaceExample() {\n        final double[] x = {3, 1, 2};\n        final double[] y = {1, 2, 3};\n        final double[] z = {0, 5, 7};\n        MathArrays.sortInPlace(x, y, z);\n        final double[] sx = {1, 2, 3};\n        final double[] sy = {2, 3, 1};\n        final double[] sz = {5, 7, 0};\n        Assert.assertTrue(Arrays.equals(sx, x));\n        Assert.assertTrue(Arrays.equals(sy, y));\n        Assert.assertTrue(Arrays.equals(sz, z));\n    }\n    \n    @Test\n    public void testSortInPlaceFailures() {\n        final double[] nullArray = null;\n        final double[] one = {1};\n        final double[] two = {1, 2};\n        final double[] onep = {2};\n        try {\n            MathArrays.sortInPlace(one, two);\n            Assert.fail(\"Expecting DimensionMismatchException\");\n        } catch (DimensionMismatchException ex) {\n            // expected\n        }\n        try {\n            MathArrays.sortInPlace(one, nullArray);\n            Assert.fail(\"Expecting NullArgumentException\");\n        } catch (NullArgumentException ex) {\n            // expected\n        }\n        try {\n            MathArrays.sortInPlace(one, onep, nullArray);\n            Assert.fail(\"Expecting NullArgumentException\");\n        } catch (NullArgumentException ex) {\n            // expected\n        }\n    }\n\n    @Test\n    public void testCopyOfInt() {\n        final int[] source = { Integer.MIN_VALUE,\n                               -1, 0, 1, 3, 113, 4769,\n                               Integer.MAX_VALUE };\n        final int[] dest = MathArrays.copyOf(source);\n\n        Assert.assertEquals(dest.length, source.length);\n        for (int i = 0; i < source.length; i++) {\n            Assert.assertEquals(source[i], dest[i]);\n        }\n    }\n\n    @Test\n    public void testCopyOfInt2() {\n        final int[] source = { Integer.MIN_VALUE,\n                               -1, 0, 1, 3, 113, 4769,\n                               Integer.MAX_VALUE };\n        final int offset = 3;\n        final int[] dest = MathArrays.copyOf(source, source.length - offset);\n\n        Assert.assertEquals(dest.length, source.length - offset);\n        for (int i = 0; i < source.length - offset; i++) {\n            Assert.assertEquals(source[i], dest[i]);\n        }\n    }\n\n    @Test\n    public void testCopyOfInt3() {\n        final int[] source = { Integer.MIN_VALUE,\n                               -1, 0, 1, 3, 113, 4769,\n                               Integer.MAX_VALUE };\n        final int offset = 3;\n        final int[] dest = MathArrays.copyOf(source, source.length + offset);\n\n        Assert.assertEquals(dest.length, source.length + offset);\n        for (int i = 0; i < source.length; i++) {\n            Assert.assertEquals(source[i], dest[i]);\n        }\n        for (int i = source.length; i < source.length + offset; i++) {\n            Assert.assertEquals(0, dest[i], 0);\n        }\n    }\n\n    @Test\n    public void testCopyOfDouble() {\n        final double[] source = { Double.NEGATIVE_INFINITY,\n                                  -Double.MAX_VALUE,\n                                  -1, 0,\n                                  Double.MIN_VALUE,\n                                  Math.ulp(1d),\n                                  1, 3, 113, 4769,\n                                  Double.MAX_VALUE,\n                                  Double.POSITIVE_INFINITY };\n        final double[] dest = MathArrays.copyOf(source);\n\n        Assert.assertEquals(dest.length, source.length);\n        for (int i = 0; i < source.length; i++) {\n            Assert.assertEquals(source[i], dest[i], 0);\n        }\n    }\n\n    @Test\n    public void testCopyOfDouble2() {\n        final double[] source = { Double.NEGATIVE_INFINITY,\n                                  -Double.MAX_VALUE,\n                                  -1, 0,\n                                  Double.MIN_VALUE,\n                                  Math.ulp(1d),\n                                  1, 3, 113, 4769,\n                                  Double.MAX_VALUE,\n                                  Double.POSITIVE_INFINITY };\n        final int offset = 3;\n        final double[] dest = MathArrays.copyOf(source, source.length - offset);\n\n        Assert.assertEquals(dest.length, source.length - offset);\n        for (int i = 0; i < source.length - offset; i++) {\n            Assert.assertEquals(source[i], dest[i], 0);\n        }\n    }\n\n    @Test\n    public void testCopyOfDouble3() {\n        final double[] source = { Double.NEGATIVE_INFINITY,\n                                  -Double.MAX_VALUE,\n                                  -1, 0,\n                                  Double.MIN_VALUE,\n                                  Math.ulp(1d),\n                                  1, 3, 113, 4769,\n                                  Double.MAX_VALUE,\n                                  Double.POSITIVE_INFINITY };\n        final int offset = 3;\n        final double[] dest = MathArrays.copyOf(source, source.length + offset);\n\n        Assert.assertEquals(dest.length, source.length + offset);\n        for (int i = 0; i < source.length; i++) {\n            Assert.assertEquals(source[i], dest[i], 0);\n        }\n        for (int i = source.length; i < source.length + offset; i++) {\n            Assert.assertEquals(0, dest[i], 0);\n        }\n    }\n\n    // MATH-1005\n    @Test\n    public void testLinearCombinationWithSingleElementArray() {\n        final double[] a = { 1.23456789 };\n        final double[] b = { 98765432.1 };\n\n        Assert.assertEquals(a[0] * b[0], MathArrays.linearCombination(a, b), 0d);\n    }\n\n    @Test\n    public void testLinearCombination1() {\n        final double[] a = new double[] {\n            -1321008684645961.0 / 268435456.0,\n            -5774608829631843.0 / 268435456.0,\n            -7645843051051357.0 / 8589934592.0\n        };\n        final double[] b = new double[] {\n            -5712344449280879.0 / 2097152.0,\n            -4550117129121957.0 / 2097152.0,\n            8846951984510141.0 / 131072.0\n        };\n\n        final double abSumInline = MathArrays.linearCombination(a[0], b[0],\n                                                                a[1], b[1],\n                                                                a[2], b[2]);\n        final double abSumArray = MathArrays.linearCombination(a, b);\n\n        Assert.assertEquals(abSumInline, abSumArray, 0);\n        Assert.assertEquals(-1.8551294182586248737720779899, abSumInline, 1.0e-15);\n\n        final double naive = a[0] * b[0] + a[1] * b[1] + a[2] * b[2];\n        Assert.assertTrue(FastMath.abs(naive - abSumInline) > 1.5);\n\n    }\n\n    @Test\n    public void testLinearCombination2() {\n        // we compare accurate versus naive dot product implementations\n        // on regular vectors (i.e. not extreme cases like in the previous test)\n        Well1024a random = new Well1024a(553267312521321234l);\n\n        for (int i = 0; i < 10000; ++i) {\n            final double ux = 1e17 * random.nextDouble();\n            final double uy = 1e17 * random.nextDouble();\n            final double uz = 1e17 * random.nextDouble();\n            final double vx = 1e17 * random.nextDouble();\n            final double vy = 1e17 * random.nextDouble();\n            final double vz = 1e17 * random.nextDouble();\n            final double sInline = MathArrays.linearCombination(ux, vx,\n                                                                uy, vy,\n                                                                uz, vz);\n            final double sArray = MathArrays.linearCombination(new double[] {ux, uy, uz},\n                                                               new double[] {vx, vy, vz});\n            Assert.assertEquals(sInline, sArray, 0);\n        }\n    }\n\n    @Test\n    public void testLinearCombinationInfinite() {\n        final double[][] a = new double[][] {\n            { 1, 2, 3, 4},\n            { 1, Double.POSITIVE_INFINITY, 3, 4},\n            { 1, 2, Double.POSITIVE_INFINITY, 4},\n            { 1, Double.POSITIVE_INFINITY, 3, Double.NEGATIVE_INFINITY},\n            { 1, 2, 3, 4},\n            { 1, 2, 3, 4},\n            { 1, 2, 3, 4},\n            { 1, 2, 3, 4}\n        };\n        final double[][] b = new double[][] {\n            { 1, -2, 3, 4},\n            { 1, -2, 3, 4},\n            { 1, -2, 3, 4},\n            { 1, -2, 3, 4},\n            { 1, Double.POSITIVE_INFINITY, 3, 4},\n            { 1, -2, Double.POSITIVE_INFINITY, 4},\n            { 1, Double.POSITIVE_INFINITY, 3, Double.NEGATIVE_INFINITY},\n            { Double.NaN, -2, 3, 4}\n        };\n\n        Assert.assertEquals(-3,\n                            MathArrays.linearCombination(a[0][0], b[0][0],\n                                                         a[0][1], b[0][1]),\n                            1.0e-10);\n        Assert.assertEquals(6,\n                            MathArrays.linearCombination(a[0][0], b[0][0],\n                                                         a[0][1], b[0][1],\n                                                         a[0][2], b[0][2]),\n                            1.0e-10);\n        Assert.assertEquals(22,\n                            MathArrays.linearCombination(a[0][0], b[0][0],\n                                                         a[0][1], b[0][1],\n                                                         a[0][2], b[0][2],\n                                                         a[0][3], b[0][3]),\n                            1.0e-10);\n        Assert.assertEquals(22, MathArrays.linearCombination(a[0], b[0]), 1.0e-10);\n\n        Assert.assertEquals(Double.NEGATIVE_INFINITY,\n                            MathArrays.linearCombination(a[1][0], b[1][0],\n                                                         a[1][1], b[1][1]),\n                            1.0e-10);\n        Assert.assertEquals(Double.NEGATIVE_INFINITY,\n                            MathArrays.linearCombination(a[1][0], b[1][0],\n                                                         a[1][1], b[1][1],\n                                                         a[1][2], b[1][2]),\n                            1.0e-10);\n        Assert.assertEquals(Double.NEGATIVE_INFINITY,\n                            MathArrays.linearCombination(a[1][0], b[1][0],\n                                                         a[1][1], b[1][1],\n                                                         a[1][2], b[1][2],\n                                                         a[1][3], b[1][3]),\n                            1.0e-10);\n        Assert.assertEquals(Double.NEGATIVE_INFINITY, MathArrays.linearCombination(a[1], b[1]), 1.0e-10);\n\n        Assert.assertEquals(-3,\n                            MathArrays.linearCombination(a[2][0], b[2][0],\n                                                         a[2][1], b[2][1]),\n                            1.0e-10);\n        Assert.assertEquals(Double.POSITIVE_INFINITY,\n                            MathArrays.linearCombination(a[2][0], b[2][0],\n                                                         a[2][1], b[2][1],\n                                                         a[2][2], b[2][2]),\n                            1.0e-10);\n        Assert.assertEquals(Double.POSITIVE_INFINITY,\n                            MathArrays.linearCombination(a[2][0], b[2][0],\n                                                         a[2][1], b[2][1],\n                                                         a[2][2], b[2][2],\n                                                         a[2][3], b[2][3]),\n                            1.0e-10);\n        Assert.assertEquals(Double.POSITIVE_INFINITY, MathArrays.linearCombination(a[2], b[2]), 1.0e-10);\n\n        Assert.assertEquals(Double.NEGATIVE_INFINITY,\n                            MathArrays.linearCombination(a[3][0], b[3][0],\n                                                         a[3][1], b[3][1]),\n                            1.0e-10);\n        Assert.assertEquals(Double.NEGATIVE_INFINITY,\n                            MathArrays.linearCombination(a[3][0], b[3][0],\n                                                         a[3][1], b[3][1],\n                                                         a[3][2], b[3][2]),\n                            1.0e-10);\n        Assert.assertEquals(Double.NEGATIVE_INFINITY,\n                            MathArrays.linearCombination(a[3][0], b[3][0],\n                                                         a[3][1], b[3][1],\n                                                         a[3][2], b[3][2],\n                                                         a[3][3], b[3][3]),\n                            1.0e-10);\n        Assert.assertEquals(Double.NEGATIVE_INFINITY, MathArrays.linearCombination(a[3], b[3]), 1.0e-10);\n\n        Assert.assertEquals(Double.POSITIVE_INFINITY,\n                            MathArrays.linearCombination(a[4][0], b[4][0],\n                                                         a[4][1], b[4][1]),\n                            1.0e-10);\n        Assert.assertEquals(Double.POSITIVE_INFINITY,\n                            MathArrays.linearCombination(a[4][0], b[4][0],\n                                                         a[4][1], b[4][1],\n                                                         a[4][2], b[4][2]),\n                            1.0e-10);\n        Assert.assertEquals(Double.POSITIVE_INFINITY,\n                            MathArrays.linearCombination(a[4][0], b[4][0],\n                                                         a[4][1], b[4][1],\n                                                         a[4][2], b[4][2],\n                                                         a[4][3], b[4][3]),\n                            1.0e-10);\n        Assert.assertEquals(Double.POSITIVE_INFINITY, MathArrays.linearCombination(a[4], b[4]), 1.0e-10);\n\n        Assert.assertEquals(-3,\n                            MathArrays.linearCombination(a[5][0], b[5][0],\n                                                         a[5][1], b[5][1]),\n                            1.0e-10);\n        Assert.assertEquals(Double.POSITIVE_INFINITY,\n                            MathArrays.linearCombination(a[5][0], b[5][0],\n                                                         a[5][1], b[5][1],\n                                                         a[5][2], b[5][2]),\n                            1.0e-10);\n        Assert.assertEquals(Double.POSITIVE_INFINITY,\n                            MathArrays.linearCombination(a[5][0], b[5][0],\n                                                         a[5][1], b[5][1],\n                                                         a[5][2], b[5][2],\n                                                         a[5][3], b[5][3]),\n                            1.0e-10);\n        Assert.assertEquals(Double.POSITIVE_INFINITY, MathArrays.linearCombination(a[5], b[5]), 1.0e-10);\n\n        Assert.assertEquals(Double.POSITIVE_INFINITY,\n                            MathArrays.linearCombination(a[6][0], b[6][0],\n                                                         a[6][1], b[6][1]),\n                            1.0e-10);\n        Assert.assertEquals(Double.POSITIVE_INFINITY,\n                            MathArrays.linearCombination(a[6][0], b[6][0],\n                                                         a[6][1], b[6][1],\n                                                         a[6][2], b[6][2]),\n                            1.0e-10);\n        Assert.assertTrue(Double.isNaN(MathArrays.linearCombination(a[6][0], b[6][0],\n                                                                    a[6][1], b[6][1],\n                                                                    a[6][2], b[6][2],\n                                                                    a[6][3], b[6][3])));\n        Assert.assertTrue(Double.isNaN(MathArrays.linearCombination(a[6], b[6])));\n\n        Assert.assertTrue(Double.isNaN(MathArrays.linearCombination(a[7][0], b[7][0],\n                                                                    a[7][1], b[7][1])));\n        Assert.assertTrue(Double.isNaN(MathArrays.linearCombination(a[7][0], b[7][0],\n                                                                    a[7][1], b[7][1],\n                                                                    a[7][2], b[7][2])));\n        Assert.assertTrue(Double.isNaN(MathArrays.linearCombination(a[7][0], b[7][0],\n                                                                    a[7][1], b[7][1],\n                                                                    a[7][2], b[7][2],\n                                                                    a[7][3], b[7][3])));\n        Assert.assertTrue(Double.isNaN(MathArrays.linearCombination(a[7], b[7])));\n    }\n\n    @Test\n    public void testArrayEquals() {\n        Assert.assertFalse(MathArrays.equals(new double[] { 1d }, null));\n        Assert.assertFalse(MathArrays.equals(null, new double[] { 1d }));\n        Assert.assertTrue(MathArrays.equals((double[]) null, (double[]) null));\n\n        Assert.assertFalse(MathArrays.equals(new double[] { 1d }, new double[0]));\n        Assert.assertTrue(MathArrays.equals(new double[] { 1d }, new double[] { 1d }));\n        Assert.assertTrue(MathArrays.equals(new double[] { Double.POSITIVE_INFINITY,\n                                                           Double.NEGATIVE_INFINITY, 1d, 0d },\n                                            new double[] { Double.POSITIVE_INFINITY,\n                                                           Double.NEGATIVE_INFINITY, 1d, 0d }));\n        Assert.assertFalse(MathArrays.equals(new double[] { Double.NaN },\n                                             new double[] { Double.NaN }));\n        Assert.assertFalse(MathArrays.equals(new double[] { Double.POSITIVE_INFINITY },\n                                             new double[] { Double.NEGATIVE_INFINITY }));\n        Assert.assertFalse(MathArrays.equals(new double[] { 1d },\n                                             new double[] { FastMath.nextAfter(FastMath.nextAfter(1d, 2d), 2d) }));\n\n    }\n\n    @Test\n    public void testArrayEqualsIncludingNaN() {\n        Assert.assertFalse(MathArrays.equalsIncludingNaN(new double[] { 1d }, null));\n        Assert.assertFalse(MathArrays.equalsIncludingNaN(null, new double[] { 1d }));\n        Assert.assertTrue(MathArrays.equalsIncludingNaN((double[]) null, (double[]) null));\n\n        Assert.assertFalse(MathArrays.equalsIncludingNaN(new double[] { 1d }, new double[0]));\n        Assert.assertTrue(MathArrays.equalsIncludingNaN(new double[] { 1d }, new double[] { 1d }));\n        Assert.assertTrue(MathArrays.equalsIncludingNaN(new double[] { Double.NaN, Double.POSITIVE_INFINITY,\n                                                                       Double.NEGATIVE_INFINITY, 1d, 0d },\n                                                        new double[] { Double.NaN, Double.POSITIVE_INFINITY,\n                                                                       Double.NEGATIVE_INFINITY, 1d, 0d }));\n        Assert.assertFalse(MathArrays.equalsIncludingNaN(new double[] { Double.POSITIVE_INFINITY },\n                                                         new double[] { Double.NEGATIVE_INFINITY }));\n        Assert.assertFalse(MathArrays.equalsIncludingNaN(new double[] { 1d },\n                                                         new double[] { FastMath.nextAfter(FastMath.nextAfter(1d, 2d), 2d) }));\n    }\n\n    @Test\n    public void testNormalizeArray() {\n        double[] testValues1 = new double[] {1, 1, 2};\n        TestUtils.assertEquals( new double[] {.25, .25, .5},\n                                MathArrays.normalizeArray(testValues1, 1),\n                                Double.MIN_VALUE);\n\n        double[] testValues2 = new double[] {-1, -1, 1};\n        TestUtils.assertEquals( new double[] {1, 1, -1},\n                                MathArrays.normalizeArray(testValues2, 1),\n                                Double.MIN_VALUE);\n\n        // Ignore NaNs\n        double[] testValues3 = new double[] {-1, -1, Double.NaN, 1, Double.NaN};\n        TestUtils.assertEquals( new double[] {1, 1,Double.NaN, -1, Double.NaN},\n                                MathArrays.normalizeArray(testValues3, 1),\n                                Double.MIN_VALUE);\n\n        // Zero sum -> MathArithmeticException\n        double[] zeroSum = new double[] {-1, 1};\n        try {\n            MathArrays.normalizeArray(zeroSum, 1);\n            Assert.fail(\"expecting MathArithmeticException\");\n        } catch (MathArithmeticException ex) {}\n\n        // Infinite elements -> MathArithmeticException\n        double[] hasInf = new double[] {1, 2, 1, Double.NEGATIVE_INFINITY};\n        try {\n            MathArrays.normalizeArray(hasInf, 1);\n            Assert.fail(\"expecting MathIllegalArgumentException\");\n        } catch (MathIllegalArgumentException ex) {}\n\n        // Infinite target -> MathIllegalArgumentException\n        try {\n            MathArrays.normalizeArray(testValues1, Double.POSITIVE_INFINITY);\n            Assert.fail(\"expecting MathIllegalArgumentException\");\n        } catch (MathIllegalArgumentException ex) {}\n\n        // NaN target -> MathIllegalArgumentException\n        try {\n            MathArrays.normalizeArray(testValues1, Double.NaN);\n            Assert.fail(\"expecting MathIllegalArgumentException\");\n        } catch (MathIllegalArgumentException ex) {}\n    }\n    \n    @Test\n    public void testConvolve() {\n        /* Test Case (obtained via SciPy)\n         * x=[1.2,-1.8,1.4]\n         * h=[1,0.8,0.5,0.3]\n         * convolve(x,h) -> array([ 1.2 , -0.84,  0.56,  0.58,  0.16,  0.42])\n         */\n        double[] x1 = { 1.2, -1.8, 1.4 };\n        double[] h1 = { 1, 0.8, 0.5, 0.3 };\n        double[] y1 = { 1.2, -0.84, 0.56, 0.58, 0.16, 0.42 };\n        double tolerance = 1e-13;\n\n        double[] yActual = MathArrays.convolve(x1, h1);\n        Assert.assertArrayEquals(y1, yActual, tolerance);\n\n        double[] x2 = { 1, 2, 3 };\n        double[] h2 = { 0, 1, 0.5 };\n        double[] y2 = { 0, 1, 2.5, 4, 1.5 };\n        \n        yActual = MathArrays.convolve(x2, h2);\n        Assert.assertArrayEquals(y2, yActual, tolerance);\n                \n        try {\n            MathArrays.convolve(new double[]{1, 2}, null);\n            Assert.fail(\"an exception should have been thrown\");\n        } catch (NullArgumentException e) {\n            // expected behavior\n        }\n\n        try {\n            MathArrays.convolve(null, new double[]{1, 2});\n            Assert.fail(\"an exception should have been thrown\");\n        } catch (NullArgumentException e) {\n            // expected behavior\n        }\n\n        try {\n            MathArrays.convolve(new double[]{1, 2}, new double[]{});\n            Assert.fail(\"an exception should have been thrown\");\n        } catch (NoDataException e) {\n            // expected behavior\n        }\n\n        try {\n            MathArrays.convolve(new double[]{}, new double[]{1, 2});\n            Assert.fail(\"an exception should have been thrown\");\n        } catch (NoDataException e) {\n            // expected behavior\n        }\n\n        try {\n            MathArrays.convolve(new double[]{}, new double[]{});\n            Assert.fail(\"an exception should have been thrown\");\n        } catch (NoDataException e) {\n            // expected behavior\n        }\n    }\n}\n",
+      "source_encoding": "utf-8",
+      "source_sha256": "fb1090c63cbfec03a0d04d788072cb619b37fd41b540715f2498b2295a3692e7",
+      "method_sha256": "ce330a7304bf3ab9a57393a66a63a186aa983ed8ff46bca117dd94e04b2ce4a8",
+      "source_resolution": "declared",
+      "error_message": "java.lang.ArrayIndexOutOfBoundsException: 1",
+      "stack_trace": "java.lang.ArrayIndexOutOfBoundsException: 1\n\tat org.apache.commons.math3.util.MathArrays.linearCombination(MathArrays.java:846)\n\tat org.apache.commons.math3.util.MathArraysTest.testLinearCombinationWithSingleElementArray(MathArraysTest.java:591)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:309)\n\tat junit.framework.JUnit4TestAdapter.run(JUnit4TestAdapter.java:38)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.run(JUnitTestRunner.java:520)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeInVM(JUnitTask.java:1484)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:872)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeOrQueue(JUnitTask.java:1972)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute1(JUnitTask.java:824)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:2277)\n\tat org.apache.tools.ant.UnknownElement.execute(UnknownElement.java:291)\n\tat sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.apache.tools.ant.dispatch.DispatchUtils.execute(DispatchUtils.java:106)\n\tat org.apache.tools.ant.Task.perform(Task.java:348)\n\tat org.apache.tools.ant.Target.execute(Target.java:392)\n\tat org.apache.tools.ant.Target.performTasks(Target.java:413)\n\tat org.apache.tools.ant.Project.executeSortedTargets(Project.java:1399)\n\tat org.apache.tools.ant.Project.executeTarget(Project.java:1368)\n\tat org.apache.tools.ant.helper.DefaultExecutor.executeTargets(DefaultExecutor.java:41)\n\tat org.apache.tools.ant.Project.executeTargets(Project.java:1251)\n\tat org.apache.tools.ant.Main.runBuild(Main.java:811)\n\tat org.apache.tools.ant.Main.startAnt(Main.java:217)\n\tat org.apache.tools.ant.launch.Launcher.run(Launcher.java:280)\n\tat org.apache.tools.ant.launch.Launcher.main(Launcher.java:109)",
+      "raw_output": "java.lang.ArrayIndexOutOfBoundsException: 1\n\tat org.apache.commons.math3.util.MathArrays.linearCombination(MathArrays.java:846)\n\tat org.apache.commons.math3.util.MathArraysTest.testLinearCombinationWithSingleElementArray(MathArraysTest.java:591)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:47)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:44)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:271)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:70)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:50)\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:238)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:63)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:236)\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:53)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:229)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:309)\n\tat junit.framework.JUnit4TestAdapter.run(JUnit4TestAdapter.java:38)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.run(JUnitTestRunner.java:520)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeInVM(JUnitTask.java:1484)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:872)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeOrQueue(JUnitTask.java:1972)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute1(JUnitTask.java:824)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:2277)\n\tat org.apache.tools.ant.UnknownElement.execute(UnknownElement.java:291)\n\tat sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.apache.tools.ant.dispatch.DispatchUtils.execute(DispatchUtils.java:106)\n\tat org.apache.tools.ant.Task.perform(Task.java:348)\n\tat org.apache.tools.ant.Target.execute(Target.java:392)\n\tat org.apache.tools.ant.Target.performTasks(Target.java:413)\n\tat org.apache.tools.ant.Project.executeSortedTargets(Project.java:1399)\n\tat org.apache.tools.ant.Project.executeTarget(Project.java:1368)\n\tat org.apache.tools.ant.helper.DefaultExecutor.executeTargets(DefaultExecutor.java:41)\n\tat org.apache.tools.ant.Project.executeTargets(Project.java:1251)\n\tat org.apache.tools.ant.Main.runBuild(Main.java:811)\n\tat org.apache.tools.ant.Main.startAnt(Main.java:217)\n\tat org.apache.tools.ant.launch.Launcher.run(Launcher.java:280)\n\tat org.apache.tools.ant.launch.Launcher.main(Launcher.java:109)"
+    }
+  ],
+  "warnings": []
+}
