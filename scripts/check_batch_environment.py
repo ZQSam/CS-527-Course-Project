@@ -24,7 +24,7 @@ def main():
     if observed[0]["Id"] != cohort["environment"]["expected_image_id"]:
         raise ValueError("Docker image differs from the preregistered environment")
     catalog = subprocess.run(["docker", "run", "--rm", image, "cat",
-                              "/opt/defects4j/framework/projects/Lang/active-bugs.csv"],
+                              f"/opt/defects4j/framework/projects/{cohort['project']}/active-bugs.csv"],
                              check=True, capture_output=True).stdout
     if hashlib.sha256(catalog).hexdigest() != cohort["catalog"]["sha256"]:
         raise ValueError("Active bug catalog differs from preregistration")

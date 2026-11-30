@@ -107,6 +107,7 @@ def build(repository, cohort_path, results_path, destination):
     root = repo_path(repository, results_path)
     registration = read(root / "preregistration.json")
     cohort = read(repo_path(repository, cohort_path))
+    tag = cohort["project"].lower()
     require(cohort == registration["cohort"], "Preregistered cohort was modified")
     for path, expected in registration["config_sha256"].items():
         require(digest(repo_path(repository, path).read_bytes()) == expected, "Preregistered configuration changed")
@@ -203,21 +204,21 @@ def build(repository, cohort_path, results_path, destination):
         validations = {"B": validate_b_profile(b_root), "C": validate_c_profile(c_root, check_source=True)}
         for bug in ready:
             require((b_root / (bug + ".json")).read_bytes() == (c_root / "model_inputs" / (bug + ".json")).read_bytes(), "B/C inputs differ")
-        c_zip = staging / "person-a-lang-C.zip"
+        c_zip = staging / f"person-a-{tag}-C.zip"
         create_archive(c_root, c_zip)
         local_archives = repository / "output/handoff" / cohort_id
         local_archives.mkdir(parents=True, exist_ok=True)
-        b_zip = local_archives / "person-a-lang-B.zip"
+        b_zip = local_archives / f"person-a-{tag}-B.zip"
         create_archive(b_root, b_zip)
         out.mkdir(parents=True)
         shutil.copytree(b_root, out / "B")
-        shutil.copyfile(c_zip, out / "person-a-lang-C.zip")
+        shutil.copyfile(c_zip, out / f"person-a-{tag}-C.zip")
         shutil.copyfile(c_zip, local_archives / c_zip.name)
     release = {"schema_version": "1.0", "release_id": cohort_id, "requested_bugs": requested, "bugs": ready,
         "failed_bugs": failed, "registration_sha256": digest((root / "preregistration.json").read_bytes()),
         "B": {"directory": destination + "/B", "manifest_sha256": digest((out / "B/manifest.json").read_bytes())},
-        "C": {"archive": destination + "/person-a-lang-C.zip", "sha256": digest((out / "person-a-lang-C.zip").read_bytes()),
-              "size_bytes": (out / "person-a-lang-C.zip").stat().st_size,
+        "C": {"archive": destination + f"/person-a-{tag}-C.zip", "sha256": digest((out / f"person-a-{tag}-C.zip").read_bytes()),
+              "size_bytes": (out / f"person-a-{tag}-C.zip").stat().st_size,
               "directory": ".work/batches/" + cohort_id + "/C"}}
     write_json(out / "release.json", release)
     write_json(root / "versions.json", versions)
@@ -231,19 +232,19 @@ def build(repository, cohort_path, results_path, destination):
         "requested": requested, "successful": ready, "failed": failed, "records": statuses,
         "failure_attempts": len(failures), "release": release,
         "local_archives": {"B": b_zip.relative_to(repository).as_posix(),
-                           "C": (local_archives / "person-a-lang-C.zip").relative_to(repository).as_posix()},
+                           "C": (local_archives / f"person-a-{tag}-C.zip").relative_to(repository).as_posix()},
         "selection": "Frozen before new baseline runs; no replacements or performance-based exclusions",
         "evaluation": "Labels, split assignment and evaluation remain with Person C; no new model calls"}
     write_json(root / "summary.json", summary)
     def link(path):
         return os.path.relpath(repository / path, root).replace(os.sep, "/")
-    report = ["# Person A: preregistered Lang expansion", "", f"Cohort: `{cohort_id}`", "",
+    report = [f"# Person A: preregistered {cohort['project']} cohort", "", f"Cohort: `{cohort_id}`", "",
               "Selection was frozen before collection. All registered bugs remain in the status list regardless of rank or failure.", "",
               "| Bug | Reproduction | Coverage | Handoff | Passing tests | Failing tests | Methods |",
               "| --- | --- | --- | --- | ---: | ---: | ---: |"]
     for row in statuses:
         report.append(f"| {row['bug_id']} | {row['reproduction_status']} | {row['coverage_status']} | {row['handoff_status']} | {row.get('passing_tests', '-')} | {row.get('failing_tests', '-')} | {row.get('parsed_methods', '-')} |")
-    report.extend(["", f"[B inputs]({link(destination + '/B/index.json')}) · [C ZIP]({link(destination + '/person-a-lang-C.zip')})",
+    report.extend(["", f"[B inputs]({link(destination + '/B/index.json')}) · [C ZIP]({link(destination + f'/person-a-{tag}-C.zip')})",
                    "", "[Preregistration](preregistration.json) · [Versions](versions.json) · [Failures](failures.jsonl) · [Artifact audit](artifact-audit.json)",
                    "", "C's original three-case adapter is pilot-pinned; C needs to extend it for this new cohort. No performance results or patch labels were consulted for selection.", ""])
     (root / "report.md").write_text("\n".join(report), encoding="utf-8")
