@@ -20,6 +20,11 @@ Person A 的下一批固定为 **Lang-5 至 Lang-14**，按 active 编号选择�
 [完整状态报告](results/lang_expansion_20261023/report.md)。十例均已完成复现、覆盖率和 B/C 数据交接。
 该批次独立放在 `data/batches/`，不替换原三例 dev 数据。
 
+## 新增 Math 批次（先登记、再采集）
+
+Person A 的第二个项目批次为 **Math-1 至 Math-20**，20 例均已 ready。B、C 请看
+[Math 交接说明](docs/person_a_math_handoff.md)；采集过程见 [Math 批次记录](docs/person_a_math.md)。
+
 ## Person C 中期评估材料
 
 数据核验、人工确认、评分口径、结果对比、逐例分析、局限和附件统一见 [Person C 中期评估材料](docs/person_c_midterm_evaluation.md)。新增十例的主要 Top-1 结果：SBFL 5/10、Opus 重排 9/10、固定 0.50 融合 7/10。

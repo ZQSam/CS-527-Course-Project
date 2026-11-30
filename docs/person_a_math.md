@@ -103,17 +103,4 @@ bash scripts/run.sh python3 scripts/build_batch_handoff.py --cohort configs/coho
 
 ## B、C 怎么接
 
-与 Lang 批次相同，只换路径。请使用重试版发布：
-
-```bash
-python3 scripts/prepare_sample.py --release data/batches/math-20261129-retry1/release.json --profile B
-python3 scripts/run_rerank.py --config configs/batches/math-20261129/rerank.json --model opus --dry-run
-python3 scripts/prepare_sample.py --release data/batches/math-20261129-retry1/release.json --profile C
-```
-
-- B：`configs/batches/math-20261129/rerank.json` 的 `input_dir` 仍指向首次发布 `data/batches/math-20261129/B`（17 例），
-  需由 B 改为 `data/batches/math-20261129-retry1/B` 才包含 Math-18..20，其余参数不变。缓存键按请求内容和样本序号计算，
-  不含 `input_dir`；Math-1..17 输入两版相同，已有缓存仍会命中。
-- C：先把 C ZIP 放到上表的路径。两版发布都解压到 `.work/batches/math-20261129/C`；如果已解压过首次发布，
-  `prepare_sample.py` 会拒绝，需要先把旧目录移开（不要删除）。
-- C 的导入适配器需要接受 `math-20261129` cohort；补丁标签和方法级排除仍由 C 决定。
+B 和 C 的全部交接步骤统一写在 [Math 交接说明](person_a_math_handoff.md)，以那份为准。
