@@ -79,7 +79,10 @@ def verify_and_extract(repository, result, limit):
     candidates = [{key: {**methods[row["method_id"]], **row}[key] for key in CANDIDATE_FIELDS}
                   for row in ranked[:limit]]
     test_index = SourceIndex(work, baseline["metadata"]["dir.src.tests"])
-    failures = [extract_failing_test(test_index, value) for value in baseline["full_test"]["failures"]]
+    # Amendment 02: a full-suite failure accepted as flaky is not a failing test of the bug.
+    triggers = set(baseline["metadata"]["tests.trigger"])
+    failures = [extract_failing_test(test_index, value) for value in baseline["full_test"]["failures"]
+                if value["test_id"] in triggers]
     versions = read(evidence.parent / "versions.json")
     dependencies = read(evidence.parent / "python-dependencies.json")
     for package, version in dependencies["pins"].items():

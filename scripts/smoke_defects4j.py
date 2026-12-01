@@ -15,6 +15,31 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from fl.d4j import Defects4J, D4JError, write_json
 
 
+def check_full_test(wrapper, workdir: Path, triggers: list[str], full: dict, result: dict) -> None:
+    """Require every trigger to fail in the full-suite run; screen any other failure.
+
+    Amendment 02 (docs/person_a_amendment_02.md): a non-trigger test that fails in the
+    full-suite run is rerun alone once. If it passes there, its full-suite failure is
+    nondeterministic, so it is recorded as flaky and does not fail the bug. If it fails
+    again alone, or any trigger is missing, the bug fails as before.
+    """
+    observed = {item["test_id"] for item in full["failures"]}
+    mismatch = f"Expected triggers {sorted(triggers)}, observed failures {sorted(observed)}"
+    if not set(triggers) <= observed:
+        raise D4JError(mismatch)
+    extra = sorted(observed - set(triggers))
+    if not extra:
+        return
+    result["stage"] = "extra-failure-reruns"
+    result["extra_failure_reruns"] = []
+    for index, test_id in enumerate(extra, start=1):
+        single = wrapper.test(workdir, test_id=test_id, label=f"test-extra-{index:03d}")
+        result["extra_failure_reruns"].append(single)
+        if single["failures"]:
+            raise D4JError(f"{mismatch}; {test_id} also failed when rerun alone")
+    result["flaky_full_suite_failures"] = extra
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, default=Path("configs/person_a.json"))
@@ -74,9 +99,7 @@ def main():
             result["full_test"] = full
             if (workdir / "all_tests").is_file():
                 shutil.copyfile(workdir / "all_tests", evidence / "all_tests.txt")
-            observed = {item["test_id"] for item in full["failures"]}
-            if observed != set(triggers):
-                raise D4JError(f"Expected triggers {sorted(triggers)}, observed failures {sorted(observed)}")
+            check_full_test(wrapper, workdir, triggers, full, result)
             result["stage"] = "individual-triggers"
             result["trigger_runs"] = []
             for index, trigger in enumerate(triggers, start=1):

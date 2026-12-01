@@ -45,6 +45,9 @@ Math 批次中，Math-18/19/20 因一个计时测试偶发失败而第一次未�
 登记之后有一项修订：[修订 01](person_a_amendment_01.md)。只在 GZoltar 插桩运行中失败、而在 Defects4J 整套运行中通过的测试，
 标为 EXCLUDED，不进入覆盖率矩阵。这项修订在 Lang 第一次采集后提出，Math 开始采集前登记，两个 cohort 都适用。
 
+Math 第一次复现后又有一项修订：[修订 02](person_a_amendment_02.md)，只适用于 `math-final-20261130`。
+复现时，触发测试以外多出来的失败测试会单独重跑一次；单独重跑通过，就记为不稳定测试，不再因此判这个 bug 失败。
+
 ## Lang 结果（lang-final-20261130）
 
 可用 39/40，Lang-50 失败。B、C 的接手步骤见 [Lang 期末交接说明](person_a_lang_final_handoff.md)。逐例状态见 [status.csv](../results/lang_final_20261130/status.csv)，
