@@ -64,6 +64,23 @@ Math 第一次复现后又有一项修订：[修订 02](person_a_amendment_02.md
 - 打包时的完整性审计已通过（[artifact-audit.json](../results/lang_final_20261130/artifact-audit.json)）。
   C 数据包 67136241 字节，不到 GitHub 单文件 100 MB 的上限。
 
+## Math 结果（math-final-20261130）
+
+可用 23/30，失败 7 例：Math-22、25、27、28、29、31、35。逐例状态见 [status.csv](../results/math_final_20261130/status.csv)，
+所有失败尝试见 [failures.jsonl](../results/math_final_20261130/failures.jsonl)，发布信息见
+[release.json](../data/batches/math-final-20261130/release.json)。
+
+- **第一次复现：** 18 例通过。另外 12 例（Math-22、23、25、27～35）没有通过，原因都只是多出
+  `FixedElapsedTimeTest::testIsSatisfied` 失败。随后登记了[修订 02](person_a_amendment_02.md)。
+- **第一次覆盖率：** 复现通过的 18 例全部完成。
+- **按修订 02 重跑这 12 例的复现：**
+  - 5 例通过。其中 Math-23、32、34 整套运行时计时测试直接通过；Math-30、33 整套运行时失败、单独重跑通过，
+    记为 `flaky_full_suite_failures`。这 5 例随后的覆盖率全部完成。
+  - 7 例单独重跑时计时测试仍然失败，记为失败，留在分母里，不替换。
+- **修订 01 的排除：** Math-21、23、33、34 这 4 例中，计时测试在 GZoltar 下失败，按修订 01 标为 EXCLUDED。
+- **审计和数据包：** 打包时的完整性审计已通过（[artifact-audit.json](../results/math_final_20261130/artifact-audit.json)）。
+  C 数据包 751031916 字节，超过 GitHub 单文件 100 MB 的上限，只保存在本地，需要另行交给 C。
+
 ## 分批和时间
 
 两个 cohort 就是两批：先交 Lang（12/1），再交 Math。
