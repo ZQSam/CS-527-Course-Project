@@ -40,7 +40,10 @@ Math 批次中，Math-18/19/20 因一个计时测试偶发失败而第一次未�
 | `configs/batches/*-final-20261130/rerank.json` | 复制 B 的冻结配置，只改 `input_dir` | 否 |
 | `.gitignore` | 放行两个新的 `results/` 目录 | 否 |
 
-采集代码、镜像和 Defects4J 版本都没有改动。
+登记时，采集代码、镜像和 Defects4J 版本都没有改动。
+
+登记之后有一项修订：[修订 01](person_a_amendment_01.md)。只在 GZoltar 插桩运行中失败、而在 Defects4J 整套运行中通过的测试，
+标为 EXCLUDED，不进入覆盖率矩阵。这项修订在 Lang 第一次采集后提出，Math 开始采集前登记，两个 cohort 都适用。
 
 ## 分批和时间
 

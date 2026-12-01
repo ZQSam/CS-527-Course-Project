@@ -63,11 +63,21 @@ def score_coverage(coverage: dict, source_index: SourceIndex) -> tuple[list[dict
             if test["covered"]:
                 raise ValueError("A skipped test cannot have coverage")
             continue
-        if test["outcome"] not in {"PASS", "FAIL"}:
+        excluded = test["outcome"] == "EXCLUDED"
+        if excluded and test.get("instrumented_outcome") != "FAIL":
+            raise ValueError("Only instrumented failures can be excluded")
+        if test["outcome"] not in {"PASS", "FAIL"} and not excluded:
             raise ValueError("Unknown test outcome")
         covered = test["covered"]
         if len(covered) != len(set(covered)) or any(type(i) is not int or not 0 <= i < len(statements) for i in covered):
             raise ValueError("Invalid sparse coverage column indices")
+        if excluded:
+            # Amendment 01: outside the spectrum, but GZoltar's own report counted it
+            # as failing, so it stays in the raw-column check against that report only.
+            raw_failed += test.get("origin", "gzoltar_csv") == "gzoltar_csv"
+            for column in covered:
+                column_ef[column] += 1
+            continue
         is_fail = test["outcome"] == "FAIL"
         failed += is_fail
         passed += not is_fail

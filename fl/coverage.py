@@ -11,6 +11,9 @@ import shutil
 
 from fl.d4j import Defects4J, write_json
 
+EXCLUSION_REASON = ("amendment-01: failed only under GZoltar per-test instrumentation; passed in the "
+                    "Defects4J full-suite run")
+
 
 def sha256_file(path: Path) -> str:
     digest = hashlib.sha256()
@@ -170,9 +173,15 @@ def normalize_raw(directory: Path, selected_ids: list[str], expected_failures: s
         if test["outcome"] != outcomes[test_id]:
             raise ValueError(f"CSV/completion outcome disagreement: {test_id}")
     observed_failures = {test_id for test_id, outcome in outcomes.items() if outcome == "FAIL"}
-    if observed_failures != expected_failures:
+    if not expected_failures <= observed_failures:
         raise ValueError(f"Instrumented failures differ from Defects4J: expected={sorted(expected_failures)}, "
                          f"observed={sorted(observed_failures)}")
+    # Amendment 01 (docs/person_a_amendment_01.md): every selected test outside
+    # expected_failures passed in the Defects4J full-suite run, so a FAIL seen only
+    # under per-test instrumentation is not a valid label. Keep the record, mark it
+    # EXCLUDED, and leave it out of the spectrum instead of failing the bug.
+    excluded = observed_failures - expected_failures
+    observed_failures = observed_failures & expected_failures
     if not observed_failures:
         raise ValueError("No failing test remains; SBFL is undefined for this bug")
     zero_rows = []
@@ -183,15 +192,21 @@ def normalize_raw(directory: Path, selected_ids: list[str], expected_failures: s
             tests[test_id] = {"test_id": test_id, "outcome": outcome, "covered": [],
                               "runtime_ns": None, "stack_trace": None,
                               "origin": "gzoltar_completion_log_no_spectrum"}
-            (skipped if outcome == "SKIP" else zero_rows).append(test_id)
+            if test_id not in excluded:
+                (skipped if outcome == "SKIP" else zero_rows).append(test_id)
+    for test_id in excluded:
+        tests[test_id].update(outcome="EXCLUDED", instrumented_outcome="FAIL", exclusion=EXCLUSION_REASON)
+    validation = {"selected_tests": len(selected_ids), "raw_test_rows": len(raw_tests),
+                  "zero_coverage_completed_tests": zero_rows, "ignored_tests": skipped,
+                  "passing_tests": sum(value == "PASS" for value in outcomes.values()),
+                  "failing_tests": len(observed_failures),
+                  "raw_sha256": {name: raw_sha256(directory / name)
+                                 for name in ("spectra.csv", "tests.csv", "matrix.txt")}}
+    if excluded:
+        validation["excluded_instrumentation_only_failures"] = sorted(excluded)
     return {"schema_version": "1.0", "coverage_format": "sparse-column-indices",
             "statements": statements, "tests": [tests[test_id] for test_id in selected_ids],
-            "validation": {"selected_tests": len(selected_ids), "raw_test_rows": len(raw_tests),
-                           "zero_coverage_completed_tests": zero_rows, "ignored_tests": skipped,
-                           "passing_tests": sum(value == "PASS" for value in outcomes.values()),
-                           "failing_tests": len(observed_failures),
-                           "raw_sha256": {name: raw_sha256(directory / name)
-                                          for name in ("spectra.csv", "tests.csv", "matrix.txt")}}}
+            "validation": validation}
 
 
 def collect_coverage(workdir: Path, metadata: dict, all_tests: str, raw_dir: Path,
