@@ -47,7 +47,7 @@ Math 批次中，Math-18/19/20 因一个计时测试偶发失败而第一次未�
 
 ## Lang 结果（lang-final-20261130）
 
-可用 39/40，Lang-50 失败。逐例状态见 [status.csv](../results/lang_final_20261130/status.csv)，
+可用 39/40，Lang-50 失败。B、C 的接手步骤见 [Lang 期末交接说明](person_a_lang_final_handoff.md)。逐例状态见 [status.csv](../results/lang_final_20261130/status.csv)，
 所有失败尝试见 [failures.jsonl](../results/lang_final_20261130/failures.jsonl)，发布信息见
 [release.json](../data/batches/lang-final-20261130/release.json)。
 
