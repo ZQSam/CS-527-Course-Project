@@ -45,6 +45,22 @@ Math 批次中，Math-18/19/20 因一个计时测试偶发失败而第一次未�
 登记之后有一项修订：[修订 01](person_a_amendment_01.md)。只在 GZoltar 插桩运行中失败、而在 Defects4J 整套运行中通过的测试，
 标为 EXCLUDED，不进入覆盖率矩阵。这项修订在 Lang 第一次采集后提出，Math 开始采集前登记，两个 cohort 都适用。
 
+## Lang 结果（lang-final-20261130）
+
+可用 39/40，Lang-50 失败。逐例状态见 [status.csv](../results/lang_final_20261130/status.csv)，
+所有失败尝试见 [failures.jsonl](../results/lang_final_20261130/failures.jsonl)，发布信息见
+[release.json](../data/batches/lang-final-20261130/release.json)。
+
+- 第一次采集：Lang-15～41 共 27 例完成。
+- 修订 01 之后重跑覆盖率：Lang-42、44～49、51～54 共 11 例全部完成。
+- Lang-43、50 第一次复现失败，原因是触发测试之外多了一个 `StopWatchTest` 计时测试失败；之后各重跑了一次复现：
+  - Lang-43 复现通过，覆盖率完成；
+  - Lang-50 又多出 `StopWatchTest::testStopWatchSimple` 失败。按规则每例只重跑一次，所以 Lang-50 记为失败，留在分母里，不替换。
+- Lang-42～49、51～54 这 12 例，每例都有同样 5 个 `EntitiesPerformanceTest` 方法按修订 01 标为 EXCLUDED，
+  记录在各自 `validation.json` 的 `excluded_instrumentation_only_failures` 里。
+- 打包时的完整性审计已通过（[artifact-audit.json](../results/lang_final_20261130/artifact-audit.json)）。
+  C 数据包 67136241 字节，不到 GitHub 单文件 100 MB 的上限。
+
 ## 分批和时间
 
 两个 cohort 就是两批：先交 Lang（12/1），再交 Math。

@@ -1,0 +1,453 @@
+{
+  "schema_version": "1.0",
+  "artifact_kind": "model_input",
+  "bug_id": "Lang-33",
+  "project": "Lang",
+  "bug_number": 33,
+  "status": "complete",
+  "provenance": {
+    "benchmark": "Defects4J",
+    "version": "33b",
+    "checkout_head": "ab73652e7a310a77f6387e324ac0d9f7931a5c96",
+    "original_buggy_revision": "575be16474e8e8246d4bbde6f243fdf38c34ad5b",
+    "coverage_run_id": "20261201T000439500861Z",
+    "baseline_run_id": "20261130T235302724124Z",
+    "defects4j_release": "v2.0.0",
+    "defects4j_commit": "01f13c69425fb8a0db290d12b1d48da1641bf6a9",
+    "java_version": "openjdk version \"1.8.0_504\"\nOpenJDK Runtime Environment (Temurin)(build 1.8.0_504-b01)\nOpenJDK 64-Bit Server VM (Temurin)(build 25.504-b01, mixed mode)",
+    "gzoltar_version": "v1.7.3.202203230322",
+    "tree_sitter_version": "0.25.2",
+    "tree_sitter_java_version": "0.23.5"
+  },
+  "candidate_limit": 20,
+  "candidate_count": 20,
+  "candidates": [
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ClassUtils.java::org.apache.commons.lang3.ClassUtils#toClass(Object[])",
+      "source_path": "src/main/java/org/apache/commons/lang3/ClassUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ClassUtils",
+      "method_name": "toClass",
+      "parameter_types": [
+        "Object[]"
+      ],
+      "start_line": 902,
+      "end_line": 913,
+      "source": "public static Class<?>[] toClass(Object[] array) {\n        if (array == null) {\n            return null;\n        } else if (array.length == 0) {\n            return ArrayUtils.EMPTY_CLASS_ARRAY;\n        }\n        Class<?>[] classes = new Class[array.length];\n        for (int i = 0; i < array.length; i++) {\n            classes[i] = array[i].getClass();\n        }\n        return classes;\n    }",
+      "source_sha256": "7fde73a9d617e394da039ebaafc2243a9f57b4e04114a878ecd6148c0545a6f2",
+      "method_sha256": "ea878322b0ca4d3f30c70f92aa08c571969041287fc5105dd175aad19ce9d70a",
+      "ochiai_score": 1.0,
+      "sbfl_rank": 1,
+      "rank_min": 1,
+      "rank_max": 1,
+      "tie_size": 1
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ClassUtils.java::org.apache.commons.lang3.ClassUtils#addAbbreviation(String,String)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ClassUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ClassUtils",
+      "method_name": "addAbbreviation",
+      "parameter_types": [
+        "String",
+        "String"
+      ],
+      "start_line": 115,
+      "end_line": 118,
+      "source": "private static void addAbbreviation(String primitive, String abbreviation) {\n        abbreviationMap.put(primitive, abbreviation);\n        reverseAbbreviationMap.put(abbreviation, primitive);\n    }",
+      "source_sha256": "7fde73a9d617e394da039ebaafc2243a9f57b4e04114a878ecd6148c0545a6f2",
+      "method_sha256": "8df4de65d8ce56fb78c4350da0de308f142467fdfbab9611a2b7a03ada48024b",
+      "ochiai_score": 0.10976425998969035,
+      "sbfl_rank": 2,
+      "rank_min": 2,
+      "rank_max": 2,
+      "tie_size": 1
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#<init>()",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "<init>",
+      "parameter_types": [],
+      "start_line": 143,
+      "end_line": 145,
+      "source": "public ArrayUtils() {\n      super();\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "d029771f1460ba7341ea7083acca7796884d529a309d9a7e6a339650c1317896",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 3,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(Object,int,Object,Class)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "Object",
+        "int",
+        "Object",
+        "Class"
+      ],
+      "start_line": 4323,
+      "end_line": 4343,
+      "source": "private static Object add(Object array, int index, Object element, Class<?> clss) {\n        if (array == null) {\n            if (index != 0) {\n                throw new IndexOutOfBoundsException(\"Index: \" + index + \", Length: 0\");\n            }\n            Object joinedArray = Array.newInstance(clss, 1);\n            Array.set(joinedArray, 0, element);\n            return joinedArray;\n        }\n        int length = Array.getLength(array);\n        if (index > length || index < 0) {\n            throw new IndexOutOfBoundsException(\"Index: \" + index + \", Length: \" + length);\n        }\n        Object result = Array.newInstance(clss, length + 1);\n        System.arraycopy(array, 0, result, 0, index);\n        Array.set(result, index, element);\n        if (index < length) {\n            System.arraycopy(array, index, result, index + 1, length - index);\n        }\n        return result;\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "96a6445ba2287171b3a303686074f3614b46f002ab1655a75034679e58d37693",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 4,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(Object[],Object)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "Object[]",
+        "Object"
+      ],
+      "start_line": 3770,
+      "end_line": 3783,
+      "source": "public static <T> T[] add(T[] array, T element) {\n        Class<?> type;\n        if (array != null){\n            type = array.getClass();\n        } else if (element != null) {\n            type = element.getClass();\n        } else {\n            throw new IllegalArgumentException(\"Arguments cannot both be null\");            \n        }\n        @SuppressWarnings(\"unchecked\") // type must be T\n        T[] newArray = (T[]) copyArrayGrow1(array, type);\n        newArray[newArray.length - 1] = element;\n        return newArray;\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "43ae9ae480653ea1ad699ac9086d2bc90b178f3a8b476e4e17a4556393d7b67f",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 5,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(Object[],int,Object)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "Object[]",
+        "int",
+        "Object"
+      ],
+      "start_line": 4049,
+      "end_line": 4061,
+      "source": "public static <T> T[] add(T[] array, int index, T element) {\n        Class<?> clss = null;\n        if (array != null) {\n            clss = array.getClass().getComponentType();\n        } else if (element != null) {\n            clss = element.getClass();\n        } else {\n            throw new IllegalArgumentException(\"Array and element cannot both be null\");            \n        }\n        @SuppressWarnings(\"unchecked\") // the add method creates an array of type clss, which is type T\n        final T[] newArray = (T[]) add(array, index, element, clss);\n        return newArray;\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "1e7b9ba9643aa8a84fd7a4b4a6a0e9e7ea94524abcd9dd59c66d67451d9ce99d",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 6,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(boolean[],boolean)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "boolean[]",
+        "boolean"
+      ],
+      "start_line": 3806,
+      "end_line": 3810,
+      "source": "public static boolean[] add(boolean[] array, boolean element) {\n        boolean[] newArray = (boolean[])copyArrayGrow1(array, Boolean.TYPE);\n        newArray[newArray.length - 1] = element;\n        return newArray;\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "21ba0f6ef9490bc83e7287b6c1b8adc5fa8fc3d6469187b6da178bb79b797fb8",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 7,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(boolean[],int,boolean)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "boolean[]",
+        "int",
+        "boolean"
+      ],
+      "start_line": 4090,
+      "end_line": 4092,
+      "source": "public static boolean[] add(boolean[] array, int index, boolean element) {\n        return (boolean[]) add(array, index, Boolean.valueOf(element), Boolean.TYPE);\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "37a28865c4770c9a96aaaf5d9f03eceaf9001e4fc7dfc41bee3508c21a4fc10c",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 8,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(byte[],byte)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "byte[]",
+        "byte"
+      ],
+      "start_line": 3833,
+      "end_line": 3837,
+      "source": "public static byte[] add(byte[] array, byte element) {\n        byte[] newArray = (byte[])copyArrayGrow1(array, Byte.TYPE);\n        newArray[newArray.length - 1] = element;\n        return newArray;\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "9becb56060d72bad2fe8305bafa57b453b4c47a42e3514c5b9324773becc2cf0",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 9,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(byte[],int,byte)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "byte[]",
+        "int",
+        "byte"
+      ],
+      "start_line": 4153,
+      "end_line": 4155,
+      "source": "public static byte[] add(byte[] array, int index, byte element) {\n        return (byte[]) add(array, index, Byte.valueOf(element), Byte.TYPE);\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "6c3b89ca3709c5797a9b235fc4b60d40190fa9e1e966195421bf33a3e24099dd",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 10,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(char[],char)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "char[]",
+        "char"
+      ],
+      "start_line": 3860,
+      "end_line": 3864,
+      "source": "public static char[] add(char[] array, char element) {\n        char[] newArray = (char[])copyArrayGrow1(array, Character.TYPE);\n        newArray[newArray.length - 1] = element;\n        return newArray;\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "930c795ed130bf1f4b840804743e2bd7da738a07fea180677546027c8dd4604e",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 11,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(char[],int,char)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "char[]",
+        "int",
+        "char"
+      ],
+      "start_line": 4122,
+      "end_line": 4124,
+      "source": "public static char[] add(char[] array, int index, char element) {\n        return (char[]) add(array, index, Character.valueOf(element), Character.TYPE);\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "ca0e4970bfbf84025bbcb8973c804c4aee4f108ba60b7b40a238c94a171c1479",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 12,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(double[],double)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "double[]",
+        "double"
+      ],
+      "start_line": 3887,
+      "end_line": 3891,
+      "source": "public static double[] add(double[] array, double element) {\n        double[] newArray = (double[])copyArrayGrow1(array, Double.TYPE);\n        newArray[newArray.length - 1] = element;\n        return newArray;\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "fa406f45e50a10a7395577ae1070b06b3eb51aaffeef7fe6d5aa23f5a369328a",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 13,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(double[],int,double)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "double[]",
+        "int",
+        "double"
+      ],
+      "start_line": 4308,
+      "end_line": 4310,
+      "source": "public static double[] add(double[] array, int index, double element) {\n        return (double[]) add(array, index, Double.valueOf(element), Double.TYPE);\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "0756007b01c21876ce5dad651718ba185fd2025a5c12e665909ca09715e293b6",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 14,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(float[],float)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "float[]",
+        "float"
+      ],
+      "start_line": 3914,
+      "end_line": 3918,
+      "source": "public static float[] add(float[] array, float element) {\n        float[] newArray = (float[])copyArrayGrow1(array, Float.TYPE);\n        newArray[newArray.length - 1] = element;\n        return newArray;\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "58675a989000af3ac8f8b523176b0ed811da9d636ca761fff68e608cd26a5b18",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 15,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(float[],int,float)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "float[]",
+        "int",
+        "float"
+      ],
+      "start_line": 4277,
+      "end_line": 4279,
+      "source": "public static float[] add(float[] array, int index, float element) {\n        return (float[]) add(array, index, Float.valueOf(element), Float.TYPE);\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "15d66d5da9a9c6bae55935d8a8cee77b29bfb985abeb31970a460f2f80306314",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 16,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(int[],int)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "int[]",
+        "int"
+      ],
+      "start_line": 3941,
+      "end_line": 3945,
+      "source": "public static int[] add(int[] array, int element) {\n        int[] newArray = (int[])copyArrayGrow1(array, Integer.TYPE);\n        newArray[newArray.length - 1] = element;\n        return newArray;\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "a48fbb7a776ba5c2a14310e9318d5ada81bf988756e157b2c4f891ef581d26ce",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 17,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(int[],int,int)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "int[]",
+        "int",
+        "int"
+      ],
+      "start_line": 4215,
+      "end_line": 4217,
+      "source": "public static int[] add(int[] array, int index, int element) {\n        return (int[]) add(array, index, Integer.valueOf(element), Integer.TYPE);\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "a93088cea87ac3133d98ee95efebe8ac5f8b4c94ac93eb1afb1bb313bfe97630",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 18,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(long[],int,long)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "long[]",
+        "int",
+        "long"
+      ],
+      "start_line": 4246,
+      "end_line": 4248,
+      "source": "public static long[] add(long[] array, int index, long element) {\n        return (long[]) add(array, index, Long.valueOf(element), Long.TYPE);\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "2c1d263e62ba80cc1ba56399abc1b15857e3cda965340cdf9a0f131f1e872b63",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 19,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    },
+    {
+      "method_id": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#add(long[],long)",
+      "source_path": "src/main/java/org/apache/commons/lang3/ArrayUtils.java",
+      "qualified_class": "org.apache.commons.lang3.ArrayUtils",
+      "method_name": "add",
+      "parameter_types": [
+        "long[]",
+        "long"
+      ],
+      "start_line": 3968,
+      "end_line": 3972,
+      "source": "public static long[] add(long[] array, long element) {\n        long[] newArray = (long[])copyArrayGrow1(array, Long.TYPE);\n        newArray[newArray.length - 1] = element;\n        return newArray;\n    }",
+      "source_sha256": "223f67b7d56320cf60a8a7ae7bf62e41594568b057589e2b3a627f49e0ebff1d",
+      "method_sha256": "106b31524bf737ef369e76d40194a068dd3b03c6ef9025d6cb1d45a88895b43d",
+      "ochiai_score": 0.0,
+      "sbfl_rank": 20,
+      "rank_min": 3,
+      "rank_max": 2002,
+      "tie_size": 2000
+    }
+  ],
+  "failing_tests": [
+    {
+      "test_id": "org.apache.commons.lang3.ClassUtilsTest::testToClass_object",
+      "executed_class": "org.apache.commons.lang3.ClassUtilsTest",
+      "declaring_class": "org.apache.commons.lang3.ClassUtilsTest",
+      "source_method_id": "src/test/java/org/apache/commons/lang3/ClassUtilsTest.java::org.apache.commons.lang3.ClassUtilsTest#testToClass_object()",
+      "source_path": "src/test/java/org/apache/commons/lang3/ClassUtilsTest.java",
+      "start_line": 902,
+      "end_line": 912,
+      "source": "public void testToClass_object() {\n        assertNull(ClassUtils.toClass(null));\n\n        assertSame(ArrayUtils.EMPTY_CLASS_ARRAY, ClassUtils.toClass(ArrayUtils.EMPTY_OBJECT_ARRAY));\n\n        assertTrue(Arrays.equals(new Class[] { String.class, Integer.class, Double.class },\n                ClassUtils.toClass(new Object[] { \"Test\", 1, 99d })));\n\n        assertTrue(Arrays.equals(new Class[] { String.class, null, Double.class },\n                ClassUtils.toClass(new Object[] { \"Test\", null, 99d })));\n    }",
+      "source_file_text": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */\npackage org.apache.commons.lang3;\n\nimport java.lang.reflect.Constructor;\nimport java.lang.reflect.Method;\nimport java.lang.reflect.Modifier;\nimport java.util.ArrayList;\nimport java.util.Arrays;\nimport java.util.Collections;\nimport java.util.HashSet;\nimport java.util.List;\nimport java.util.Map;\nimport java.util.Set;\n\nimport junit.framework.TestCase;\n\n/**\n * Unit tests {@link org.apache.commons.lang3.ClassUtils}.\n *\n * @author Apache Software Foundation\n * @author Gary D. Gregory\n * @author Tomasz Blachowicz\n * @version $Id$\n */\npublic class ClassUtilsTest extends TestCase {\n\n    public ClassUtilsTest(String name) {\n        super(name);\n    }\n\n    private static class Inner {\n    }\n\n    //-----------------------------------------------------------------------\n    public void testConstructor() {\n        assertNotNull(new ClassUtils());\n        Constructor<?>[] cons = ClassUtils.class.getDeclaredConstructors();\n        assertEquals(1, cons.length);\n        assertEquals(true, Modifier.isPublic(cons[0].getModifiers()));\n        assertEquals(true, Modifier.isPublic(ClassUtils.class.getModifiers()));\n        assertEquals(false, Modifier.isFinal(ClassUtils.class.getModifiers()));\n    }\n\n    // -------------------------------------------------------------------------\n    public void test_getShortClassName_Object() {\n        assertEquals(\"ClassUtils\", ClassUtils.getShortClassName(new ClassUtils(), \"<null>\"));\n        assertEquals(\"ClassUtilsTest.Inner\", ClassUtils.getShortClassName(new Inner(), \"<null>\"));\n        assertEquals(\"String\", ClassUtils.getShortClassName(\"hello\", \"<null>\"));\n        assertEquals(\"<null>\", ClassUtils.getShortClassName(null, \"<null>\"));\n    }\n\n    public void test_getShortClassName_Class() {\n        assertEquals(\"ClassUtils\", ClassUtils.getShortClassName(ClassUtils.class));\n        assertEquals(\"Map.Entry\", ClassUtils.getShortClassName(Map.Entry.class));\n        assertEquals(\"\", ClassUtils.getShortClassName((Class<?>) null));\n\n        // LANG-535\n        assertEquals(\"String[]\", ClassUtils.getShortClassName(String[].class));\n        assertEquals(\"Map.Entry[]\", ClassUtils.getShortClassName(Map.Entry[].class));\n\n        // Primitives\n        assertEquals(\"boolean\", ClassUtils.getShortClassName(boolean.class));\n        assertEquals(\"byte\", ClassUtils.getShortClassName(byte.class));\n        assertEquals(\"char\", ClassUtils.getShortClassName(char.class));\n        assertEquals(\"short\", ClassUtils.getShortClassName(short.class));\n        assertEquals(\"int\", ClassUtils.getShortClassName(int.class));\n        assertEquals(\"long\", ClassUtils.getShortClassName(long.class));\n        assertEquals(\"float\", ClassUtils.getShortClassName(float.class));\n        assertEquals(\"double\", ClassUtils.getShortClassName(double.class));\n\n        // Primitive Arrays\n        assertEquals(\"boolean[]\", ClassUtils.getShortClassName(boolean[].class));\n        assertEquals(\"byte[]\", ClassUtils.getShortClassName(byte[].class));\n        assertEquals(\"char[]\", ClassUtils.getShortClassName(char[].class));\n        assertEquals(\"short[]\", ClassUtils.getShortClassName(short[].class));\n        assertEquals(\"int[]\", ClassUtils.getShortClassName(int[].class));\n        assertEquals(\"long[]\", ClassUtils.getShortClassName(long[].class));\n        assertEquals(\"float[]\", ClassUtils.getShortClassName(float[].class));\n        assertEquals(\"double[]\", ClassUtils.getShortClassName(double[].class));\n\n        // Arrays of arrays of ...\n        assertEquals(\"String[][]\", ClassUtils.getShortClassName(String[][].class));\n        assertEquals(\"String[][][]\", ClassUtils.getShortClassName(String[][][].class));\n        assertEquals(\"String[][][][]\", ClassUtils.getShortClassName(String[][][][].class));\n    }\n\n    public void test_getShortClassName_String() {\n        assertEquals(\"ClassUtils\", ClassUtils.getShortClassName(ClassUtils.class.getName()));\n        assertEquals(\"Map.Entry\", ClassUtils.getShortClassName(Map.Entry.class.getName()));\n        assertEquals(\"\", ClassUtils.getShortClassName((String) null));\n        assertEquals(\"\", ClassUtils.getShortClassName(\"\"));\n    }\n\n    // -------------------------------------------------------------------------\n    public void test_getPackageName_Object() {\n        assertEquals(\"org.apache.commons.lang3\", ClassUtils.getPackageName(new ClassUtils(), \"<null>\"));\n        assertEquals(\"org.apache.commons.lang3\", ClassUtils.getPackageName(new Inner(), \"<null>\"));\n        assertEquals(\"<null>\", ClassUtils.getPackageName(null, \"<null>\"));\n    }\n\n    public void test_getPackageName_Class() {\n        assertEquals(\"java.lang\", ClassUtils.getPackageName(String.class));\n        assertEquals(\"java.util\", ClassUtils.getPackageName(Map.Entry.class));\n        assertEquals(\"\", ClassUtils.getPackageName((Class<?>)null));\n\n        // LANG-535\n        assertEquals(\"java.lang\", ClassUtils.getPackageName(String[].class));\n\n        // Primitive Arrays\n        assertEquals(\"\", ClassUtils.getPackageName(boolean[].class));\n        assertEquals(\"\", ClassUtils.getPackageName(byte[].class));\n        assertEquals(\"\", ClassUtils.getPackageName(char[].class));\n        assertEquals(\"\", ClassUtils.getPackageName(short[].class));\n        assertEquals(\"\", ClassUtils.getPackageName(int[].class));\n        assertEquals(\"\", ClassUtils.getPackageName(long[].class));\n        assertEquals(\"\", ClassUtils.getPackageName(float[].class));\n        assertEquals(\"\", ClassUtils.getPackageName(double[].class));\n\n        // Arrays of arrays of ...\n        assertEquals(\"java.lang\", ClassUtils.getPackageName(String[][].class));\n        assertEquals(\"java.lang\", ClassUtils.getPackageName(String[][][].class));\n        assertEquals(\"java.lang\", ClassUtils.getPackageName(String[][][][].class));\n    }\n\n    public void test_getPackageName_String() {\n        assertEquals(\"org.apache.commons.lang3\", ClassUtils.getPackageName(ClassUtils.class.getName()));\n        assertEquals(\"java.util\", ClassUtils.getPackageName(Map.Entry.class.getName()));\n        assertEquals(\"\", ClassUtils.getPackageName((String)null));\n        assertEquals(\"\", ClassUtils.getPackageName(\"\"));\n    }\n\n    // -------------------------------------------------------------------------\n    public void test_getAllSuperclasses_Class() {\n        List<?> list = ClassUtils.getAllSuperclasses(CY.class);\n        assertEquals(2, list.size());\n        assertEquals(CX.class, list.get(0));\n        assertEquals(Object.class, list.get(1));\n\n        assertEquals(null, ClassUtils.getAllSuperclasses(null));\n    }\n\n    public void test_getAllInterfaces_Class() {\n        List<?> list = ClassUtils.getAllInterfaces(CY.class);\n        assertEquals(6, list.size());\n        assertEquals(IB.class, list.get(0));\n        assertEquals(IC.class, list.get(1));\n        assertEquals(ID.class, list.get(2));\n        assertEquals(IE.class, list.get(3));\n        assertEquals(IF.class, list.get(4));\n        assertEquals(IA.class, list.get(5));\n\n        assertEquals(null, ClassUtils.getAllInterfaces(null));\n    }\n\n    private static interface IA {\n    }\n    private static interface IB {\n    }\n    private static interface IC extends ID, IE {\n    }\n    private static interface ID {\n    }\n    private static interface IE extends IF {\n    }\n    private static interface IF {\n    }\n    private static class CX implements IB, IA, IE {\n    }\n    private static class CY extends CX implements IB, IC {\n    }\n\n    // -------------------------------------------------------------------------\n    public void test_convertClassNamesToClasses_List() {\n        List<String> list = new ArrayList<String>();\n        List<Class<?>> result = ClassUtils.convertClassNamesToClasses(list);\n        assertEquals(0, result.size());\n\n        list.add(\"java.lang.String\");\n        list.add(\"java.lang.xxx\");\n        list.add(\"java.lang.Object\");\n        result = ClassUtils.convertClassNamesToClasses(list);\n        assertEquals(3, result.size());\n        assertEquals(String.class, result.get(0));\n        assertEquals(null, result.get(1));\n        assertEquals(Object.class, result.get(2));\n\n        @SuppressWarnings(\"unchecked\") // test what happens when non-gneric code adds wrong type of element\n        List<Object> olist = (List<Object>)(List<?>)list;\n        olist.add(new Object());\n        try {\n            ClassUtils.convertClassNamesToClasses(list);\n            fail(\"Should not have been able to convert list\");\n        } catch (ClassCastException expected) {}\n        assertEquals(null, ClassUtils.convertClassNamesToClasses(null));\n    }\n\n    public void test_convertClassesToClassNames_List() {\n        List<Class<?>> list = new ArrayList<Class<?>>();\n        List<String> result = ClassUtils.convertClassesToClassNames(list);\n        assertEquals(0, result.size());\n\n        list.add(String.class);\n        list.add(null);\n        list.add(Object.class);\n        result = ClassUtils.convertClassesToClassNames(list);\n        assertEquals(3, result.size());\n        assertEquals(\"java.lang.String\", result.get(0));\n        assertEquals(null, result.get(1));\n        assertEquals(\"java.lang.Object\", result.get(2));\n\n        @SuppressWarnings(\"unchecked\") // test what happens when non-gneric code adds wrong type of element\n        List<Object> olist = (List<Object>)(List<?>)list;\n        olist.add(new Object());\n        try {\n            ClassUtils.convertClassesToClassNames(list);\n            fail(\"Should not have been able to convert list\");\n        } catch (ClassCastException expected) {}\n        assertEquals(null, ClassUtils.convertClassesToClassNames(null));\n    }\n\n    // -------------------------------------------------------------------------\n    public void test_isInnerClass_Class() {\n        assertEquals(true, ClassUtils.isInnerClass(Inner.class));\n        assertEquals(true, ClassUtils.isInnerClass(Map.Entry.class));\n        assertEquals(true, ClassUtils.isInnerClass(new Cloneable() {\n        }.getClass()));\n        assertEquals(false, ClassUtils.isInnerClass(this.getClass()));\n        assertEquals(false, ClassUtils.isInnerClass(String.class));\n        assertEquals(false, ClassUtils.isInnerClass(null));\n    }\n\n    // -------------------------------------------------------------------------\n    public void test_isAssignable_ClassArray_ClassArray() throws Exception {\n        Class<?>[] array2 = new Class[] {Object.class, Object.class};\n        Class<?>[] array1 = new Class[] {Object.class};\n        Class<?>[] array1s = new Class[] {String.class};\n        Class<?>[] array0 = new Class[] {};\n        Class<?>[] arrayPrimitives = { Integer.TYPE, Boolean.TYPE };\n        Class<?>[] arrayWrappers = { Integer.class, Boolean.class };\n\n        assertFalse(ClassUtils.isAssignable(array1, array2));\n        assertFalse(ClassUtils.isAssignable(null, array2));\n        assertTrue(ClassUtils.isAssignable(null, array0));\n        assertTrue(ClassUtils.isAssignable(array0, array0));\n        assertTrue(ClassUtils.isAssignable(array0, null));\n        assertTrue(ClassUtils.isAssignable((Class[]) null, (Class[]) null));\n\n        assertFalse(ClassUtils.isAssignable(array1, array1s));\n        assertTrue(ClassUtils.isAssignable(array1s, array1s));\n        assertTrue(ClassUtils.isAssignable(array1s, array1));\n\n        boolean autoboxing = SystemUtils.isJavaVersionAtLeast(1.5f);\n\n        assertEquals(autoboxing, ClassUtils.isAssignable(arrayPrimitives, arrayWrappers));\n        assertEquals(autoboxing, ClassUtils.isAssignable(arrayWrappers, arrayPrimitives));\n        assertFalse(ClassUtils.isAssignable(arrayPrimitives, array1));\n        assertFalse(ClassUtils.isAssignable(arrayWrappers, array1));\n        assertEquals(autoboxing, ClassUtils.isAssignable(arrayPrimitives, array2));\n        assertTrue(ClassUtils.isAssignable(arrayWrappers, array2));\n    }\n\n    public void test_isAssignable_ClassArray_ClassArray_Autoboxing() throws Exception {\n        Class<?>[] array2 = new Class[] {Object.class, Object.class};\n        Class<?>[] array1 = new Class[] {Object.class};\n        Class<?>[] array1s = new Class[] {String.class};\n        Class<?>[] array0 = new Class[] {};\n        Class<?>[] arrayPrimitives = { Integer.TYPE, Boolean.TYPE };\n        Class<?>[] arrayWrappers = { Integer.class, Boolean.class };\n\n        assertFalse(ClassUtils.isAssignable(array1, array2, true));\n        assertFalse(ClassUtils.isAssignable(null, array2, true));\n        assertTrue(ClassUtils.isAssignable(null, array0, true));\n        assertTrue(ClassUtils.isAssignable(array0, array0, true));\n        assertTrue(ClassUtils.isAssignable(array0, null, true));\n        assertTrue(ClassUtils.isAssignable((Class[]) null, (Class[]) null, true));\n\n        assertFalse(ClassUtils.isAssignable(array1, array1s, true));\n        assertTrue(ClassUtils.isAssignable(array1s, array1s, true));\n        assertTrue(ClassUtils.isAssignable(array1s, array1, true));\n\n        assertTrue(ClassUtils.isAssignable(arrayPrimitives, arrayWrappers, true));\n        assertTrue(ClassUtils.isAssignable(arrayWrappers, arrayPrimitives, true));\n        assertFalse(ClassUtils.isAssignable(arrayPrimitives, array1, true));\n        assertFalse(ClassUtils.isAssignable(arrayWrappers, array1, true));\n        assertTrue(ClassUtils.isAssignable(arrayPrimitives, array2, true));\n        assertTrue(ClassUtils.isAssignable(arrayWrappers, array2, true));\n    }\n\n    public void test_isAssignable_ClassArray_ClassArray_NoAutoboxing() throws Exception {\n        Class<?>[] array2 = new Class[] {Object.class, Object.class};\n        Class<?>[] array1 = new Class[] {Object.class};\n        Class<?>[] array1s = new Class[] {String.class};\n        Class<?>[] array0 = new Class[] {};\n        Class<?>[] arrayPrimitives = { Integer.TYPE, Boolean.TYPE };\n        Class<?>[] arrayWrappers = { Integer.class, Boolean.class };\n\n        assertFalse(ClassUtils.isAssignable(array1, array2, false));\n        assertFalse(ClassUtils.isAssignable(null, array2, false));\n        assertTrue(ClassUtils.isAssignable(null, array0, false));\n        assertTrue(ClassUtils.isAssignable(array0, array0, false));\n        assertTrue(ClassUtils.isAssignable(array0, null, false));\n        assertTrue(ClassUtils.isAssignable((Class[]) null, (Class[]) null, false));\n\n        assertFalse(ClassUtils.isAssignable(array1, array1s, false));\n        assertTrue(ClassUtils.isAssignable(array1s, array1s, false));\n        assertTrue(ClassUtils.isAssignable(array1s, array1, false));\n\n        assertFalse(ClassUtils.isAssignable(arrayPrimitives, arrayWrappers, false));\n        assertFalse(ClassUtils.isAssignable(arrayWrappers, arrayPrimitives, false));\n        assertFalse(ClassUtils.isAssignable(arrayPrimitives, array1, false));\n        assertFalse(ClassUtils.isAssignable(arrayWrappers, array1, false));\n        assertTrue(ClassUtils.isAssignable(arrayWrappers, array2, false));\n        assertFalse(ClassUtils.isAssignable(arrayPrimitives, array2, false));\n    }\n\n    public void test_isAssignable() throws Exception {\n        assertFalse(ClassUtils.isAssignable((Class<?>) null, null));\n        assertFalse(ClassUtils.isAssignable(String.class, null));\n\n        assertTrue(ClassUtils.isAssignable(null, Object.class));\n        assertTrue(ClassUtils.isAssignable(null, Integer.class));\n        assertFalse(ClassUtils.isAssignable(null, Integer.TYPE));\n        assertTrue(ClassUtils.isAssignable(String.class, Object.class));\n        assertTrue(ClassUtils.isAssignable(String.class, String.class));\n        assertFalse(ClassUtils.isAssignable(Object.class, String.class));\n\n        boolean autoboxing = SystemUtils.isJavaVersionAtLeast(1.5f);\n\n        assertEquals(autoboxing, ClassUtils.isAssignable(Integer.TYPE, Integer.class));\n        assertEquals(autoboxing, ClassUtils.isAssignable(Integer.TYPE, Object.class));\n        assertEquals(autoboxing, ClassUtils.isAssignable(Integer.class, Integer.TYPE));\n        assertEquals(autoboxing, ClassUtils.isAssignable(Integer.class, Object.class));\n        assertTrue(ClassUtils.isAssignable(Integer.TYPE, Integer.TYPE));\n        assertTrue(ClassUtils.isAssignable(Integer.class, Integer.class));\n        assertEquals(autoboxing, ClassUtils.isAssignable(Boolean.TYPE, Boolean.class));\n        assertEquals(autoboxing, ClassUtils.isAssignable(Boolean.TYPE, Object.class));\n        assertEquals(autoboxing, ClassUtils.isAssignable(Boolean.class, Boolean.TYPE));\n        assertEquals(autoboxing, ClassUtils.isAssignable(Boolean.class, Object.class));\n        assertTrue(ClassUtils.isAssignable(Boolean.TYPE, Boolean.TYPE));\n        assertTrue(ClassUtils.isAssignable(Boolean.class, Boolean.class));\n    }\n\n    public void test_isAssignable_Autoboxing() throws Exception {\n        assertFalse(ClassUtils.isAssignable((Class<?>) null, null, true));\n        assertFalse(ClassUtils.isAssignable(String.class, null, true));\n\n        assertTrue(ClassUtils.isAssignable(null, Object.class, true));\n        assertTrue(ClassUtils.isAssignable(null, Integer.class, true));\n        assertFalse(ClassUtils.isAssignable(null, Integer.TYPE, true));\n        assertTrue(ClassUtils.isAssignable(String.class, Object.class, true));\n        assertTrue(ClassUtils.isAssignable(String.class, String.class, true));\n        assertFalse(ClassUtils.isAssignable(Object.class, String.class, true));\n        assertTrue(ClassUtils.isAssignable(Integer.TYPE, Integer.class, true));\n        assertTrue(ClassUtils.isAssignable(Integer.TYPE, Object.class, true));\n        assertTrue(ClassUtils.isAssignable(Integer.class, Integer.TYPE, true));\n        assertTrue(ClassUtils.isAssignable(Integer.class, Object.class, true));\n        assertTrue(ClassUtils.isAssignable(Integer.TYPE, Integer.TYPE, true));\n        assertTrue(ClassUtils.isAssignable(Integer.class, Integer.class, true));\n        assertTrue(ClassUtils.isAssignable(Boolean.TYPE, Boolean.class, true));\n        assertTrue(ClassUtils.isAssignable(Boolean.class, Boolean.TYPE, true));\n        assertTrue(ClassUtils.isAssignable(Boolean.class, Object.class, true));\n        assertTrue(ClassUtils.isAssignable(Boolean.TYPE, Boolean.TYPE, true));\n        assertTrue(ClassUtils.isAssignable(Boolean.class, Boolean.class, true));\n    }\n\n    public void test_isAssignable_NoAutoboxing() throws Exception {\n        assertFalse(ClassUtils.isAssignable((Class<?>) null, null, false));\n        assertFalse(ClassUtils.isAssignable(String.class, null, false));\n\n        assertTrue(ClassUtils.isAssignable(null, Object.class, false));\n        assertTrue(ClassUtils.isAssignable(null, Integer.class, false));\n        assertFalse(ClassUtils.isAssignable(null, Integer.TYPE, false));\n        assertTrue(ClassUtils.isAssignable(String.class, Object.class, false));\n        assertTrue(ClassUtils.isAssignable(String.class, String.class, false));\n        assertFalse(ClassUtils.isAssignable(Object.class, String.class, false));\n        assertFalse(ClassUtils.isAssignable(Integer.TYPE, Integer.class, false));\n        assertFalse(ClassUtils.isAssignable(Integer.TYPE, Object.class, false));\n        assertFalse(ClassUtils.isAssignable(Integer.class, Integer.TYPE, false));\n        assertTrue(ClassUtils.isAssignable(Integer.TYPE, Integer.TYPE, false));\n        assertTrue(ClassUtils.isAssignable(Integer.class, Integer.class, false));\n        assertFalse(ClassUtils.isAssignable(Boolean.TYPE, Boolean.class, false));\n        assertFalse(ClassUtils.isAssignable(Boolean.TYPE, Object.class, false));\n        assertFalse(ClassUtils.isAssignable(Boolean.class, Boolean.TYPE, false));\n        assertTrue(ClassUtils.isAssignable(Boolean.class, Object.class, false));\n        assertTrue(ClassUtils.isAssignable(Boolean.TYPE, Boolean.TYPE, false));\n        assertTrue(ClassUtils.isAssignable(Boolean.class, Boolean.class, false));\n    }\n\n    public void test_isAssignable_Widening() throws Exception {\n        // test byte conversions\n        assertFalse(\"byte -> char\", ClassUtils.isAssignable(Byte.TYPE, Character.TYPE));\n        assertTrue(\"byte -> byte\", ClassUtils.isAssignable(Byte.TYPE, Byte.TYPE));\n        assertTrue(\"byte -> short\", ClassUtils.isAssignable(Byte.TYPE, Short.TYPE));\n        assertTrue(\"byte -> int\", ClassUtils.isAssignable(Byte.TYPE, Integer.TYPE));\n        assertTrue(\"byte -> long\", ClassUtils.isAssignable(Byte.TYPE, Long.TYPE));\n        assertTrue(\"byte -> float\", ClassUtils.isAssignable(Byte.TYPE, Float.TYPE));\n        assertTrue(\"byte -> double\", ClassUtils.isAssignable(Byte.TYPE, Double.TYPE));\n        assertFalse(\"byte -> boolean\", ClassUtils.isAssignable(Byte.TYPE, Boolean.TYPE));\n\n        // test short conversions\n        assertFalse(\"short -> char\", ClassUtils.isAssignable(Short.TYPE, Character.TYPE));\n        assertFalse(\"short -> byte\", ClassUtils.isAssignable(Short.TYPE, Byte.TYPE));\n        assertTrue(\"short -> short\", ClassUtils.isAssignable(Short.TYPE, Short.TYPE));\n        assertTrue(\"short -> int\", ClassUtils.isAssignable(Short.TYPE, Integer.TYPE));\n        assertTrue(\"short -> long\", ClassUtils.isAssignable(Short.TYPE, Long.TYPE));\n        assertTrue(\"short -> float\", ClassUtils.isAssignable(Short.TYPE, Float.TYPE));\n        assertTrue(\"short -> double\", ClassUtils.isAssignable(Short.TYPE, Double.TYPE));\n        assertFalse(\"short -> boolean\", ClassUtils.isAssignable(Short.TYPE, Boolean.TYPE));\n\n        // test char conversions\n        assertTrue(\"char -> char\", ClassUtils.isAssignable(Character.TYPE, Character.TYPE));\n        assertFalse(\"char -> byte\", ClassUtils.isAssignable(Character.TYPE, Byte.TYPE));\n        assertFalse(\"char -> short\", ClassUtils.isAssignable(Character.TYPE, Short.TYPE));\n        assertTrue(\"char -> int\", ClassUtils.isAssignable(Character.TYPE, Integer.TYPE));\n        assertTrue(\"char -> long\", ClassUtils.isAssignable(Character.TYPE, Long.TYPE));\n        assertTrue(\"char -> float\", ClassUtils.isAssignable(Character.TYPE, Float.TYPE));\n        assertTrue(\"char -> double\", ClassUtils.isAssignable(Character.TYPE, Double.TYPE));\n        assertFalse(\"char -> boolean\", ClassUtils.isAssignable(Character.TYPE, Boolean.TYPE));\n\n        // test int conversions\n        assertFalse(\"int -> char\", ClassUtils.isAssignable(Integer.TYPE, Character.TYPE));\n        assertFalse(\"int -> byte\", ClassUtils.isAssignable(Integer.TYPE, Byte.TYPE));\n        assertFalse(\"int -> short\", ClassUtils.isAssignable(Integer.TYPE, Short.TYPE));\n        assertTrue(\"int -> int\", ClassUtils.isAssignable(Integer.TYPE, Integer.TYPE));\n        assertTrue(\"int -> long\", ClassUtils.isAssignable(Integer.TYPE, Long.TYPE));\n        assertTrue(\"int -> float\", ClassUtils.isAssignable(Integer.TYPE, Float.TYPE));\n        assertTrue(\"int -> double\", ClassUtils.isAssignable(Integer.TYPE, Double.TYPE));\n        assertFalse(\"int -> boolean\", ClassUtils.isAssignable(Integer.TYPE, Boolean.TYPE));\n\n        // test long conversions\n        assertFalse(\"long -> char\", ClassUtils.isAssignable(Long.TYPE, Character.TYPE));\n        assertFalse(\"long -> byte\", ClassUtils.isAssignable(Long.TYPE, Byte.TYPE));\n        assertFalse(\"long -> short\", ClassUtils.isAssignable(Long.TYPE, Short.TYPE));\n        assertFalse(\"long -> int\", ClassUtils.isAssignable(Long.TYPE, Integer.TYPE));\n        assertTrue(\"long -> long\", ClassUtils.isAssignable(Long.TYPE, Long.TYPE));\n        assertTrue(\"long -> float\", ClassUtils.isAssignable(Long.TYPE, Float.TYPE));\n        assertTrue(\"long -> double\", ClassUtils.isAssignable(Long.TYPE, Double.TYPE));\n        assertFalse(\"long -> boolean\", ClassUtils.isAssignable(Long.TYPE, Boolean.TYPE));\n\n        // test float conversions\n        assertFalse(\"float -> char\", ClassUtils.isAssignable(Float.TYPE, Character.TYPE));\n        assertFalse(\"float -> byte\", ClassUtils.isAssignable(Float.TYPE, Byte.TYPE));\n        assertFalse(\"float -> short\", ClassUtils.isAssignable(Float.TYPE, Short.TYPE));\n        assertFalse(\"float -> int\", ClassUtils.isAssignable(Float.TYPE, Integer.TYPE));\n        assertFalse(\"float -> long\", ClassUtils.isAssignable(Float.TYPE, Long.TYPE));\n        assertTrue(\"float -> float\", ClassUtils.isAssignable(Float.TYPE, Float.TYPE));\n        assertTrue(\"float -> double\", ClassUtils.isAssignable(Float.TYPE, Double.TYPE));\n        assertFalse(\"float -> boolean\", ClassUtils.isAssignable(Float.TYPE, Boolean.TYPE));\n\n        // test double conversions\n        assertFalse(\"double -> char\", ClassUtils.isAssignable(Double.TYPE, Character.TYPE));\n        assertFalse(\"double -> byte\", ClassUtils.isAssignable(Double.TYPE, Byte.TYPE));\n        assertFalse(\"double -> short\", ClassUtils.isAssignable(Double.TYPE, Short.TYPE));\n        assertFalse(\"double -> int\", ClassUtils.isAssignable(Double.TYPE, Integer.TYPE));\n        assertFalse(\"double -> long\", ClassUtils.isAssignable(Double.TYPE, Long.TYPE));\n        assertFalse(\"double -> float\", ClassUtils.isAssignable(Double.TYPE, Float.TYPE));\n        assertTrue(\"double -> double\", ClassUtils.isAssignable(Double.TYPE, Double.TYPE));\n        assertFalse(\"double -> boolean\", ClassUtils.isAssignable(Double.TYPE, Boolean.TYPE));\n\n        // test boolean conversions\n        assertFalse(\"boolean -> char\", ClassUtils.isAssignable(Boolean.TYPE, Character.TYPE));\n        assertFalse(\"boolean -> byte\", ClassUtils.isAssignable(Boolean.TYPE, Byte.TYPE));\n        assertFalse(\"boolean -> short\", ClassUtils.isAssignable(Boolean.TYPE, Short.TYPE));\n        assertFalse(\"boolean -> int\", ClassUtils.isAssignable(Boolean.TYPE, Integer.TYPE));\n        assertFalse(\"boolean -> long\", ClassUtils.isAssignable(Boolean.TYPE, Long.TYPE));\n        assertFalse(\"boolean -> float\", ClassUtils.isAssignable(Boolean.TYPE, Float.TYPE));\n        assertFalse(\"boolean -> double\", ClassUtils.isAssignable(Boolean.TYPE, Double.TYPE));\n        assertTrue(\"boolean -> boolean\", ClassUtils.isAssignable(Boolean.TYPE, Boolean.TYPE));\n    }\n\n    public void test_isAssignable_DefaultUnboxing_Widening() throws Exception {\n        boolean autoboxing = SystemUtils.isJavaVersionAtLeast(1.5f);\n\n        // test byte conversions\n        assertFalse(\"byte -> char\", ClassUtils.isAssignable(Byte.class, Character.TYPE));\n        assertEquals(\"byte -> byte\", autoboxing, ClassUtils.isAssignable(Byte.class, Byte.TYPE));\n        assertEquals(\"byte -> short\", autoboxing, ClassUtils.isAssignable(Byte.class, Short.TYPE));\n        assertEquals(\"byte -> int\", autoboxing, ClassUtils.isAssignable(Byte.class, Integer.TYPE));\n        assertEquals(\"byte -> long\", autoboxing, ClassUtils.isAssignable(Byte.class, Long.TYPE));\n        assertEquals(\"byte -> float\", autoboxing, ClassUtils.isAssignable(Byte.class, Float.TYPE));\n        assertEquals(\"byte -> double\", autoboxing, ClassUtils.isAssignable(Byte.class, Double.TYPE));\n        assertFalse(\"byte -> boolean\", ClassUtils.isAssignable(Byte.class, Boolean.TYPE));\n\n        // test short conversions\n        assertFalse(\"short -> char\", ClassUtils.isAssignable(Short.class, Character.TYPE));\n        assertFalse(\"short -> byte\", ClassUtils.isAssignable(Short.class, Byte.TYPE));\n        assertEquals(\"short -> short\", autoboxing, ClassUtils.isAssignable(Short.class, Short.TYPE));\n        assertEquals(\"short -> int\", autoboxing, ClassUtils.isAssignable(Short.class, Integer.TYPE));\n        assertEquals(\"short -> long\", autoboxing, ClassUtils.isAssignable(Short.class, Long.TYPE));\n        assertEquals(\"short -> float\", autoboxing, ClassUtils.isAssignable(Short.class, Float.TYPE));\n        assertEquals(\"short -> double\", autoboxing, ClassUtils.isAssignable(Short.class, Double.TYPE));\n        assertFalse(\"short -> boolean\", ClassUtils.isAssignable(Short.class, Boolean.TYPE));\n\n        // test char conversions\n        assertEquals(\"char -> char\", autoboxing, ClassUtils.isAssignable(Character.class, Character.TYPE));\n        assertFalse(\"char -> byte\", ClassUtils.isAssignable(Character.class, Byte.TYPE));\n        assertFalse(\"char -> short\", ClassUtils.isAssignable(Character.class, Short.TYPE));\n        assertEquals(\"char -> int\", autoboxing, ClassUtils.isAssignable(Character.class, Integer.TYPE));\n        assertEquals(\"char -> long\", autoboxing, ClassUtils.isAssignable(Character.class, Long.TYPE));\n        assertEquals(\"char -> float\", autoboxing, ClassUtils.isAssignable(Character.class, Float.TYPE));\n        assertEquals(\"char -> double\", autoboxing, ClassUtils.isAssignable(Character.class, Double.TYPE));\n        assertFalse(\"char -> boolean\", ClassUtils.isAssignable(Character.class, Boolean.TYPE));\n\n        // test int conversions\n        assertFalse(\"int -> char\", ClassUtils.isAssignable(Integer.class, Character.TYPE));\n        assertFalse(\"int -> byte\", ClassUtils.isAssignable(Integer.class, Byte.TYPE));\n        assertFalse(\"int -> short\", ClassUtils.isAssignable(Integer.class, Short.TYPE));\n        assertEquals(\"int -> int\", autoboxing, ClassUtils.isAssignable(Integer.class, Integer.TYPE));\n        assertEquals(\"int -> long\", autoboxing, ClassUtils.isAssignable(Integer.class, Long.TYPE));\n        assertEquals(\"int -> float\", autoboxing, ClassUtils.isAssignable(Integer.class, Float.TYPE));\n        assertEquals(\"int -> double\", autoboxing, ClassUtils.isAssignable(Integer.class, Double.TYPE));\n        assertFalse(\"int -> boolean\", ClassUtils.isAssignable(Integer.class, Boolean.TYPE));\n\n        // test long conversions\n        assertFalse(\"long -> char\", ClassUtils.isAssignable(Long.class, Character.TYPE));\n        assertFalse(\"long -> byte\", ClassUtils.isAssignable(Long.class, Byte.TYPE));\n        assertFalse(\"long -> short\", ClassUtils.isAssignable(Long.class, Short.TYPE));\n        assertFalse(\"long -> int\", ClassUtils.isAssignable(Long.class, Integer.TYPE));\n        assertEquals(\"long -> long\", autoboxing, ClassUtils.isAssignable(Long.class, Long.TYPE));\n        assertEquals(\"long -> float\", autoboxing, ClassUtils.isAssignable(Long.class, Float.TYPE));\n        assertEquals(\"long -> double\", autoboxing, ClassUtils.isAssignable(Long.class, Double.TYPE));\n        assertFalse(\"long -> boolean\", ClassUtils.isAssignable(Long.class, Boolean.TYPE));\n\n        // test float conversions\n        assertFalse(\"float -> char\", ClassUtils.isAssignable(Float.class, Character.TYPE));\n        assertFalse(\"float -> byte\", ClassUtils.isAssignable(Float.class, Byte.TYPE));\n        assertFalse(\"float -> short\", ClassUtils.isAssignable(Float.class, Short.TYPE));\n        assertFalse(\"float -> int\", ClassUtils.isAssignable(Float.class, Integer.TYPE));\n        assertFalse(\"float -> long\", ClassUtils.isAssignable(Float.class, Long.TYPE));\n        assertEquals(\"float -> float\", autoboxing, ClassUtils.isAssignable(Float.class, Float.TYPE));\n        assertEquals(\"float -> double\", autoboxing, ClassUtils.isAssignable(Float.class, Double.TYPE));\n        assertFalse(\"float -> boolean\", ClassUtils.isAssignable(Float.class, Boolean.TYPE));\n\n        // test double conversions\n        assertFalse(\"double -> char\", ClassUtils.isAssignable(Double.class, Character.TYPE));\n        assertFalse(\"double -> byte\", ClassUtils.isAssignable(Double.class, Byte.TYPE));\n        assertFalse(\"double -> short\", ClassUtils.isAssignable(Double.class, Short.TYPE));\n        assertFalse(\"double -> int\", ClassUtils.isAssignable(Double.class, Integer.TYPE));\n        assertFalse(\"double -> long\", ClassUtils.isAssignable(Double.class, Long.TYPE));\n        assertFalse(\"double -> float\", ClassUtils.isAssignable(Double.class, Float.TYPE));\n        assertEquals(\"double -> double\", autoboxing, ClassUtils.isAssignable(Double.class, Double.TYPE));\n        assertFalse(\"double -> boolean\", ClassUtils.isAssignable(Double.class, Boolean.TYPE));\n\n        // test boolean conversions\n        assertFalse(\"boolean -> char\", ClassUtils.isAssignable(Boolean.class, Character.TYPE));\n        assertFalse(\"boolean -> byte\", ClassUtils.isAssignable(Boolean.class, Byte.TYPE));\n        assertFalse(\"boolean -> short\", ClassUtils.isAssignable(Boolean.class, Short.TYPE));\n        assertFalse(\"boolean -> int\", ClassUtils.isAssignable(Boolean.class, Integer.TYPE));\n        assertFalse(\"boolean -> long\", ClassUtils.isAssignable(Boolean.class, Long.TYPE));\n        assertFalse(\"boolean -> float\", ClassUtils.isAssignable(Boolean.class, Float.TYPE));\n        assertFalse(\"boolean -> double\", ClassUtils.isAssignable(Boolean.class, Double.TYPE));\n        assertEquals(\"boolean -> boolean\", autoboxing, ClassUtils.isAssignable(Boolean.class, Boolean.TYPE));\n    }\n\n    public void test_isAssignable_Unboxing_Widening() throws Exception {\n        // test byte conversions\n        assertFalse(\"byte -> char\", ClassUtils.isAssignable(Byte.class, Character.TYPE, true));\n        assertTrue(\"byte -> byte\", ClassUtils.isAssignable(Byte.class, Byte.TYPE, true));\n        assertTrue(\"byte -> short\", ClassUtils.isAssignable(Byte.class, Short.TYPE, true));\n        assertTrue(\"byte -> int\", ClassUtils.isAssignable(Byte.class, Integer.TYPE, true));\n        assertTrue(\"byte -> long\", ClassUtils.isAssignable(Byte.class, Long.TYPE, true));\n        assertTrue(\"byte -> float\", ClassUtils.isAssignable(Byte.class, Float.TYPE, true));\n        assertTrue(\"byte -> double\", ClassUtils.isAssignable(Byte.class, Double.TYPE, true));\n        assertFalse(\"byte -> boolean\", ClassUtils.isAssignable(Byte.class, Boolean.TYPE, true));\n\n        // test short conversions\n        assertFalse(\"short -> char\", ClassUtils.isAssignable(Short.class, Character.TYPE, true));\n        assertFalse(\"short -> byte\", ClassUtils.isAssignable(Short.class, Byte.TYPE, true));\n        assertTrue(\"short -> short\", ClassUtils.isAssignable(Short.class, Short.TYPE, true));\n        assertTrue(\"short -> int\", ClassUtils.isAssignable(Short.class, Integer.TYPE, true));\n        assertTrue(\"short -> long\", ClassUtils.isAssignable(Short.class, Long.TYPE, true));\n        assertTrue(\"short -> float\", ClassUtils.isAssignable(Short.class, Float.TYPE, true));\n        assertTrue(\"short -> double\", ClassUtils.isAssignable(Short.class, Double.TYPE, true));\n        assertFalse(\"short -> boolean\", ClassUtils.isAssignable(Short.class, Boolean.TYPE, true));\n\n        // test char conversions\n        assertTrue(\"char -> char\", ClassUtils.isAssignable(Character.class, Character.TYPE, true));\n        assertFalse(\"char -> byte\", ClassUtils.isAssignable(Character.class, Byte.TYPE, true));\n        assertFalse(\"char -> short\", ClassUtils.isAssignable(Character.class, Short.TYPE, true));\n        assertTrue(\"char -> int\", ClassUtils.isAssignable(Character.class, Integer.TYPE, true));\n        assertTrue(\"char -> long\", ClassUtils.isAssignable(Character.class, Long.TYPE, true));\n        assertTrue(\"char -> float\", ClassUtils.isAssignable(Character.class, Float.TYPE, true));\n        assertTrue(\"char -> double\", ClassUtils.isAssignable(Character.class, Double.TYPE, true));\n        assertFalse(\"char -> boolean\", ClassUtils.isAssignable(Character.class, Boolean.TYPE, true));\n\n        // test int conversions\n        assertFalse(\"int -> char\", ClassUtils.isAssignable(Integer.class, Character.TYPE, true));\n        assertFalse(\"int -> byte\", ClassUtils.isAssignable(Integer.class, Byte.TYPE, true));\n        assertFalse(\"int -> short\", ClassUtils.isAssignable(Integer.class, Short.TYPE, true));\n        assertTrue(\"int -> int\", ClassUtils.isAssignable(Integer.class, Integer.TYPE, true));\n        assertTrue(\"int -> long\", ClassUtils.isAssignable(Integer.class, Long.TYPE, true));\n        assertTrue(\"int -> float\", ClassUtils.isAssignable(Integer.class, Float.TYPE, true));\n        assertTrue(\"int -> double\", ClassUtils.isAssignable(Integer.class, Double.TYPE, true));\n        assertFalse(\"int -> boolean\", ClassUtils.isAssignable(Integer.class, Boolean.TYPE, true));\n\n        // test long conversions\n        assertFalse(\"long -> char\", ClassUtils.isAssignable(Long.class, Character.TYPE, true));\n        assertFalse(\"long -> byte\", ClassUtils.isAssignable(Long.class, Byte.TYPE, true));\n        assertFalse(\"long -> short\", ClassUtils.isAssignable(Long.class, Short.TYPE, true));\n        assertFalse(\"long -> int\", ClassUtils.isAssignable(Long.class, Integer.TYPE, true));\n        assertTrue(\"long -> long\", ClassUtils.isAssignable(Long.class, Long.TYPE, true));\n        assertTrue(\"long -> float\", ClassUtils.isAssignable(Long.class, Float.TYPE, true));\n        assertTrue(\"long -> double\", ClassUtils.isAssignable(Long.class, Double.TYPE, true));\n        assertFalse(\"long -> boolean\", ClassUtils.isAssignable(Long.class, Boolean.TYPE, true));\n\n        // test float conversions\n        assertFalse(\"float -> char\", ClassUtils.isAssignable(Float.class, Character.TYPE, true));\n        assertFalse(\"float -> byte\", ClassUtils.isAssignable(Float.class, Byte.TYPE, true));\n        assertFalse(\"float -> short\", ClassUtils.isAssignable(Float.class, Short.TYPE, true));\n        assertFalse(\"float -> int\", ClassUtils.isAssignable(Float.class, Integer.TYPE, true));\n        assertFalse(\"float -> long\", ClassUtils.isAssignable(Float.class, Long.TYPE, true));\n        assertTrue(\"float -> float\", ClassUtils.isAssignable(Float.class, Float.TYPE, true));\n        assertTrue(\"float -> double\", ClassUtils.isAssignable(Float.class, Double.TYPE, true));\n        assertFalse(\"float -> boolean\", ClassUtils.isAssignable(Float.class, Boolean.TYPE, true));\n\n        // test double conversions\n        assertFalse(\"double -> char\", ClassUtils.isAssignable(Double.class, Character.TYPE, true));\n        assertFalse(\"double -> byte\", ClassUtils.isAssignable(Double.class, Byte.TYPE, true));\n        assertFalse(\"double -> short\", ClassUtils.isAssignable(Double.class, Short.TYPE, true));\n        assertFalse(\"double -> int\", ClassUtils.isAssignable(Double.class, Integer.TYPE, true));\n        assertFalse(\"double -> long\", ClassUtils.isAssignable(Double.class, Long.TYPE, true));\n        assertFalse(\"double -> float\", ClassUtils.isAssignable(Double.class, Float.TYPE, true));\n        assertTrue(\"double -> double\", ClassUtils.isAssignable(Double.class, Double.TYPE, true));\n        assertFalse(\"double -> boolean\", ClassUtils.isAssignable(Double.class, Boolean.TYPE, true));\n\n        // test boolean conversions\n        assertFalse(\"boolean -> char\", ClassUtils.isAssignable(Boolean.class, Character.TYPE, true));\n        assertFalse(\"boolean -> byte\", ClassUtils.isAssignable(Boolean.class, Byte.TYPE, true));\n        assertFalse(\"boolean -> short\", ClassUtils.isAssignable(Boolean.class, Short.TYPE, true));\n        assertFalse(\"boolean -> int\", ClassUtils.isAssignable(Boolean.class, Integer.TYPE, true));\n        assertFalse(\"boolean -> long\", ClassUtils.isAssignable(Boolean.class, Long.TYPE, true));\n        assertFalse(\"boolean -> float\", ClassUtils.isAssignable(Boolean.class, Float.TYPE, true));\n        assertFalse(\"boolean -> double\", ClassUtils.isAssignable(Boolean.class, Double.TYPE, true));\n        assertTrue(\"boolean -> boolean\", ClassUtils.isAssignable(Boolean.class, Boolean.TYPE, true));\n    }\n\n    public void testPrimitiveToWrapper() {\n\n        // test primitive classes\n        assertEquals(\"boolean -> Boolean.class\",\n            Boolean.class, ClassUtils.primitiveToWrapper(Boolean.TYPE));\n        assertEquals(\"byte -> Byte.class\",\n            Byte.class, ClassUtils.primitiveToWrapper(Byte.TYPE));\n        assertEquals(\"char -> Character.class\",\n            Character.class, ClassUtils.primitiveToWrapper(Character.TYPE));\n        assertEquals(\"short -> Short.class\",\n            Short.class, ClassUtils.primitiveToWrapper(Short.TYPE));\n        assertEquals(\"int -> Integer.class\",\n            Integer.class, ClassUtils.primitiveToWrapper(Integer.TYPE));\n        assertEquals(\"long -> Long.class\",\n            Long.class, ClassUtils.primitiveToWrapper(Long.TYPE));\n        assertEquals(\"double -> Double.class\",\n            Double.class, ClassUtils.primitiveToWrapper(Double.TYPE));\n        assertEquals(\"float -> Float.class\",\n            Float.class, ClassUtils.primitiveToWrapper(Float.TYPE));\n\n        // test a few other classes\n        assertEquals(\"String.class -> String.class\",\n            String.class, ClassUtils.primitiveToWrapper(String.class));\n        assertEquals(\"ClassUtils.class -> ClassUtils.class\",\n            org.apache.commons.lang3.ClassUtils.class,\n            ClassUtils.primitiveToWrapper(org.apache.commons.lang3.ClassUtils.class));\n        assertEquals(\"Void.TYPE -> Void.TYPE\",\n            Void.TYPE, ClassUtils.primitiveToWrapper(Void.TYPE));\n\n        // test null\n        assertNull(\"null -> null\",\n            ClassUtils.primitiveToWrapper(null));\n    }\n\n    public void testPrimitivesToWrappers() {\n        // test null\n        assertNull(\"null -> null\",\n            ClassUtils.primitivesToWrappers(null));\n        // test empty array\n        assertEquals(\"empty -> empty\",\n                ArrayUtils.EMPTY_CLASS_ARRAY, ClassUtils.primitivesToWrappers(ArrayUtils.EMPTY_CLASS_ARRAY));\n\n        // test an array of various classes\n        final Class<?>[] primitives = new Class[] {\n                Boolean.TYPE, Byte.TYPE, Character.TYPE, Short.TYPE,\n                Integer.TYPE, Long.TYPE, Double.TYPE, Float.TYPE,\n                String.class, ClassUtils.class\n        };\n        Class<?>[] wrappers= ClassUtils.primitivesToWrappers(primitives);\n\n        for (int i=0; i < primitives.length; i++) {\n            // test each returned wrapper\n            Class<?> primitive = primitives[i];\n            Class<?> expectedWrapper = ClassUtils.primitiveToWrapper(primitive);\n\n            assertEquals(primitive + \" -> \" + expectedWrapper, expectedWrapper, wrappers[i]);\n        }\n\n        // test an array of no primitive classes\n        final Class<?>[] noPrimitives = new Class[] {\n                String.class, ClassUtils.class, Void.TYPE\n        };\n        // This used to return the exact same array, but no longer does.\n        assertNotSame(\"unmodified\", noPrimitives, ClassUtils.primitivesToWrappers(noPrimitives));\n    }\n\n    public void testWrapperToPrimitive() {\n        // an array with classes to convert\n        final Class<?>[] primitives = {\n                Boolean.TYPE, Byte.TYPE, Character.TYPE, Short.TYPE,\n                Integer.TYPE, Long.TYPE, Float.TYPE, Double.TYPE\n        };\n        for (int i = 0; i < primitives.length; i++) {\n            Class<?> wrapperCls = ClassUtils.primitiveToWrapper(primitives[i]);\n            assertFalse(\"Still primitive\", wrapperCls.isPrimitive());\n            assertEquals(wrapperCls + \" -> \" + primitives[i], primitives[i],\n                    ClassUtils.wrapperToPrimitive(wrapperCls));\n        }\n    }\n\n    public void testWrapperToPrimitiveNoWrapper() {\n        assertNull(\"Wrong result for non wrapper class\", ClassUtils.wrapperToPrimitive(String.class));\n    }\n\n    public void testWrapperToPrimitiveNull() {\n        assertNull(\"Wrong result for null class\", ClassUtils.wrapperToPrimitive(null));\n    }\n\n    public void testWrappersToPrimitives() {\n        // an array with classes to test\n        final Class<?>[] classes = {\n                Boolean.class, Byte.class, Character.class, Short.class,\n                Integer.class, Long.class, Float.class, Double.class,\n                String.class, ClassUtils.class, null\n        };\n\n        Class<?>[] primitives = ClassUtils.wrappersToPrimitives(classes);\n        // now test the result\n        assertEquals(\"Wrong length of result array\", classes.length, primitives.length);\n        for (int i = 0; i < classes.length; i++) {\n            Class<?> expectedPrimitive = ClassUtils.wrapperToPrimitive(classes[i]);\n            assertEquals(classes[i] + \" -> \" + expectedPrimitive, expectedPrimitive,\n                    primitives[i]);\n        }\n    }\n\n    public void testWrappersToPrimitivesNull() {\n        assertNull(\"Wrong result for null input\", ClassUtils.wrappersToPrimitives(null));\n    }\n\n    public void testWrappersToPrimitivesEmpty() {\n        Class<?>[] empty = new Class[0];\n        assertEquals(\"Wrong result for empty input\", empty, ClassUtils.wrappersToPrimitives(empty));\n    }\n\n    public void testGetClassClassNotFound() throws Exception {\n        assertGetClassThrowsClassNotFound( \"bool\" );\n        assertGetClassThrowsClassNotFound( \"bool[]\" );\n        assertGetClassThrowsClassNotFound( \"integer[]\" );\n    }\n\n    public void testGetClassInvalidArguments() throws Exception {\n        assertGetClassThrowsNullPointerException( null );\n        assertGetClassThrowsClassNotFound( \"[][][]\" );\n        assertGetClassThrowsClassNotFound( \"[[]\" );\n        assertGetClassThrowsClassNotFound( \"[\" );\n        assertGetClassThrowsClassNotFound( \"java.lang.String][\" );\n        assertGetClassThrowsClassNotFound( \".hello.world\" );\n        assertGetClassThrowsClassNotFound( \"hello..world\" );\n    }\n\n    public void testWithInterleavingWhitespace() throws ClassNotFoundException {\n        assertEquals( int[].class, ClassUtils.getClass( \" int [ ] \" ) );\n        assertEquals( long[].class, ClassUtils.getClass( \"\\rlong\\t[\\n]\\r\" ) );\n        assertEquals( short[].class, ClassUtils.getClass( \"\\tshort                \\t\\t[]\" ) );\n        assertEquals( byte[].class, ClassUtils.getClass( \"byte[\\t\\t\\n\\r]   \" ) );\n    }\n\n    public void testGetClassByNormalNameArrays() throws ClassNotFoundException {\n        assertEquals( int[].class, ClassUtils.getClass( \"int[]\" ) );\n        assertEquals( long[].class, ClassUtils.getClass( \"long[]\" ) );\n        assertEquals( short[].class, ClassUtils.getClass( \"short[]\" ) );\n        assertEquals( byte[].class, ClassUtils.getClass( \"byte[]\" ) );\n        assertEquals( char[].class, ClassUtils.getClass( \"char[]\" ) );\n        assertEquals( float[].class, ClassUtils.getClass( \"float[]\" ) );\n        assertEquals( double[].class, ClassUtils.getClass( \"double[]\" ) );\n        assertEquals( boolean[].class, ClassUtils.getClass( \"boolean[]\" ) );\n        assertEquals( String[].class, ClassUtils.getClass( \"java.lang.String[]\" ) );\n    }\n\n    public void testGetClassByNormalNameArrays2D() throws ClassNotFoundException {\n        assertEquals( int[][].class, ClassUtils.getClass( \"int[][]\" ) );\n        assertEquals( long[][].class, ClassUtils.getClass( \"long[][]\" ) );\n        assertEquals( short[][].class, ClassUtils.getClass( \"short[][]\" ) );\n        assertEquals( byte[][].class, ClassUtils.getClass( \"byte[][]\" ) );\n        assertEquals( char[][].class, ClassUtils.getClass( \"char[][]\" ) );\n        assertEquals( float[][].class, ClassUtils.getClass( \"float[][]\" ) );\n        assertEquals( double[][].class, ClassUtils.getClass( \"double[][]\" ) );\n        assertEquals( boolean[][].class, ClassUtils.getClass( \"boolean[][]\" ) );\n        assertEquals( String[][].class, ClassUtils.getClass( \"java.lang.String[][]\" ) );\n    }\n\n    public void testGetClassWithArrayClasses2D() throws Exception {\n        assertGetClassReturnsClass( String[][].class );\n        assertGetClassReturnsClass( int[][].class );\n        assertGetClassReturnsClass( long[][].class );\n        assertGetClassReturnsClass( short[][].class );\n        assertGetClassReturnsClass( byte[][].class );\n        assertGetClassReturnsClass( char[][].class );\n        assertGetClassReturnsClass( float[][].class );\n        assertGetClassReturnsClass( double[][].class );\n        assertGetClassReturnsClass( boolean[][].class );\n    }\n\n    public void testGetClassWithArrayClasses() throws Exception {\n        assertGetClassReturnsClass( String[].class );\n        assertGetClassReturnsClass( int[].class );\n        assertGetClassReturnsClass( long[].class );\n        assertGetClassReturnsClass( short[].class );\n        assertGetClassReturnsClass( byte[].class );\n        assertGetClassReturnsClass( char[].class );\n        assertGetClassReturnsClass( float[].class );\n        assertGetClassReturnsClass( double[].class );\n        assertGetClassReturnsClass( boolean[].class );\n    }\n\n    public void testGetClassRawPrimitives() throws ClassNotFoundException {\n        assertEquals( int.class, ClassUtils.getClass( \"int\" ) );\n        assertEquals( long.class, ClassUtils.getClass( \"long\" ) );\n        assertEquals( short.class, ClassUtils.getClass( \"short\" ) );\n        assertEquals( byte.class, ClassUtils.getClass( \"byte\" ) );\n        assertEquals( char.class, ClassUtils.getClass( \"char\" ) );\n        assertEquals( float.class, ClassUtils.getClass( \"float\" ) );\n        assertEquals( double.class, ClassUtils.getClass( \"double\" ) );\n        assertEquals( boolean.class, ClassUtils.getClass( \"boolean\" ) );\n    }\n\n    private void assertGetClassReturnsClass( Class<?> c ) throws Exception {\n        assertEquals( c, ClassUtils.getClass( c.getName() ) );\n    }\n\n    private void assertGetClassThrowsException( String className, Class<?> exceptionType ) throws Exception {\n        try {\n            ClassUtils.getClass( className );\n            fail( \"ClassUtils.getClass() should fail with an exception of type \" + exceptionType.getName() + \" when given class name \\\"\" + className + \"\\\".\" );\n        }\n        catch( Exception e ) {\n            assertTrue( exceptionType.isAssignableFrom( e.getClass() ) );\n        }\n    }\n\n    private void assertGetClassThrowsNullPointerException( String className ) throws Exception {\n        assertGetClassThrowsException( className, NullPointerException.class );\n    }\n\n    private void assertGetClassThrowsClassNotFound( String className ) throws Exception {\n        assertGetClassThrowsException( className, ClassNotFoundException.class );\n    }\n\n    // Show the Java bug: http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=4071957\n    // We may have to delete this if a JDK fixes the bug.\n    public void testShowJavaBug() throws Exception {\n        // Tests with Collections$UnmodifiableSet\n        Set<?> set = Collections.unmodifiableSet(new HashSet<Object>());\n        Method isEmptyMethod = set.getClass().getMethod(\"isEmpty\",  new Class[0]);\n        try {\n            isEmptyMethod.invoke(set, new Object[0]);\n            fail(\"Failed to throw IllegalAccessException as expected\");\n        } catch(IllegalAccessException iae) {\n            // expected\n        }\n    }\n\n    public void testGetPublicMethod() throws Exception {\n        // Tests with Collections$UnmodifiableSet\n        Set<?> set = Collections.unmodifiableSet(new HashSet<Object>());\n        Method isEmptyMethod = ClassUtils.getPublicMethod(set.getClass(), \"isEmpty\",  new Class[0]);\n            assertTrue(Modifier.isPublic(isEmptyMethod.getDeclaringClass().getModifiers()));\n\n        try {\n            isEmptyMethod.invoke(set, new Object[0]);\n        } catch(java.lang.IllegalAccessException iae) {\n            fail(\"Should not have thrown IllegalAccessException\");\n        }\n\n        // Tests with a public Class\n        Method toStringMethod = ClassUtils.getPublicMethod(Object.class, \"toString\",  new Class[0]);\n            assertEquals(Object.class.getMethod(\"toString\", new Class[0]), toStringMethod);\n    }\n\n    public void testToClass_object() {\n        assertNull(ClassUtils.toClass(null));\n\n        assertSame(ArrayUtils.EMPTY_CLASS_ARRAY, ClassUtils.toClass(ArrayUtils.EMPTY_OBJECT_ARRAY));\n\n        assertTrue(Arrays.equals(new Class[] { String.class, Integer.class, Double.class },\n                ClassUtils.toClass(new Object[] { \"Test\", 1, 99d })));\n\n        assertTrue(Arrays.equals(new Class[] { String.class, null, Double.class },\n                ClassUtils.toClass(new Object[] { \"Test\", null, 99d })));\n    }\n\n    public void test_getShortCanonicalName_Object() {\n        assertEquals(\"<null>\", ClassUtils.getShortCanonicalName(null, \"<null>\"));\n        assertEquals(\"ClassUtils\", ClassUtils.getShortCanonicalName(new ClassUtils(), \"<null>\"));\n        assertEquals(\"ClassUtils[]\", ClassUtils.getShortCanonicalName(new ClassUtils[0], \"<null>\"));\n        assertEquals(\"ClassUtils[][]\", ClassUtils.getShortCanonicalName(new ClassUtils[0][0], \"<null>\"));\n        assertEquals(\"int[]\", ClassUtils.getShortCanonicalName(new int[0], \"<null>\"));\n        assertEquals(\"int[][]\", ClassUtils.getShortCanonicalName(new int[0][0], \"<null>\"));\n    }\n\n    public void test_getShortCanonicalName_Class() {\n        assertEquals(\"ClassUtils\", ClassUtils.getShortCanonicalName(ClassUtils.class));\n        assertEquals(\"ClassUtils[]\", ClassUtils.getShortCanonicalName(ClassUtils[].class));\n        assertEquals(\"ClassUtils[][]\", ClassUtils.getShortCanonicalName(ClassUtils[][].class));\n        assertEquals(\"int[]\", ClassUtils.getShortCanonicalName(int[].class));\n        assertEquals(\"int[][]\", ClassUtils.getShortCanonicalName(int[][].class));\n    }\n\n    public void test_getShortCanonicalName_String() {\n        assertEquals(\"ClassUtils\", ClassUtils.getShortCanonicalName(\"org.apache.commons.lang3.ClassUtils\"));\n        assertEquals(\"ClassUtils[]\", ClassUtils.getShortCanonicalName(\"[Lorg.apache.commons.lang3.ClassUtils;\"));\n        assertEquals(\"ClassUtils[][]\", ClassUtils.getShortCanonicalName(\"[[Lorg.apache.commons.lang3.ClassUtils;\"));\n        assertEquals(\"ClassUtils[]\", ClassUtils.getShortCanonicalName(\"org.apache.commons.lang3.ClassUtils[]\"));\n        assertEquals(\"ClassUtils[][]\", ClassUtils.getShortCanonicalName(\"org.apache.commons.lang3.ClassUtils[][]\"));\n        assertEquals(\"int[]\", ClassUtils.getShortCanonicalName(\"[I\"));\n        assertEquals(\"int[][]\", ClassUtils.getShortCanonicalName(\"[[I\"));\n        assertEquals(\"int[]\", ClassUtils.getShortCanonicalName(\"int[]\"));\n        assertEquals(\"int[][]\", ClassUtils.getShortCanonicalName(\"int[][]\"));\n    }\n\n    public void test_getPackageCanonicalName_Object() {\n        assertEquals(\"<null>\", ClassUtils.getPackageCanonicalName(null, \"<null>\"));\n        assertEquals(\"org.apache.commons.lang3\", ClassUtils.getPackageCanonicalName(new ClassUtils(), \"<null>\"));\n        assertEquals(\"org.apache.commons.lang3\", ClassUtils.getPackageCanonicalName(new ClassUtils[0], \"<null>\"));\n        assertEquals(\"org.apache.commons.lang3\", ClassUtils.getPackageCanonicalName(new ClassUtils[0][0], \"<null>\"));\n        assertEquals(\"\", ClassUtils.getPackageCanonicalName(new int[0], \"<null>\"));\n        assertEquals(\"\", ClassUtils.getPackageCanonicalName(new int[0][0], \"<null>\"));\n    }\n\n    public void test_getPackageCanonicalName_Class() {\n        assertEquals(\"org.apache.commons.lang3\", ClassUtils.getPackageCanonicalName(ClassUtils.class));\n        assertEquals(\"org.apache.commons.lang3\", ClassUtils.getPackageCanonicalName(ClassUtils[].class));\n        assertEquals(\"org.apache.commons.lang3\", ClassUtils.getPackageCanonicalName(ClassUtils[][].class));\n        assertEquals(\"\", ClassUtils.getPackageCanonicalName(int[].class));\n        assertEquals(\"\", ClassUtils.getPackageCanonicalName(int[][].class));\n    }\n\n    public void test_getPackageCanonicalName_String() {\n        assertEquals(\"org.apache.commons.lang3\",\n            ClassUtils.getPackageCanonicalName(\"org.apache.commons.lang3.ClassUtils\"));\n        assertEquals(\"org.apache.commons.lang3\",\n            ClassUtils.getPackageCanonicalName(\"[Lorg.apache.commons.lang3.ClassUtils;\"));\n        assertEquals(\"org.apache.commons.lang3\",\n            ClassUtils.getPackageCanonicalName(\"[[Lorg.apache.commons.lang3.ClassUtils;\"));\n        assertEquals(\"org.apache.commons.lang3\",\n            ClassUtils.getPackageCanonicalName(\"org.apache.commons.lang3.ClassUtils[]\"));\n        assertEquals(\"org.apache.commons.lang3\",\n            ClassUtils.getPackageCanonicalName(\"org.apache.commons.lang3.ClassUtils[][]\"));\n        assertEquals(\"\", ClassUtils.getPackageCanonicalName(\"[I\"));\n        assertEquals(\"\", ClassUtils.getPackageCanonicalName(\"[[I\"));\n        assertEquals(\"\", ClassUtils.getPackageCanonicalName(\"int[]\"));\n        assertEquals(\"\", ClassUtils.getPackageCanonicalName(\"int[][]\"));\n    }\n\n}\n",
+      "source_encoding": "utf-8",
+      "source_sha256": "b7247142ecc75fd09e2bde73b2df27b7118ac57fdca7a52084c55fae78a0d081",
+      "method_sha256": "5b812b92672cf8c5507a664d539c2eb2aeb032ab584715daeae421890aa8f8cc",
+      "source_resolution": "declared",
+      "error_message": "java.lang.NullPointerException",
+      "stack_trace": "java.lang.NullPointerException\n\tat org.apache.commons.lang3.ClassUtils.toClass(ClassUtils.java:910)\n\tat org.apache.commons.lang3.ClassUtilsTest.testToClass_object(ClassUtilsTest.java:910)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat junit.framework.TestCase.runTest(TestCase.java:176)\n\tat junit.framework.TestCase.runBare(TestCase.java:141)\n\tat junit.framework.TestResult$1.protect(TestResult.java:122)\n\tat junit.framework.TestResult.runProtected(TestResult.java:142)\n\tat junit.framework.TestResult.run(TestResult.java:125)\n\tat junit.framework.TestCase.run(TestCase.java:129)\n\tat junit.framework.TestSuite.runTest(TestSuite.java:255)\n\tat junit.framework.TestSuite.run(TestSuite.java:250)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.run(JUnitTestRunner.java:520)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeInVM(JUnitTask.java:1484)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:872)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeOrQueue(JUnitTask.java:1972)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute1(JUnitTask.java:824)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:2277)\n\tat org.apache.tools.ant.UnknownElement.execute(UnknownElement.java:291)\n\tat sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.apache.tools.ant.dispatch.DispatchUtils.execute(DispatchUtils.java:106)\n\tat org.apache.tools.ant.Task.perform(Task.java:348)\n\tat org.apache.tools.ant.Target.execute(Target.java:392)\n\tat org.apache.tools.ant.Target.performTasks(Target.java:413)\n\tat org.apache.tools.ant.Project.executeSortedTargets(Project.java:1399)\n\tat org.apache.tools.ant.Project.executeTarget(Project.java:1368)\n\tat org.apache.tools.ant.helper.DefaultExecutor.executeTargets(DefaultExecutor.java:41)\n\tat org.apache.tools.ant.Project.executeTargets(Project.java:1251)\n\tat org.apache.tools.ant.Main.runBuild(Main.java:811)\n\tat org.apache.tools.ant.Main.startAnt(Main.java:217)\n\tat org.apache.tools.ant.launch.Launcher.run(Launcher.java:280)\n\tat org.apache.tools.ant.launch.Launcher.main(Launcher.java:109)",
+      "raw_output": "java.lang.NullPointerException\n\tat org.apache.commons.lang3.ClassUtils.toClass(ClassUtils.java:910)\n\tat org.apache.commons.lang3.ClassUtilsTest.testToClass_object(ClassUtilsTest.java:910)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat junit.framework.TestCase.runTest(TestCase.java:176)\n\tat junit.framework.TestCase.runBare(TestCase.java:141)\n\tat junit.framework.TestResult$1.protect(TestResult.java:122)\n\tat junit.framework.TestResult.runProtected(TestResult.java:142)\n\tat junit.framework.TestResult.run(TestResult.java:125)\n\tat junit.framework.TestCase.run(TestCase.java:129)\n\tat junit.framework.TestSuite.runTest(TestSuite.java:255)\n\tat junit.framework.TestSuite.run(TestSuite.java:250)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner.run(JUnitTestRunner.java:520)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeInVM(JUnitTask.java:1484)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:872)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.executeOrQueue(JUnitTask.java:1972)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute1(JUnitTask.java:824)\n\tat org.apache.tools.ant.taskdefs.optional.junit.JUnitTask.execute(JUnitTask.java:2277)\n\tat org.apache.tools.ant.UnknownElement.execute(UnknownElement.java:291)\n\tat sun.reflect.GeneratedMethodAccessor4.invoke(Unknown Source)\n\tat sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.lang.reflect.Method.invoke(Method.java:498)\n\tat org.apache.tools.ant.dispatch.DispatchUtils.execute(DispatchUtils.java:106)\n\tat org.apache.tools.ant.Task.perform(Task.java:348)\n\tat org.apache.tools.ant.Target.execute(Target.java:392)\n\tat org.apache.tools.ant.Target.performTasks(Target.java:413)\n\tat org.apache.tools.ant.Project.executeSortedTargets(Project.java:1399)\n\tat org.apache.tools.ant.Project.executeTarget(Project.java:1368)\n\tat org.apache.tools.ant.helper.DefaultExecutor.executeTargets(DefaultExecutor.java:41)\n\tat org.apache.tools.ant.Project.executeTargets(Project.java:1251)\n\tat org.apache.tools.ant.Main.runBuild(Main.java:811)\n\tat org.apache.tools.ant.Main.startAnt(Main.java:217)\n\tat org.apache.tools.ant.launch.Launcher.run(Launcher.java:280)\n\tat org.apache.tools.ant.launch.Launcher.main(Launcher.java:109)"
+    }
+  ],
+  "warnings": []
+}
