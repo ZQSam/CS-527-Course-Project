@@ -66,7 +66,7 @@ Math 第一次复现后又有一项修订：[修订 02](person_a_amendment_02.md
 
 ## Math 结果（math-final-20261130）
 
-可用 23/30，失败 7 例：Math-22、25、27、28、29、31、35。逐例状态见 [status.csv](../results/math_final_20261130/status.csv)，
+可用 23/30，失败 7 例：Math-22、25、27、28、29、31、35。B、C 的接手步骤见 [Math 期末交接说明](person_a_math_final_handoff.md)。逐例状态见 [status.csv](../results/math_final_20261130/status.csv)，
 所有失败尝试见 [failures.jsonl](../results/math_final_20261130/failures.jsonl)，发布信息见
 [release.json](../data/batches/math-final-20261130/release.json)。
 

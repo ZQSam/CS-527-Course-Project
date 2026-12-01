@@ -30,6 +30,11 @@ Person A 的第二个项目批次为 **Math-1 至 Math-20**，20 例均已 ready
 预登记的 `lang-final-20261130`：39/40 ready，Lang-50 是运行失败。B、C 请看
 [Lang 期末交接说明](docs/person_a_lang_final_handoff.md)；登记和修订见 [期末批次记录](docs/person_a_final.md)。
 
+## 期末 Math 批次（Math-21..50）
+
+预登记的 `math-final-20261130`：23/30 ready，Math-22、25、27、28、29、31、35 是运行失败。B、C 请看
+[Math 期末交接说明](docs/person_a_math_final_handoff.md)。C 数据包不在 GitHub 上，由 Sam 另行发送。
+
 ## Person C 中期评估材料
 
 数据核验、人工确认、评分口径、结果对比、逐例分析、局限和附件统一见 [Person C 中期评估材料](docs/person_c_midterm_evaluation.md)。新增十例的主要 Top-1 结果：SBFL 5/10、Opus 重排 9/10、固定 0.50 融合 7/10。
