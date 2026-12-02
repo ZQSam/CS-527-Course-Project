@@ -1,4 +1,4 @@
-# Person C · Final evaluation / 12 月 1 日工作稿
+# Person C · Final evaluation / 12 月 2 日进度
 
 100 例均有复核标签。96 例为助手证据复核，另 4 例由 Person C 明确确认，见[裁定记录](category_decisions.md)。annotations.csv 保留原始初标、最终标签、证据和复核人。100 行是登记总体。没有模型输入、预测分数或修复版代码需要发给 B。分类用于分析。
 
@@ -61,4 +61,35 @@
     python3 evaluation/person_c/final/map_release.py --defects4j "$D4J_DIR" /tmp/lang-final-C.zip /tmp/lang-final-release.json /tmp/lang_final_mapping.json
     cmp /tmp/lang_final_mapping.json evaluation/person_c/final/lang_final_mapping.json
 
-Math 两批的 C 包需另行交付并按对应 release.json 校验；随后进行同类映射与方法外案例核查。B 的逐例排名到齐后，再计算各类别实际增益。覆盖表中的 ready 描述采集成功，不能当成方法可评分或 LLM 已完成。
+## 12 月 2 日 · Math 第二批及 100 例总账
+
+[逐例状态表](case_status.csv) 覆盖 Lang 和 Math 各 50 例，含语义标签、采集、方法映射、完整基线中的首个目标名次、候选命中和 LLM 评分状态。空名次表示目前无可用名次，原因见 method_mapping。LLM 状态记录 C 已核实的交付。
+
+| 批次 | 登记 | A 有输入 | C 已有方法目标及基线名次 | 已有 LLM 配对分数 |
+|---|---:|---:|---:|---:|
+| Lang-5..14 | 10 | 10 | 10 | 10（中期） |
+| Lang-15..54 | 40 | 39 | 37 | 0 |
+| Math-1..20 | 20 | 20 | 待收到 retry1 的 C 包 | 0 |
+| Math-21..50 | 30 | 23 | 23 | 0 |
+| 合计 | 100 | 92 | 70 | 10 |
+
+Math 第二批已核对 [A 的 release](https://github.com/ZQSam/CS-527-Course-Project/blob/83a27b29/data/batches/math-final-20261130/release.json) 与压缩包 SHA-256，逐例检查源码补丁两侧 blob、方法边界映射及基线排名，并与同一提交的 B 输入逐字节比较。使用已发布的覆盖率排名，未重新运行 Java 测试。Math-47 为混合案例：构造函数、两个 divide 重载是方法级目标，额外的字段变动保留在 [mapping](math_final_mapping.json)。7 个采集失败例仍在总账。
+
+| Math-21..50 可评分的 23 例 | Top-1 | Top-3 | Top-5 | Top-10 | Top-20 | MRR@20 |
+|---|---:|---:|---:|---:|---:|---:|
+| Ochiai | 7 | 13 | 20 | 22 | 23 | 0.5080 |
+| DStar | 7 | 13 | 20 | 22 | 23 | 0.5101 |
+
+[逐例 Math 基线与测试例外](math_final_baseline.json) · [逐例 Lang 期末批次基线](lang_final_baseline.json)。修订 01 在 Math-21/23/33/34 各剔除一个仅插桩运行失败的测试；修订 02 对 Math-30/33 记录了单测重试通过的不稳定失败。同一 bug 在评估总体中仍只计一次。
+
+从仓库根目录复现（环境变量 MATH_FINAL_ZIP 指向 751031916 字节的 Math 第二批，D4J_DIR 为固定基准 checkout）：
+
+    git fetch origin person-a/final-20261130
+    git show 83a27b29:data/batches/math-final-20261130/release.json > /tmp/math-final-release.json
+    c=evaluation/person_c/final
+    python3 "$c/map_release.py" --defects4j "$D4J_DIR" "$MATH_FINAL_ZIP" /tmp/math-final-release.json /tmp/math-mapping.json
+    python3 "$c/score_release.py" "$MATH_FINAL_ZIP" /tmp/math-mapping.json /tmp/math-final-release.json /tmp/math-baseline.json --revision 83a27b29fe0462d1ba0bd58e634458258b8202af
+    cmp /tmp/math-mapping.json "$c/math_final_mapping.json"
+    cmp /tmp/math-baseline.json "$c/math_final_baseline.json"
+
+**剩余交付**：A 转交 Math-1..20 的 retry1 C 包；B 提供新批次主配置的逐例输出及 Math-1..20 的模型、采样、融合和成本对照；C 补首批 Math 映射与基线，核对配置和分母，再汇总跨项目、按 bug 特征的配对增益、成本与三个案例。开发集权重实验若做，须在开发集选定后固定。最后合并经审阅的分支，完成报告和 9 分钟展示。
