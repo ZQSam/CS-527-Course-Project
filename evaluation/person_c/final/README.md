@@ -69,9 +69,9 @@
 |---|---:|---:|---:|---:|
 | Lang-5..14 | 10 | 10 | 10 | 10（中期） |
 | Lang-15..54 | 40 | 39 | 37 | 0 |
-| Math-1..20 | 20 | 20 | 待收到 retry1 的 C 包 | 0 |
+| Math-1..20 | 20 | 20 | 19 | 0 |
 | Math-21..50 | 30 | 23 | 23 | 0 |
-| 合计 | 100 | 92 | 70 | 10 |
+| 合计 | 100 | 92 | 89 | 10 |
 
 Math 第二批已核对 [A 的 release](https://github.com/ZQSam/CS-527-Course-Project/blob/83a27b29/data/batches/math-final-20261130/release.json) 与压缩包 SHA-256，逐例检查源码补丁两侧 blob、方法边界映射及基线排名，并与同一提交的 B 输入逐字节比较。使用已发布的覆盖率排名，未重新运行 Java 测试。Math-47 为混合案例：构造函数、两个 divide 重载是方法级目标，额外的字段变动保留在 [mapping](math_final_mapping.json)。7 个采集失败例仍在总账。
 
@@ -92,4 +92,12 @@ Math 第二批已核对 [A 的 release](https://github.com/ZQSam/CS-527-Course-P
     cmp /tmp/math-mapping.json "$c/math_final_mapping.json"
     cmp /tmp/math-baseline.json "$c/math_final_baseline.json"
 
-**剩余交付**：A 转交 Math-1..20 的 retry1 C 包；B 提供新批次主配置的逐例输出及 Math-1..20 的模型、采样、融合和成本对照；C 补首批 Math 映射与基线，核对配置和分母，再汇总跨项目、按 bug 特征的配对增益、成本与三个案例。开发集权重实验若做，须在开发集选定后固定。最后合并经审阅的分支，完成报告和 9 分钟展示。
+### 首批 Math 已交付 · 四批基线完成
+
+Math-1..20 的 retry1 ZIP（1069283572 字节）与 [A 的发布清单](https://github.com/ZQSam/CS-527-Course-Project/blob/83a27b29/data/batches/math-20261129-retry1/release.json) 哈希一致。20 例的 B 输入均与 C 包内副本逐字节相同。沿用上述映射和评分命令，将发布清单路径换为 `data/batches/math-20261129-retry1/release.json`，ZIP 替换为本批，输出对照 [方法映射](math_retry1_mapping.json) 和 [基线](math_retry1_baseline.json)。
+
+20 例均采集成功，19 例有方法级目标。Math-12 的补丁涉及 import、类的 Serializable 接口声明和 serialVersionUID 字段。该例保留在总体与分类表中，方法级排名没有分值。Math-15/16 同时改了字段与已有方法，按已有方法计分。19 例中 Ochiai Top-1/3/5 分别为 8/12/13，MRR@20 为 0.5452。Math-13、14、20 的首个目标分别排 31、21、42，三例作为候选漏选保留在方法评分分母。
+
+[分项目与总体基线](project_baselines.csv) 逐 bug 汇总四批完整排名。100 例中 8 例采集失败、3 例只有方法外变更，方法级比较使用 89 例。Ochiai Top-1 为 44/89，固定 Top-20 候选覆盖 85/89；四个未覆盖案例为 Lang-6、Math-13、Math-14、Math-20。模型输出到齐后按相同配置和样本进行配对。
+
+**剩余交付**：B 提供期末批次的逐例排名、模型配置、采样/融合输出和成本。C 核对批次和方法 ID，汇总各项目及 bug 类别的 Top-k/MRR 增益、持平和退步，选取提升、退步及候选漏选案例。已核验的 LLM 对照涵盖 10 个中期 Lang 案例。团队后续完成报告、PPT 和 9 分钟彩排。
