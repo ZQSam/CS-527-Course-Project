@@ -1,0 +1,1427 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-opus-v2-k20-s5",
+ "bug_id": "Math-32",
+ "input_sha256": "b0b978ead63ac475bbd94918300e81316289ef4965be5650512aed760f1c0877",
+ "status": "complete",
+ "created_at": "2026-12-03T05:44:18Z",
+ "config": {
+  "model_key": "opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()"
+  ],
+  "estimated_tokens": 11551,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)": 17.6,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()": 1.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)": 2.4,
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)": 9.6,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)": 12.4,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)": 13.4,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)": 6.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)": 2.6,
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)": 6.6,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)": 9.8,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)": 16.4,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()": 16.6,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)": 12.8,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)": 11.8,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()": 14.6,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()": 7.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()": 19.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)": 4.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)": 6.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)": 19.8
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()": 0.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)": 1.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)": 1.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)": 1.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)": 0.8944271909999159,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)": 1.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)": 0.4,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)": 1.019803902718557,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)": 1.469693845669907,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)": 1.469693845669907,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()": 1.4966629547095764,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()": 0.9797958971132712,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()": 0.39999999999999997,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)": 0.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)": 0.9797958971132712,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)": 0.39999999999999997
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.8821,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 8242420158628799396,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "C03": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "C06": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "C09": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "C13": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "C15": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "C18": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+     "label": "C09",
+     "reason": "L136 casts the root tree attribute to Boolean when there are no vertices, but the tree may be an internal node carrying a BoundaryAttribute (e.g. when degenerate loops are dropped), so it must check for a leaf/cut first.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       136
+      ],
+      "in_candidate": [
+       136
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       136
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+     "label": "C06",
+     "reason": "L326-L341 return null for degenerated loops, which can yield zero vertices even though the tree has internal nodes, triggering the faulty cast path.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       326,
+       341
+      ],
+      "in_candidate": [
+       326,
+       341
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+     "label": "C03",
+     "reason": "L125-L137 build split 2D trees that can produce near-degenerate polygons with internal nodes but no valid loops.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       125,
+       137
+      ],
+      "in_candidate": [
+       125,
+       137
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "2411db3fcca1d76d5e6ac76342af9d89905a3dc7c7ff35208e5c134ee0fd1229",
+     "cache_hit": false,
+     "cost_usd": 0.054388,
+     "paid_usd": 0.054388,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12137,
+      "output_tokens": 292,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.082,
+     "request_id": "req_011CheG587CCWfPrZNMo5wLi",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C09\",\"C06\",\"C03\",\"C13\",\"C01\",\"C04\",\"C16\",\"C15\",\"C20\",\"C08\",\"C05\",\"C19\",\"C02\",\"C07\",\"C10\",\"C11\",\"C14\",\"C17\",\"C12\",\"C18\"],\"top3_reasons\":[{\"candidate\":\"C09\",\"reason\":\"L136 casts the root tree attribute to Boolean when there are no vertices, but the tree may be an internal node carrying a BoundaryAttribute (e.g. when degenerate loops are dropped), so it must check for a leaf/cut first.\"},{\"candidate\":\"C06\",\"reason\":\"L326-L341 return null for degenerated loops, which can yield zero vertices even though the tree has internal nodes, triggering the faulty cast path.\"},{\"candidate\":\"C03\",\"reason\":\"L125-L137 build split 2D trees that can produce near-degenerate polygons with internal nodes but no valid loops.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12137,
+    "output_tokens": 292
+   },
+   "cost_usd": 0.054388,
+   "paid_usd": 0.054388,
+   "latency_s": 4.082,
+   "prompt_text": "Bug: Math-32 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSetTest::testIssue780\n### Error and stack trace (filtered)\n```\njava.lang.ClassCastException: org.apache.commons.math3.geometry.partitioning.BoundaryAttribute cannot be cast to java.lang.Boolean\n\tat org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet.computeGeometricalProperties(PolygonsSet.java:136)\n\tat org.apache.commons.math3.geometry.partitioning.AbstractRegion.getSize(AbstractRegion.java:381)\n\tat org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor.addContribution(PolyhedronsSet.java:171)\n\tat org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor.visitInternalNode(PolyhedronsSet.java:153)\n\tat org.apache.commons.math3.geometry.partitioning.BSPTree.visit(BSPTree.java:263)\n\tat org.apache.commons.math3.geometry.partitioning.BSPTree.visit(BSPTree.java:262)\n\tat org.apache.commons.math3.geometry.partitioning.BSPTree.visit(BSPTree.java:262)\n\tat org.apache.commons.math3.geometry.partitioning.BSPTree.visit(BSPTree.java:264)\n\tat org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet.computeGeometricalProperties(PolyhedronsSet.java:118)\n\tat org.apache.commons.math3.geometry.partitioning.AbstractRegion.getSize(AbstractRegion.java:381)\n\tat org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSetTest.testIssue780(PolyhedronsSetTest.java:281)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  236 | @Test\n  237 |     public void testIssue780() {\n  238 |         float[] coords = {\n  239 |             1.000000f, -1.000000f, -1.000000f, \n  240 |             1.000000f, -1.000000f, 1.000000f, \n  241 |             -1.000000f, -1.000000f, 1.000000f, \n  242 |             -1.000000f, -1.000000f, -1.000000f, \n  243 |             1.000000f, 1.000000f, -1f, \n  244 |             0.999999f, 1.000000f, 1.000000f,   // 1.000000f, 1.000000f, 1.000000f, \n  245 |             -1.000000f, 1.000000f, 1.000000f, \n  246 |             -1.000000f, 1.000000f, -1.000000f};\n  247 |         int[] indices = {\n  248 |             0, 1, 2, 0, 2, 3, \n  249 |             4, 7, 6, 4, 6, 5, \n  250 |             0, 4, 5, 0, 5, 1, \n  251 |             1, 5, 6, 1, 6, 2, \n  252 |             2, 6, 7, 2, 7, 3, \n  253 |             4, 0, 3, 4, 3, 7};\n  254 |         ArrayList<SubHyperplane<Euclidean3D>> subHyperplaneList = new ArrayList<SubHyperplane<Euclidean3D>>();\n  255 |         for (int idx = 0; idx < indices.length; idx += 3) {\n  256 |             int idxA = indices[idx] * 3;\n  257 |             int idxB = indices[idx + 1] * 3;\n  258 |             int idxC = indices[idx + 2] * 3;\n  259 |             Vector3D v_1 = new Vector3D(coords[idxA], coords[idxA + 1], coords[idxA + 2]);\n  260 |             Vector3D v_2 = new Vector3D(coords[idxB], coords[idxB + 1], coords[idxB + 2]);\n  261 |             Vector3D v_3 = new Vector3D(coords[idxC], coords[idxC + 1], coords[idxC + 2]);\n  262 |             Vector3D[] vertices = {v_1, v_2, v_3};\n  263 |             Plane polyPlane = new Plane(v_1, v_2, v_3);\n  264 |             ArrayList<SubHyperplane<Euclidean2D>> lines = new ArrayList<SubHyperplane<Euclidean2D>>();\n  265 | \n  266 |             Vector2D[] projPts = new Vector2D[vertices.length];\n  267 |             for (int ptIdx = 0; ptIdx < projPts.length; ptIdx++) {\n  268 |                 projPts[ptIdx] = polyPlane.toSubSpace(vertices[ptIdx]);\n  269 |             }\n  270 | \n  271 |             SubLine lineInPlane = null;\n  272 |             for (int ptIdx = 0; ptIdx < projPts.length; ptIdx++) {\n  273 |                 lineInPlane = new SubLine(projPts[ptIdx], projPts[(ptIdx + 1) % projPts.length]);\n  274 |                 lines.add(lineInPlane);\n  275 |             }\n  276 |             Region<Euclidean2D> polyRegion = new PolygonsSet(lines);\n  277 |             SubPlane polygon = new SubPlane(polyPlane, polyRegion);\n  278 |             subHyperplaneList.add(polygon);\n  279 |         }\n  280 |         PolyhedronsSet polyhedronsSet = new PolyhedronsSet(subHyperplaneList);\n>>281 |         Assert.assertEquals( 8.0, polyhedronsSet.getSize(), 3.0e-6);\n  282 |         Assert.assertEquals(24.0, polyhedronsSet.getBoundarySize(), 5.0e-6);\n  283 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java (lines 53-88)\n```java\n  53 | @Override\n  54 |     public Side side(Hyperplane<Euclidean3D> hyperplane) {\n  55 | \n  56 |         final Plane otherPlane = (Plane) hyperplane;\n  57 |         final Plane thisPlane  = (Plane) getHyperplane();\n  58 |         final Line  inter      = otherPlane.intersection(thisPlane);\n  59 | \n  60 |         if (inter == null) {\n  61 |             // the hyperplanes are parallel,\n  62 |             // any point can be used to check their relative position\n  63 |             final double global = otherPlane.getOffset(thisPlane);\n  64 |             return (global < -1.0e-10) ? Side.MINUS : ((global > 1.0e-10) ? Side.PLUS : Side.HYPER);\n  65 |         }\n  66 | \n  67 |         // create a 2D line in the otherPlane canonical 2D frame such that:\n  68 |         //   - the line is the crossing line of the two planes in 3D\n  69 |         //   - the line splits the otherPlane in two half planes with an\n  70 |         //     orientation consistent with the orientation of the instance\n  71 |         //     (i.e. the 3D half space on the plus side (resp. minus side)\n  72 |         //      of the instance contains the 2D half plane on the plus side\n  73 |         //      (resp. minus side) of the 2D line\n  74 |         Vector2D p = thisPlane.toSubSpace(inter.toSpace(Vector1D.ZERO));\n  75 |         Vector2D q = thisPlane.toSubSpace(inter.toSpace(Vector1D.ONE));\n  76 |         Vector3D crossP = Vector3D.crossProduct(inter.getDirection(), thisPlane.getNormal());\n  77 |         if (crossP.dotProduct(otherPlane.getNormal()) < 0) {\n  78 |             final Vector2D tmp = p;\n  79 |             p           = q;\n  80 |             q           = tmp;\n  81 |         }\n  82 |         final org.apache.commons.math3.geometry.euclidean.twod.Line line2D =\n  83 |             new org.apache.commons.math3.geometry.euclidean.twod.Line(p, q);\n  84 | \n  85 |         // check the side on the 2D plane\n  86 |         return getRemainingRegion().side(line2D);\n  87 | \n  88 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java (lines 375-377)\n```java\n  375 | public SubPlane wholeHyperplane() {\n  376 |         return new SubPlane(this, new PolygonsSet());\n  377 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java (lines 96-139)\n```java\n   96 | @Override\n   97 |     public SplitSubHyperplane<Euclidean3D> split(Hyperplane<Euclidean3D> hyperplane) {\n   98 | \n   99 |         final Plane otherPlane = (Plane) hyperplane;\n  100 |         final Plane thisPlane  = (Plane) getHyperplane();\n  101 |         final Line  inter      = otherPlane.intersection(thisPlane);\n  102 | \n  103 |         if (inter == null) {\n  104 |             // the hyperplanes are parallel\n  105 |             final double global = otherPlane.getOffset(thisPlane);\n  106 |             return (global < -1.0e-10) ?\n  107 |                    new SplitSubHyperplane<Euclidean3D>(null, this) :\n  108 |                    new SplitSubHyperplane<Euclidean3D>(this, null);\n  109 |         }\n  110 | \n  111 |         // the hyperplanes do intersect\n  112 |         Vector2D p = thisPlane.toSubSpace(inter.toSpace(Vector1D.ZERO));\n  113 |         Vector2D q = thisPlane.toSubSpace(inter.toSpace(Vector1D.ONE));\n  114 |         Vector3D crossP = Vector3D.crossProduct(inter.getDirection(), thisPlane.getNormal());\n  115 |         if (crossP.dotProduct(otherPlane.getNormal()) < 0) {\n  116 |             final Vector2D tmp = p;\n  117 |             p           = q;\n  118 |             q           = tmp;\n  119 |         }\n  120 |         final SubHyperplane<Euclidean2D> l2DMinus =\n  121 |             new org.apache.commons.math3.geometry.euclidean.twod.Line(p, q).wholeHyperplane();\n  122 |         final SubHyperplane<Euclidean2D> l2DPlus =\n  123 |             new org.apache.commons.math3.geometry.euclidean.twod.Line(q, p).wholeHyperplane();\n  124 | \n  125 |         final BSPTree<Euclidean2D> splitTree = getRemainingRegion().getTree(false).split(l2DMinus);\n  126 |         final BSPTree<Euclidean2D> plusTree  = getRemainingRegion().isEmpty(splitTree.getPlus()) ?\n  127 |                                                new BSPTree<Euclidean2D>(Boolean.FALSE) :\n  128 |                                                new BSPTree<Euclidean2D>(l2DPlus, new BSPTree<Euclidean2D>(Boolean.FALSE),\n  129 |                                                                         splitTree.getPlus(), null);\n  130 | \n  131 |         final BSPTree<Euclidean2D> minusTree = getRemainingRegion().isEmpty(splitTree.getMinus()) ?\n  132 |                                                new BSPTree<Euclidean2D>(Boolean.FALSE) :\n  133 |                                                    new BSPTree<Euclidean2D>(l2DMinus, new BSPTree<Euclidean2D>(Boolean.FALSE),\n  134 |                                                                             splitTree.getMinus(), null);\n  135 | \n  136 |         return new SplitSubHyperplane<Euclidean3D>(new SubPlane(thisPlane.copySelf(), new PolygonsSet(plusTree)),\n  137 |                                                    new SubPlane(thisPlane.copySelf(), new PolygonsSet(minusTree)));\n  138 | \n  139 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)\nfile: src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java (lines 174-217)\n```java\n  174 | private void insertCuts(final BSPTree<S> node, final Collection<SubHyperplane<S>> boundary) {\n  175 | \n  176 |         final Iterator<SubHyperplane<S>> iterator = boundary.iterator();\n  177 | \n  178 |         // build the current level\n  179 |         Hyperplane<S> inserted = null;\n  180 |         while ((inserted == null) && iterator.hasNext()) {\n  181 |             inserted = iterator.next().getHyperplane();\n  182 |             if (!node.insertCut(inserted.copySelf())) {\n  183 |                 inserted = null;\n  184 |             }\n  185 |         }\n  186 | \n  187 |         if (!iterator.hasNext()) {\n  188 |             return;\n  189 |         }\n  190 | \n  191 |         // distribute the remaining edges in the two sub-trees\n  192 |         final ArrayList<SubHyperplane<S>> plusList  = new ArrayList<SubHyperplane<S>>();\n  193 |         final ArrayList<SubHyperplane<S>> minusList = new ArrayList<SubHyperplane<S>>();\n  194 |         while (iterator.hasNext()) {\n  195 |             final SubHyperplane<S> other = iterator.next();\n  196 |             switch (other.side(inserted)) {\n  197 |             case PLUS:\n  198 |                 plusList.add(other);\n  199 |                 break;\n  200 |             case MINUS:\n  201 |                 minusList.add(other);\n  202 |                 break;\n  203 |             case BOTH:\n  204 |                 final SubHyperplane.SplitSubHyperplane<S> split = other.split(inserted);\n  205 |                 plusList.add(split.getPlus());\n  206 |                 minusList.add(split.getMinus());\n  207 |                 break;\n  208 |             default:\n  209 |                 // ignore the sub-hyperplanes belonging to the cut hyperplane\n  210 |             }\n  211 |         }\n  212 | \n  213 |         // recurse through lower levels\n  214 |         insertCuts(node.getPlus(),  plusList);\n  215 |         insertCuts(node.getMinus(), minusList);\n  216 | \n  217 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java (lines 405-407)\n```java\n  405 | public double getOffset(final Plane plane) {\n  406 |         return originOffset + (sameOrientationAs(plane) ? -plane.originOffset : plane.originOffset);\n  407 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java (lines 293-350)\n```java\n  293 | private List<ComparableSegment> followLoop(final AVLTree<ComparableSegment>.Node node,\n  294 |                                                final AVLTree<ComparableSegment> sorted) {\n  295 | \n  296 |         final ArrayList<ComparableSegment> loop = new ArrayList<ComparableSegment>();\n  297 |         ComparableSegment segment = node.getElement();\n  298 |         loop.add(segment);\n  299 |         final Vector2D globalStart = segment.getStart();\n  300 |         Vector2D end = segment.getEnd();\n  301 |         node.delete();\n  302 | \n  303 |         // is this an open or a closed loop ?\n  304 |         final boolean open = segment.getStart() == null;\n  305 | \n  306 |         while ((end != null) && (open || (globalStart.distance(end) > 1.0e-10))) {\n  307 | \n  308 |             // search the sub-hyperplane starting where the previous one ended\n  309 |             AVLTree<ComparableSegment>.Node selectedNode = null;\n  310 |             ComparableSegment       selectedSegment  = null;\n  311 |             double                  selectedDistance = Double.POSITIVE_INFINITY;\n  312 |             final ComparableSegment lowerLeft        = new ComparableSegment(end, -1.0e-10, -1.0e-10);\n  313 |             final ComparableSegment upperRight       = new ComparableSegment(end, +1.0e-10, +1.0e-10);\n  314 |             for (AVLTree<ComparableSegment>.Node n = sorted.getNotSmaller(lowerLeft);\n  315 |                  (n != null) && (n.getElement().compareTo(upperRight) <= 0);\n  316 |                  n = n.getNext()) {\n  317 |                 segment = n.getElement();\n  318 |                 final double distance = end.distance(segment.getStart());\n  319 |                 if (distance < selectedDistance) {\n  320 |                     selectedNode     = n;\n  321 |                     selectedSegment  = segment;\n  322 |                     selectedDistance = distance;\n  323 |                 }\n  324 |             }\n  325 | \n  326 |             if (selectedDistance > 1.0e-10) {\n  327 |                 // this is a degenerated loop, it probably comes from a very\n  328 |                 // tiny region with some segments smaller than the threshold, we\n  329 |                 // simply ignore it\n  330 |                 return null;\n  331 |             }\n  332 | \n  333 |             end = selectedSegment.getEnd();\n  334 |             loop.add(selectedSegment);\n  335 |             selectedNode.delete();\n  336 | \n  337 |         }\n  338 | \n  339 |         if ((loop.size() == 2) && !open) {\n  340 |             // this is a degenerated infinitely thin loop, we simply ignore it\n  341 |             return null;\n  342 |         }\n  343 | \n  344 |         if ((end == null) && !open) {\n  345 |             throw new MathInternalError();\n  346 |         }\n  347 | \n  348 |         return loop;\n  349 | \n  350 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java (lines 224-226)\n```java\n  224 | public Vector2D toSubSpace(final Vector<Euclidean3D> point) {\n  225 |         return new Vector2D(point.dotProduct(u), point.dotProduct(v));\n  226 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java (lines 321-328)\n```java\n  321 | public Line intersection(final Plane other) {\n  322 |         final Vector3D direction = Vector3D.crossProduct(w, other.w);\n  323 |         if (direction.getNorm() < 1.0e-10) {\n  324 |             return null;\n  325 |         }\n  326 |         final Vector3D point = intersection(this, other, new Plane(direction));\n  327 |         return new Line(point, point.add(direction));\n  328 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java (lines 129-181)\n```java\n  129 | @Override\n  130 |     protected void computeGeometricalProperties() {\n  131 | \n  132 |         final Vector2D[][] v = getVertices();\n  133 | \n  134 |         if (v.length == 0) {\n  135 |             final BSPTree<Euclidean2D> tree = getTree(false);\n>>136 |             if ((Boolean) tree.getAttribute()) {\n  137 |                 // the instance covers the whole space\n  138 |                 setSize(Double.POSITIVE_INFINITY);\n  139 |                 setBarycenter(Vector2D.NaN);\n  140 |             } else {\n  141 |                 setSize(0);\n  142 |                 setBarycenter(new Vector2D(0, 0));\n  143 |             }\n  144 |         } else if (v[0][0] == null) {\n  145 |             // there is at least one open-loop: the polygon is infinite\n  146 |             setSize(Double.POSITIVE_INFINITY);\n  147 |             setBarycenter(Vector2D.NaN);\n  148 |         } else {\n  149 |             // all loops are closed, we compute some integrals around the shape\n  150 | \n  151 |             double sum  = 0;\n  152 |             double sumX = 0;\n  153 |             double sumY = 0;\n  154 | \n  155 |             for (Vector2D[] loop : v) {\n  156 |                 double x1 = loop[loop.length - 1].getX();\n  157 |                 double y1 = loop[loop.length - 1].getY();\n  158 |                 for (final Vector2D point : loop) {\n  159 |                     final double x0 = x1;\n  160 |                     final double y0 = y1;\n  161 |                     x1 = point.getX();\n  162 |                     y1 = point.getY();\n  163 |                     final double factor = x0 * y1 - y0 * x1;\n  164 |                     sum  += factor;\n  165 |                     sumX += factor * (x0 + x1);\n  166 |                     sumY += factor * (y0 + y1);\n  167 |                 }\n  168 |             }\n  169 | \n  170 |             if (sum < 0) {\n  171 |                 // the polygon as a finite outside surrounded by an infinite inside\n  172 |                 setSize(Double.POSITIVE_INFINITY);\n  173 |                 setBarycenter(Vector2D.NaN);\n  174 |             } else {\n  175 |                 setSize(sum / 2);\n  176 |                 setBarycenter(new Vector2D(sumX / (3 * sum), sumY / (3 * sum)));\n  177 |             }\n  178 | \n  179 |         }\n  180 | \n  181 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java (lines 234-237)\n```java\n  234 | public Vector3D toSpace(final Vector<Euclidean2D> point) {\n  235 |         final Vector2D p2D = (Vector2D) point;\n  236 |         return new Vector3D(p2D.getX(), u, p2D.getY(), v, -originOffset, w);\n  237 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java (lines 82-84)\n```java\n  82 | public PolyhedronsSet(final Collection<SubHyperplane<Euclidean3D>> boundary) {\n  83 |         super(boundary);\n  84 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java (lines 161-162)\n```java\n  161 | public void visitLeafNode(final BSPTree<Euclidean3D> node) {\n  162 |         }\n```\n\n## C13\nmethod: org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java (lines 168-190)\n```java\n  168 | private void addContribution(final SubHyperplane<Euclidean3D> facet, final boolean reversed) {\n  169 | \n  170 |             final Region<Euclidean2D> polygon = ((SubPlane) facet).getRemainingRegion();\n>>171 |             final double area    = polygon.getSize();\n  172 | \n  173 |             if (Double.isInfinite(area)) {\n  174 |                 setSize(Double.POSITIVE_INFINITY);\n  175 |                 setBarycenter(Vector3D.NaN);\n  176 |             } else {\n  177 | \n  178 |                 final Plane    plane  = (Plane) facet.getHyperplane();\n  179 |                 final Vector3D facetB = plane.toSpace(polygon.getBarycenter());\n  180 |                 double   scaled = area * facetB.dotProduct(plane.getNormal());\n  181 |                 if (reversed) {\n  182 |                     scaled = -scaled;\n  183 |                 }\n  184 | \n  185 |                 setSize(getSize() + scaled);\n  186 |                 setBarycenter(new Vector3D(1.0, (Vector3D) getBarycenter(), scaled, facetB));\n  187 | \n  188 |             }\n  189 | \n  190 |         }\n```\n\n## C14\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java (lines 104-106)\n```java\n  104 | public Plane copySelf() {\n  105 |         return new Plane(this);\n  106 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java (lines 114-131)\n```java\n  114 | @Override\n  115 |     protected void computeGeometricalProperties() {\n  116 | \n  117 |         // compute the contribution of all boundary facets\n>>118 |         getTree(true).visit(new FacetsContributionVisitor());\n  119 | \n  120 |         if (getSize() < 0) {\n  121 |             // the polyhedrons set as a finite outside\n  122 |             // surrounded by an infinite inside\n  123 |             setSize(Double.POSITIVE_INFINITY);\n  124 |             setBarycenter(Vector3D.NaN);\n  125 |         } else {\n  126 |             // the polyhedrons set is finite, apply the remaining scaling factors\n  127 |             setSize(getSize() / 3.0);\n  128 |             setBarycenter(new Vector3D(1.0 / (4 * getSize()), (Vector3D) getBarycenter()));\n  129 |         }\n  130 | \n  131 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java (lines 148-158)\n```java\n  148 | public void visitInternalNode(final BSPTree<Euclidean3D> node) {\n  149 |             @SuppressWarnings(\"unchecked\")\n  150 |             final BoundaryAttribute<Euclidean3D> attribute =\n  151 |                 (BoundaryAttribute<Euclidean3D>) node.getAttribute();\n  152 |             if (attribute.getPlusOutside() != null) {\n>>153 |                 addContribution(attribute.getPlusOutside(), false);\n  154 |             }\n  155 |             if (attribute.getPlusInside() != null) {\n  156 |                 addContribution(attribute.getPlusInside(), true);\n  157 |             }\n  158 |         }\n```\n\n## C17\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java (lines 90-96)\n```java\n  90 | public Plane(final Plane plane) {\n  91 |         originOffset = plane.originOffset;\n  92 |         origin = plane.origin;\n  93 |         u      = plane.u;\n  94 |         v      = plane.v;\n  95 |         w      = plane.w;\n  96 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java (lines 137-140)\n```java\n  137 | public FacetsContributionVisitor() {\n  138 |             setSize(0);\n  139 |             setBarycenter(new Vector3D(0, 0, 0));\n  140 |         }\n```\n\n## C19\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java (lines 426-428)\n```java\n  426 | public boolean sameOrientationAs(final Hyperplane<Euclidean3D> other) {\n  427 |         return (((Plane) other).w).dotProduct(w) > 0.0;\n  428 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)\nfile: src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java (lines 151-168)\n```java\n  151 | public Node getNotSmaller(final T reference) {\n  152 |         Node candidate = null;\n  153 |         for (Node node = top; node != null;) {\n  154 |             if (node.element.compareTo(reference) < 0) {\n  155 |                 if (node.right == null) {\n  156 |                     return candidate;\n  157 |                 }\n  158 |                 node = node.right;\n  159 |             } else {\n  160 |                 candidate = node;\n  161 |                 if (node.left == null) {\n  162 |                     return candidate;\n  163 |                 }\n  164 |                 node = node.left;\n  165 |             }\n  166 |         }\n  167 |         return null;\n  168 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 9727005322644454523,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "C03": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "C06": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "C09": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "C13": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "C15": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "C18": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+     "label": "C10",
+     "reason": "L136 casts the root attribute to Boolean when there are no vertices, but the tree can be a single internal node whose attribute is a BoundaryAttribute, so the cast fails; this case should be handled when the root has a cut.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       136
+      ],
+      "in_candidate": [
+       136
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       136
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+     "label": "C04",
+     "reason": "L326-L330 drops degenerate loops as null, which can leave getVertices empty for a non-leaf tree and send execution down the faulty L134 branch.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       134,
+       326,
+       330
+      ],
+      "in_candidate": [
+       326,
+       330
+      ],
+      "outside_candidate": [
+       134
+      ],
+      "sibling_candidate": [
+       134
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+     "label": "C17",
+     "reason": "L125-L137 builds the split facet trees that yield the near-degenerate polygons whose size computation later fails.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       125,
+       137
+      ],
+      "in_candidate": [
+       125,
+       137
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "3c34bde59ca4bf86fd4bc34d850da9db523f7c42ff0be623aaf9aab1d8be0177",
+     "cache_hit": false,
+     "cost_usd": 0.054248,
+     "paid_usd": 0.054248,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12137,
+      "output_tokens": 285,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.977,
+     "request_id": "req_011CheG5RZvwiwug6JWTrtt9",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C10\",\"C04\",\"C17\",\"C13\",\"C12\",\"C07\",\"C06\",\"C02\",\"C20\",\"C03\",\"C01\",\"C09\",\"C16\",\"C11\",\"C14\",\"C19\",\"C05\",\"C08\",\"C15\",\"C18\"],\"top3_reasons\":[{\"candidate\":\"C10\",\"reason\":\"L136 casts the root attribute to Boolean when there are no vertices, but the tree can be a single internal node whose attribute is a BoundaryAttribute, so the cast fails; this case should be handled when the root has a cut.\"},{\"candidate\":\"C04\",\"reason\":\"L326-L330 drops degenerate loops as null, which can leave getVertices empty for a non-leaf tree and send execution down the faulty L134 branch.\"},{\"candidate\":\"C17\",\"reason\":\"L125-L137 builds the split facet trees that yield the near-degenerate polygons whose size computation later fails.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12137,
+    "output_tokens": 285
+   },
+   "cost_usd": 0.054248,
+   "paid_usd": 0.054248,
+   "latency_s": 3.977
+  },
+  {
+   "sample_index": 2,
+   "seed": 9584870012205162153,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "C03": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "C06": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "C09": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "C13": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "C15": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "C18": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+     "label": "C17",
+     "reason": "L136 casts the root attribute to Boolean when no vertices are found, but the tree root can be an internal node carrying a BoundaryAttribute (e.g. a degenerate tiny polygon), so the cast must check for a leaf first.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       136
+      ],
+      "in_candidate": [
+       136
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       136
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+     "label": "C19",
+     "reason": "L326-330 and L339-341 discard degenerate loops and return null, which can leave the vertices array empty while the tree still has internal cut nodes.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       326,
+       330,
+       339,
+       341
+      ],
+      "in_candidate": [
+       326,
+       330,
+       339,
+       341
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+     "label": "C06",
+     "reason": "L125-137 build PolygonsSet sub-trees from splits, which can produce tiny degenerate regions whose roots are internal nodes.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       125,
+       137
+      ],
+      "in_candidate": [
+       125,
+       137
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "699b4a83a5bd78e975dba030ba3d909634b6f78f139890b26807e0457a9cd676",
+     "cache_hit": false,
+     "cost_usd": 0.054488,
+     "paid_usd": 0.054488,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12137,
+      "output_tokens": 297,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.952,
+     "request_id": "req_011CheG5igKGgjfaBJnFzGWc",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C17\",\"C19\",\"C06\",\"C04\",\"C18\",\"C03\",\"C16\",\"C12\",\"C20\",\"C01\",\"C13\",\"C02\",\"C14\",\"C07\",\"C10\",\"C08\",\"C11\",\"C15\",\"C09\",\"C05\"],\"top3_reasons\":[{\"candidate\":\"C17\",\"reason\":\"L136 casts the root attribute to Boolean when no vertices are found, but the tree root can be an internal node carrying a BoundaryAttribute (e.g. a degenerate tiny polygon), so the cast must check for a leaf first.\"},{\"candidate\":\"C19\",\"reason\":\"L326-330 and L339-341 discard degenerate loops and return null, which can leave the vertices array empty while the tree still has internal cut nodes.\"},{\"candidate\":\"C06\",\"reason\":\"L125-137 build PolygonsSet sub-trees from splits, which can produce tiny degenerate regions whose roots are internal nodes.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12137,
+    "output_tokens": 297
+   },
+   "cost_usd": 0.054488,
+   "paid_usd": 0.054488,
+   "latency_s": 3.952
+  },
+  {
+   "sample_index": 3,
+   "seed": 15837168896552588814,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "C03": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "C06": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "C09": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "C13": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "C15": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "C18": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+     "label": "C19",
+     "reason": "L136 blindly casts the root tree attribute to Boolean when no vertices exist, but a tree whose root is an internal node carries a BoundaryAttribute, so it should check whether the root cut is null before casting.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       136
+      ],
+      "in_candidate": [
+       136
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       136
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+     "label": "C03",
+     "reason": "L125-L137 build 2D plus/minus trees from the split; these can yield degenerate PolygonsSet trees with internal nodes but no vertices, which then hit the faulty cast.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       125,
+       137
+      ],
+      "in_candidate": [
+       125,
+       137
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+     "label": "C20",
+     "reason": "L326-L331 return null for tiny degenerate loops, which can leave getVertices empty for a non-leaf tree and feed the faulty branch at the cast.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       326,
+       331
+      ],
+      "in_candidate": [
+       326,
+       331
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "b325524efc3cc0cdd3c4cf50195204a6e997b71927a2ec6de965a770d954f703",
+     "cache_hit": false,
+     "cost_usd": 0.054708,
+     "paid_usd": 0.054708,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12137,
+      "output_tokens": 308,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.232,
+     "request_id": "req_011CheG61eHBs71CCw8cuS67",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C19\",\"C03\",\"C20\",\"C06\",\"C10\",\"C04\",\"C18\",\"C17\",\"C12\",\"C09\",\"C13\",\"C14\",\"C15\",\"C02\",\"C08\",\"C11\",\"C16\",\"C05\",\"C01\",\"C07\"],\"top3_reasons\":[{\"candidate\":\"C19\",\"reason\":\"L136 blindly casts the root tree attribute to Boolean when no vertices exist, but a tree whose root is an internal node carries a BoundaryAttribute, so it should check whether the root cut is null before casting.\"},{\"candidate\":\"C03\",\"reason\":\"L125-L137 build 2D plus/minus trees from the split; these can yield degenerate PolygonsSet trees with internal nodes but no vertices, which then hit the faulty cast.\"},{\"candidate\":\"C20\",\"reason\":\"L326-L331 return null for tiny degenerate loops, which can leave getVertices empty for a non-leaf tree and feed the faulty branch at the cast.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12137,
+    "output_tokens": 308
+   },
+   "cost_usd": 0.054708,
+   "paid_usd": 0.054708,
+   "latency_s": 4.232
+  },
+  {
+   "sample_index": 4,
+   "seed": 15208051341291737861,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "C03": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "C06": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "C09": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "C13": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "C15": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "C18": "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#addContribution(SubHyperplane,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#insertCuts(BSPTree,Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#side(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitInternalNode(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#computeGeometricalProperties()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#intersection(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#toSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/utilities/AVLTree.java::org.apache.commons.math3.geometry.partitioning.utilities.AVLTree#getNotSmaller(Comparable)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#getOffset(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#sameOrientationAs(Hyperplane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#copySelf()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Plane.java::org.apache.commons.math3.geometry.euclidean.threed.Plane#<init>(Plane)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet#<init>(Collection)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/PolyhedronsSet.java::org.apache.commons.math3.geometry.euclidean.threed.PolyhedronsSet$FacetsContributionVisitor#visitLeafNode(BSPTree)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#computeGeometricalProperties()",
+     "label": "C19",
+     "reason": "L136 blindly casts the root tree attribute to Boolean when there are no vertices, but the root may be an internal node carrying a BoundaryAttribute, causing the ClassCastException.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       136
+      ],
+      "in_candidate": [
+       136
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       136
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubPlane.java::org.apache.commons.math3.geometry.euclidean.threed.SubPlane#split(Hyperplane)",
+     "label": "C01",
+     "reason": "L125-L137 build PolygonsSet trees from split results whose degenerate (thin) regions produce no vertices yet have internal-node roots, feeding the faulty case.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       125,
+       137
+      ],
+      "in_candidate": [
+       125,
+       137
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/PolygonsSet.java::org.apache.commons.math3.geometry.euclidean.twod.PolygonsSet#followLoop(AVLTree.Node,AVLTree)",
+     "label": "C20",
+     "reason": "L326-L341 discard degenerated loops returning null, which can leave getVertices empty for a non-leaf tree.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       326,
+       341
+      ],
+      "in_candidate": [
+       326,
+       341
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "23dfa55c670eedc6acf7f3ce3fc99c7bae7fc491a7388d334b8ae376bc38ffb6",
+     "cache_hit": false,
+     "cost_usd": 0.054168,
+     "paid_usd": 0.054168,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12137,
+      "output_tokens": 281,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.965,
+     "request_id": "req_011CheG6KfVuX2hbeeDqf7Bn",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C19\",\"C01\",\"C20\",\"C06\",\"C10\",\"C03\",\"C08\",\"C05\",\"C04\",\"C02\",\"C14\",\"C18\",\"C11\",\"C12\",\"C13\",\"C15\",\"C17\",\"C16\",\"C07\",\"C09\"],\"top3_reasons\":[{\"candidate\":\"C19\",\"reason\":\"L136 blindly casts the root tree attribute to Boolean when there are no vertices, but the root may be an internal node carrying a BoundaryAttribute, causing the ClassCastException.\"},{\"candidate\":\"C01\",\"reason\":\"L125-L137 build PolygonsSet trees from split results whose degenerate (thin) regions produce no vertices yet have internal-node roots, feeding the faulty case.\"},{\"candidate\":\"C20\",\"reason\":\"L326-L341 discard degenerated loops returning null, which can leave getVertices empty for a non-leaf tree.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12137,
+    "output_tokens": 281
+   },
+   "cost_usd": 0.054168,
+   "paid_usd": 0.054168,
+   "latency_s": 3.965
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 5,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 60685,
+  "output_tokens": 1463,
+  "cost_usd": 0.272,
+  "paid_usd_this_run": 0.272,
+  "latency_s": 20.208,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

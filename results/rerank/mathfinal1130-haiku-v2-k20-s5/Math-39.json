@@ -1,0 +1,1477 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-haiku-v2-k20-s5",
+ "bug_id": "Math-39",
+ "input_sha256": "7b52d224c2c8a17116a95caab57ff94107bae977ac48f04f4d04150bcd39801d",
+ "status": "complete",
+ "created_at": "2026-12-03T05:39:06Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)"
+  ],
+  "estimated_tokens": 11347,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": true
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)": 9.6,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)": 12.6,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()": 13.8,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()": 12.0,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])": 10.8,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)": 15.4,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)": 4.2,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()": 13.2,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()": 17.4,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)": 1.6,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)": 9.0,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)": 14.8,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)": 14.4,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)": 14.6,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)": 6.6,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)": 3.4,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()": 9.6,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()": 9.6,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])": 1.4,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)": 16.0
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)": 3.9293765408777004,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)": 4.223742416388575,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()": 2.315167380558045,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()": 2.9664793948382653,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])": 2.7129319932501073,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)": 2.0591260281974,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()": 2.7129319932501073,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()": 2.8,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)": 2.756809750418044,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)": 3.655133376499413,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)": 3.8262252939417984,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)": 4.363484845854286,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)": 2.4979991993593593,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)": 0.8,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()": 5.885575587824865,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()": 5.083306010855534,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)": 4.2895221179054435
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.4484,
+   "top1_agreement": 0.6,
+   "top1_mode": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 3931000788687037658,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "C02": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "C03": "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "C04": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "C05": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "C06": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "C07": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "C08": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "C09": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "C10": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "C11": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "C12": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "C13": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "C14": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "C15": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "C16": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "C17": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "C18": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "C19": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "C20": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+     "label": "C06",
+     "reason": "After initializeStep at L244-245, the first step hNew is assigned to stepSize at L249 and used for stages at L262 with no clamp against the remaining span to t, so an oversized first step can evaluate derivatives beyond the end time.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       244,
+       245,
+       249,
+       262
+      ],
+      "in_candidate": [
+       244,
+       245,
+       249,
+       262
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       262
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+     "label": "C11",
+     "reason": "initializeStep clamps h only by min/max step at L293-300 and never by the integration span, so the returned first step can overshoot the target time that the test checks.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       293,
+       300
+      ],
+      "in_candidate": [
+       293,
+       300
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+     "label": "C16",
+     "reason": "setStepSizeControl at L157-158 sets maxStep from the user value, and the test passes Infinity-based bounds through L183 and L200, so the step bound it configures feeds the overshoot.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       157,
+       158,
+       183,
+       200
+      ],
+      "in_candidate": [
+       157,
+       158
+      ],
+      "outside_candidate": [
+       183,
+       200
+      ],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "7c887e6cf08e847bfc4bf7ef4e18482777f59f2f7f4dc171cb07305af9c28351",
+     "cache_hit": false,
+     "cost_usd": 0.0016893000000000001,
+     "paid_usd": 0.0016893000000000001,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12418,
+      "output_tokens": 895,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.664,
+     "request_id": "req_011CheFg1WvNho1JoLLrxmj4",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C06\",\"C11\",\"C16\",\"C19\",\"C07\",\"C13\",\"C01\",\"C20\",\"C03\",\"C02\",\"C12\",\"C17\",\"C05\",\"C08\",\"C04\",\"C10\",\"C14\",\"C18\",\"C09\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C06\",\"reason\":\"After initializeStep at L244-245, the first step hNew is assigned to stepSize at L249 and used for stages at L262 with no clamp against the remaining span to t, so an oversized first step can evaluate derivatives beyond the end time.\"},{\"candidate\":\"C11\",\"reason\":\"initializeStep clamps h only by min/max step at L293-300 and never by the integration span, so the returned first step can overshoot the target time that the test checks.\"},{\"candidate\":\"C16\",\"reason\":\"setStepSizeControl at L157-158 sets maxStep from the user value, and the test passes Infinity-based bounds through L183 and L200, so the step bound it configures feeds the overshoot.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12418,
+    "output_tokens": 895
+   },
+   "cost_usd": 0.001689,
+   "paid_usd": 0.001689,
+   "latency_s": 4.664,
+   "prompt_text": "Bug: Math-39 (1 failing test)\n\n## Failing test 1: org.apache.commons.math.ode.nonstiff.DormandPrince853IntegratorTest::testTooLargeFirstStep\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError\n\tat org.junit.Assert.fail(Assert.java:86)\n\tat org.junit.Assert.assertTrue(Assert.java:41)\n\tat org.junit.Assert.assertTrue(Assert.java:52)\n\tat org.apache.commons.math.ode.nonstiff.DormandPrince853IntegratorTest$3.computeDerivatives(DormandPrince853IntegratorTest.java:194)\n\t... 45 framework/runner frames omitted\n```\n### Test method source\n```java\n  179 | @Test\n  180 |   public void testTooLargeFirstStep() {\n  181 | \n  182 |       AdaptiveStepsizeIntegrator integ =\n  183 |               new DormandPrince853Integrator(0, Double.POSITIVE_INFINITY, Double.NaN, Double.NaN);\n  184 |       final double start = 0.0;\n  185 |       final double end   = 0.001;\n  186 |       FirstOrderDifferentialEquations equations = new FirstOrderDifferentialEquations() {\n  187 | \n  188 |           public int getDimension() {\n  189 |               return 1;\n  190 |           }\n  191 | \n  192 |           public void computeDerivatives(double t, double[] y, double[] yDot) {\n  193 |               Assert.assertTrue(t >= FastMath.nextAfter(start, Double.NEGATIVE_INFINITY));\n>>194 |               Assert.assertTrue(t <= FastMath.nextAfter(end,   Double.POSITIVE_INFINITY));\n  195 |               yDot[0] = -100.0 * y[0];\n  196 |           }\n  197 | \n  198 |       };\n  199 | \n  200 |       integ.setStepSizeControl(0, 1.0, 1.0e-6, 1.0e-8);\n>>201 |       integ.integrate(equations, start, new double[] { 1.0 }, end, new double[1]);\n  202 | \n  203 |   }\n```\n\n## Helper methods called by the failing test(s)\n```java\n// helper computeDerivatives from org.apache.commons.math.ode.nonstiff.DormandPrince853IntegratorTest::testTooLargeFirstStep's test class (line 50)\n          public void computeDerivatives(double t, double[] y, double[] yDot) {\n              for (int i = 0; i < y.length; ++i) {\n                  yDot[i] = k[i] * y[i];\n              }\n          }\n\n// helper getDimension from org.apache.commons.math.ode.nonstiff.DormandPrince853IntegratorTest::testTooLargeFirstStep's test class (line 46)\n          public int getDimension() {\n              return k.length;\n          }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java (lines 108-130)\n```java\n  108 | protected EmbeddedRungeKuttaIntegrator(final String name, final boolean fsal,\n  109 |                                          final double[] c, final double[][] a, final double[] b,\n  110 |                                          final RungeKuttaStepInterpolator prototype,\n  111 |                                          final double minStep, final double maxStep,\n  112 |                                          final double scalAbsoluteTolerance,\n  113 |                                          final double scalRelativeTolerance) {\n  114 | \n  115 |     super(name, minStep, maxStep, scalAbsoluteTolerance, scalRelativeTolerance);\n  116 | \n  117 |     this.fsal      = fsal;\n  118 |     this.c         = c;\n  119 |     this.a         = a;\n  120 |     this.b         = b;\n  121 |     this.prototype = prototype;\n  122 | \n  123 |     exp = -1.0 / getOrder();\n  124 | \n  125 |     // set the default values of the algorithm control parameters\n  126 |     setSafety(0.9);\n  127 |     setMinReduction(0.2);\n  128 |     setMaxGrowth(10.0);\n  129 | \n  130 |   }\n```\n\n## C02\nmethod: org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java (lines 242-273)\n```java\n  242 | public DormandPrince853StepInterpolator(final DormandPrince853StepInterpolator interpolator) {\n  243 | \n  244 |     super(interpolator);\n  245 | \n  246 |     if (interpolator.currentState == null) {\n  247 | \n  248 |       yDotKLast = null;\n  249 |       v         = null;\n  250 |       vectorsInitialized = false;\n  251 | \n  252 |     } else {\n  253 | \n  254 |       final int dimension = interpolator.currentState.length;\n  255 | \n  256 |       yDotKLast    = new double[3][];\n  257 |       for (int k = 0; k < yDotKLast.length; ++k) {\n  258 |         yDotKLast[k] = new double[dimension];\n  259 |         System.arraycopy(interpolator.yDotKLast[k], 0, yDotKLast[k], 0,\n  260 |                          dimension);\n  261 |       }\n  262 | \n  263 |       v = new double[7][];\n  264 |       for (int k = 0; k < v.length; ++k) {\n  265 |         v[k] = new double[dimension];\n  266 |         System.arraycopy(interpolator.v[k], 0, v[k], 0, dimension);\n  267 |       }\n  268 | \n  269 |       vectorsInitialized = interpolator.vectorsInitialized;\n  270 | \n  271 |     }\n  272 | \n  273 |   }\n```\n\n## C03\nmethod: org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java (lines 83-105)\n```java\n   83 | public RungeKuttaStepInterpolator(final RungeKuttaStepInterpolator interpolator) {\n   84 | \n   85 |     super(interpolator);\n   86 | \n   87 |     if (interpolator.currentState != null) {\n   88 | \n   89 |       previousState = interpolator.previousState.clone();\n   90 | \n   91 |       yDotK = new double[interpolator.yDotK.length][];\n   92 |       for (int k = 0; k < interpolator.yDotK.length; ++k) {\n   93 |         yDotK[k] = interpolator.yDotK[k].clone();\n   94 |       }\n   95 | \n   96 |     } else {\n   97 |       previousState = null;\n   98 |       yDotK = null;\n   99 |     }\n  100 | \n  101 |     // we cannot keep any reference to the equations in the copy\n  102 |     // the interpolator should have been finalized before\n  103 |     integrator = null;\n  104 | \n  105 |   }\n```\n\n## C04\nmethod: org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java (lines 245-248)\n```java\n  245 | @Override\n  246 |   public int getOrder() {\n  247 |     return 8;\n  248 |   }\n```\n\n## C05\nmethod: org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java (lines 307-311)\n```java\n  307 | @Override\n  308 |   public void storeTime(final double t) {\n  309 |     super.storeTime(t);\n  310 |     vectorsInitialized = false;\n  311 |   }\n```\n\n## C06\nmethod: org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java (lines 190-328)\n```java\n  190 | @Override\n  191 |   public void integrate(final ExpandableStatefulODE equations, final double t)\n  192 |       throws MathIllegalStateException, MathIllegalArgumentException {\n  193 | \n  194 |     sanityChecks(equations, t);\n  195 |     setEquations(equations);\n  196 |     final boolean forward = t > equations.getTime();\n  197 | \n  198 |     // create some internal working arrays\n  199 |     final double[] y0  = equations.getCompleteState();\n  200 |     final double[] y = y0.clone();\n  201 |     final int stages = c.length + 1;\n  202 |     final double[][] yDotK = new double[stages][y.length];\n  203 |     final double[] yTmp    = y0.clone();\n  204 |     final double[] yDotTmp = new double[y.length];\n  205 | \n  206 |     // set up an interpolator sharing the integrator arrays\n  207 |     final RungeKuttaStepInterpolator interpolator = (RungeKuttaStepInterpolator) prototype.copy();\n  208 |     interpolator.reinitialize(this, yTmp, yDotK, forward,\n  209 |                               equations.getPrimaryMapper(), equations.getSecondaryMappers());\n  210 |     interpolator.storeTime(equations.getTime());\n  211 | \n  212 |     // set up integration control objects\n  213 |     stepStart         = equations.getTime();\n  214 |     double  hNew      = 0;\n  215 |     boolean firstTime = true;\n  216 |     initIntegration(equations.getTime(), y0, t);\n  217 | \n  218 |     // main integration loop\n  219 |     isLastStep = false;\n  220 |     do {\n  221 | \n  222 |       interpolator.shift();\n  223 | \n  224 |       // iterate over step size, ensuring local normalized error is smaller than 1\n  225 |       double error = 10;\n  226 |       while (error >= 1.0) {\n  227 | \n  228 |         if (firstTime || !fsal) {\n  229 |           // first stage\n  230 |           computeDerivatives(stepStart, y, yDotK[0]);\n  231 |         }\n  232 | \n  233 |         if (firstTime) {\n  234 |           final double[] scale = new double[mainSetDimension];\n  235 |           if (vecAbsoluteTolerance == null) {\n  236 |               for (int i = 0; i < scale.length; ++i) {\n  237 |                 scale[i] = scalAbsoluteTolerance + scalRelativeTolerance * FastMath.abs(y[i]);\n  238 |               }\n  239 |           } else {\n  240 |               for (int i = 0; i < scale.length; ++i) {\n  241 |                 scale[i] = vecAbsoluteTolerance[i] + vecRelativeTolerance[i] * FastMath.abs(y[i]);\n  242 |               }\n  243 |           }\n  244 |           hNew = initializeStep(forward, getOrder(), scale,\n  245 |                                 stepStart, y, yDotK[0], yTmp, yDotK[1]);\n  246 |           firstTime = false;\n  247 |         }\n  248 | \n  249 |         stepSize = hNew;\n  250 | \n  251 |         // next stages\n  252 |         for (int k = 1; k < stages; ++k) {\n  253 | \n  254 |           for (int j = 0; j < y0.length; ++j) {\n  255 |             double sum = a[k-1][0] * yDotK[0][j];\n  256 |             for (int l = 1; l < k; ++l) {\n  257 |               sum += a[k-1][l] * yDotK[l][j];\n  258 |             }\n  259 |             yTmp[j] = y[j] + stepSize * sum;\n  260 |           }\n  261 | \n>>262 |           computeDerivatives(stepStart + c[k-1] * stepSize, yTmp, yDotK[k]);\n  263 | \n  264 |         }\n  265 | \n  266 |         // estimate the state at the end of the step\n  267 |         for (int j = 0; j < y0.length; ++j) {\n  268 |           double sum    = b[0] * yDotK[0][j];\n  269 |           for (int l = 1; l < stages; ++l) {\n  270 |             sum    += b[l] * yDotK[l][j];\n  271 |           }\n  272 |           yTmp[j] = y[j] + stepSize * sum;\n  273 |         }\n  274 | \n  275 |         // estimate the error at the end of the step\n  276 |         error = estimateError(yDotK, y, yTmp, stepSize);\n  277 |         if (error >= 1.0) {\n  278 |           // reject the step and attempt to reduce error by stepsize control\n  279 |           final double factor =\n  280 |               FastMath.min(maxGrowth,\n  281 |                            FastMath.max(minReduction, safety * FastMath.pow(error, exp)));\n  282 |           hNew = filterStep(stepSize * factor, forward, false);\n  283 |         }\n  284 | \n  285 |       }\n  286 | \n  287 |       // local error is small enough: accept the step, trigger events and step handlers\n  288 |       interpolator.storeTime(stepStart + stepSize);\n  289 |       System.arraycopy(yTmp, 0, y, 0, y0.length);\n  290 |       System.arraycopy(yDotK[stages - 1], 0, yDotTmp, 0, y0.length);\n  291 |       stepStart = acceptStep(interpolator, y, yDotTmp, t);\n  292 |       System.arraycopy(y, 0, yTmp, 0, y.length);\n  293 | \n  294 |       if (!isLastStep) {\n  295 | \n  296 |           // prepare next step\n  297 |           interpolator.storeTime(stepStart);\n  298 | \n  299 |           if (fsal) {\n  300 |               // save the last evaluation for the next step\n  301 |               System.arraycopy(yDotTmp, 0, yDotK[0], 0, y0.length);\n  302 |           }\n  303 | \n  304 |           // stepsize control for next step\n  305 |           final double factor =\n  306 |               FastMath.min(maxGrowth, FastMath.max(minReduction, safety * FastMath.pow(error, exp)));\n  307 |           final double  scaledH    = stepSize * factor;\n  308 |           final double  nextT      = stepStart + scaledH;\n  309 |           final boolean nextIsLast = forward ? (nextT >= t) : (nextT <= t);\n  310 |           hNew = filterStep(scaledH, forward, nextIsLast);\n  311 | \n  312 |           final double  filteredNextT      = stepStart + hNew;\n  313 |           final boolean filteredNextIsLast = forward ? (filteredNextT >= t) : (filteredNextT <= t);\n  314 |           if (filteredNextIsLast) {\n  315 |               hNew = t - stepStart;\n  316 |           }\n  317 | \n  318 |       }\n  319 | \n  320 |     } while (!isLastStep);\n  321 | \n  322 |     // dispatch results\n  323 |     equations.setTime(stepStart);\n  324 |     equations.setCompleteState(y);\n  325 | \n  326 |     resetInternalState();\n  327 | \n  328 |   }\n```\n\n## C07\nmethod: org.apache.commons.math.util.FastMath#nextAfter(double,double)\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 3249-3272)\n```java\n  3249 | public static double nextAfter(double d, double direction) {\n  3250 | \n  3251 |         // handling of some important special cases\n  3252 |         if (Double.isNaN(d) || Double.isNaN(direction)) {\n  3253 |             return Double.NaN;\n  3254 |         } else if (d == direction) {\n  3255 |             return direction;\n  3256 |         } else if (Double.isInfinite(d)) {\n  3257 |             return (d < 0) ? -Double.MAX_VALUE : Double.MAX_VALUE;\n  3258 |         } else if (d == 0) {\n  3259 |             return (direction < 0) ? -Double.MIN_VALUE : Double.MIN_VALUE;\n  3260 |         }\n  3261 |         // special cases MAX_VALUE to infinity and  MIN_VALUE to 0\n  3262 |         // are handled just as normal numbers\n  3263 | \n  3264 |         final long bits = Double.doubleToLongBits(d);\n  3265 |         final long sign = bits & 0x8000000000000000L;\n  3266 |         if ((direction < d) ^ (sign == 0L)) {\n  3267 |             return Double.longBitsToDouble(sign | ((bits & 0x7fffffffffffffffL) + 1));\n  3268 |         } else {\n  3269 |             return Double.longBitsToDouble(sign | ((bits & 0x7fffffffffffffffL) - 1));\n  3270 |         }\n  3271 | \n  3272 |     }\n```\n\n## C08\nmethod: org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java (lines 230-235)\n```java\n  230 | public DormandPrince853StepInterpolator() {\n  231 |     super();\n  232 |     yDotKLast = null;\n  233 |     v         = null;\n  234 |     vectorsInitialized = false;\n  235 |   }\n```\n\n## C09\nmethod: org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java (lines 361-363)\n```java\n  361 | public double getMinStep() {\n  362 |     return minStep;\n  363 |   }\n```\n\n## C10\nmethod: org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java (lines 354-356)\n```java\n  354 | public void setMaxGrowth(final double maxGrowth) {\n  355 |     this.maxGrowth = maxGrowth;\n  356 |   }\n```\n\n## C11\nmethod: org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java (lines 246-307)\n```java\n  246 | public double initializeStep(final boolean forward, final int order, final double[] scale,\n  247 |                                final double t0, final double[] y0, final double[] yDot0,\n  248 |                                final double[] y1, final double[] yDot1) {\n  249 | \n  250 |     if (initialStep > 0) {\n  251 |       // use the user provided value\n  252 |       return forward ? initialStep : -initialStep;\n  253 |     }\n  254 | \n  255 |     // very rough first guess : h = 0.01 * ||y/scale|| / ||y'/scale||\n  256 |     // this guess will be used to perform an Euler step\n  257 |     double ratio;\n  258 |     double yOnScale2 = 0;\n  259 |     double yDotOnScale2 = 0;\n  260 |     for (int j = 0; j < scale.length; ++j) {\n  261 |       ratio         = y0[j] / scale[j];\n  262 |       yOnScale2    += ratio * ratio;\n  263 |       ratio         = yDot0[j] / scale[j];\n  264 |       yDotOnScale2 += ratio * ratio;\n  265 |     }\n  266 | \n  267 |     double h = ((yOnScale2 < 1.0e-10) || (yDotOnScale2 < 1.0e-10)) ?\n  268 |                1.0e-6 : (0.01 * FastMath.sqrt(yOnScale2 / yDotOnScale2));\n  269 |     if (! forward) {\n  270 |       h = -h;\n  271 |     }\n  272 | \n  273 |     // perform an Euler step using the preceding rough guess\n  274 |     for (int j = 0; j < y0.length; ++j) {\n  275 |       y1[j] = y0[j] + h * yDot0[j];\n  276 |     }\n  277 |     computeDerivatives(t0 + h, y1, yDot1);\n  278 | \n  279 |     // estimate the second derivative of the solution\n  280 |     double yDDotOnScale = 0;\n  281 |     for (int j = 0; j < scale.length; ++j) {\n  282 |       ratio         = (yDot1[j] - yDot0[j]) / scale[j];\n  283 |       yDDotOnScale += ratio * ratio;\n  284 |     }\n  285 |     yDDotOnScale = FastMath.sqrt(yDDotOnScale) / h;\n  286 | \n  287 |     // step size is computed such that\n  288 |     // h^order * max (||y'/tol||, ||y''/tol||) = 0.01\n  289 |     final double maxInv2 = FastMath.max(FastMath.sqrt(yDotOnScale2), yDDotOnScale);\n  290 |     final double h1 = (maxInv2 < 1.0e-15) ?\n  291 |                       FastMath.max(1.0e-6, 0.001 * FastMath.abs(h)) :\n  292 |                       FastMath.pow(0.01 / maxInv2, 1.0 / order);\n  293 |     h = FastMath.min(100.0 * FastMath.abs(h), h1);\n  294 |     h = FastMath.max(h, 1.0e-12 * FastMath.abs(t0));  // avoids cancellation when computing t1 - t0\n  295 |     if (h < getMinStep()) {\n  296 |       h = getMinStep();\n  297 |     }\n  298 |     if (h > getMaxStep()) {\n  299 |       h = getMaxStep();\n  300 |     }\n  301 |     if (! forward) {\n  302 |       h = -h;\n  303 |     }\n  304 | \n  305 |     return h;\n  306 | \n  307 |   }\n```\n\n## C12\nmethod: org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java (lines 276-279)\n```java\n  276 | @Override\n  277 |   protected StepInterpolator doCopy() {\n  278 |     return new DormandPrince853StepInterpolator(this);\n  279 |   }\n```\n\n## C13\nmethod: org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java (lines 105-114)\n```java\n  105 | public AdaptiveStepsizeIntegrator(final String name,\n  106 |                                     final double minStep, final double maxStep,\n  107 |                                     final double scalAbsoluteTolerance,\n  108 |                                     final double scalRelativeTolerance) {\n  109 | \n  110 |     super(name);\n  111 |     setStepSizeControl(minStep, maxStep, scalAbsoluteTolerance, scalRelativeTolerance);\n  112 |     resetInternalState();\n  113 | \n  114 |   }\n```\n\n## C14\nmethod: org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java (lines 340-342)\n```java\n  340 | public void setMinReduction(final double minReduction) {\n  341 |     this.minReduction = minReduction;\n  342 |   }\n```\n\n## C15\nmethod: org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java (lines 368-370)\n```java\n  368 | public double getMaxStep() {\n  369 |     return maxStep;\n  370 |   }\n```\n\n## C16\nmethod: org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java (lines 153-166)\n```java\n  153 | public void setStepSizeControl(final double minimalStep, final double maximalStep,\n  154 |                                  final double absoluteTolerance,\n  155 |                                  final double relativeTolerance) {\n  156 | \n  157 |       minStep     = FastMath.abs(minimalStep);\n  158 |       maxStep     = FastMath.abs(maximalStep);\n  159 |       initialStep = -1;\n  160 | \n  161 |       scalAbsoluteTolerance = absoluteTolerance;\n  162 |       scalRelativeTolerance = relativeTolerance;\n  163 |       vecAbsoluteTolerance  = null;\n  164 |       vecRelativeTolerance  = null;\n  165 | \n  166 |   }\n```\n\n## C17\nmethod: org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java (lines 404-445)\n```java\n  404 | @Override\n  405 |   protected void doFinalize() {\n  406 | \n  407 |     if (currentState == null) {\n  408 |       // we are finalizing an uninitialized instance\n  409 |       return;\n  410 |     }\n  411 | \n  412 |     double s;\n  413 |     final double[] yTmp = new double[currentState.length];\n  414 |     final double pT = getGlobalPreviousTime();\n  415 | \n  416 |     // k14\n  417 |     for (int j = 0; j < currentState.length; ++j) {\n  418 |       s = K14_01 * yDotK[0][j]  + K14_06 * yDotK[5][j]  + K14_07 * yDotK[6][j] +\n  419 |           K14_08 * yDotK[7][j]  + K14_09 * yDotK[8][j]  + K14_10 * yDotK[9][j] +\n  420 |           K14_11 * yDotK[10][j] + K14_12 * yDotK[11][j] + K14_13 * yDotK[12][j];\n  421 |       yTmp[j] = currentState[j] + h * s;\n  422 |     }\n  423 |     integrator.computeDerivatives(pT + C14 * h, yTmp, yDotKLast[0]);\n  424 | \n  425 |     // k15\n  426 |     for (int j = 0; j < currentState.length; ++j) {\n  427 |      s = K15_01 * yDotK[0][j]  + K15_06 * yDotK[5][j]  + K15_07 * yDotK[6][j] +\n  428 |          K15_08 * yDotK[7][j]  + K15_09 * yDotK[8][j]  + K15_10 * yDotK[9][j] +\n  429 |          K15_11 * yDotK[10][j] + K15_12 * yDotK[11][j] + K15_13 * yDotK[12][j] +\n  430 |          K15_14 * yDotKLast[0][j];\n  431 |      yTmp[j] = currentState[j] + h * s;\n  432 |     }\n  433 |     integrator.computeDerivatives(pT + C15 * h, yTmp, yDotKLast[1]);\n  434 | \n  435 |     // k16\n  436 |     for (int j = 0; j < currentState.length; ++j) {\n  437 |       s = K16_01 * yDotK[0][j]  + K16_06 * yDotK[5][j]  + K16_07 * yDotK[6][j] +\n  438 |           K16_08 * yDotK[7][j]  + K16_09 * yDotK[8][j]  + K16_10 * yDotK[9][j] +\n  439 |           K16_11 * yDotK[10][j] + K16_12 * yDotK[11][j] + K16_13 * yDotK[12][j] +\n  440 |           K16_14 * yDotKLast[0][j] +  K16_15 * yDotKLast[1][j];\n  441 |       yTmp[j] = currentState[j] + h * s;\n  442 |     }\n  443 |     integrator.computeDerivatives(pT + C16 * h, yTmp, yDotKLast[2]);\n  444 | \n  445 |   }\n```\n\n## C18\nmethod: org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java (lines 185-187)\n```java\n  185 | public void setSafety(final double safety) {\n  186 |     this.safety = safety;\n  187 |   }\n```\n\n## C19\nmethod: org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java (lines 217-223)\n```java\n  217 | public DormandPrince853Integrator(final double minStep, final double maxStep,\n  218 |                                     final double scalAbsoluteTolerance,\n  219 |                                     final double scalRelativeTolerance) {\n  220 |     super(METHOD_NAME, true, STATIC_C, STATIC_A, STATIC_B,\n  221 |           new DormandPrince853StepInterpolator(),\n  222 |           minStep, maxStep, scalAbsoluteTolerance, scalRelativeTolerance);\n  223 |   }\n```\n\n## C20\nmethod: org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java (lines 282-304)\n```java\n  282 | @Override\n  283 |   public void reinitialize(final AbstractIntegrator integrator,\n  284 |                            final double[] y, final double[][] yDotK, final boolean forward,\n  285 |                            final EquationsMapper primaryMapper,\n  286 |                            final EquationsMapper[] secondaryMappers) {\n  287 | \n  288 |     super.reinitialize(integrator, y, yDotK, forward, primaryMapper, secondaryMappers);\n  289 | \n  290 |     final int dimension = currentState.length;\n  291 | \n  292 |     yDotKLast = new double[3][];\n  293 |     for (int k = 0; k < yDotKLast.length; ++k) {\n  294 |       yDotKLast[k] = new double[dimension];\n  295 |     }\n  296 | \n  297 |     v = new double[7][];\n  298 |     for (int k = 0; k < v.length; ++k) {\n  299 |       v[k]  = new double[dimension];\n  300 |     }\n  301 | \n  302 |     vectorsInitialized = false;\n  303 | \n  304 |   }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 16912735544048830657,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "C02": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "C03": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "C04": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "C05": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "C06": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "C07": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "C08": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "C09": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "C10": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "C11": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "C12": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "C13": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "C14": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "C15": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "C16": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "C17": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "C18": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "C19": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "C20": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+     "label": "C05",
+     "reason": "The first-step estimate is returned at L294-L303 after only a clamp to min/max step, and L277 evaluates the derivative at t0 + h, so an overlarge initial h (from L267-L293) pushes evaluation past the integration end time.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       267,
+       277,
+       293,
+       294,
+       303
+      ],
+      "in_candidate": [
+       267,
+       277,
+       293,
+       294,
+       303
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+     "label": "C06",
+     "reason": "L244-L245 takes the initial step from initializeStep without checking it against the remaining span to t, and L262 then evaluates derivatives at stepStart + c*stepSize, which can exceed the end time.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       244,
+       245,
+       262
+      ],
+      "in_candidate": [
+       244,
+       245,
+       262
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       262
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+     "label": "C07",
+     "reason": "L157-L158 set maxStep to the raw |maximalStep| (1.0 here) with no relation to the integration span, so the step cap L298-L300 never limits the step to the 0.001 interval.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       157,
+       158,
+       298,
+       300
+      ],
+      "in_candidate": [
+       157,
+       158
+      ],
+      "outside_candidate": [
+       298,
+       300
+      ],
+      "sibling_candidate": [
+       298,
+       300
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "83879fdcfe591e4b6d2507d991f7431aeedaddb7f2a80df96947537992ecdbf0",
+     "cache_hit": false,
+     "cost_usd": 0.0016988,
+     "paid_usd": 0.0016988,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12418,
+      "output_tokens": 914,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 5.256,
+     "request_id": "req_011CheFgMXT9zafF7uJ7gR3Z",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C05\",\"C06\",\"C07\",\"C12\",\"C15\",\"C18\",\"C02\",\"C20\",\"C08\",\"C14\",\"C04\",\"C19\",\"C10\",\"C03\",\"C13\",\"C09\",\"C16\",\"C17\",\"C01\",\"C11\"],\"top3_reasons\":[{\"candidate\":\"C05\",\"reason\":\"The first-step estimate is returned at L294-L303 after only a clamp to min/max step, and L277 evaluates the derivative at t0 + h, so an overlarge initial h (from L267-L293) pushes evaluation past the integration end time.\"},{\"candidate\":\"C06\",\"reason\":\"L244-L245 takes the initial step from initializeStep without checking it against the remaining span to t, and L262 then evaluates derivatives at stepStart + c*stepSize, which can exceed the end time.\"},{\"candidate\":\"C07\",\"reason\":\"L157-L158 set maxStep to the raw |maximalStep| (1.0 here) with no relation to the integration span, so the step cap L298-L300 never limits the step to the 0.001 interval.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12418,
+    "output_tokens": 914
+   },
+   "cost_usd": 0.001699,
+   "paid_usd": 0.001699,
+   "latency_s": 5.256
+  },
+  {
+   "sample_index": 2,
+   "seed": 18229900179046690422,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "C02": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "C03": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "C04": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "C05": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "C06": "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "C07": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "C08": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "C09": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "C10": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "C11": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "C12": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "C13": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "C14": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "C15": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "C16": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "C17": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "C18": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "C19": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "C20": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+     "label": "C18",
+     "reason": "L294 forces h up to 1.0e-12*|t0| and L298-299 caps h at getMaxStep, but with t0=0 and a tiny interval the initial step is not bounded by the remaining interval, so the first step overshoots the end time (L277 evaluates at t0+h beyond end).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       277,
+       294,
+       298,
+       299
+      ],
+      "in_candidate": [
+       277,
+       294,
+       298,
+       299
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+     "label": "C11",
+     "reason": "L244-245 calls initializeStep and L282/L310-313 filter steps, yet the first accepted step is never clipped to the integration end t, so L262 evaluates derivatives past the end time.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       244,
+       245,
+       262,
+       282,
+       310,
+       313
+      ],
+      "in_candidate": [
+       244,
+       245,
+       262,
+       282,
+       310,
+       313
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       262
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+     "label": "C17",
+     "reason": "L217-222 constructs the integrator with minStep=0 and maxStep=+infinity passed straight through, so no sane step bound is imposed on the first step for this configuration.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       217,
+       222
+      ],
+      "in_candidate": [
+       217,
+       222
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "bd4c3010d863b931b07d87d60d8421560f7e7cc28f1a72fb8fc2f2ba0634632a",
+     "cache_hit": false,
+     "cost_usd": 0.0014133000000000001,
+     "paid_usd": 0.0014133000000000001,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12418,
+      "output_tokens": 343,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.411,
+     "request_id": "req_011CheFgjyZfEZpHGbDnGHix",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C18\",\"C11\",\"C17\",\"C16\",\"C02\",\"C12\",\"C01\",\"C03\",\"C09\",\"C15\",\"C10\",\"C05\",\"C08\",\"C20\",\"C04\",\"C19\",\"C13\",\"C07\",\"C06\",\"C14\"],\"top3_reasons\":[{\"candidate\":\"C18\",\"reason\":\"L294 forces h up to 1.0e-12*|t0| and L298-299 caps h at getMaxStep, but with t0=0 and a tiny interval the initial step is not bounded by the remaining interval, so the first step overshoots the end time (L277 evaluates at t0+h beyond end).\"},{\"candidate\":\"C11\",\"reason\":\"L244-245 calls initializeStep and L282/L310-313 filter steps, yet the first accepted step is never clipped to the integration end t, so L262 evaluates derivatives past the end time.\"},{\"candidate\":\"C17\",\"reason\":\"L217-222 constructs the integrator with minStep=0 and maxStep=+infinity passed straight through, so no sane step bound is imposed on the first step for this configuration.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12418,
+    "output_tokens": 343
+   },
+   "cost_usd": 0.001413,
+   "paid_usd": 0.001413,
+   "latency_s": 2.411
+  },
+  {
+   "sample_index": 3,
+   "seed": 12623345157295620887,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "C02": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "C03": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "C04": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "C05": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "C06": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "C07": "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "C08": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "C09": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "C10": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "C11": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "C12": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "C13": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "C14": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "C15": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "C16": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "C17": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "C18": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "C19": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "C20": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+     "label": "C08",
+     "reason": "The first-step value from initializeStep at L244-245 is used at L249 and L262 without being clamped to the remaining interval toward t, so the stage evaluations overshoot the end time (the test asserts t <= end at L194); the clamp check only appears after the first step, at L310-316.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       194,
+       244,
+       245,
+       249,
+       262,
+       310,
+       316
+      ],
+      "in_candidate": [
+       194,
+       244,
+       245,
+       249,
+       262,
+       310,
+       316
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       262
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+     "label": "C16",
+     "reason": "initializeStep bounds h only by min/max step and the 100*|h| growth at L293-300, never by the distance to the target time, so it returns a first step that can exceed end - start and triggers the overshoot the test catches.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       293,
+       300
+      ],
+      "in_candidate": [
+       293,
+       300
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+     "label": "C03",
+     "reason": "setStepSizeControl stores the user maxStep at L158 with no clamping and resets initialStep at L159, so the test's infinite maxStep at L183 leaves the upper bound unlimited for the first step.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       158,
+       159,
+       183
+      ],
+      "in_candidate": [
+       158,
+       159
+      ],
+      "outside_candidate": [
+       183
+      ],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "960256cb8cfd9a90d4e544642f61b8f0f2df36a6c51265e49e2da6b56ce45ca3",
+     "cache_hit": false,
+     "cost_usd": 0.0016803000000000002,
+     "paid_usd": 0.0016803000000000002,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12418,
+      "output_tokens": 877,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.5,
+     "request_id": "req_011CheFgvLR8MNRCrUucAdkB",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C08\",\"C16\",\"C03\",\"C20\",\"C01\",\"C15\",\"C10\",\"C17\",\"C12\",\"C11\",\"C19\",\"C02\",\"C07\",\"C13\",\"C04\",\"C05\",\"C06\",\"C09\",\"C14\",\"C18\"],\"top3_reasons\":[{\"candidate\":\"C08\",\"reason\":\"The first-step value from initializeStep at L244-245 is used at L249 and L262 without being clamped to the remaining interval toward t, so the stage evaluations overshoot the end time (the test asserts t <= end at L194); the clamp check only appears after the first step, at L310-316.\"},{\"candidate\":\"C16\",\"reason\":\"initializeStep bounds h only by min/max step and the 100*|h| growth at L293-300, never by the distance to the target time, so it returns a first step that can exceed end - start and triggers the overshoot the test catches.\"},{\"candidate\":\"C03\",\"reason\":\"setStepSizeControl stores the user maxStep at L158 with no clamping and resets initialStep at L159, so the test's infinite maxStep at L183 leaves the upper bound unlimited for the first step.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12418,
+    "output_tokens": 877
+   },
+   "cost_usd": 0.00168,
+   "paid_usd": 0.00168,
+   "latency_s": 4.5
+  },
+  {
+   "sample_index": 4,
+   "seed": 8992927388559197718,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "C02": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "C03": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "C04": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "C05": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "C06": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "C07": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "C08": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "C09": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "C10": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "C11": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "C12": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "C13": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "C14": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "C15": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "C16": "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "C17": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "C18": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "C19": "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)",
+    "C20": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#<init>(String,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#<init>(double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMinStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#getMaxStep()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853Integrator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853Integrator#getOrder()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#<init>(String,boolean,double[],double[][],double[],RungeKuttaStepInterpolator,double,double,double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setSafety(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMaxGrowth(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#setMinReduction(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doCopy()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#reinitialize(AbstractIntegrator,double[],double[][],boolean,EquationsMapper,EquationsMapper[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#doFinalize()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#nextAfter(double,double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>(DormandPrince853StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#storeTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/DormandPrince853StepInterpolator.java::org.apache.commons.math.ode.nonstiff.DormandPrince853StepInterpolator#<init>()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/RungeKuttaStepInterpolator.java::org.apache.commons.math.ode.nonstiff.RungeKuttaStepInterpolator#<init>(RungeKuttaStepInterpolator)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+     "label": "C17",
+     "reason": "L294-L303 clamps the first step only by min/max step and the 1e-12*|t0| floor, never by the remaining integration span toward end, so the first trial step can overshoot the target time as the test detects.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       294,
+       303
+      ],
+      "in_candidate": [
+       294,
+       303
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/EmbeddedRungeKuttaIntegrator.java::org.apache.commons.math.ode.nonstiff.EmbeddedRungeKuttaIntegrator#integrate(ExpandableStatefulODE,double)",
+     "label": "C12",
+     "reason": "L244-L245 takes hNew straight from initializeStep and L262 evaluates derivatives at stepStart + c[k-1]*stepSize without checking that the step stays within t, so the overshoot reaches computeDerivatives.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       244,
+       245,
+       262
+      ],
+      "in_candidate": [
+       244,
+       245,
+       262
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       262
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setStepSizeControl(double,double,double,double)",
+     "label": "C07",
+     "reason": "L157-L158 set minStep and maxStep from the arguments with FastMath.abs, and with maximalStep=Infinity in the test (passed through the constructor) the upper bound on the first step is effectively unlimited.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       157,
+       158
+      ],
+      "in_candidate": [
+       157,
+       158
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "deaa88041e78548358fc05f5cb3338640d0b78e664f79b66a5a00e2009be37f5",
+     "cache_hit": false,
+     "cost_usd": 0.0016868000000000002,
+     "paid_usd": 0.0016868000000000002,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12418,
+      "output_tokens": 890,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.825,
+     "request_id": "req_011CheFhFfzmfUrYki5qraQi",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C17\",\"C12\",\"C07\",\"C14\",\"C09\",\"C05\",\"C20\",\"C13\",\"C18\",\"C02\",\"C03\",\"C06\",\"C01\",\"C08\",\"C10\",\"C11\",\"C15\",\"C16\",\"C04\",\"C19\"],\"top3_reasons\":[{\"candidate\":\"C17\",\"reason\":\"L294-L303 clamps the first step only by min/max step and the 1e-12*|t0| floor, never by the remaining integration span toward end, so the first trial step can overshoot the target time as the test detects.\"},{\"candidate\":\"C12\",\"reason\":\"L244-L245 takes hNew straight from initializeStep and L262 evaluates derivatives at stepStart + c[k-1]*stepSize without checking that the step stays within t, so the overshoot reaches computeDerivatives.\"},{\"candidate\":\"C07\",\"reason\":\"L157-L158 set minStep and maxStep from the arguments with FastMath.abs, and with maximalStep=Infinity in the test (passed through the constructor) the upper bound on the first step is effectively unlimited.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12418,
+    "output_tokens": 890
+   },
+   "cost_usd": 0.001687,
+   "paid_usd": 0.001687,
+   "latency_s": 4.825
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 5,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 62090,
+  "output_tokens": 3919,
+  "cost_usd": 0.008168,
+  "paid_usd_this_run": 0.008168,
+  "latency_s": 21.656,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

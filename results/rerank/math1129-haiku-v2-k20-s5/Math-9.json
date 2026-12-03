@@ -1,0 +1,1408 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "math1129-haiku-v2-k20-s5",
+ "bug_id": "Math-9",
+ "input_sha256": "e931f19131e9797faf901c6b533d6f52c0265c74beee9f9ffd629f79def12611",
+ "status": "complete",
+ "created_at": "2026-12-03T05:25:16Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 8731,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()": 1.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()": 12.6,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()": 6.8,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()": 7.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)": 4.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)": 2.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()": 11.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)": 7.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)": 8.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)": 4.6,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)": 10.4,
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)": 10.4,
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)": 10.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)": 12.0,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)": 13.2,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()": 19.6,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])": 17.6,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])": 18.0,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])": 17.0,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)": 17.2
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()": 0.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()": 1.8547236990991407,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()": 3.6000000000000005,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()": 3.0983866769659336,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)": 1.5491933384829668,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)": 0.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()": 1.9390719429665317,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)": 1.4696938456699067,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)": 1.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)": 1.7435595774162693,
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)": 3.6660605559646715,
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)": 4.1182520563948,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)": 1.8973665961010275,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)": 3.059411708155671,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])": 1.019803902718557,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])": 2.0976176963403033,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])": 1.2649110640673518,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)": 0.4
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.6758,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 14421068340203895406,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "C02": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "C03": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "C04": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "C06": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "C07": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "C08": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C09": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "C11": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "C13": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "C15": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "C18": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+     "label": "C01",
+     "reason": "L87 builds the reversed line by computing zero.subtract(direction) and passing it to a new Line, so the reverted direction is recomputed via subtraction with rounding error instead of being the exact negation of the original direction.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       87
+      ],
+      "in_candidate": [
+       87
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+     "label": "C16",
+     "reason": "L74 subtracts p1 from p2 to form delta and L79 renormalizes it into direction, so the stored direction loses precision that the test's exact-negation expectation at L144 does not tolerate.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       74,
+       79,
+       144
+      ],
+      "in_candidate": [
+       74,
+       79
+      ],
+      "outside_candidate": [
+       144
+      ],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+     "label": "C05",
+     "reason": "L55 delegates all construction to reset, so the Line constructor is where the reverted line's direction is derived from the rounded two-point input.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       55
+      ],
+      "in_candidate": [
+       55
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "a44b896d1c59fc777a6a6ee894d96ee795033b3b195e79e4148b2645f6daf5c8",
+     "cache_hit": false,
+     "cost_usd": 0.0013042000000000002,
+     "paid_usd": 0.0013042000000000002,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8827,
+      "output_tokens": 843,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.709,
+     "request_id": "req_011CheEd4yLneH7TBBCGXM9A",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C01\",\"C16\",\"C05\",\"C17\",\"C14\",\"C15\",\"C20\",\"C12\",\"C13\",\"C18\",\"C19\",\"C09\",\"C10\",\"C03\",\"C11\",\"C02\",\"C06\",\"C07\",\"C08\",\"C04\"],\"top3_reasons\":[{\"candidate\":\"C01\",\"reason\":\"L87 builds the reversed line by computing zero.subtract(direction) and passing it to a new Line, so the reverted direction is recomputed via subtraction with rounding error instead of being the exact negation of the original direction.\"},{\"candidate\":\"C16\",\"reason\":\"L74 subtracts p1 from p2 to form delta and L79 renormalizes it into direction, so the stored direction loses precision that the test's exact-negation expectation at L144 does not tolerate.\"},{\"candidate\":\"C05\",\"reason\":\"L55 delegates all construction to reset, so the Line constructor is where the reverted line's direction is derived from the rounded two-point input.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8827,
+    "output_tokens": 843
+   },
+   "cost_usd": 0.001304,
+   "paid_usd": 0.001304,
+   "latency_s": 4.709,
+   "prompt_text": "Bug: Math-9 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.geometry.euclidean.threed.LineTest::testRevert\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: arrays first differed at element [0]; expected:<0.028581782127907646> but was:<0.028581782243293483>\n\tat org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:50)\n\tat org.junit.Assert.assertArrayEquals(Assert.java:419)\n\tat org.junit.Assert.assertArrayEquals(Assert.java:430)\n\tat org.apache.commons.math3.geometry.euclidean.threed.LineTest.testRevert(LineTest.java:144)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  132 | @Test\n  133 |     public void testRevert() {\n  134 |         \n  135 |         // setup\n  136 |         Line line = new Line(new Vector3D(1653345.6696423641, 6170370.041579291, 90000),\n  137 |                              new Vector3D(1650757.5050732433, 6160710.879908984, 0.9));\n  138 |         Vector3D expected = line.getDirection().negate();\n  139 | \n  140 |         // action\n  141 |         Line reverted = line.revert();\n  142 | \n  143 |         // verify\n>>144 |         Assert.assertArrayEquals(expected.toArray(), reverted.getDirection().toArray(), 0);\n  145 | \n  146 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Line#revert()\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java (lines 86-89)\n```java\n  86 | public Line revert() {\n  87 |         final Line reverted = new Line(zero, zero.subtract(direction));\n  88 |         return reverted;\n  89 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 163-185)\n```java\n  163 | public static UnivariateDifferentiableFunction add(final UnivariateDifferentiableFunction ... f) {\n  164 |         return new UnivariateDifferentiableFunction() {\n  165 | \n  166 |             /** {@inheritDoc} */\n  167 |             public double value(final double t) {\n  168 |                 double r = f[0].value(t);\n  169 |                 for (int i = 1; i < f.length; i++) {\n  170 |                     r += f[i].value(t);\n  171 |                 }\n  172 |                 return r;\n  173 |             }\n  174 | \n  175 |             /** {@inheritDoc} */\n  176 |             public DerivativeStructure value(final DerivativeStructure t) {\n  177 |                 DerivativeStructure r = f[0].value(t);\n  178 |                 for (int i = 1; i < f.length; i++) {\n  179 |                     r = r.add(f[i].value(t));\n  180 |                 }\n  181 |                 return r;\n  182 |             }\n  183 | \n  184 |         };\n  185 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)\nfile: src/main/java/org/apache/commons/math3/util/MathArrays.java (lines 851-905)\n```java\n  851 | public static double linearCombination(final double a1, final double b1,\n  852 |                                            final double a2, final double b2) {\n  853 | \n  854 |         // the code below is split in many additions/subtractions that may\n  855 |         // appear redundant. However, they should NOT be simplified, as they\n  856 |         // use IEEE754 floating point arithmetic rounding properties.\n  857 |         // as an example, the expression \"ca1 - (ca1 - a1)\" is NOT the same as \"a1\"\n  858 |         // The variable naming conventions are that xyzHigh contains the most significant\n  859 |         // bits of xyz and xyzLow contains its least significant bits. So theoretically\n  860 |         // xyz is the sum xyzHigh + xyzLow, but in many cases below, this sum cannot\n  861 |         // be represented in only one double precision number so we preserve two numbers\n  862 |         // to hold it as long as we can, combining the high and low order bits together\n  863 |         // only at the end, after cancellation may have occurred on high order bits\n  864 | \n  865 |         // split a1 and b1 as two 26 bits numbers\n  866 |         final double ca1        = SPLIT_FACTOR * a1;\n  867 |         final double a1High     = ca1 - (ca1 - a1);\n  868 |         final double a1Low      = a1 - a1High;\n  869 |         final double cb1        = SPLIT_FACTOR * b1;\n  870 |         final double b1High     = cb1 - (cb1 - b1);\n  871 |         final double b1Low      = b1 - b1High;\n  872 | \n  873 |         // accurate multiplication a1 * b1\n  874 |         final double prod1High  = a1 * b1;\n  875 |         final double prod1Low   = a1Low * b1Low - (((prod1High - a1High * b1High) - a1Low * b1High) - a1High * b1Low);\n  876 | \n  877 |         // split a2 and b2 as two 26 bits numbers\n  878 |         final double ca2        = SPLIT_FACTOR * a2;\n  879 |         final double a2High     = ca2 - (ca2 - a2);\n  880 |         final double a2Low      = a2 - a2High;\n  881 |         final double cb2        = SPLIT_FACTOR * b2;\n  882 |         final double b2High     = cb2 - (cb2 - b2);\n  883 |         final double b2Low      = b2 - b2High;\n  884 | \n  885 |         // accurate multiplication a2 * b2\n  886 |         final double prod2High  = a2 * b2;\n  887 |         final double prod2Low   = a2Low * b2Low - (((prod2High - a2High * b2High) - a2Low * b2High) - a2High * b2Low);\n  888 | \n  889 |         // accurate addition a1 * b1 + a2 * b2\n  890 |         final double s12High    = prod1High + prod2High;\n  891 |         final double s12Prime   = s12High - prod2High;\n  892 |         final double s12Low     = (prod2High - (s12High - s12Prime)) + (prod1High - s12Prime);\n  893 | \n  894 |         // final rounding, s12 may have suffered many cancellations, we try\n  895 |         // to recover some bits from the extra words we have saved up to now\n  896 |         double result = s12High + (prod1Low + prod2Low + s12Low);\n  897 | \n  898 |         if (Double.isNaN(result)) {\n  899 |             // either we have split infinite numbers or some coefficients were NaNs,\n  900 |             // just rely on the naive implementation and let IEEE754 handle this\n  901 |             result = a1 * b1 + a2 * b2;\n  902 |         }\n  903 | \n  904 |         return result;\n  905 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.analysis.FunctionUtils#<init>()\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 40-40)\n```java\n  40 | private FunctionUtils() {}\n```\n\n## C05\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java (lines 54-56)\n```java\n  54 | public Line(final Vector3D p1, final Vector3D p2) throws MathIllegalArgumentException {\n  55 |         reset(p1, p2);\n  56 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 342-355)\n```java\n  342 | public static MultivariateFunction collector(final BivariateFunction combiner,\n  343 |                                                  final UnivariateFunction f,\n  344 |                                                  final double initialValue) {\n  345 |         return new MultivariateFunction() {\n  346 |             /** {@inheritDoc} */\n  347 |             public double value(double[] point) {\n  348 |                 double result = combiner.value(initialValue, f.value(point[0]));\n  349 |                 for (int i = 1; i < point.length; i++) {\n  350 |                     result = combiner.value(result, f.value(point[i]));\n  351 |                 }\n  352 |                 return result;\n  353 |             }\n  354 |         };\n  355 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 194-220)\n```java\n  194 | @Deprecated\n  195 |     public static DifferentiableUnivariateFunction add(final DifferentiableUnivariateFunction ... f) {\n  196 |         return new DifferentiableUnivariateFunction() {\n  197 |             /** {@inheritDoc} */\n  198 |             public double value(double x) {\n  199 |                 double r = f[0].value(x);\n  200 |                 for (int i = 1; i < f.length; i++) {\n  201 |                     r += f[i].value(x);\n  202 |                 }\n  203 |                 return r;\n  204 |             }\n  205 | \n  206 |             /** {@inheritDoc} */\n  207 |             public UnivariateFunction derivative() {\n  208 |                 return new UnivariateFunction() {\n  209 |                     /** {@inheritDoc} */\n  210 |                     public double value(double x) {\n  211 |                         double r = f[0].derivative().value(x);\n  212 |                         for (int i = 1; i < f.length; i++) {\n  213 |                             r += f[i].derivative().value(x);\n  214 |                         }\n  215 |                         return r;\n  216 |                     }\n  217 |                 };\n  218 |             }\n  219 |         };\n  220 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 143-154)\n```java\n  143 | public static UnivariateFunction add(final UnivariateFunction ... f) {\n  144 |         return new UnivariateFunction() {\n  145 |             /** {@inheritDoc} */\n  146 |             public double value(double x) {\n  147 |                 double r = f[0].value(x);\n  148 |                 for (int i = 1; i < f.length; i++) {\n  149 |                     r += f[i].value(x);\n  150 |                 }\n  151 |                 return r;\n  152 |             }\n  153 |         };\n  154 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java (lines 95-99)\n```java\n  95 | public Vector3D(double x, double y, double z) {\n  96 |         this.x = x;\n  97 |         this.y = y;\n  98 |         this.z = z;\n  99 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java (lines 452-455)\n```java\n  452 | public double dotProduct(final Vector<Euclidean3D> v) {\n  453 |         final Vector3D v3 = (Vector3D) v;\n  454 |         return MathArrays.linearCombination(x, v3.x, y, v3.y, z, v3.z);\n  455 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)\nfile: src/main/java/org/apache/commons/math3/util/MathArrays.java (lines 930-1002)\n```java\n   930 | public static double linearCombination(final double a1, final double b1,\n   931 |                                            final double a2, final double b2,\n   932 |                                            final double a3, final double b3) {\n   933 | \n   934 |         // the code below is split in many additions/subtractions that may\n   935 |         // appear redundant. However, they should NOT be simplified, as they\n   936 |         // do use IEEE754 floating point arithmetic rounding properties.\n   937 |         // as an example, the expression \"ca1 - (ca1 - a1)\" is NOT the same as \"a1\"\n   938 |         // The variables naming conventions are that xyzHigh contains the most significant\n   939 |         // bits of xyz and xyzLow contains its least significant bits. So theoretically\n   940 |         // xyz is the sum xyzHigh + xyzLow, but in many cases below, this sum cannot\n   941 |         // be represented in only one double precision number so we preserve two numbers\n   942 |         // to hold it as long as we can, combining the high and low order bits together\n   943 |         // only at the end, after cancellation may have occurred on high order bits\n   944 | \n   945 |         // split a1 and b1 as two 26 bits numbers\n   946 |         final double ca1        = SPLIT_FACTOR * a1;\n   947 |         final double a1High     = ca1 - (ca1 - a1);\n   948 |         final double a1Low      = a1 - a1High;\n   949 |         final double cb1        = SPLIT_FACTOR * b1;\n   950 |         final double b1High     = cb1 - (cb1 - b1);\n   951 |         final double b1Low      = b1 - b1High;\n   952 | \n   953 |         // accurate multiplication a1 * b1\n   954 |         final double prod1High  = a1 * b1;\n   955 |         final double prod1Low   = a1Low * b1Low - (((prod1High - a1High * b1High) - a1Low * b1High) - a1High * b1Low);\n   956 | \n   957 |         // split a2 and b2 as two 26 bits numbers\n   958 |         final double ca2        = SPLIT_FACTOR * a2;\n   959 |         final double a2High     = ca2 - (ca2 - a2);\n   960 |         final double a2Low      = a2 - a2High;\n   961 |         final double cb2        = SPLIT_FACTOR * b2;\n   962 |         final double b2High     = cb2 - (cb2 - b2);\n   963 |         final double b2Low      = b2 - b2High;\n   964 | \n   965 |         // accurate multiplication a2 * b2\n   966 |         final double prod2High  = a2 * b2;\n   967 |         final double prod2Low   = a2Low * b2Low - (((prod2High - a2High * b2High) - a2Low * b2High) - a2High * b2Low);\n   968 | \n   969 |         // split a3 and b3 as two 26 bits numbers\n   970 |         final double ca3        = SPLIT_FACTOR * a3;\n   971 |         final double a3High     = ca3 - (ca3 - a3);\n   972 |         final double a3Low      = a3 - a3High;\n   973 |         final double cb3        = SPLIT_FACTOR * b3;\n   974 |         final double b3High     = cb3 - (cb3 - b3);\n   975 |         final double b3Low      = b3 - b3High;\n   976 | \n   977 |         // accurate multiplication a3 * b3\n   978 |         final double prod3High  = a3 * b3;\n   979 |         final double prod3Low   = a3Low * b3Low - (((prod3High - a3High * b3High) - a3Low * b3High) - a3High * b3Low);\n   980 | \n   981 |         // accurate addition a1 * b1 + a2 * b2\n   982 |         final double s12High    = prod1High + prod2High;\n   983 |         final double s12Prime   = s12High - prod2High;\n   984 |         final double s12Low     = (prod2High - (s12High - s12Prime)) + (prod1High - s12Prime);\n   985 | \n   986 |         // accurate addition a1 * b1 + a2 * b2 + a3 * b3\n   987 |         final double s123High   = s12High + prod3High;\n   988 |         final double s123Prime  = s123High - prod3High;\n   989 |         final double s123Low    = (prod3High - (s123High - s123Prime)) + (s12High - s123Prime);\n   990 | \n   991 |         // final rounding, s123 may have suffered many cancellations, we try\n   992 |         // to recover some bits from the extra words we have saved up to now\n   993 |         double result = s123High + (prod1Low + prod2Low + prod3Low + s12Low + s123Low);\n   994 | \n   995 |         if (Double.isNaN(result)) {\n   996 |             // either we have split infinite numbers or some coefficients were NaNs,\n   997 |             // just rely on the naive implementation and let IEEE754 handle this\n   998 |             result = a1 * b1 + a2 * b2 + a3 * b3;\n   999 |         }\n  1000 | \n  1001 |         return result;\n  1002 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java (lines 137-141)\n```java\n  137 | public Vector3D(double a, Vector3D u) {\n  138 |         this.x = a * u.x;\n  139 |         this.y = a * u.y;\n  140 |         this.z = a * u.z;\n  141 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java (lines 247-250)\n```java\n  247 | public double getNormSq() {\n  248 |         // there are no cancellation problems here, so we use the straightforward formula\n  249 |         return x * x + y * y + z * z;\n  250 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java (lines 373-375)\n```java\n  373 | public Vector3D negate() {\n  374 |         return new Vector3D(-x, -y, -z);\n  375 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java (lines 94-96)\n```java\n  94 | public Vector3D getDirection() {\n  95 |         return direction;\n  96 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java (lines 73-81)\n```java\n  73 | public void reset(final Vector3D p1, final Vector3D p2) throws MathIllegalArgumentException {\n  74 |         final Vector3D delta = p2.subtract(p1);\n  75 |         final double norm2 = delta.getNormSq();\n  76 |         if (norm2 == 0.0) {\n  77 |             throw new MathIllegalArgumentException(LocalizedFormats.ZERO_NORM);\n  78 |         }\n  79 |         this.direction = new Vector3D(1.0 / FastMath.sqrt(norm2), delta);\n  80 |         zero = new Vector3D(1.0, p1, -p1.dotProduct(delta) / norm2, delta);\n  81 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java (lines 285-288)\n```java\n  285 | public Vector3D subtract(final Vector<Euclidean3D> v) {\n  286 |         final Vector3D v3 = (Vector3D) v;\n  287 |         return new Vector3D(x - v3.x, y - v3.y, z - v3.z);\n  288 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.util.FastMath#sqrt(double)\nfile: src/main/java/org/apache/commons/math3/util/FastMath.java (lines 378-380)\n```java\n  378 | public static double sqrt(final double a) {\n  379 |         return Math.sqrt(a);\n  380 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java (lines 221-223)\n```java\n  221 | public double[] toArray() {\n  222 |         return new double[] { x, y, z };\n  223 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java (lines 151-155)\n```java\n  151 | public Vector3D(double a1, Vector3D u1, double a2, Vector3D u2) {\n  152 |         this.x = MathArrays.linearCombination(a1, u1.x, a2, u2.x);\n  153 |         this.y = MathArrays.linearCombination(a1, u1.y, a2, u2.y);\n  154 |         this.z = MathArrays.linearCombination(a1, u1.z, a2, u2.z);\n  155 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 5063721526922154479,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "C03": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "C06": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "C08": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "C09": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "C12": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "C13": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "C14": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C15": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "C16": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "C18": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+     "label": "C20",
+     "reason": "revert() at L87 builds the reversed line from zero and zero.subtract(direction) rather than a point and its opposite direction, so the reverted direction is derived from a point-difference that loses precision, which matches the small mismatch in the direction vector.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       87
+      ],
+      "in_candidate": [
+       87
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+     "label": "C02",
+     "reason": "reset at L74-L79 computes delta = p2 - p1 and normalizes it with 1.0/sqrt(norm2), so any imprecision in the delta construction feeds directly into the stored direction checked by the test.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       74,
+       79
+      ],
+      "in_candidate": [
+       74,
+       79
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+     "label": "C08",
+     "reason": "The six-argument linearCombination at L946-L1001 is the extended-precision helper used in the path that computes the direction-related arithmetic, so an error in its compensated summation could produce the 1e-10 discrepancy.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       946,
+       1001
+      ],
+      "in_candidate": [
+       946,
+       1001
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "c7aa41a7f1b70c8a47a601eada65b154dbe2e33bbfd36238ebc527fdacd38bad",
+     "cache_hit": false,
+     "cost_usd": 0.0010562,
+     "paid_usd": 0.0010562,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8827,
+      "output_tokens": 347,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.809,
+     "request_id": "req_011CheEdRBXBjNRkVuZUX2zV",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C20\",\"C02\",\"C08\",\"C16\",\"C05\",\"C01\",\"C19\",\"C11\",\"C03\",\"C12\",\"C17\",\"C07\",\"C13\",\"C04\",\"C06\",\"C09\",\"C10\",\"C14\",\"C15\",\"C18\"],\"top3_reasons\":[{\"candidate\":\"C20\",\"reason\":\"revert() at L87 builds the reversed line from zero and zero.subtract(direction) rather than a point and its opposite direction, so the reverted direction is derived from a point-difference that loses precision, which matches the small mismatch in the direction vector.\"},{\"candidate\":\"C02\",\"reason\":\"reset at L74-L79 computes delta = p2 - p1 and normalizes it with 1.0/sqrt(norm2), so any imprecision in the delta construction feeds directly into the stored direction checked by the test.\"},{\"candidate\":\"C08\",\"reason\":\"The six-argument linearCombination at L946-L1001 is the extended-precision helper used in the path that computes the direction-related arithmetic, so an error in its compensated summation could produce the 1e-10 discrepancy.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8827,
+    "output_tokens": 347
+   },
+   "cost_usd": 0.001056,
+   "paid_usd": 0.001056,
+   "latency_s": 2.809
+  },
+  {
+   "sample_index": 2,
+   "seed": 14185975562646753672,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "C02": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "C03": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "C06": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C07": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "C09": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "C10": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "C15": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "C18": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+     "label": "C20",
+     "reason": "L87 rebuilds the reverted line from zero and zero.subtract(direction), a cancellation-prone point pair with large coordinates, so the reverted direction loses precision (L88 returns it unchanged).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       87,
+       88
+      ],
+      "in_candidate": [
+       87,
+       88
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+     "label": "C12",
+     "reason": "L74 computes delta = p2.subtract(p1) and L79 normalizes it, so the direction inherits the rounding error of the subtraction of large coordinates, which the constructor path used by revert then propagates.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       74,
+       79
+      ],
+      "in_candidate": [
+       74,
+       79
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+     "label": "C01",
+     "reason": "L55 delegates entirely to reset, so any precision loss in the direction computation is passed straight through the constructor used by revert.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       55
+      ],
+      "in_candidate": [
+       55
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "a9eff5cd0bd56ac657ae07e1a09a634835a831f4197890794784140f1abc2ae0",
+     "cache_hit": false,
+     "cost_usd": 0.0012932,
+     "paid_usd": 0.0012932,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8827,
+      "output_tokens": 821,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.489,
+     "request_id": "req_011CheEddBaWdYY2bLAwcZhC",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C20\",\"C12\",\"C01\",\"C08\",\"C03\",\"C05\",\"C04\",\"C16\",\"C11\",\"C17\",\"C19\",\"C14\",\"C07\",\"C15\",\"C02\",\"C06\",\"C09\",\"C10\",\"C18\",\"C13\"],\"top3_reasons\":[{\"candidate\":\"C20\",\"reason\":\"L87 rebuilds the reverted line from zero and zero.subtract(direction), a cancellation-prone point pair with large coordinates, so the reverted direction loses precision (L88 returns it unchanged).\"},{\"candidate\":\"C12\",\"reason\":\"L74 computes delta = p2.subtract(p1) and L79 normalizes it, so the direction inherits the rounding error of the subtraction of large coordinates, which the constructor path used by revert then propagates.\"},{\"candidate\":\"C01\",\"reason\":\"L55 delegates entirely to reset, so any precision loss in the direction computation is passed straight through the constructor used by revert.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8827,
+    "output_tokens": 821
+   },
+   "cost_usd": 0.001293,
+   "paid_usd": 0.001293,
+   "latency_s": 4.489
+  },
+  {
+   "sample_index": 3,
+   "seed": 10576341136113730642,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "C03": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C06": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "C09": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "C14": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "C15": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "C18": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+     "label": "C07",
+     "reason": "L87 rebuilds the reversed line through the constructor using zero.subtract(direction) instead of directly negating the direction, so the test's exact comparison against direction.negate() fails when zero is large and rounding is introduced.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       87
+      ],
+      "in_candidate": [
+       87
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+     "label": "C16",
+     "reason": "L74 computes delta = p2.subtract(p1) with p1 at a large offset, and L79 normalizes that cancellation-prone delta, which can perturb the direction that revert() depends on.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       74,
+       79
+      ],
+      "in_candidate": [
+       74,
+       79
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+     "label": "C20",
+     "reason": "L287 performs component-wise subtraction of large coordinates, which is the operation producing the rounding error that revert() passes into the new line.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       287
+      ],
+      "in_candidate": [
+       287
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "72cdcf99c1eb9d993ad49f9301720d23ca291d1faa972ec4a5ab680b287076b0",
+     "cache_hit": false,
+     "cost_usd": 0.0012587,
+     "paid_usd": 0.0012587,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8827,
+      "output_tokens": 752,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.252,
+     "request_id": "req_011CheEdxMzYiscYud9EBmTB",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C07\",\"C16\",\"C20\",\"C01\",\"C11\",\"C10\",\"C02\",\"C04\",\"C03\",\"C06\",\"C17\",\"C08\",\"C18\",\"C12\",\"C15\",\"C05\",\"C09\",\"C14\",\"C19\",\"C13\"],\"top3_reasons\":[{\"candidate\":\"C07\",\"reason\":\"L87 rebuilds the reversed line through the constructor using zero.subtract(direction) instead of directly negating the direction, so the test's exact comparison against direction.negate() fails when zero is large and rounding is introduced.\"},{\"candidate\":\"C16\",\"reason\":\"L74 computes delta = p2.subtract(p1) with p1 at a large offset, and L79 normalizes that cancellation-prone delta, which can perturb the direction that revert() depends on.\"},{\"candidate\":\"C20\",\"reason\":\"L287 performs component-wise subtraction of large coordinates, which is the operation producing the rounding error that revert() passes into the new line.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8827,
+    "output_tokens": 752
+   },
+   "cost_usd": 0.001259,
+   "paid_usd": 0.001259,
+   "latency_s": 4.252
+  },
+  {
+   "sample_index": 4,
+   "seed": 4470336239611049640,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "C03": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C04": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "C06": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "C09": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "C13": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "C15": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "C16": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "C17": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "C18": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getDirection()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#negate()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#subtract(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D,double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#dotProduct(Vector)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#linearCombination(double,double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#getNormSq()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#toArray()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Vector3D.java::org.apache.commons.math3.geometry.euclidean.threed.Vector3D#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#revert()",
+     "label": "C19",
+     "reason": "L87 computes the reverted line as new Line(zero, zero.subtract(direction)), using zero minus direction as the second point, which is not the negated direction and loses precision relative to the expected direction.current negation (the test expects the direction to be exactly the negated direction, but L87 builds a new point-based line whose normalized direction differs slightly).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       87
+      ],
+      "in_candidate": [
+       87
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#reset(Vector3D,Vector3D)",
+     "label": "C02",
+     "reason": "L79 normalizes delta by 1.0/FastMath.sqrt(norm2) and L80 computes zero via a linear combination, so the stored direction depends on this reset path and small rounding differences here propagate into the reverted direction tested at L144.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       79,
+       80,
+       144
+      ],
+      "in_candidate": [
+       79,
+       80
+      ],
+      "outside_candidate": [
+       144
+      ],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#<init>(Vector3D,Vector3D)",
+     "label": "C20",
+     "reason": "L55 delegates all construction to reset, so the Line built from the reverted points inherits the rounding behavior of the reset computation in the test's line setup at L136-137.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       55,
+       136,
+       137
+      ],
+      "in_candidate": [
+       55
+      ],
+      "outside_candidate": [
+       136,
+       137
+      ],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "73812f9f31ebfb2a4d67deb44c3a7db4096d52a2c8d423874de6e55b4f30c7dd",
+     "cache_hit": false,
+     "cost_usd": 0.0010682,
+     "paid_usd": 0.0010682,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8827,
+      "output_tokens": 371,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.497,
+     "request_id": "req_011CheEeGdbGSzX1Ewrx4vne",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C19\",\"C02\",\"C20\",\"C09\",\"C11\",\"C07\",\"C06\",\"C12\",\"C14\",\"C13\",\"C16\",\"C10\",\"C01\",\"C08\",\"C18\",\"C03\",\"C04\",\"C05\",\"C15\",\"C17\"],\"top3_reasons\":[{\"candidate\":\"C19\",\"reason\":\"L87 computes the reverted line as new Line(zero, zero.subtract(direction)), using zero minus direction as the second point, which is not the negated direction and loses precision relative to the expected direction.current negation (the test expects the direction to be exactly the negated direction, but L87 builds a new point-based line whose normalized direction differs slightly).\"},{\"candidate\":\"C02\",\"reason\":\"L79 normalizes delta by 1.0/FastMath.sqrt(norm2) and L80 computes zero via a linear combination, so the stored direction depends on this reset path and small rounding differences here propagate into the reverted direction tested at L144.\"},{\"candidate\":\"C20\",\"reason\":\"L55 delegates all construction to reset, so the Line built from the reverted points inherits the rounding behavior of the reset computation in the test's line setup at L136-137.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8827,
+    "output_tokens": 371
+   },
+   "cost_usd": 0.001068,
+   "paid_usd": 0.001068,
+   "latency_s": 2.497
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 44135,
+  "output_tokens": 3134,
+  "cost_usd": 0.00598,
+  "paid_usd_this_run": 0.00598,
+  "latency_s": 18.756,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

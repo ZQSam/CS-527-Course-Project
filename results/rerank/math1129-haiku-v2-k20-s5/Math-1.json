@@ -1,0 +1,1460 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "math1129-haiku-v2-k20-s5",
+ "bug_id": "Math-1",
+ "input_sha256": "05e2fe76ab1759834fe3ec2e2f4bb9d87b0614744fca30eec2866e218272a98c",
+ "status": "complete",
+ "created_at": "2026-12-03T05:23:16Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+   "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+   "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)"
+  ],
+  "estimated_tokens": 8128,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+   "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+   "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+   "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()": 16.0,
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()": 15.0,
+   "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)": 5.2,
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)": 14.4,
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)": 1.8,
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)": 4.0,
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)": 1.2,
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)": 3.0,
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)": 15.2,
+   "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)": 16.0,
+   "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])": 11.2,
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()": 12.8,
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()": 12.4,
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()": 15.4,
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()": 15.4,
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])": 9.8,
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()": 12.8,
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()": 14.2,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)": 6.4,
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)": 7.8
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()": 1.7888543819998317,
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()": 1.8973665961010275,
+   "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)": 0.39999999999999997,
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)": 4.223742416388575,
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)": 0.4,
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)": 0.0,
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)": 0.4,
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)": 0.0,
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)": 1.7204650534085253,
+   "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)": 3.1622776601683795,
+   "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])": 1.8330302779823362,
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()": 4.707440918375928,
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()": 3.8781438859330635,
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()": 2.65329983228432,
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()": 4.8,
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])": 2.5612496949731396,
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()": 4.261455150532504,
+   "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()": 4.445222154178574,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)": 1.9390719429665315
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.5558,
+   "top1_agreement": 0.8,
+   "top1_mode": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 8442907948748734012,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "C02": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "C03": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "C04": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "C05": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "C06": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "C07": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "C08": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C09": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "C10": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "C11": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C12": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "C13": "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "C14": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "C15": "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C16": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "C17": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "C18": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C19": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "C20": "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+     "label": "C07",
+     "reason": "The Fraction continued-fraction loop at L209-L215 throws on overflow of p2/q2 for MATH-996 input 0.5000000001 with maxDenominator 10, where the loop should stop and return the last convergent instead (the comment at L213-L214 shows this intent), and the check at L184 uses abs on a0 only.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       184,
+       209,
+       213,
+       214,
+       215
+      ],
+      "in_candidate": [
+       184,
+       209,
+       213,
+       214,
+       215
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       215
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+     "label": "C04",
+     "reason": "The identical BigFraction loop at L301-L306 throws FractionConversionException on p2/q2 overflow rather than returning the previous convergent, which is the same defect as the failing BigFraction test.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       301,
+       306
+      ],
+      "in_candidate": [
+       301,
+       306
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       306
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+     "label": "C19",
+     "reason": "Fraction(double,int) at L144 delegates to the faulty private constructor with epsilon 0 and maxIterations 100, so it propagates the overflow exception for the MATH-996 input.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       144
+      ],
+      "in_candidate": [
+       144
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       144
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "193015861eaebf23774a33cef95c900c26008c372f7d698cf726cbfb30f7bef9",
+     "cache_hit": false,
+     "cost_usd": 0.0010151000000000001,
+     "paid_usd": 0.0010151000000000001,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8336,
+      "output_tokens": 363,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.393,
+     "request_id": "req_011CheEUXzHsio6xBj8bc81u",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C07\",\"C04\",\"C19\",\"C10\",\"C03\",\"C20\",\"C17\",\"C02\",\"C14\",\"C05\",\"C12\",\"C16\",\"C13\",\"C08\",\"C06\",\"C11\",\"C15\",\"C18\",\"C01\",\"C09\"],\"top3_reasons\":[{\"candidate\":\"C07\",\"reason\":\"The Fraction continued-fraction loop at L209-L215 throws on overflow of p2/q2 for MATH-996 input 0.5000000001 with maxDenominator 10, where the loop should stop and return the last convergent instead (the comment at L213-L214 shows this intent), and the check at L184 uses abs on a0 only.\"},{\"candidate\":\"C04\",\"reason\":\"The identical BigFraction loop at L301-L306 throws FractionConversionException on p2/q2 overflow rather than returning the previous convergent, which is the same defect as the failing BigFraction test.\"},{\"candidate\":\"C19\",\"reason\":\"Fraction(double,int) at L144 delegates to the faulty private constructor with epsilon 0 and maxIterations 100, so it propagates the overflow exception for the MATH-996 input.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8336,
+    "output_tokens": 363
+   },
+   "cost_usd": 0.001015,
+   "paid_usd": 0.001015,
+   "latency_s": 2.393,
+   "prompt_text": "Bug: Math-1 (2 failing tests)\n\n## Failing test 1: org.apache.commons.math3.fraction.BigFractionTest::testDigitLimitConstructor\n### Error and stack trace (filtered)\n```\norg.apache.commons.math3.fraction.FractionConversionException: illegal state: Overflow trying to convert 0.5 to fraction (2,499,999,794/4,999,999,587)\n\tat org.apache.commons.math3.fraction.BigFraction.<init>(BigFraction.java:306)\n\tat org.apache.commons.math3.fraction.BigFraction.<init>(BigFraction.java:356)\n\tat org.apache.commons.math3.fraction.BigFractionTest.testDigitLimitConstructor(BigFractionTest.java:159)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  147 | @Test\n  148 |     public void testDigitLimitConstructor() throws ConvergenceException {\n  149 |         assertFraction(2, 5, new BigFraction(0.4, 9));\n  150 |         assertFraction(2, 5, new BigFraction(0.4, 99));\n  151 |         assertFraction(2, 5, new BigFraction(0.4, 999));\n  152 | \n  153 |         assertFraction(3, 5, new BigFraction(0.6152, 9));\n  154 |         assertFraction(8, 13, new BigFraction(0.6152, 99));\n  155 |         assertFraction(510, 829, new BigFraction(0.6152, 999));\n  156 |         assertFraction(769, 1250, new BigFraction(0.6152, 9999));\n  157 |         \n  158 |         // MATH-996\n>>159 |         assertFraction(1, 2, new BigFraction(0.5000000001, 10));\n  160 |     }\n```\n\n## Failing test 2: org.apache.commons.math3.fraction.FractionTest::testDigitLimitConstructor\n### Error and stack trace (filtered)\n```\norg.apache.commons.math3.fraction.FractionConversionException: illegal state: Overflow trying to convert 0.5 to fraction (2,499,999,794/4,999,999,587)\n\tat org.apache.commons.math3.fraction.Fraction.<init>(Fraction.java:215)\n\tat org.apache.commons.math3.fraction.Fraction.<init>(Fraction.java:144)\n\tat org.apache.commons.math3.fraction.FractionTest.testDigitLimitConstructor(FractionTest.java:134)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  122 | @Test\n  123 |     public void testDigitLimitConstructor() throws ConvergenceException  {\n  124 |         assertFraction(2, 5, new Fraction(0.4,   9));\n  125 |         assertFraction(2, 5, new Fraction(0.4,  99));\n  126 |         assertFraction(2, 5, new Fraction(0.4, 999));\n  127 | \n  128 |         assertFraction(3, 5,      new Fraction(0.6152,    9));\n  129 |         assertFraction(8, 13,     new Fraction(0.6152,   99));\n  130 |         assertFraction(510, 829,  new Fraction(0.6152,  999));\n  131 |         assertFraction(769, 1250, new Fraction(0.6152, 9999));\n  132 | \n  133 |         // MATH-996\n>>134 |         assertFraction(1, 2, new Fraction(0.5000000001, 10));\n  135 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.exception.MathIllegalStateException#getContext()\nfile: src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java (lines 73-75)\n```java\n  73 | public ExceptionContext getContext() {\n  74 |         return context;\n  75 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.fraction.Fraction#getDenominator()\nfile: src/main/java/org/apache/commons/math3/fraction/Fraction.java (lines 365-367)\n```java\n  365 | public int getDenominator() {\n  366 |         return denominator;\n  367 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)\nfile: src/main/java/org/apache/commons/math3/fraction/BigFraction.java (lines 120-149)\n```java\n  120 | public BigFraction(BigInteger num, BigInteger den) {\n  121 |         MathUtils.checkNotNull(num, LocalizedFormats.NUMERATOR);\n  122 |         MathUtils.checkNotNull(den, LocalizedFormats.DENOMINATOR);\n  123 |         if (BigInteger.ZERO.equals(den)) {\n  124 |             throw new ZeroException(LocalizedFormats.ZERO_DENOMINATOR);\n  125 |         }\n  126 |         if (BigInteger.ZERO.equals(num)) {\n  127 |             numerator   = BigInteger.ZERO;\n  128 |             denominator = BigInteger.ONE;\n  129 |         } else {\n  130 | \n  131 |             // reduce numerator and denominator by greatest common denominator\n  132 |             final BigInteger gcd = num.gcd(den);\n  133 |             if (BigInteger.ONE.compareTo(gcd) < 0) {\n  134 |                 num = num.divide(gcd);\n  135 |                 den = den.divide(gcd);\n  136 |             }\n  137 | \n  138 |             // move sign to numerator\n  139 |             if (BigInteger.ZERO.compareTo(den) > 0) {\n  140 |                 num = num.negate();\n  141 |                 den = den.negate();\n  142 |             }\n  143 | \n  144 |             // store the values in the final fields\n  145 |             numerator   = num;\n  146 |             denominator = den;\n  147 | \n  148 |         }\n  149 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)\nfile: src/main/java/org/apache/commons/math3/fraction/BigFraction.java (lines 269-335)\n```java\n  269 | private BigFraction(final double value, final double epsilon,\n  270 |                         final int maxDenominator, int maxIterations)\n  271 |         throws FractionConversionException {\n  272 |         long overflow = Integer.MAX_VALUE;\n  273 |         double r0 = value;\n  274 |         long a0 = (long) FastMath.floor(r0);\n  275 |         if (a0 > overflow) {\n  276 |             throw new FractionConversionException(value, a0, 1l);\n  277 |         }\n  278 | \n  279 |         // check for (almost) integer arguments, which should not go\n  280 |         // to iterations.\n  281 |         if (FastMath.abs(a0 - value) < epsilon) {\n  282 |             numerator = BigInteger.valueOf(a0);\n  283 |             denominator = BigInteger.ONE;\n  284 |             return;\n  285 |         }\n  286 | \n  287 |         long p0 = 1;\n  288 |         long q0 = 0;\n  289 |         long p1 = a0;\n  290 |         long q1 = 1;\n  291 | \n  292 |         long p2 = 0;\n  293 |         long q2 = 1;\n  294 | \n  295 |         int n = 0;\n  296 |         boolean stop = false;\n  297 |         do {\n  298 |             ++n;\n  299 |             final double r1 = 1.0 / (r0 - a0);\n  300 |             final long a1 = (long) FastMath.floor(r1);\n  301 |             p2 = (a1 * p1) + p0;\n  302 |             q2 = (a1 * q1) + q0;\n  303 |             if ((p2 > overflow) || (q2 > overflow)) {\n  304 |                 // in maxDenominator mode, if the last fraction was very close to the actual value\n  305 |                 // q2 may overflow in the next iteration; in this case return the last one.\n>>306 |                 throw new FractionConversionException(value, p2, q2);\n  307 |             }\n  308 | \n  309 |             final double convergent = (double) p2 / (double) q2;\n  310 |             if ((n < maxIterations) &&\n  311 |                 (FastMath.abs(convergent - value) > epsilon) &&\n  312 |                 (q2 < maxDenominator)) {\n  313 |                 p0 = p1;\n  314 |                 p1 = p2;\n  315 |                 q0 = q1;\n  316 |                 q1 = q2;\n  317 |                 a0 = a1;\n  318 |                 r0 = r1;\n  319 |             } else {\n  320 |                 stop = true;\n  321 |             }\n  322 |         } while (!stop);\n  323 | \n  324 |         if (n >= maxIterations) {\n  325 |             throw new FractionConversionException(value, maxIterations);\n  326 |         }\n  327 | \n  328 |         if (q2 < maxDenominator) {\n  329 |             numerator   = BigInteger.valueOf(p2);\n  330 |             denominator = BigInteger.valueOf(q2);\n  331 |         } else {\n  332 |             numerator   = BigInteger.valueOf(p1);\n  333 |             denominator = BigInteger.valueOf(q1);\n  334 |         }\n  335 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()\nfile: src/main/java/org/apache/commons/math3/fraction/BigFraction.java (lines 767-769)\n```java\n  767 | public int getDenominatorAsInt() {\n  768 |         return denominator.intValue();\n  769 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)\nfile: src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java (lines 146-148)\n```java\n  146 | public String getMessage(final Locale locale) {\n  147 |         return buildMessage(locale, \": \");\n  148 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)\nfile: src/main/java/org/apache/commons/math3/fraction/Fraction.java (lines 178-243)\n```java\n  178 | private Fraction(double value, double epsilon, int maxDenominator, int maxIterations)\n  179 |         throws FractionConversionException\n  180 |     {\n  181 |         long overflow = Integer.MAX_VALUE;\n  182 |         double r0 = value;\n  183 |         long a0 = (long)FastMath.floor(r0);\n  184 |         if (FastMath.abs(a0) > overflow) {\n  185 |             throw new FractionConversionException(value, a0, 1l);\n  186 |         }\n  187 | \n  188 |         // check for (almost) integer arguments, which should not go to iterations.\n  189 |         if (FastMath.abs(a0 - value) < epsilon) {\n  190 |             this.numerator = (int) a0;\n  191 |             this.denominator = 1;\n  192 |             return;\n  193 |         }\n  194 | \n  195 |         long p0 = 1;\n  196 |         long q0 = 0;\n  197 |         long p1 = a0;\n  198 |         long q1 = 1;\n  199 | \n  200 |         long p2 = 0;\n  201 |         long q2 = 1;\n  202 | \n  203 |         int n = 0;\n  204 |         boolean stop = false;\n  205 |         do {\n  206 |             ++n;\n  207 |             double r1 = 1.0 / (r0 - a0);\n  208 |             long a1 = (long)FastMath.floor(r1);\n  209 |             p2 = (a1 * p1) + p0;\n  210 |             q2 = (a1 * q1) + q0;\n  211 | \n  212 |             if ((FastMath.abs(p2) > overflow) || (FastMath.abs(q2) > overflow)) {\n  213 |                 // in maxDenominator mode, if the last fraction was very close to the actual value\n  214 |                 // q2 may overflow in the next iteration; in this case return the last one.\n>>215 |                 throw new FractionConversionException(value, p2, q2);\n  216 |             }\n  217 | \n  218 |             double convergent = (double)p2 / (double)q2;\n  219 |             if (n < maxIterations && FastMath.abs(convergent - value) > epsilon && q2 < maxDenominator) {\n  220 |                 p0 = p1;\n  221 |                 p1 = p2;\n  222 |                 q0 = q1;\n  223 |                 q1 = q2;\n  224 |                 a0 = a1;\n  225 |                 r0 = r1;\n  226 |             } else {\n  227 |                 stop = true;\n  228 |             }\n  229 |         } while (!stop);\n  230 | \n  231 |         if (n >= maxIterations) {\n  232 |             throw new FractionConversionException(value, maxIterations);\n  233 |         }\n  234 | \n  235 |         if (q2 < maxDenominator) {\n  236 |             this.numerator = (int) p2;\n  237 |             this.denominator = (int) q2;\n  238 |         } else {\n  239 |             this.numerator = (int) p1;\n  240 |             this.denominator = (int) q1;\n  241 |         }\n  242 | \n  243 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)\nfile: src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java (lines 169-187)\n```java\n  169 | private String buildMessage(Locale locale,\n  170 |                                 String separator) {\n  171 |         final StringBuilder sb = new StringBuilder();\n  172 |         int count = 0;\n  173 |         final int len = msgPatterns.size();\n  174 |         for (int i = 0; i < len; i++) {\n  175 |             final Localizable pat = msgPatterns.get(i);\n  176 |             final Object[] args = msgArguments.get(i);\n  177 |             final MessageFormat fmt = new MessageFormat(pat.getLocalizedString(locale),\n  178 |                                                         locale);\n  179 |             sb.append(fmt.format(args));\n  180 |             if (++count < len) {\n  181 |                 // Add a separator if there are other messages.\n  182 |                 sb.append(separator);\n  183 |             }\n  184 |         }\n  185 | \n  186 |         return sb.toString();\n  187 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.exception.MathIllegalStateException#<init>()\nfile: src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java (lines 68-70)\n```java\n  68 | public MathIllegalStateException() {\n  69 |         this(LocalizedFormats.ILLEGAL_STATE);\n  70 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.fraction.BigFraction#<init>(double,int)\nfile: src/main/java/org/apache/commons/math3/fraction/BigFraction.java (lines 354-357)\n```java\n  354 | public BigFraction(final double value, final int maxDenominator)\n  355 |         throws FractionConversionException {\n>>356 |         this(value, 0, maxDenominator, 100);\n  357 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()\nfile: src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java (lines 136-138)\n```java\n  136 | public String getLocalizedMessage() {\n  137 |         return getMessage(Locale.getDefault());\n  138 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()\nfile: src/main/java/org/apache/commons/math3/fraction/BigFraction.java (lines 800-802)\n```java\n  800 | public int getNumeratorAsInt() {\n  801 |         return numerator.intValue();\n  802 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])\nfile: src/main/java/org/apache/commons/math3/exception/ConvergenceException.java (lines 47-50)\n```java\n  47 | public ConvergenceException(Localizable pattern,\n  48 |                                 Object ... args) {\n  49 |         getContext().addMessage(pattern, args);\n  50 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.fraction.Fraction#getNumerator()\nfile: src/main/java/org/apache/commons/math3/fraction/Fraction.java (lines 373-375)\n```java\n  373 | public int getNumerator() {\n  374 |         return numerator;\n  375 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)\nfile: src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java (lines 380-398)\n```java\n  380 | public String getLocalizedString(final Locale locale) {\n  381 |         try {\n  382 |             final String path = LocalizedFormats.class.getName().replaceAll(\"\\\\.\", \"/\");\n  383 |             ResourceBundle bundle =\n  384 |                     ResourceBundle.getBundle(\"assets/\" + path, locale);\n  385 |             if (bundle.getLocale().getLanguage().equals(locale.getLanguage())) {\n  386 |                 // the value of the resource is the translated format\n  387 |                 return bundle.getString(toString());\n  388 |             }\n  389 | \n  390 |         } catch (MissingResourceException mre) { // NOPMD\n  391 |             // do nothing here\n  392 |         }\n  393 | \n  394 |         // either the locale is not supported or the resource is unknown\n  395 |         // don't translate and fall back to using the source format\n  396 |         return sourceFormat;\n  397 | \n  398 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])\nfile: src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java (lines 44-48)\n```java\n  44 | public MathIllegalStateException(Localizable pattern,\n  45 |                                      Object ... args) {\n  46 |         context = new ExceptionContext(this);\n  47 |         context.addMessage(pattern, args);\n  48 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.util.FastMath#floor(double)\nfile: src/main/java/org/apache/commons/math3/util/FastMath.java (lines 3335-3356)\n```java\n  3335 | public static double floor(double x) {\n  3336 |         long y;\n  3337 | \n  3338 |         if (x != x) { // NaN\n  3339 |             return x;\n  3340 |         }\n  3341 | \n  3342 |         if (x >= TWO_POWER_52 || x <= -TWO_POWER_52) {\n  3343 |             return x;\n  3344 |         }\n  3345 | \n  3346 |         y = (long) x;\n  3347 |         if (x < 0 && y != x) {\n  3348 |             y--;\n  3349 |         }\n  3350 | \n  3351 |         if (y == 0) {\n  3352 |             return x*y;\n  3353 |         }\n  3354 | \n  3355 |         return y;\n  3356 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()\nfile: src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java (lines 84-87)\n```java\n  84 | @Override\n  85 |     public String getLocalizedMessage() {\n  86 |         return context.getLocalizedMessage();\n  87 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.fraction.Fraction#<init>(double,int)\nfile: src/main/java/org/apache/commons/math3/fraction/Fraction.java (lines 141-145)\n```java\n  141 | public Fraction(double value, int maxDenominator)\n  142 |         throws FractionConversionException\n  143 |     {\n>>144 |        this(value, 0, maxDenominator, 100);\n  145 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)\nfile: src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java (lines 52-54)\n```java\n  52 | public FractionConversionException(double value, long p, long q) {\n  53 |         super(LocalizedFormats.FRACTION_CONVERSION_OVERFLOW, value, p, q);\n  54 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 13585259897639256957,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "C02": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "C03": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "C04": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "C05": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "C06": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "C07": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "C08": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C09": "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "C10": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "C11": "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C12": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "C13": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "C14": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "C15": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "C16": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "C17": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C18": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C19": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "C20": "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+     "label": "C03",
+     "reason": "At L212-L216 the maxDenominator path throws FractionConversionException on overflow instead of returning the last good convergent p1/q1, which is what the MATH-996 case at L134 needs.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       134,
+       212,
+       216
+      ],
+      "in_candidate": [
+       212,
+       216
+      ],
+      "outside_candidate": [
+       134
+      ],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+     "label": "C10",
+     "reason": "At L303-L306 the same overflow check throws instead of falling back to the previous convergent, so BigFraction fails the 0.5000000001 case at L159.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       159,
+       303,
+       306
+      ],
+      "in_candidate": [
+       303,
+       306
+      ],
+      "outside_candidate": [
+       159
+      ],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       306
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+     "label": "C07",
+     "reason": "L144 forwards the caller's maxDenominator into the private constructor with maxIterations fixed at 100, so it propagates the overflow path that the test exercises.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       144
+      ],
+      "in_candidate": [
+       144
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       144
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "d012c392249efd60453a2c5726138922a77620b1c88b5a39ddc1246c528f351d",
+     "cache_hit": false,
+     "cost_usd": 0.0011786,
+     "paid_usd": 0.0011786,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8336,
+      "output_tokens": 690,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.718,
+     "request_id": "req_011CheEUhubaMtKmCqD9sFJH",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C03\",\"C10\",\"C07\",\"C14\",\"C20\",\"C05\",\"C12\",\"C01\",\"C19\",\"C04\",\"C13\",\"C09\",\"C16\",\"C15\",\"C02\",\"C17\",\"C06\",\"C08\",\"C18\",\"C11\"],\"top3_reasons\":[{\"candidate\":\"C03\",\"reason\":\"At L212-L216 the maxDenominator path throws FractionConversionException on overflow instead of returning the last good convergent p1/q1, which is what the MATH-996 case at L134 needs.\"},{\"candidate\":\"C10\",\"reason\":\"At L303-L306 the same overflow check throws instead of falling back to the previous convergent, so BigFraction fails the 0.5000000001 case at L159.\"},{\"candidate\":\"C07\",\"reason\":\"L144 forwards the caller's maxDenominator into the private constructor with maxIterations fixed at 100, so it propagates the overflow path that the test exercises.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8336,
+    "output_tokens": 690
+   },
+   "cost_usd": 0.001179,
+   "paid_usd": 0.001179,
+   "latency_s": 3.718
+  },
+  {
+   "sample_index": 2,
+   "seed": 10242356982126107780,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "C02": "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C03": "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "C04": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "C05": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "C06": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "C07": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "C08": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "C09": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "C10": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C11": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "C12": "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "C13": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "C14": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "C15": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "C16": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "C17": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "C18": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C19": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C20": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+     "label": "C09",
+     "reason": "The overflow check at L303 throws FractionConversionException at L306 as soon as the next convergent overflows, instead of falling back to the last good convergent p1/q1 as the MATH-996 case requires, which is exactly what the 0.5000000001 with max denominator 10 test hits.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       303,
+       306
+      ],
+      "in_candidate": [
+       303,
+       306
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       306
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+     "label": "C08",
+     "reason": "The same overflow check at L212 throws at L215 instead of returning the previous convergent, so the identical MATH-996 defect is present in the Fraction version that the FractionTest failure exercises.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       212,
+       215
+      ],
+      "in_candidate": [
+       212,
+       215
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       215
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+     "label": "C15",
+     "reason": "Fraction(double,int) at L144 is only a pass-through to the faulty private constructor, so it merely forwards the maxDenominator path where the overflow is triggered.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       144
+      ],
+      "in_candidate": [
+       144
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       144
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "522da76dda213d6a7c0737e0b3b1188cc45801156a0399f5e38ea5b5f11336cf",
+     "cache_hit": false,
+     "cost_usd": 0.0011745999999999998,
+     "paid_usd": 0.0011745999999999998,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8336,
+      "output_tokens": 682,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.738,
+     "request_id": "req_011CheEUys3KAsWirw79FpYe",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C09\",\"C08\",\"C15\",\"C06\",\"C12\",\"C01\",\"C11\",\"C19\",\"C03\",\"C14\",\"C02\",\"C07\",\"C18\",\"C10\",\"C04\",\"C20\",\"C05\",\"C16\",\"C17\",\"C13\"],\"top3_reasons\":[{\"candidate\":\"C09\",\"reason\":\"The overflow check at L303 throws FractionConversionException at L306 as soon as the next convergent overflows, instead of falling back to the last good convergent p1/q1 as the MATH-996 case requires, which is exactly what the 0.5000000001 with max denominator 10 test hits.\"},{\"candidate\":\"C08\",\"reason\":\"The same overflow check at L212 throws at L215 instead of returning the previous convergent, so the identical MATH-996 defect is present in the Fraction version that the FractionTest failure exercises.\"},{\"candidate\":\"C15\",\"reason\":\"Fraction(double,int) at L144 is only a pass-through to the faulty private constructor, so it merely forwards the maxDenominator path where the overflow is triggered.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8336,
+    "output_tokens": 682
+   },
+   "cost_usd": 0.001175,
+   "paid_usd": 0.001175,
+   "latency_s": 3.738
+  },
+  {
+   "sample_index": 3,
+   "seed": 15814021814434225361,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "C02": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "C03": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "C04": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "C05": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C06": "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "C07": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C08": "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C09": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "C10": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "C11": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "C12": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "C13": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "C14": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "C15": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C16": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "C17": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "C18": "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "C19": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "C20": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+     "label": "C16",
+     "reason": "The Fraction(double,double,int,int) loop at L212-L215 throws on overflow when the convergent is already within epsilon, rather than returning the last good convergent as the comment at L213-L214 intends, which is the MATH-996 failure.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       212,
+       213,
+       214,
+       215
+      ],
+      "in_candidate": [
+       212,
+       213,
+       214,
+       215
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       215
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+     "label": "C04",
+     "reason": "The identical BigFraction loop has the same flaw: L303-L306 throws on overflow even though the previous convergent at L313-L318 already satisfied the tolerance, so the test expecting 1/2 fails.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       303,
+       306,
+       313,
+       318
+      ],
+      "in_candidate": [
+       303,
+       306,
+       313,
+       318
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       306
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+     "label": "C12",
+     "reason": "Fraction(double,int) at L144 delegates to the faulty epsilon=0 constructor with maxIterations=100, so it passes the failing input straight into the overflow path.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       144
+      ],
+      "in_candidate": [
+       144
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       144
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "4333191b601682b80af1973aaa97378af54d0505dc93e345208b28a963bfbfb9",
+     "cache_hit": false,
+     "cost_usd": 0.0009991,
+     "paid_usd": 0.0009991,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8336,
+      "output_tokens": 331,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 1.983,
+     "request_id": "req_011CheEVFsx6JhbPvbrNa1vw",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C16\",\"C04\",\"C12\",\"C19\",\"C18\",\"C11\",\"C01\",\"C02\",\"C06\",\"C09\",\"C03\",\"C05\",\"C07\",\"C08\",\"C10\",\"C13\",\"C14\",\"C15\",\"C17\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C16\",\"reason\":\"The Fraction(double,double,int,int) loop at L212-L215 throws on overflow when the convergent is already within epsilon, rather than returning the last good convergent as the comment at L213-L214 intends, which is the MATH-996 failure.\"},{\"candidate\":\"C04\",\"reason\":\"The identical BigFraction loop has the same flaw: L303-L306 throws on overflow even though the previous convergent at L313-L318 already satisfied the tolerance, so the test expecting 1/2 fails.\"},{\"candidate\":\"C12\",\"reason\":\"Fraction(double,int) at L144 delegates to the faulty epsilon=0 constructor with maxIterations=100, so it passes the failing input straight into the overflow path.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8336,
+    "output_tokens": 331
+   },
+   "cost_usd": 0.000999,
+   "paid_usd": 0.000999,
+   "latency_s": 1.983
+  },
+  {
+   "sample_index": 4,
+   "seed": 11863335174759469765,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "C02": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "C03": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "C04": "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "C05": "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "C06": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "C07": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C08": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "C09": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "C10": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C11": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "C12": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "C13": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "C14": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "C15": "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C16": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C17": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "C18": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "C19": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()",
+    "C20": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/fraction/FractionConversionException.java::org.apache.commons.math3.fraction.FractionConversionException#<init>(double,long,long)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#floor(double)",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getDenominatorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#getNumeratorAsInt()",
+    "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(BigInteger,BigInteger)",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getDenominator()",
+    "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#getNumerator()",
+    "src/main/java/org/apache/commons/math3/exception/ConvergenceException.java::org.apache.commons.math3.exception.ConvergenceException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,double,int,int)",
+     "label": "C03",
+     "reason": "The int-based continued fraction loop at L212-L215 throws on overflow when q2 exceeds the limit, even though the previous convergent (p1/q1) was already within epsilon of the value, so the last good fraction should be returned instead (the comment at L213-L214 shows this was intended but the throw is unconditional).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       212,
+       213,
+       214,
+       215
+      ],
+      "in_candidate": [
+       212,
+       213,
+       214,
+       215
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       215
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/BigFraction.java::org.apache.commons.math3.fraction.BigFraction#<init>(double,double,int,int)",
+     "label": "C20",
+     "reason": "The same overflow check at L303-L306 throws unconditionally, failing to return the previous convergent when the value 0.5000000001 is already approximated well, which is the MATH-996 defect in BigFraction.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       303,
+       306
+      ],
+      "in_candidate": [
+       303,
+       306
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       306
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/fraction/Fraction.java::org.apache.commons.math3.fraction.Fraction#<init>(double,int)",
+     "label": "C14",
+     "reason": "L144 delegates to the core constructor with maxIterations 100 and no special handling, so the failure path for the 10-digit limit case is reached directly through this call.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       144
+      ],
+      "in_candidate": [
+       144
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       144
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "b2cd691d86231c7a2738d8a5bceecf49e1a97c9fa132106d91d709930754bb33",
+     "cache_hit": false,
+     "cost_usd": 0.0010071,
+     "paid_usd": 0.0010071,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8336,
+      "output_tokens": 347,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.576,
+     "request_id": "req_011CheEVQMwLB3qXNdnh4Eaq",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C03\",\"C20\",\"C14\",\"C18\",\"C05\",\"C08\",\"C06\",\"C01\",\"C02\",\"C09\",\"C11\",\"C17\",\"C04\",\"C07\",\"C10\",\"C12\",\"C13\",\"C15\",\"C16\",\"C19\"],\"top3_reasons\":[{\"candidate\":\"C03\",\"reason\":\"The int-based continued fraction loop at L212-L215 throws on overflow when q2 exceeds the limit, even though the previous convergent (p1/q1) was already within epsilon of the value, so the last good fraction should be returned instead (the comment at L213-L214 shows this was intended but the throw is unconditional).\"},{\"candidate\":\"C20\",\"reason\":\"The same overflow check at L303-L306 throws unconditionally, failing to return the previous convergent when the value 0.5000000001 is already approximated well, which is the MATH-996 defect in BigFraction.\"},{\"candidate\":\"C14\",\"reason\":\"L144 delegates to the core constructor with maxIterations 100 and no special handling, so the failure path for the 10-digit limit case is reached directly through this call.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8336,
+    "output_tokens": 347
+   },
+   "cost_usd": 0.001007,
+   "paid_usd": 0.001007,
+   "latency_s": 2.576
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 14,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 41680,
+  "output_tokens": 2413,
+  "cost_usd": 0.005375,
+  "paid_usd_this_run": 0.005375,
+  "latency_s": 14.408,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

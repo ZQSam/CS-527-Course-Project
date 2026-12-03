@@ -1,0 +1,1532 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-haiku-v2-k20-s5",
+ "bug_id": "Math-44",
+ "input_sha256": "c039d1c1de2df761b1607ea845c96da17daed9d0b3ab565a384cd756e47fa080",
+ "status": "complete",
+ "created_at": "2026-12-03T05:40:35Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+   "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+   "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)"
+  ],
+  "dropped": [],
+  "truncated": [
+   {
+    "method_id": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "original_lines": 101,
+    "kept_lines": 67
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "original_lines": 204,
+    "kept_lines": 81
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "original_lines": 92,
+    "kept_lines": 55
+   }
+  ],
+  "stack_marked_candidates": [
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)"
+  ],
+  "estimated_tokens": 11984,
+  "helpers_omitted_for_budget": true,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+   "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+   "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+   "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+   "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+   "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+   "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])": 17.2,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)": 17.0,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])": 3.4,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)": 20.0,
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)": 2.8,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()": 9.4,
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)": 14.8,
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)": 11.2,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)": 1.8,
+   "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)": 13.2,
+   "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)": 13.0,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()": 8.0,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])": 3.2,
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)": 13.8,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()": 12.0,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)": 9.6,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)": 9.8,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)": 14.0,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)": 5.0,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)": 10.8
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])": 1.469693845669907,
+   "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)": 1.6733200530681511,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])": 1.3564659966250538,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)": 0.0,
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()": 3.5552777669262356,
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)": 2.315167380558045,
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)": 4.48998886412873,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)": 1.1661903789690602,
+   "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)": 5.2687759489277965,
+   "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)": 4.9396356140913875,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()": 2.0976176963403033,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])": 1.16619037896906,
+   "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)": 2.315167380558045,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()": 1.2649110640673518,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)": 2.727636339397171,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)": 2.6381811916545836,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)": 1.7888543819998317,
+   "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)": 3.3466401061363023,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)": 3.370459909270543
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.5537,
+   "top1_agreement": 0.6,
+   "top1_mode": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 14409362678246110785,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "C02": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "C03": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "C04": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "C05": "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "C06": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "C07": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "C08": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "C09": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "C10": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "C11": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "C12": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "C13": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "C14": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "C15": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "C16": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "C17": "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "C18": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "C19": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "C20": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+     "label": "C03",
+     "reason": "L214 evaluates handler.g at the substep end tb and L217-L221 derive sign-change and direction, and the event-time search at L229-L240 determines the root that is later reported, so a wrong root or ordering here would yield the event going backward in time.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       214,
+       217,
+       221,
+       229,
+       240
+      ],
+      "in_candidate": [
+       214,
+       217,
+       221,
+       229,
+       240
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       214
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+     "label": "C10",
+     "reason": "L329 gates reset on abs(pendingEventTime - t) <= convergence, so a reset of the second event at an earlier time than the already-accepted first reset could be mishandled, letting time regress.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       329
+      ],
+      "in_candidate": [
+       329
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+     "label": "C19",
+     "reason": "L301-L305 set pendingEvent-based state and previousEventTime and call eventOccurred with a direction flag, and L298-L299 update t0 and g0, which controls whether the next substep starts from the correct time after a reset.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       298,
+       299,
+       301,
+       305
+      ],
+      "in_candidate": [
+       298,
+       299,
+       301,
+       305
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "c77fa80f7976f6525a6752752e2ed6784d06faf9b604a1a1b76fd8be1723fa03",
+     "cache_hit": false,
+     "cost_usd": 0.001355,
+     "paid_usd": 0.001355,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11830,
+      "output_tokens": 344,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.351,
+     "request_id": "req_011CheFo9ao5ggmXrmPMjZMW",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C03\",\"C10\",\"C19\",\"C11\",\"C12\",\"C07\",\"C20\",\"C17\",\"C05\",\"C09\",\"C08\",\"C14\",\"C13\",\"C04\",\"C18\",\"C01\",\"C16\",\"C02\",\"C15\",\"C06\"],\"top3_reasons\":[{\"candidate\":\"C03\",\"reason\":\"L214 evaluates handler.g at the substep end tb and L217-L221 derive sign-change and direction, and the event-time search at L229-L240 determines the root that is later reported, so a wrong root or ordering here would yield the event going backward in time.\"},{\"candidate\":\"C10\",\"reason\":\"L329 gates reset on abs(pendingEventTime - t) <= convergence, so a reset of the second event at an earlier time than the already-accepted first reset could be mishandled, letting time regress.\"},{\"candidate\":\"C19\",\"reason\":\"L301-L305 set pendingEvent-based state and previousEventTime and call eventOccurred with a direction flag, and L298-L299 update t0 and g0, which controls whether the next substep starts from the correct time after a reset.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11830,
+    "output_tokens": 344
+   },
+   "cost_usd": 0.001355,
+   "paid_usd": 0.001355,
+   "latency_s": 2.351,
+   "prompt_text": "Bug: Math-44 (1 failing test)\n\n## Failing test 1: org.apache.commons.math.ode.events.EventStateTest::testIssue695\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: going backard in time! (7.796578226186635 < 10.99)\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.assertTrue(Assert.java:41)\n\tat org.apache.commons.math.ode.events.EventStateTest$ResettingEvent.g(EventStateTest.java:120)\n\t... 45 framework/runner frames omitted\n```\n### Test method source\n```java\n   79 | @Test\n   80 |     public void testIssue695() {\n   81 | \n   82 |         FirstOrderDifferentialEquations equation = new FirstOrderDifferentialEquations() {\n   83 |             \n   84 |             public int getDimension() {\n   85 |                 return 1;\n   86 |             }\n   87 |             \n   88 |             public void computeDerivatives(double t, double[] y, double[] yDot) {\n   89 |                 yDot[0] = 1.0;\n   90 |             }\n   91 |         };\n   92 | \n   93 |         DormandPrince853Integrator integrator = new DormandPrince853Integrator(0.001, 1000, 1.0e-14, 1.0e-14);\n   94 |         integrator.addEventHandler(new ResettingEvent(10.99), 0.1, 1.0e-9, 1000);\n   95 |         integrator.addEventHandler(new ResettingEvent(11.01), 0.1, 1.0e-9, 1000);\n   96 |         integrator.setInitialStepSize(3.0);\n   97 | \n   98 |         double target = 30.0;\n   99 |         double[] y = new double[1];\n>>100 |         double tEnd = integrator.integrate(equation, 0.0, y, target, y);\n  101 |         Assert.assertEquals(target, tEnd, 1.0e-10);\n  102 |         Assert.assertEquals(32.0, y[0], 1.0e-10);\n  103 | \n  104 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()\nfile: src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java (lines 142-345)\n```java\n  142 | @Override\n  143 |     protected double doSolve() {\n  144 | \n  145 |         // prepare arrays with the first points\n  146 |         final double[] x = new double[maximalOrder + 1];\n  147 |         final double[] y = new double[maximalOrder + 1];\n  148 |         x[0] = getMin();\n  149 |         x[1] = getStartValue();\n  150 |         x[2] = getMax();\n  151 |         verifySequence(x[0], x[1], x[2]);\n  152 | \n  153 |         // evaluate initial guess\n  154 |         y[1] = computeObjectiveValue(x[1]);\n  155 |         if (Precision.equals(y[1], 0.0, 1)) {\n  156 |             // return the initial guess if it is a perfect root.\n  157 |             return x[1];\n  158 |         }\n  159 | \n  160 |         // evaluate first  endpoint\n  161 |         y[0] = computeObjectiveValue(x[0]);\n  162 |         if (Precision.equals(y[0], 0.0, 1)) {\n  163 |             // return the first endpoint if it is a perfect root.\n  164 |             return x[0];\n  165 |         }\n  166 | \n  167 |         int nbPoints;\n  168 |         int signChangeIndex;\n  169 |         if (y[0] * y[1] < 0) {\n  170 | \n  171 |             // reduce interval if it brackets the root\n  172 |             nbPoints        = 2;\n  173 |             signChangeIndex = 1;\n  174 | \n  175 |         } else {\n  176 | \n  177 |             // evaluate second endpoint\n  178 |             y[2] = computeObjectiveValue(x[2]);\n  179 |             if (Precision.equals(y[2], 0.0, 1)) {\n  180 |                 // return the second endpoint if it is a perfect root.\n  181 |                 return x[2];\n  182 |             }\n  183 | \n  184 |             if (y[1] * y[2] < 0) {\n  185 |                 // use all computed point as a start sampling array for solving\n  186 |                 nbPoints        = 3;\n  187 |                 signChangeIndex = 2;\n  188 |             } else {\n  189 |                 throw new NoBracketingException(x[0], x[2], y[0], y[2]);\n  190 |             }\n  191 | \n  192 |         }\n  193 | \n  194 |         // prepare a work array for inverse polynomial interpolation\n  195 |         final double[] tmpX = new double[x.length];\n  196 | \n  197 |         // current tightest bracketing of the root\n  198 |         double xA    = x[signChangeIndex - 1];\n  199 |         double yA    = y[signChangeIndex - 1];\n  200 |         double absYA = FastMath.abs(yA);\n  201 |         int agingA   = 0;\n  202 |         double xB    = x[signChangeIndex];\n  203 |         double yB    = y[signChangeIndex];\n  204 |         double absYB = FastMath.abs(yB);\n  205 |         int agingB   = 0;\n  206 | \n  207 |         // search loop\n  208 |         while (true) {\n  209 | \n  210 |             // check convergence of bracketing interval\n  211 |             final double xTol = getAbsoluteAccuracy() +\n  212 |                                 getRelativeAccuracy() * FastMath.max(FastMath.abs(xA), FastMath.abs(xB));\n  213 |             if (((xB - xA) <= xTol) || (FastMath.max(absYA, absYB) < getFunctionValueAccuracy())) {\n  214 |                 switch (allowed) {\n  215 |                 case ANY_SIDE :\n  216 |                     return absYA < absYB ? xA : xB;\n  217 |                 case LEFT_SIDE :\n  218 |                     return xA;\n  219 |                 case RIGHT_SIDE :\n  220 |                     return xB;\n  221 |                 case BELOW_SIDE :\n      ... (123 lines omitted)\n  345 |     }\n```\n\n## C02\nmethod: org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java (lines 246-307)\n```java\n  246 | public double initializeStep(final boolean forward, final int order, final double[] scale,\n  247 |                                final double t0, final double[] y0, final double[] yDot0,\n  248 |                                final double[] y1, final double[] yDot1) {\n  249 | \n  250 |     if (initialStep > 0) {\n  251 |       // use the user provided value\n  252 |       return forward ? initialStep : -initialStep;\n  253 |     }\n  254 | \n  255 |     // very rough first guess : h = 0.01 * ||y/scale|| / ||y'/scale||\n  256 |     // this guess will be used to perform an Euler step\n  257 |     double ratio;\n  258 |     double yOnScale2 = 0;\n  259 |     double yDotOnScale2 = 0;\n  260 |     for (int j = 0; j < scale.length; ++j) {\n  261 |       ratio         = y0[j] / scale[j];\n  262 |       yOnScale2    += ratio * ratio;\n  263 |       ratio         = yDot0[j] / scale[j];\n  264 |       yDotOnScale2 += ratio * ratio;\n  265 |     }\n  266 | \n  267 |     double h = ((yOnScale2 < 1.0e-10) || (yDotOnScale2 < 1.0e-10)) ?\n  268 |                1.0e-6 : (0.01 * FastMath.sqrt(yOnScale2 / yDotOnScale2));\n  269 |     if (! forward) {\n  270 |       h = -h;\n  271 |     }\n  272 | \n  273 |     // perform an Euler step using the preceding rough guess\n  274 |     for (int j = 0; j < y0.length; ++j) {\n  275 |       y1[j] = y0[j] + h * yDot0[j];\n  276 |     }\n  277 |     computeDerivatives(t0 + h, y1, yDot1);\n  278 | \n  279 |     // estimate the second derivative of the solution\n  280 |     double yDDotOnScale = 0;\n  281 |     for (int j = 0; j < scale.length; ++j) {\n  282 |       ratio         = (yDot1[j] - yDot0[j]) / scale[j];\n  283 |       yDDotOnScale += ratio * ratio;\n  284 |     }\n  285 |     yDDotOnScale = FastMath.sqrt(yDDotOnScale) / h;\n  286 | \n  287 |     // step size is computed such that\n  288 |     // h^order * max (||y'/tol||, ||y''/tol||) = 0.01\n  289 |     final double maxInv2 = FastMath.max(FastMath.sqrt(yDotOnScale2), yDDotOnScale);\n  290 |     final double h1 = (maxInv2 < 1.0e-15) ?\n  291 |                       FastMath.max(1.0e-6, 0.001 * FastMath.abs(h)) :\n  292 |                       FastMath.pow(0.01 / maxInv2, 1.0 / order);\n  293 |     h = FastMath.min(100.0 * FastMath.abs(h), h1);\n  294 |     h = FastMath.max(h, 1.0e-12 * FastMath.abs(t0));  // avoids cancellation when computing t1 - t0\n  295 |     if (h < getMinStep()) {\n  296 |       h = getMinStep();\n  297 |     }\n  298 |     if (h > getMaxStep()) {\n  299 |       h = getMaxStep();\n  300 |     }\n  301 |     if (! forward) {\n  302 |       h = -h;\n  303 |     }\n  304 | \n  305 |     return h;\n  306 | \n  307 |   }\n```\n\n## C03\nmethod: org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)\nfile: src/main/java/org/apache/commons/math/ode/events/EventState.java (lines 187-278)\n```java\n  187 | public boolean evaluateStep(final StepInterpolator interpolator)\n  188 |         throws ConvergenceException {\n  189 | \n  190 |             forward = interpolator.isForward();\n  191 |             final double t1 = interpolator.getCurrentTime();\n  192 |             final double dt = t1 - t0;\n  193 |             if (FastMath.abs(dt) < convergence) {\n  194 |                 // we cannot do anything on such a small step, don't trigger any events\n  195 |                 return false;\n  196 |             }\n  197 |             final int    n = FastMath.max(1, (int) FastMath.ceil(FastMath.abs(dt) / maxCheckInterval));\n  198 |             final double h = dt / n;\n  199 | \n  200 |             final UnivariateRealFunction f = new UnivariateRealFunction() {\n  201 |                 public double value(final double t) {\n  202 |                     interpolator.setInterpolatedTime(t);\n  203 |                     return handler.g(t, interpolator.getInterpolatedState());\n  204 |                 }\n  205 |             };\n  206 | \n  207 |             double ta = t0;\n  208 |             double ga = g0;\n  209 |             for (int i = 0; i < n; ++i) {\n  210 | \n  211 |                 // evaluate handler value at the end of the substep\n  212 |                 final double tb = t0 + (i + 1) * h;\n  213 |                 interpolator.setInterpolatedTime(tb);\n>>214 |                 final double gb = handler.g(tb, interpolator.getInterpolatedState());\n  215 | \n  216 |                 // check events occurrence\n  217 |                 if (g0Positive ^ (gb >= 0)) {\n  218 |                     // there is a sign change: an event is expected during this step\n  219 | \n  220 |                     // variation direction, with respect to the integration direction\n  221 |                     increasing = gb >= ga;\n  222 | \n  223 |                     // find the event time making sure we select a solution just at or past the exact root\n  224 |                     final double root;\n  225 |                     if (solver instanceof BracketedUnivariateRealSolver<?>) {\n  226 |                         @SuppressWarnings(\"unchecked\")\n  227 |                         BracketedUnivariateRealSolver<UnivariateRealFunction> bracketing =\n  228 |                                 (BracketedUnivariateRealSolver<UnivariateRealFunction>) solver;\n  229 |                         root = forward ?\n  230 |                                bracketing.solve(maxIterationCount, f, ta, tb, AllowedSolution.RIGHT_SIDE) :\n  231 |                                bracketing.solve(maxIterationCount, f, tb, ta, AllowedSolution.LEFT_SIDE);\n  232 |                     } else {\n  233 |                         final double baseRoot = forward ?\n  234 |                                                 solver.solve(maxIterationCount, f, ta, tb) :\n  235 |                                                 solver.solve(maxIterationCount, f, tb, ta);\n  236 |                         final int remainingEval = maxIterationCount - solver.getEvaluations();\n  237 |                         BracketedUnivariateRealSolver<UnivariateRealFunction> bracketing =\n  238 |                                 new PegasusSolver(solver.getRelativeAccuracy(), solver.getAbsoluteAccuracy());\n  239 |                         root = forward ?\n  240 |                                UnivariateRealSolverUtils.forceSide(remainingEval, f, bracketing,\n      ... (37 lines omitted)\n  278 |     }\n```\n\n## C04\nmethod: org.apache.commons.math.ode.events.EventState#stop()\nfile: src/main/java/org/apache/commons/math/ode/events/EventState.java (lines 316-318)\n```java\n  316 | public boolean stop() {\n  317 |         return nextAction == EventHandler.Action.STOP;\n  318 |     }\n```\n\n## C05\nmethod: org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)\nfile: src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java (lines 333-335)\n```java\n  333 | public void setSoftCurrentTime(final double softCurrentTime) {\n  334 |       this.softCurrentTime  = softCurrentTime;\n  335 |   }\n```\n\n## C06\nmethod: org.apache.commons.math.util.FastMath#ceil(double)\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 3361-3380)\n```java\n  3361 | public static double ceil(double x) {\n  3362 |         double y;\n  3363 | \n  3364 |         if (x != x) { // NaN\n  3365 |             return x;\n  3366 |         }\n  3367 | \n  3368 |         y = floor(x);\n  3369 |         if (y == x) {\n  3370 |             return y;\n  3371 |         }\n  3372 | \n  3373 |         y += 1.0;\n  3374 | \n  3375 |         if (y == 0) {\n  3376 |             return x*y;\n  3377 |         }\n  3378 | \n  3379 |         return y;\n  3380 |     }\n```\n\n## C07\nmethod: org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)\nfile: src/main/java/org/apache/commons/math/ode/events/EventState.java (lines 201-204)\n```java\n  201 | public double value(final double t) {\n  202 |                     interpolator.setInterpolatedTime(t);\n  203 |                     return handler.g(t, interpolator.getInterpolatedState());\n  204 |                 }\n```\n\n## C08\nmethod: org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)\nfile: src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java (lines 134-141)\n```java\n  134 | public void addEventHandler(final EventHandler handler,\n  135 |                                 final double maxCheckInterval,\n  136 |                                 final double convergence,\n  137 |                                 final int maxIterationCount,\n  138 |                                 final UnivariateRealSolver solver) {\n  139 |         eventsStates.add(new EventState(handler, maxCheckInterval, convergence,\n  140 |                                         maxIterationCount, solver));\n  141 |     }\n```\n\n## C09\nmethod: org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)\nfile: src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java (lines 295-297)\n```java\n  295 | public int compare(EventState es0, EventState es1) {\n  296 |                     return orderingSign * Double.compare(es0.getEventTime(), es1.getEventTime());\n  297 |                 }\n```\n\n## C10\nmethod: org.apache.commons.math.ode.events.EventState#reset(double,double[])\nfile: src/main/java/org/apache/commons/math/ode/events/EventState.java (lines 327-342)\n```java\n  327 | public boolean reset(final double t, final double[] y) {\n  328 | \n  329 |         if (!(pendingEvent && (FastMath.abs(pendingEventTime - t) <= convergence))) {\n  330 |             return false;\n  331 |         }\n  332 | \n  333 |         if (nextAction == EventHandler.Action.RESET_STATE) {\n  334 |             handler.resetState(t, y);\n  335 |         }\n  336 |         pendingEvent      = false;\n  337 |         pendingEventTime  = Double.NaN;\n  338 | \n  339 |         return (nextAction == EventHandler.Action.RESET_STATE) ||\n  340 |                (nextAction == EventHandler.Action.RESET_DERIVATIVES);\n  341 | \n  342 |     }\n```\n\n## C11\nmethod: org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)\nfile: src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java (lines 274-374)\n```java\n  274 | protected double acceptStep(final AbstractStepInterpolator interpolator,\n  275 |                                 final double[] y, final double[] yDot, final double tEnd)\n  276 |         throws MathIllegalStateException {\n  277 | \n  278 |             double previousT = interpolator.getGlobalPreviousTime();\n  279 |             final double currentT = interpolator.getGlobalCurrentTime();\n  280 |             resetOccurred = false;\n  281 | \n  282 |             // initialize the events states if needed\n  283 |             if (! statesInitialized) {\n  284 |                 for (EventState state : eventsStates) {\n  285 |                     state.reinitializeBegin(interpolator);\n  286 |                 }\n  287 |                 statesInitialized = true;\n  288 |             }\n  289 | \n  290 |             // search for next events that may occur during the step\n  291 |             final int orderingSign = interpolator.isForward() ? +1 : -1;\n  292 |             SortedSet<EventState> occuringEvents = new TreeSet<EventState>(new Comparator<EventState>() {\n  293 | \n  294 |                 /** {@inheritDoc} */\n  295 |                 public int compare(EventState es0, EventState es1) {\n  296 |                     return orderingSign * Double.compare(es0.getEventTime(), es1.getEventTime());\n  297 |                 }\n  298 | \n  299 |             });\n  300 | \n  301 |             for (final EventState state : eventsStates) {\n>>302 |                 if (state.evaluateStep(interpolator)) {\n  303 |                     // the event occurs during the current step\n  304 |                     occuringEvents.add(state);\n  305 |                 }\n  306 |             }\n  307 | \n  308 |             while (!occuringEvents.isEmpty()) {\n  309 | \n  310 |                 // handle the chronologically first event\n  311 |                 final Iterator<EventState> iterator = occuringEvents.iterator();\n  312 |                 final EventState currentEvent = iterator.next();\n  313 |                 iterator.remove();\n  314 | \n  315 |                 // restrict the interpolator to the first part of the step, up to the event\n  316 |                 final double eventT = currentEvent.getEventTime();\n  317 |                 interpolator.setSoftPreviousTime(previousT);\n  318 |                 interpolator.setSoftCurrentTime(eventT);\n  319 | \n  320 |                 // trigger the event\n  321 |                 interpolator.setInterpolatedTime(eventT);\n  322 |                 final double[] eventY = interpolator.getInterpolatedState();\n  323 |                 currentEvent.stepAccepted(eventT, eventY);\n  324 |                 isLastStep = currentEvent.stop();\n  325 | \n  326 |                 // handle the first part of the step, up to the event\n  327 |                 for (final StepHandler handler : stepHandlers) {\n  328 |                     handler.handleStep(interpolator, isLastStep);\n  329 |                 }\n  330 | \n  331 |                 if (isLastStep) {\n  332 |                     // the event asked to stop integration\n  333 |                     System.arraycopy(eventY, 0, y, 0, y.length);\n  334 |                     return eventT;\n  335 |                 }\n  336 | \n  337 |                 if (currentEvent.reset(eventT, eventY)) {\n  338 |                     // some event handler has triggered changes that\n  339 |                     // invalidate the derivatives, we need to recompute them\n      ... (34 lines omitted)\n  374 |     }\n```\n\n## C12\nmethod: org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)\nfile: src/main/java/org/apache/commons/math/ode/events/EventState.java (lines 152-179)\n```java\n  152 | public void reinitializeBegin(final StepInterpolator interpolator) {\n  153 | \n  154 |         t0 = interpolator.getPreviousTime();\n  155 |         interpolator.setInterpolatedTime(t0);\n  156 |         g0 = handler.g(t0, interpolator.getInterpolatedState());\n  157 |         if (g0 == 0) {\n  158 |             // excerpt from MATH-421 issue:\n  159 |             // If an ODE solver is setup with an EventHandler that return STOP\n  160 |             // when the even is triggered, the integrator stops (which is exactly\n  161 |             // the expected behavior). If however the user wants to restart the\n  162 |             // solver from the final state reached at the event with the same\n  163 |             // configuration (expecting the event to be triggered again at a\n  164 |             // later time), then the integrator may fail to start. It can get stuck\n  165 |             // at the previous event. The use case for the bug MATH-421 is fairly\n  166 |             // general, so events occurring exactly at start in the first step should\n  167 |             // be ignored.\n  168 | \n  169 |             // extremely rare case: there is a zero EXACTLY at interval start\n  170 |             // we will use the sign slightly after step beginning to force ignoring this zero\n  171 |             final double epsilon = FastMath.max(solver.getAbsoluteAccuracy(),\n  172 |                                                 FastMath.abs(solver.getRelativeAccuracy() * t0));\n  173 |             final double tStart = t0 + 0.5 * epsilon;\n  174 |             interpolator.setInterpolatedTime(tStart);\n  175 |             g0 = handler.g(tStart, interpolator.getInterpolatedState());\n  176 |         }\n  177 |         g0Positive = g0 >= 0;\n  178 | \n  179 |     }\n```\n\n## C13\nmethod: org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)\nfile: src/main/java/org/apache/commons/math/ode/events/EventState.java (lines 100-119)\n```java\n  100 | public EventState(final EventHandler handler, final double maxCheckInterval,\n  101 |                       final double convergence, final int maxIterationCount,\n  102 |                       final UnivariateRealSolver solver) {\n  103 |         this.handler           = handler;\n  104 |         this.maxCheckInterval  = maxCheckInterval;\n  105 |         this.convergence       = FastMath.abs(convergence);\n  106 |         this.maxIterationCount = maxIterationCount;\n  107 |         this.solver            = solver;\n  108 | \n  109 |         // some dummy values ...\n  110 |         t0                = Double.NaN;\n  111 |         g0                = Double.NaN;\n  112 |         g0Positive        = true;\n  113 |         pendingEvent      = false;\n  114 |         pendingEventTime  = Double.NaN;\n  115 |         previousEventTime = Double.NaN;\n  116 |         increasing        = true;\n  117 |         nextAction        = EventHandler.Action.CONTINUE;\n  118 | \n  119 |     }\n```\n\n## C14\nmethod: org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)\nfile: src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java (lines 124-131)\n```java\n  124 | public void addEventHandler(final EventHandler handler,\n  125 |                                 final double maxCheckInterval,\n  126 |                                 final double convergence,\n  127 |                                 final int maxIterationCount) {\n  128 |         addEventHandler(handler, maxCheckInterval, convergence,\n  129 |                         maxIterationCount,\n  130 |                         new BracketingNthOrderBrentSolver(convergence, 5));\n  131 |     }\n```\n\n## C15\nmethod: org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)\nfile: src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java (lines 208-214)\n```java\n  208 | public void setInitialStepSize(final double initialStepSize) {\n  209 |     if ((initialStepSize < minStep) || (initialStepSize > maxStep)) {\n  210 |       initialStep = -1.0;\n  211 |     } else {\n  212 |       initialStep = initialStepSize;\n  213 |     }\n  214 |   }\n```\n\n## C16\nmethod: org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)\nfile: src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java (lines 361-380)\n```java\n  361 | private double guessX(final double targetY, final double[] x, final double[] y,\n  362 |                           final int start, final int end) {\n  363 | \n  364 |         // compute Q Newton coefficients by divided differences\n  365 |         for (int i = start; i < end - 1; ++i) {\n  366 |             final int delta = i + 1 - start;\n  367 |             for (int j = end - 1; j > i; --j) {\n  368 |                 x[j] = (x[j] - x[j-1]) / (y[j] - y[j - delta]);\n  369 |             }\n  370 |         }\n  371 | \n  372 |         // evaluate Q(targetY)\n  373 |         double x0 = 0;\n  374 |         for (int j = end - 1; j >= start; --j) {\n  375 |             x0 = x[j] + x0 * (targetY - y[j]);\n  376 |         }\n  377 | \n  378 |         return x0;\n  379 | \n  380 |     }\n```\n\n## C17\nmethod: org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)\nfile: src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java (lines 319-321)\n```java\n  319 | public void setSoftPreviousTime(final double softPreviousTime) {\n  320 |       this.softPreviousTime = softPreviousTime;\n  321 |   }\n```\n\n## C18\nmethod: org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)\nfile: src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java (lines 383-387)\n```java\n  383 | public double solve(int maxEval, UnivariateRealFunction f, double min,\n  384 |                         double max, AllowedSolution allowedSolution) {\n  385 |         this.allowed = allowedSolution;\n  386 |         return super.solve(maxEval, f, min, max);\n  387 |     }\n```\n\n## C19\nmethod: org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])\nfile: src/main/java/org/apache/commons/math/ode/events/EventState.java (lines 296-310)\n```java\n  296 | public void stepAccepted(final double t, final double[] y) {\n  297 | \n  298 |         t0 = t;\n  299 |         g0 = handler.g(t, y);\n  300 | \n  301 |         if (pendingEvent && (FastMath.abs(pendingEventTime - t) <= convergence)) {\n  302 |             // force the sign to its value \"just after the event\"\n  303 |             previousEventTime = t;\n  304 |             g0Positive        = increasing;\n  305 |             nextAction        = handler.eventOccurred(t, y, !(increasing ^ forward));\n  306 |         } else {\n  307 |             g0Positive = g0 >= 0;\n  308 |             nextAction = EventHandler.Action.CONTINUE;\n  309 |         }\n  310 |     }\n```\n\n## C20\nmethod: org.apache.commons.math.ode.events.EventState#getEventTime()\nfile: src/main/java/org/apache/commons/math/ode/events/EventState.java (lines 284-288)\n```java\n  284 | public double getEventTime() {\n  285 |         return pendingEvent ?\n  286 |                pendingEventTime :\n  287 |                (forward ? Double.POSITIVE_INFINITY : Double.NEGATIVE_INFINITY);\n  288 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 7333181932172020835,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "C02": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "C03": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "C04": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "C05": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "C06": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "C07": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "C08": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "C09": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "C10": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "C11": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "C12": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "C13": "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "C14": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "C15": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "C16": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "C17": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "C18": "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "C19": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "C20": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+     "label": "C14",
+     "reason": "The event-detection loop in evaluateStep (L217-L221, L229-L231) determines the event sign-change and root side; the backward-in-time error from the handler g suggests the substep ordering or root selection (L212-L214, L240) lets an event be located before the previous event time.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       212,
+       214,
+       217,
+       221,
+       229,
+       231,
+       240
+      ],
+      "in_candidate": [
+       212,
+       214,
+       217,
+       221,
+       229,
+       231,
+       240
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       214
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+     "label": "C19",
+     "reason": "acceptStep orders and processes multiple events (L296, L302, L316-L318) and sets the soft times used for interpolation, so mishandling the second event with a close time (L317-L321) can cause the integrator to evaluate g at times going backward.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       296,
+       302,
+       316,
+       317,
+       318,
+       321
+      ],
+      "in_candidate": [
+       296,
+       302,
+       316,
+       317,
+       318,
+       321
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       302
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+     "label": "C07",
+     "reason": "reinitializeBegin sets t0 and g0 from the previous time (L154-L156, L177), and an incorrect initial state here would propagate into the subsequent event detection at earlier times.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       154,
+       156,
+       177
+      ],
+      "in_candidate": [
+       154,
+       156,
+       177
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "8e9e682cbd48897302b8aa68a50a0c8eca58ee98cc0b55532d43ecc62a1468e7",
+     "cache_hit": false,
+     "cost_usd": 0.00136,
+     "paid_usd": 0.00136,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11830,
+      "output_tokens": 354,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.953,
+     "request_id": "req_011CheFoKeYMjNS9Ch93WNbF",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C14\",\"C19\",\"C07\",\"C05\",\"C16\",\"C01\",\"C10\",\"C03\",\"C15\",\"C02\",\"C20\",\"C09\",\"C04\",\"C12\",\"C17\",\"C11\",\"C13\",\"C18\",\"C08\",\"C06\"],\"top3_reasons\":[{\"candidate\":\"C14\",\"reason\":\"The event-detection loop in evaluateStep (L217-L221, L229-L231) determines the event sign-change and root side; the backward-in-time error from the handler g suggests the substep ordering or root selection (L212-L214, L240) lets an event be located before the previous event time.\"},{\"candidate\":\"C19\",\"reason\":\"acceptStep orders and processes multiple events (L296, L302, L316-L318) and sets the soft times used for interpolation, so mishandling the second event with a close time (L317-L321) can cause the integrator to evaluate g at times going backward.\"},{\"candidate\":\"C07\",\"reason\":\"reinitializeBegin sets t0 and g0 from the previous time (L154-L156, L177), and an incorrect initial state here would propagate into the subsequent event detection at earlier times.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11830,
+    "output_tokens": 354
+   },
+   "cost_usd": 0.00136,
+   "paid_usd": 0.00136,
+   "latency_s": 2.953
+  },
+  {
+   "sample_index": 2,
+   "seed": 17510417626396078768,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "C02": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "C03": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "C04": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "C05": "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "C06": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "C07": "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "C08": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "C09": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "C10": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "C11": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "C12": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "C13": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "C14": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "C15": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "C16": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "C17": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "C18": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "C19": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "C20": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+     "label": "C04",
+     "reason": "reinitializeBegin sets t0 from the interpolator's previous time and evaluates g0 at L154-L156, and the epsilon-shifted restart at L171-L175 is the path where the event state can be initialized inconsistently, producing the 'going backward in time' g evaluation at 10.99 (L177 then fixes g0Positive).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       154,
+       156,
+       171,
+       175,
+       177
+      ],
+      "in_candidate": [
+       154,
+       156,
+       171,
+       175,
+       177
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+     "label": "C14",
+     "reason": "evaluateStep computes the sub-step grid from t0 and the current time at L191-L198 and evaluates g at tb at L212-L214, so a wrong t0 (from C04) or a stale ta/ga would make the test's g be called at a time earlier than the previous step.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       191,
+       198,
+       212,
+       214
+      ],
+      "in_candidate": [
+       191,
+       198,
+       212,
+       214
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       214
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+     "label": "C13",
+     "reason": "acceptStep calls evaluateStep at L302 and then resets and sets soft times at L317-L318 and L337, so the event-time bookkeeping across multiple events with reset (the issue 695 scenario) is handled here and could drive the backward-time evaluation.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       302,
+       317,
+       318,
+       337
+      ],
+      "in_candidate": [
+       302,
+       317,
+       318,
+       337
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       302
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "8a9cdfba7288823f8406b3bbaf2daa7850c47050474a8f588bf79983b872a52c",
+     "cache_hit": false,
+     "cost_usd": 0.001389,
+     "paid_usd": 0.001389,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11830,
+      "output_tokens": 412,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.03,
+     "request_id": "req_011CheFoYJYW1MPPfJDCSZG6",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C04\",\"C14\",\"C13\",\"C03\",\"C11\",\"C02\",\"C19\",\"C08\",\"C18\",\"C17\",\"C16\",\"C06\",\"C10\",\"C20\",\"C09\",\"C01\",\"C05\",\"C07\",\"C12\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C04\",\"reason\":\"reinitializeBegin sets t0 from the interpolator's previous time and evaluates g0 at L154-L156, and the epsilon-shifted restart at L171-L175 is the path where the event state can be initialized inconsistently, producing the 'going backward in time' g evaluation at 10.99 (L177 then fixes g0Positive).\"},{\"candidate\":\"C14\",\"reason\":\"evaluateStep computes the sub-step grid from t0 and the current time at L191-L198 and evaluates g at tb at L212-L214, so a wrong t0 (from C04) or a stale ta/ga would make the test's g be called at a time earlier than the previous step.\"},{\"candidate\":\"C13\",\"reason\":\"acceptStep calls evaluateStep at L302 and then resets and sets soft times at L317-L318 and L337, so the event-time bookkeeping across multiple events with reset (the issue 695 scenario) is handled here and could drive the backward-time evaluation.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11830,
+    "output_tokens": 412
+   },
+   "cost_usd": 0.001389,
+   "paid_usd": 0.001389,
+   "latency_s": 3.03
+  },
+  {
+   "sample_index": 3,
+   "seed": 17712528347814447578,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "C02": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "C03": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "C04": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "C05": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "C06": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "C07": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "C08": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "C09": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "C10": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "C11": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "C12": "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "C13": "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "C14": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "C15": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "C16": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "C17": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "C18": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "C19": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "C20": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+     "label": "C06",
+     "reason": "evaluateStep (L214) computes the event bracketing and root search over substeps; the 'going backward in time' failure in the test's g() suggests the root/event time or step bounds computed here (L212-L213, L229-L240) are wrong for the resetting event scenario.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       212,
+       213,
+       214,
+       229,
+       240
+      ],
+      "in_candidate": [
+       212,
+       213,
+       214,
+       229,
+       240
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       214
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+     "label": "C18",
+     "reason": "acceptStep (L302) orders and handles multiple occurring events and sets interpolator soft times (L317-L318) and resets (L337), so an incorrect event ordering or time restriction here would cause time to go backward when the second event is processed.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       302,
+       317,
+       318,
+       337
+      ],
+      "in_candidate": [
+       302,
+       317,
+       318,
+       337
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       302
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+     "label": "C01",
+     "reason": "reset (L329-L337) clears pendingEvent with a convergence-based time comparison, and an incorrect match here could leave stale event state causing g to be evaluated at earlier times.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       329,
+       337
+      ],
+      "in_candidate": [
+       329,
+       337
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "04b0980669bd413ee8cc82fd83e48317b98fd6fd389e3adfc189aa56f04f1b74",
+     "cache_hit": false,
+     "cost_usd": 0.001357,
+     "paid_usd": 0.001357,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11830,
+      "output_tokens": 348,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.793,
+     "request_id": "req_011CheFomJdtmMfpN8t1eQRo",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C06\",\"C18\",\"C01\",\"C20\",\"C04\",\"C02\",\"C05\",\"C10\",\"C14\",\"C19\",\"C17\",\"C07\",\"C09\",\"C03\",\"C16\",\"C12\",\"C13\",\"C11\",\"C15\",\"C08\"],\"top3_reasons\":[{\"candidate\":\"C06\",\"reason\":\"evaluateStep (L214) computes the event bracketing and root search over substeps; the 'going backward in time' failure in the test's g() suggests the root/event time or step bounds computed here (L212-L213, L229-L240) are wrong for the resetting event scenario.\"},{\"candidate\":\"C18\",\"reason\":\"acceptStep (L302) orders and handles multiple occurring events and sets interpolator soft times (L317-L318) and resets (L337), so an incorrect event ordering or time restriction here would cause time to go backward when the second event is processed.\"},{\"candidate\":\"C01\",\"reason\":\"reset (L329-L337) clears pendingEvent with a convergence-based time comparison, and an incorrect match here could leave stale event state causing g to be evaluated at earlier times.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11830,
+    "output_tokens": 348
+   },
+   "cost_usd": 0.001357,
+   "paid_usd": 0.001357,
+   "latency_s": 2.793
+  },
+  {
+   "sample_index": 4,
+   "seed": 11835611583402937334,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)",
+    "C02": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "C03": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "C04": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "C05": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "C06": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "C07": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "C08": "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "C09": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "C10": "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "C11": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "C12": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "C13": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "C14": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "C15": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "C16": "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "C17": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "C18": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "C19": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "C20": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftCurrentTime(double)",
+    "src/main/java/org/apache/commons/math/ode/sampling/AbstractStepInterpolator.java::org.apache.commons.math.ode.sampling.AbstractStepInterpolator#setSoftPreviousTime(double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateRealFunction,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#getEventTime()",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reinitializeBegin(StepInterpolator)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stop()",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator$anonymous@292:76#compare(EventState,EventState)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState$anonymous@200:46#value(double)",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#initializeStep(boolean,int,double[],double,double[],double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/ode/nonstiff/AdaptiveStepsizeIntegrator.java::org.apache.commons.math.ode.nonstiff.AdaptiveStepsizeIntegrator#setInitialStepSize(double)",
+    "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#<init>(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int,UnivariateRealSolver)",
+    "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#addEventHandler(EventHandler,double,double,int)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#ceil(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#stepAccepted(double,double[])",
+     "label": "C09",
+     "reason": "L301-L305 forces the event sign and calls eventOccurred for a pending event, and L299 recomputes g0 at t, so a stale or wrong pendingEventTime after the first reset can make the second event's time go backwards in the test.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       299,
+       301,
+       305
+      ],
+      "in_candidate": [
+       299,
+       301,
+       305
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#reset(double,double[])",
+     "label": "C12",
+     "reason": "L329-L340 clears pendingEvent and pendingEventTime on reset without considering the other handler's event, which can leave the integrator state inconsistent and let time regress.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       329,
+       340
+      ],
+      "in_candidate": [
+       329,
+       340
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+     "label": "C14",
+     "reason": "L302-L337 processes multiple coincident events in sorted order and sets the interpolator soft times from previousT and eventT, so mishandled ordering or restricted interpolation bounds at L317-L318 can cause backward time.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       302,
+       317,
+       318,
+       337
+      ],
+      "in_candidate": [
+       302,
+       317,
+       318,
+       337
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       302
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "d007c82972dc57238e0e9945c5a552cd73851068f659f0eaff01e115ee1627be",
+     "cache_hit": false,
+     "cost_usd": 0.001348,
+     "paid_usd": 0.001348,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11830,
+      "output_tokens": 330,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.704,
+     "request_id": "req_011CheFoyHiKyt3rqmnyxBBx",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C09\",\"C12\",\"C14\",\"C15\",\"C10\",\"C16\",\"C07\",\"C05\",\"C11\",\"C20\",\"C18\",\"C06\",\"C04\",\"C13\",\"C08\",\"C02\",\"C17\",\"C19\",\"C03\",\"C01\"],\"top3_reasons\":[{\"candidate\":\"C09\",\"reason\":\"L301-L305 forces the event sign and calls eventOccurred for a pending event, and L299 recomputes g0 at t, so a stale or wrong pendingEventTime after the first reset can make the second event's time go backwards in the test.\"},{\"candidate\":\"C12\",\"reason\":\"L329-L340 clears pendingEvent and pendingEventTime on reset without considering the other handler's event, which can leave the integrator state inconsistent and let time regress.\"},{\"candidate\":\"C14\",\"reason\":\"L302-L337 processes multiple coincident events in sorted order and sets the interpolator soft times from previousT and eventT, so mishandled ordering or restricted interpolation bounds at L317-L318 can cause backward time.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11830,
+    "output_tokens": 330
+   },
+   "cost_usd": 0.001348,
+   "paid_usd": 0.001348,
+   "latency_s": 2.704
+  }
+ ],
+ "degradations": [
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math/ode/AbstractIntegrator.java::org.apache.commons.math.ode.AbstractIntegrator#acceptStep(AbstractStepInterpolator,double[],double[],double)",
+   "original_lines": 101,
+   "kept_lines": 67
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+   "original_lines": 204,
+   "kept_lines": 81
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math/ode/events/EventState.java::org.apache.commons.math.ode.events.EventState#evaluateStep(StepInterpolator)",
+   "original_lines": 92,
+   "kept_lines": 55
+  },
+  {
+   "kind": "helpers_omitted_for_budget",
+   "stage": "context"
+  }
+ ],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 8,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 59150,
+  "output_tokens": 1788,
+  "cost_usd": 0.006809,
+  "paid_usd_this_run": 0.006809,
+  "latency_s": 13.831,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

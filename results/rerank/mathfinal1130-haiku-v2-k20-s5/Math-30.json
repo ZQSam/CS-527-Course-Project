@@ -1,0 +1,1423 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-haiku-v2-k20-s5",
+ "bug_id": "Math-30",
+ "input_sha256": "2eddce36692ddb1e8063181ca6e7f8c2685b32a2e91e4b938faf216603a262cc",
+ "status": "complete",
+ "created_at": "2026-12-03T05:37:05Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+   "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+   "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 8347,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+   "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+   "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+   "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+   "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+   "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+   "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)": 1.0,
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])": 11.2,
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])": 11.8,
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])": 2.4,
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])": 2.6,
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()": 13.8,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])": 14.0,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])": 5.6,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)": 14.8,
+   "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)": 6.0,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)": 14.8,
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)": 4.8,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)": 7.2,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)": 15.6,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)": 13.6,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()": 17.0,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()": 15.6,
+   "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)": 6.6,
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)": 15.2,
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)": 16.4
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)": 0.0,
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])": 2.4,
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])": 2.7129319932501073,
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()": 3.4871191548325386,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])": 1.8973665961010275,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)": 1.3266499161421599,
+   "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)": 1.2649110640673518,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)": 3.4871191548325386,
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)": 1.16619037896906,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)": 3.3823069050575527,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)": 3.9293765408777004,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()": 3.0983866769659336,
+   "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()": 3.4409301068170506,
+   "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)": 1.4966629547095764,
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)": 2.85657137141714,
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)": 3.6660605559646724
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.6189,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 13164200226897767252,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "C02": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "C03": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "C04": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "C05": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "C06": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "C07": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "C08": "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "C09": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "C10": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "C11": "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "C12": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "C13": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "C14": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "C15": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "C16": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "C17": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "C18": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "C19": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "C20": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+     "label": "C19",
+     "reason": "The z-score and variance at L173-L179 and the final 2*cumulativeProbability(z) at L183 determine the p-value that the test checks against 0.1, so any error in the normal approximation would directly produce the failure.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       173,
+       179,
+       183
+      ],
+      "in_candidate": [
+       173,
+       179,
+       183
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+     "label": "C05",
+     "reason": "L148 computes U1 with an integer-based formula and L153-L155 derive U2 and the max that feed into Umin, so a mistake in the U statistic would shift the p-value.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       148,
+       153,
+       155
+      ],
+      "in_candidate": [
+       148,
+       153,
+       155
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+     "label": "C12",
+     "reason": "L229 computes Umin as x.length*y.length - Umax and passes it to calculateAsymptoticPValue at L231, so the choice of Umin versus Umax here sets the tail used for the p-value.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       229,
+       231
+      ],
+      "in_candidate": [
+       229,
+       231
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "870442b601f58c065415c4b13e4123df0f47fd301969d64c7a8cea516cd9d88c",
+     "cache_hit": false,
+     "cost_usd": 0.0016293000000000002,
+     "paid_usd": 0.0016293000000000002,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8713,
+      "output_tokens": 1516,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 7.51,
+     "request_id": "req_011CheFVwCCMUxvgn3xr4bpD",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C19\",\"C05\",\"C12\",\"C01\",\"C08\",\"C11\",\"C02\",\"C04\",\"C06\",\"C16\",\"C03\",\"C10\",\"C14\",\"C17\",\"C09\",\"C13\",\"C07\",\"C20\",\"C18\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C19\",\"reason\":\"The z-score and variance at L173-L179 and the final 2*cumulativeProbability(z) at L183 determine the p-value that the test checks against 0.1, so any error in the normal approximation would directly produce the failure.\"},{\"candidate\":\"C05\",\"reason\":\"L148 computes U1 with an integer-based formula and L153-L155 derive U2 and the max that feed into Umin, so a mistake in the U statistic would shift the p-value.\"},{\"candidate\":\"C12\",\"reason\":\"L229 computes Umin as x.length*y.length - Umax and passes it to calculateAsymptoticPValue at L231, so the choice of Umin versus Umax here sets the tail used for the p-value.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8713,
+    "output_tokens": 1516
+   },
+   "cost_usd": 0.001629,
+   "paid_usd": 0.001629,
+   "latency_s": 7.51,
+   "prompt_text": "Bug: Math-30 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.stat.inference.MannWhitneyUTestTest::testBigDataSet\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError\n\tat org.junit.Assert.fail(Assert.java:86)\n\tat org.junit.Assert.assertTrue(Assert.java:41)\n\tat org.junit.Assert.assertTrue(Assert.java:52)\n\tat org.apache.commons.math3.stat.inference.MannWhitneyUTestTest.testBigDataSet(MannWhitneyUTestTest.java:113)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  104 | @Test\n  105 |     public void testBigDataSet() throws Exception {\n  106 |         double[] d1 = new double[1500];\n  107 |         double[] d2 = new double[1500];\n  108 |         for (int i = 0; i < 1500; i++) {\n  109 |             d1[i] = 2 * i;\n  110 |             d2[i] = 2 * i + 1;\n  111 |         }\n  112 |         double result = testStatistic.mannWhitneyUTest(d1, d2);\n>>113 |         Assert.assertTrue(result > 0.1);\n  114 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)\nfile: src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java (lines 136-142)\n```java\n  136 | public double cumulativeProbability(double x)  {\n  137 |         final double dev = x - mean;\n  138 |         if (FastMath.abs(dev) > 40 * standardDeviation) {\n  139 |             return dev < 0 ? 0.0d : 1.0d;\n  140 |         }\n  141 |         return 0.5 * (1 + Erf.erf(dev / (standardDeviation * SQRT2)));\n  142 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])\nfile: src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java (lines 190-249)\n```java\n  190 | public double[] rank(double[] data) {\n  191 | \n  192 |         // Array recording initial positions of data to be ranked\n  193 |         IntDoublePair[] ranks = new IntDoublePair[data.length];\n  194 |         for (int i = 0; i < data.length; i++) {\n  195 |             ranks[i] = new IntDoublePair(data[i], i);\n  196 |         }\n  197 | \n  198 |         // Recode, remove or record positions of NaNs\n  199 |         List<Integer> nanPositions = null;\n  200 |         switch (nanStrategy) {\n  201 |             case MAXIMAL: // Replace NaNs with +INFs\n  202 |                 recodeNaNs(ranks, Double.POSITIVE_INFINITY);\n  203 |                 break;\n  204 |             case MINIMAL: // Replace NaNs with -INFs\n  205 |                 recodeNaNs(ranks, Double.NEGATIVE_INFINITY);\n  206 |                 break;\n  207 |             case REMOVED: // Drop NaNs from data\n  208 |                 ranks = removeNaNs(ranks);\n  209 |                 break;\n  210 |             case FIXED:   // Record positions of NaNs\n  211 |                 nanPositions = getNanPositions(ranks);\n  212 |                 break;\n  213 |             default: // this should not happen unless NaNStrategy enum is changed\n  214 |                 throw new MathInternalError();\n  215 |         }\n  216 | \n  217 |         // Sort the IntDoublePairs\n  218 |         Arrays.sort(ranks);\n  219 | \n  220 |         // Walk the sorted array, filling output array using sorted positions,\n  221 |         // resolving ties as we go\n  222 |         double[] out = new double[ranks.length];\n  223 |         int pos = 1;  // position in sorted array\n  224 |         out[ranks[0].getPosition()] = pos;\n  225 |         List<Integer> tiesTrace = new ArrayList<Integer>();\n  226 |         tiesTrace.add(ranks[0].getPosition());\n  227 |         for (int i = 1; i < ranks.length; i++) {\n  228 |             if (Double.compare(ranks[i].getValue(), ranks[i - 1].getValue()) > 0) {\n  229 |                 // tie sequence has ended (or had length 1)\n  230 |                 pos = i + 1;\n  231 |                 if (tiesTrace.size() > 1) {  // if seq is nontrivial, resolve\n  232 |                     resolveTie(out, tiesTrace);\n  233 |                 }\n  234 |                 tiesTrace = new ArrayList<Integer>();\n  235 |                 tiesTrace.add(ranks[i].getPosition());\n  236 |             } else {\n  237 |                 // tie sequence continues\n  238 |                 tiesTrace.add(ranks[i].getPosition());\n  239 |             }\n  240 |             out[ranks[i].getPosition()] = pos;\n  241 |         }\n  242 |         if (tiesTrace.size() > 1) {  // handle tie sequence at end\n  243 |             resolveTie(out, tiesTrace);\n  244 |         }\n  245 |         if (nanStrategy == NaNStrategy.FIXED) {\n  246 |             restoreNaNs(out, nanPositions);\n  247 |         }\n  248 |         return out;\n  249 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)\nfile: src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java (lines 128-133)\n```java\n  128 | public NaturalRanking(NaNStrategy nanStrategy, TiesStrategy tiesStrategy) {\n  129 |         super();\n  130 |         this.nanStrategy = nanStrategy;\n  131 |         this.tiesStrategy = tiesStrategy;\n  132 |         randomData = new RandomDataImpl();\n  133 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)\nfile: src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java (lines 326-364)\n```java\n  326 | private void resolveTie(double[] ranks, List<Integer> tiesTrace) {\n  327 | \n  328 |         // constant value of ranks over tiesTrace\n  329 |         final double c = ranks[tiesTrace.get(0)];\n  330 | \n  331 |         // length of sequence of tied ranks\n  332 |         final int length = tiesTrace.size();\n  333 | \n  334 |         switch (tiesStrategy) {\n  335 |             case  AVERAGE:  // Replace ranks with average\n  336 |                 fill(ranks, tiesTrace, (2 * c + length - 1) / 2d);\n  337 |                 break;\n  338 |             case MAXIMUM:   // Replace ranks with maximum values\n  339 |                 fill(ranks, tiesTrace, c + length - 1);\n  340 |                 break;\n  341 |             case MINIMUM:   // Replace ties with minimum\n  342 |                 fill(ranks, tiesTrace, c);\n  343 |                 break;\n  344 |             case RANDOM:    // Fill with random integral values in [c, c + length - 1]\n  345 |                 Iterator<Integer> iterator = tiesTrace.iterator();\n  346 |                 long f = FastMath.round(c);\n  347 |                 while (iterator.hasNext()) {\n  348 |                     ranks[iterator.next()] =\n  349 |                         randomData.nextLong(f, f + length - 1);\n  350 |                 }\n  351 |                 break;\n  352 |             case SEQUENTIAL:  // Fill sequentially from c to c + length - 1\n  353 |                 // walk and fill\n  354 |                 iterator = tiesTrace.iterator();\n  355 |                 f = FastMath.round(c);\n  356 |                 int i = 0;\n  357 |                 while (iterator.hasNext()) {\n  358 |                     ranks[iterator.next()] = f + i++;\n  359 |                 }\n  360 |                 break;\n  361 |             default: // this should not happen unless TiesStrategy enum is changed\n  362 |                 throw new MathInternalError();\n  363 |         }\n  364 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])\nfile: src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java (lines 126-156)\n```java\n  126 | public double mannWhitneyU(final double[] x, final double[] y)\n  127 |         throws NullArgumentException, NoDataException {\n  128 | \n  129 |         ensureDataConformance(x, y);\n  130 | \n  131 |         final double[] z = concatenateSamples(x, y);\n  132 |         final double[] ranks = naturalRanking.rank(z);\n  133 | \n  134 |         double sumRankX = 0;\n  135 | \n  136 |         /*\n  137 |          * The ranks for x is in the first x.length entries in ranks because x\n  138 |          * is in the first x.length entries in z\n  139 |          */\n  140 |         for (int i = 0; i < x.length; ++i) {\n  141 |             sumRankX += ranks[i];\n  142 |         }\n  143 | \n  144 |         /*\n  145 |          * U1 = R1 - (n1 * (n1 + 1)) / 2 where R1 is sum of ranks for sample 1,\n  146 |          * e.g. x, n1 is the number of observations in sample 1.\n  147 |          */\n  148 |         final double U1 = sumRankX - (x.length * (x.length + 1)) / 2;\n  149 | \n  150 |         /*\n  151 |          * It can be shown that U1 + U2 = n1 * n2\n  152 |          */\n  153 |         final double U2 = x.length * y.length - U1;\n  154 | \n  155 |         return FastMath.max(U1, U2);\n  156 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])\nfile: src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java (lines 89-96)\n```java\n  89 | private double[] concatenateSamples(final double[] x, final double[] y) {\n  90 |         final double[] z = new double[x.length + y.length];\n  91 | \n  92 |         System.arraycopy(x, 0, z, 0, x.length);\n  93 |         System.arraycopy(y, 0, z, x.length, y.length);\n  94 | \n  95 |         return z;\n  96 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)\nfile: src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java (lines 432-435)\n```java\n  432 | public IntDoublePair(double value, int position) {\n  433 |             this.value = value;\n  434 |             this.position = position;\n  435 |         }\n```\n\n## C08\nmethod: org.apache.commons.math3.special.Erf#erf(double)\nfile: src/main/java/org/apache/commons/math3/special/Erf.java (lines 66-72)\n```java\n  66 | public static double erf(double x) {\n  67 |         if (FastMath.abs(x) > 40) {\n  68 |             return x > 0 ? 1 : -1;\n  69 |         }\n  70 |         final double ret = Gamma.regularizedGammaP(0.5, x * x, 1.0e-15, 10000);\n  71 |         return x < 0 ? -ret : ret;\n  72 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)\nfile: src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java (lines 386-395)\n```java\n  386 | private void restoreNaNs(double[] ranks, List<Integer> nanPositions) {\n  387 |         if (nanPositions.size() == 0) {\n  388 |             return;\n  389 |         }\n  390 |         Iterator<Integer> iterator = nanPositions.iterator();\n  391 |         while (iterator.hasNext()) {\n  392 |             ranks[iterator.next().intValue()] = Double.NaN;\n  393 |         }\n  394 | \n  395 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)\nfile: src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java (lines 74-83)\n```java\n  74 | public NormalDistribution(double mean, double sd, double inverseCumAccuracy)\n  75 |         throws NotStrictlyPositiveException {\n  76 |         if (sd <= 0) {\n  77 |             throw new NotStrictlyPositiveException(LocalizedFormats.STANDARD_DEVIATION, sd);\n  78 |         }\n  79 | \n  80 |         this.mean = mean;\n  81 |         standardDeviation = sd;\n  82 |         solverAbsoluteAccuracy = inverseCumAccuracy;\n  83 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)\nfile: src/main/java/org/apache/commons/math3/special/Gamma.java (lines 148-187)\n```java\n  148 | public static double regularizedGammaP(double a,\n  149 |                                            double x,\n  150 |                                            double epsilon,\n  151 |                                            int maxIterations) {\n  152 |         double ret;\n  153 | \n  154 |         if (Double.isNaN(a) || Double.isNaN(x) || (a <= 0.0) || (x < 0.0)) {\n  155 |             ret = Double.NaN;\n  156 |         } else if (x == 0.0) {\n  157 |             ret = 0.0;\n  158 |         } else if (x >= a + 1) {\n  159 |             // use regularizedGammaQ because it should converge faster in this\n  160 |             // case.\n  161 |             ret = 1.0 - regularizedGammaQ(a, x, epsilon, maxIterations);\n  162 |         } else {\n  163 |             // calculate series\n  164 |             double n = 0.0; // current element index\n  165 |             double an = 1.0 / a; // n-th element in the series\n  166 |             double sum = an; // partial sum\n  167 |             while (FastMath.abs(an/sum) > epsilon &&\n  168 |                    n < maxIterations &&\n  169 |                    sum < Double.POSITIVE_INFINITY) {\n  170 |                 // compute next element in the series\n  171 |                 n = n + 1.0;\n  172 |                 an = an * (x / (a + n));\n  173 | \n  174 |                 // update partial sum\n  175 |                 sum = sum + an;\n  176 |             }\n  177 |             if (n >= maxIterations) {\n  178 |                 throw new MaxCountExceededException(maxIterations);\n  179 |             } else if (Double.isInfinite(sum)) {\n  180 |                 ret = 1.0;\n  181 |             } else {\n  182 |                 ret = FastMath.exp(-x + (a * FastMath.log(x)) - logGamma(a)) * sum;\n  183 |             }\n  184 |         }\n  185 | \n  186 |         return ret;\n  187 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])\nfile: src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java (lines 218-232)\n```java\n  218 | public double mannWhitneyUTest(final double[] x, final double[] y)\n  219 |         throws NullArgumentException, NoDataException,\n  220 |         ConvergenceException, MaxCountExceededException {\n  221 | \n  222 |         ensureDataConformance(x, y);\n  223 | \n  224 |         final double Umax = mannWhitneyU(x, y);\n  225 | \n  226 |         /*\n  227 |          * It can be shown that U1 + U2 = n1 * n2\n  228 |          */\n  229 |         final double Umin = x.length * y.length - Umax;\n  230 | \n  231 |         return calculateAsymptoticPValue(Umin, x.length, y.length);\n  232 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])\nfile: src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java (lines 403-411)\n```java\n  403 | private List<Integer> getNanPositions(IntDoublePair[] ranks) {\n  404 |         ArrayList<Integer> out = new ArrayList<Integer>();\n  405 |         for (int i = 0; i < ranks.length; i++) {\n  406 |             if (Double.isNaN(ranks[i].getValue())) {\n  407 |                 out.add(Integer.valueOf(i));\n  408 |             }\n  409 |         }\n  410 |         return out;\n  411 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)\nfile: src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java (lines 59-62)\n```java\n  59 | public NormalDistribution(double mean, double sd)\n  60 |         throws NotStrictlyPositiveException {\n  61 |         this(mean, sd, DEFAULT_INVERSE_ABSOLUTE_ACCURACY);\n  62 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()\nfile: src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java (lines 460-462)\n```java\n  460 | public int getPosition() {\n  461 |             return position;\n  462 |         }\n```\n\n## C16\nmethod: org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()\nfile: src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java (lines 44-47)\n```java\n  44 | public MannWhitneyUTest() {\n  45 |         naturalRanking = new NaturalRanking(NaNStrategy.FIXED,\n  46 |                 TiesStrategy.AVERAGE);\n  47 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])\nfile: src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java (lines 71-82)\n```java\n  71 | private void ensureDataConformance(final double[] x, final double[] y)\n  72 |         throws NullArgumentException, NoDataException {\n  73 | \n  74 |         if (x == null ||\n  75 |             y == null) {\n  76 |             throw new NullArgumentException();\n  77 |         }\n  78 |         if (x.length == 0 ||\n  79 |             y.length == 0) {\n  80 |             throw new NoDataException();\n  81 |         }\n  82 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()\nfile: src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java (lines 452-454)\n```java\n  452 | public double getValue() {\n  453 |             return value;\n  454 |         }\n```\n\n## C19\nmethod: org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)\nfile: src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java (lines 168-184)\n```java\n  168 | private double calculateAsymptoticPValue(final double Umin,\n  169 |                                              final int n1,\n  170 |                                              final int n2)\n  171 |         throws ConvergenceException, MaxCountExceededException {\n  172 | \n  173 |         final int n1n2prod = n1 * n2;\n  174 | \n  175 |         // http://en.wikipedia.org/wiki/Mann%E2%80%93Whitney_U#Normal_approximation\n  176 |         final double EU = n1n2prod / 2.0;\n  177 |         final double VarU = n1n2prod * (n1 + n2 + 1) / 12.0;\n  178 | \n  179 |         final double z = (Umin - EU) / FastMath.sqrt(VarU);\n  180 | \n  181 |         final NormalDistribution standardNormal = new NormalDistribution(0, 1);\n  182 | \n  183 |         return 2 * standardNormal.cumulativeProbability(z);\n  184 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)\nfile: src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java (lines 444-446)\n```java\n  444 | public int compareTo(IntDoublePair other) {\n  445 |             return Double.compare(value, other.value);\n  446 |         }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 14116713336071923101,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "C02": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "C03": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "C04": "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "C05": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "C06": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "C07": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "C08": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "C09": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "C10": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "C11": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "C12": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "C13": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "C14": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "C15": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "C16": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "C17": "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "C18": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "C19": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "C20": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+     "label": "C12",
+     "reason": "The asymptotic p-value computation at L176-L183 (EU, VarU, z and the final 2*cumulativeProbability) is the last transformation before the test assertion and is the most likely place for a wrong p-value with n1=n2=1500.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       176,
+       183
+      ],
+      "in_candidate": [
+       176,
+       183
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+     "label": "C01",
+     "reason": "L229 computes Umin as x.length*y.length - Umax and passes it to calculateAsymptoticPValue at L231, so any error in the U-to-p-value mapping would show up here.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       229,
+       231
+      ],
+      "in_candidate": [
+       229,
+       231
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+     "label": "C02",
+     "reason": "The U1 and U2 arithmetic at L148 and L153 and the final max at L155 determine the statistic fed into the p-value, so an off-by-one in the rank sum would change the result.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       148,
+       153,
+       155
+      ],
+      "in_candidate": [
+       148,
+       153,
+       155
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "6784381f6fc3492525a4fe0826df4b6ba9b3d231b6d44bc2ceee6e0a25e23a0c",
+     "cache_hit": false,
+     "cost_usd": 0.0019243,
+     "paid_usd": 0.0019243,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8713,
+      "output_tokens": 2106,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 9.824,
+     "request_id": "req_011CheFWVNxYbEAQBGGNWdxj",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C12\",\"C01\",\"C02\",\"C17\",\"C20\",\"C16\",\"C13\",\"C07\",\"C04\",\"C03\",\"C05\",\"C06\",\"C08\",\"C09\",\"C10\",\"C11\",\"C14\",\"C15\",\"C18\",\"C19\"],\"top3_reasons\":[{\"candidate\":\"C12\",\"reason\":\"The asymptotic p-value computation at L176-L183 (EU, VarU, z and the final 2*cumulativeProbability) is the last transformation before the test assertion and is the most likely place for a wrong p-value with n1=n2=1500.\"},{\"candidate\":\"C01\",\"reason\":\"L229 computes Umin as x.length*y.length - Umax and passes it to calculateAsymptoticPValue at L231, so any error in the U-to-p-value mapping would show up here.\"},{\"candidate\":\"C02\",\"reason\":\"The U1 and U2 arithmetic at L148 and L153 and the final max at L155 determine the statistic fed into the p-value, so an off-by-one in the rank sum would change the result.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8713,
+    "output_tokens": 2106
+   },
+   "cost_usd": 0.001924,
+   "paid_usd": 0.001924,
+   "latency_s": 9.824
+  },
+  {
+   "sample_index": 2,
+   "seed": 9943687295649719407,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "C02": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "C03": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "C04": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "C05": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "C06": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "C07": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "C08": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "C09": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "C10": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "C11": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "C12": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "C13": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "C14": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "C15": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "C16": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "C17": "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "C18": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "C19": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "C20": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+     "label": "C12",
+     "reason": "L173 and L177 compute n1*n2 and VarU as int products (n1n2prod * (n1 + n2 + 1)), which overflow for n1=n2=1500 (about 6.75e9), producing a wrong z and a spuriously small p-value that fails the test's expectation of a value above 0.1.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       173,
+       177
+      ],
+      "in_candidate": [
+       173,
+       177
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+     "label": "C19",
+     "reason": "L224-L231 feed the Umax/Umin values into calculateAsymptoticPValue, so it passes the data through to the faulty p-value computation, though its own arithmetic looks correct.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       224,
+       231
+      ],
+      "in_candidate": [
+       224,
+       231
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+     "label": "C09",
+     "reason": "L148 and L153 compute U1 and U2 with int arithmetic (x.length * (x.length + 1) / 2 and x.length * y.length), which is less likely to overflow here but is a secondary suspect for the U statistic.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       148,
+       153
+      ],
+      "in_candidate": [
+       148,
+       153
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "b1fe0d0fcd0d0cd204c036f98ade9bd3c83a1add988c3232192ec9a2465b43d2",
+     "cache_hit": false,
+     "cost_usd": 0.0013238000000000002,
+     "paid_usd": 0.0013238000000000002,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8713,
+      "output_tokens": 905,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.948,
+     "request_id": "req_011CheFXDLKnNvYtDcWc6Wbn",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C12\",\"C19\",\"C09\",\"C07\",\"C02\",\"C01\",\"C17\",\"C20\",\"C14\",\"C05\",\"C03\",\"C08\",\"C04\",\"C06\",\"C13\",\"C16\",\"C18\",\"C10\",\"C11\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C12\",\"reason\":\"L173 and L177 compute n1*n2 and VarU as int products (n1n2prod * (n1 + n2 + 1)), which overflow for n1=n2=1500 (about 6.75e9), producing a wrong z and a spuriously small p-value that fails the test's expectation of a value above 0.1.\"},{\"candidate\":\"C19\",\"reason\":\"L224-L231 feed the Umax/Umin values into calculateAsymptoticPValue, so it passes the data through to the faulty p-value computation, though its own arithmetic looks correct.\"},{\"candidate\":\"C09\",\"reason\":\"L148 and L153 compute U1 and U2 with int arithmetic (x.length * (x.length + 1) / 2 and x.length * y.length), which is less likely to overflow here but is a secondary suspect for the U statistic.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8713,
+    "output_tokens": 905
+   },
+   "cost_usd": 0.001324,
+   "paid_usd": 0.001324,
+   "latency_s": 4.948
+  },
+  {
+   "sample_index": 3,
+   "seed": 1441113749655482706,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "C02": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "C03": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "C04": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "C05": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "C06": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "C07": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "C08": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "C09": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "C10": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "C11": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "C12": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "C13": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "C14": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "C15": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "C16": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "C17": "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "C18": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "C19": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "C20": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+     "label": "C18",
+     "reason": "L176-L183 computes the normal-approximation z and doubles the CDF, so any error in EU, VarU or the final 2*cumulativeProbability(z) directly produces the wrong p-value that the test rejects.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       176,
+       183
+      ],
+      "in_candidate": [
+       176,
+       183
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+     "label": "C16",
+     "reason": "L148-L155 computes U1 with integer arithmetic and takes max(U1,U2), which feeds the Umin/Umax values that determine z, so a wrong U here shifts the p-value below 0.1.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       148,
+       155
+      ],
+      "in_candidate": [
+       148,
+       155
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+     "label": "C14",
+     "reason": "L224-L231 derives Umin as x.length*y.length - Umax and passes it to the p-value routine, so a mistake in this combination would yield an incorrect result for the balanced big dataset.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       224,
+       231
+      ],
+      "in_candidate": [
+       224,
+       231
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "903486713d161b518bbf9d261f9e38e69b6b61439458a41156929e158ffcfe73",
+     "cache_hit": false,
+     "cost_usd": 0.0015273,
+     "paid_usd": 0.0015273,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8713,
+      "output_tokens": 1312,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 6.812,
+     "request_id": "req_011CheFXaVodugbcDfSTzLTK",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C18\",\"C16\",\"C14\",\"C11\",\"C01\",\"C17\",\"C06\",\"C05\",\"C04\",\"C15\",\"C20\",\"C07\",\"C13\",\"C08\",\"C19\",\"C09\",\"C02\",\"C10\",\"C03\",\"C12\"],\"top3_reasons\":[{\"candidate\":\"C18\",\"reason\":\"L176-L183 computes the normal-approximation z and doubles the CDF, so any error in EU, VarU or the final 2*cumulativeProbability(z) directly produces the wrong p-value that the test rejects.\"},{\"candidate\":\"C16\",\"reason\":\"L148-L155 computes U1 with integer arithmetic and takes max(U1,U2), which feeds the Umin/Umax values that determine z, so a wrong U here shifts the p-value below 0.1.\"},{\"candidate\":\"C14\",\"reason\":\"L224-L231 derives Umin as x.length*y.length - Umax and passes it to the p-value routine, so a mistake in this combination would yield an incorrect result for the balanced big dataset.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8713,
+    "output_tokens": 1312
+   },
+   "cost_usd": 0.001527,
+   "paid_usd": 0.001527,
+   "latency_s": 6.812
+  },
+  {
+   "sample_index": 4,
+   "seed": 3209463255058103323,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "C02": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "C03": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "C04": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "C05": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "C06": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "C07": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "C08": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "C09": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()",
+    "C10": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "C11": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "C12": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "C13": "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "C14": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "C15": "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "C16": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "C17": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "C18": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "C19": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "C20": "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#rank(double[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#resolveTie(double[],List)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#cumulativeProbability(double)",
+    "src/main/java/org/apache/commons/math3/special/Erf.java::org.apache.commons.math3.special.Erf#erf(double)",
+    "src/main/java/org/apache/commons/math3/special/Gamma.java::org.apache.commons.math3.special.Gamma#regularizedGammaP(double,double,double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#<init>(double,int)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#compareTo(IntDoublePair)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getValue()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking$IntDoublePair#getPosition()",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#getNanPositions(IntDoublePair[])",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#restoreNaNs(double[],List)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#concatenateSamples(double[],double[])",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#ensureDataConformance(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/stat/ranking/NaturalRanking.java::org.apache.commons.math3.stat.ranking.NaturalRanking#<init>(NaNStrategy,TiesStrategy)",
+    "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#calculateAsymptoticPValue(double,int,int)",
+     "label": "C04",
+     "reason": "L179 and L183 compute the z-score and the two-sided p-value from Umin, so any error in the normal approximation or its sign convention directly produces the p-value the test rejects.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       179,
+       183
+      ],
+      "in_candidate": [
+       179,
+       183
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyU(double[],double[])",
+     "label": "C10",
+     "reason": "L148 and L153 derive U1 and U2 from the rank sums, and L155 returns the max, so an off-by-one in the rank-sum or U formula would shift Umin and the resulting p-value.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       148,
+       153,
+       155
+      ],
+      "in_candidate": [
+       148,
+       153,
+       155
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/stat/inference/MannWhitneyUTest.java::org.apache.commons.math3.stat.inference.MannWhitneyUTest#mannWhitneyUTest(double[],double[])",
+     "label": "C19",
+     "reason": "L224 and L229 pass Umax and derive Umin before handing them to calculateAsymptoticPValue at L231, so the wiring between U-statistics and the p-value is a plausible defect site.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       224,
+       229,
+       231
+      ],
+      "in_candidate": [
+       224,
+       229,
+       231
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "419ae8d2f09644a8faae2a35a8793e165cc23553f67d7038043e0a8f8563146e",
+     "cache_hit": false,
+     "cost_usd": 0.0016418000000000001,
+     "paid_usd": 0.0016418000000000001,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8713,
+      "output_tokens": 1541,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 8.597,
+     "request_id": "req_011CheFY5jxEFDF7zYGDtYWi",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C04\",\"C10\",\"C19\",\"C17\",\"C20\",\"C16\",\"C13\",\"C15\",\"C01\",\"C05\",\"C12\",\"C06\",\"C07\",\"C18\",\"C08\",\"C03\",\"C11\",\"C02\",\"C14\",\"C09\"],\"top3_reasons\":[{\"candidate\":\"C04\",\"reason\":\"L179 and L183 compute the z-score and the two-sided p-value from Umin, so any error in the normal approximation or its sign convention directly produces the p-value the test rejects.\"},{\"candidate\":\"C10\",\"reason\":\"L148 and L153 derive U1 and U2 from the rank sums, and L155 returns the max, so an off-by-one in the rank-sum or U formula would shift Umin and the resulting p-value.\"},{\"candidate\":\"C19\",\"reason\":\"L224 and L229 pass Umax and derive Umin before handing them to calculateAsymptoticPValue at L231, so the wiring between U-statistics and the p-value is a plausible defect site.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8713,
+    "output_tokens": 1541
+   },
+   "cost_usd": 0.001642,
+   "paid_usd": 0.001642,
+   "latency_s": 8.597
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 43565,
+  "output_tokens": 7380,
+  "cost_usd": 0.008046,
+  "paid_usd_this_run": 0.008046,
+  "latency_s": 37.691,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

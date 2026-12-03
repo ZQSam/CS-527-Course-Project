@@ -1,0 +1,1492 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-haiku-v2-k20-s5",
+ "bug_id": "Math-40",
+ "input_sha256": "16cc9757c102f5f8f8ce5c3cc315d76417ba373f70eef3784981e819fbf861f3",
+ "status": "complete",
+ "created_at": "2026-12-03T05:39:22Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+   "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+   "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+   "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+   "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [
+   "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)"
+  ],
+  "estimated_tokens": 9902,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": true
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+   "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+   "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+   "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+   "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+   "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+   "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+   "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+   "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+   "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+   "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)": 3.0,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()": 4.0,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)": 6.0,
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)": 17.2,
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()": 16.6,
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()": 17.2,
+   "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)": 7.4,
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)": 16.8,
+   "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)": 19.8,
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()": 11.8,
+   "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)": 11.0,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()": 1.0,
+   "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)": 7.0,
+   "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()": 5.6,
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])": 10.0,
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)": 9.8,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)": 2.0,
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()": 15.4,
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()": 14.8,
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])": 13.6
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)": 0.0,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()": 0.0,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)": 0.8944271909999159,
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)": 2.481934729198171,
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()": 1.2000000000000002,
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()": 1.7204650534085253,
+   "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)": 0.8,
+   "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)": 0.9797958971132712,
+   "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)": 0.39999999999999997,
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()": 1.9390719429665315,
+   "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()": 0.0,
+   "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)": 0.8944271909999159,
+   "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()": 0.8,
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])": 0.6324555320336759,
+   "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)": 0.0,
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()": 2.1354156504062622,
+   "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])": 1.7435595774162693
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.8379,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 5235650800946042602,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "C02": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "C03": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "C04": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "C05": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C06": "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C07": "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "C08": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C09": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "C10": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "C11": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "C12": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "C13": "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "C14": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "C15": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "C16": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C17": "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "C18": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "C19": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "C20": "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+     "label": "C02",
+     "reason": "The search loop in doSolve (L213 convergence check, L283 evaluation, L299-L320 point replacement and L323-L341 bracket update) is where the non-converging sequence of evaluations originates, so a defect in the bracketing/aging logic (e.g. L233-L242 target selection) would cause the 100-evaluation exhaustion.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       213,
+       233,
+       242,
+       283,
+       299,
+       320,
+       323,
+       341
+      ],
+      "in_candidate": [
+       213,
+       233,
+       242,
+       283,
+       299,
+       320,
+       323,
+       341
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       283
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+     "label": "C18",
+     "reason": "guessX (L365-L378) computes the inverse-interpolation guess that determines nextX at L252, and if its divided differences produce points that repeatedly land near the bracket edge, the solver burns evaluations without converging.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       252,
+       365,
+       378
+      ],
+      "in_candidate": [
+       365,
+       378
+      ],
+      "outside_candidate": [
+       252
+      ],
+      "sibling_candidate": [
+       252
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+     "label": "C09",
+     "reason": "solve at L393-L394 sets the allowed side and forwards maxEval=30 to the base solver; the test passes 30 but the failure reports 100, so the wiring of the evaluation limit is worth checking, though it is only a pass-through.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       393,
+       394
+      ],
+      "in_candidate": [
+       393,
+       394
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       394
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "56c1d52bb8a03f66b40152a28b7fa8637e44a4f1d6b9411026c7d747f1f62723",
+     "cache_hit": false,
+     "cost_usd": 0.0011649000000000002,
+     "paid_usd": 0.0011649000000000002,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9709,
+      "output_tokens": 388,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.142,
+     "request_id": "req_011CheFhcKUhQXxozFQr9DLE",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C02\",\"C18\",\"C09\",\"C01\",\"C13\",\"C03\",\"C17\",\"C20\",\"C12\",\"C10\",\"C07\",\"C11\",\"C15\",\"C04\",\"C19\",\"C08\",\"C14\",\"C05\",\"C06\",\"C16\"],\"top3_reasons\":[{\"candidate\":\"C02\",\"reason\":\"The search loop in doSolve (L213 convergence check, L283 evaluation, L299-L320 point replacement and L323-L341 bracket update) is where the non-converging sequence of evaluations originates, so a defect in the bracketing/aging logic (e.g. L233-L242 target selection) would cause the 100-evaluation exhaustion.\"},{\"candidate\":\"C18\",\"reason\":\"guessX (L365-L378) computes the inverse-interpolation guess that determines nextX at L252, and if its divided differences produce points that repeatedly land near the bracket edge, the solver burns evaluations without converging.\"},{\"candidate\":\"C09\",\"reason\":\"solve at L393-L394 sets the allowed side and forwards maxEval=30 to the base solver; the test passes 30 but the failure reports 100, so the wiring of the evaluation limit is worth checking, though it is only a pass-through.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9709,
+    "output_tokens": 388
+   },
+   "cost_usd": 0.001165,
+   "paid_usd": 0.001165,
+   "latency_s": 3.142,
+   "prompt_text": "Bug: Math-40 (1 failing test)\n\n## Failing test 1: org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolverTest::testIssue716\n### Error and stack trace (filtered)\n```\norg.apache.commons.math.exception.TooManyEvaluationsException: illegal state: maximal count (100) exceeded: evaluations\n\tat org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver.incrementEvaluationCount(BaseAbstractUnivariateRealSolver.java:296)\n\tat org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver.computeObjectiveValue(BaseAbstractUnivariateRealSolver.java:153)\n\tat org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver.doSolve(BracketingNthOrderBrentSolver.java:283)\n\tat org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver.solve(BaseAbstractUnivariateRealSolver.java:190)\n\tat org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver.solve(BracketingNthOrderBrentSolver.java:394)\n\tat org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolverTest.testIssue716(BracketingNthOrderBrentSolverTest.java:93)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  84 | @Test\n  85 |     public void testIssue716() {\n  86 |         BracketingNthOrderBrentSolver solver =\n  87 |                 new BracketingNthOrderBrentSolver(1.0e-12, 1.0e-10, 1.0e-22, 5);\n  88 |         UnivariateFunction sharpTurn = new UnivariateFunction() {\n  89 |             public double value(double x) {\n  90 |                 return (2 * x + 1) / (1.0e9 * (x + 1));\n  91 |             }\n  92 |         };\n>>93 |         double result = solver.solve(100, sharpTurn, -0.9999999, 30, 15, AllowedSolution.RIGHT_SIDE);\n  94 |         Assert.assertEquals(0, sharpTurn.value(result), solver.getFunctionValueAccuracy());\n  95 |         Assert.assertTrue(sharpTurn.value(result) >= 0);\n  96 |         Assert.assertEquals(-0.5, result, 1.0e-10);\n  97 |     }\n```\n\n## Helper methods called by the failing test(s)\n```java\n// helper value from org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolverTest::testIssue716's test class (line 89)\n            public double value(double x) {\n                return (2 * x + 1) / (1.0e9 * (x + 1));\n            }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()\nfile: src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java (lines 292-298)\n```java\n  292 | protected void incrementEvaluationCount() {\n  293 |         try {\n  294 |             evaluations.incrementCount();\n  295 |         } catch (MaxCountExceededException e) {\n>>296 |             throw new TooManyEvaluationsException(e.getMax());\n  297 |         }\n  298 |     }\n```\n\n## C02\nmethod: org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()\nfile: src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java (lines 142-345)\n```java\n  142 | @Override\n  143 |     protected double doSolve() {\n  144 | \n  145 |         // prepare arrays with the first points\n  146 |         final double[] x = new double[maximalOrder + 1];\n  147 |         final double[] y = new double[maximalOrder + 1];\n  148 |         x[0] = getMin();\n  149 |         x[1] = getStartValue();\n  150 |         x[2] = getMax();\n  151 |         verifySequence(x[0], x[1], x[2]);\n  152 | \n  153 |         // evaluate initial guess\n  154 |         y[1] = computeObjectiveValue(x[1]);\n  155 |         if (Precision.equals(y[1], 0.0, 1)) {\n  156 |             // return the initial guess if it is a perfect root.\n  157 |             return x[1];\n  158 |         }\n  159 | \n  160 |         // evaluate first  endpoint\n  161 |         y[0] = computeObjectiveValue(x[0]);\n  162 |         if (Precision.equals(y[0], 0.0, 1)) {\n  163 |             // return the first endpoint if it is a perfect root.\n  164 |             return x[0];\n  165 |         }\n  166 | \n  167 |         int nbPoints;\n  168 |         int signChangeIndex;\n  169 |         if (y[0] * y[1] < 0) {\n  170 | \n  171 |             // reduce interval if it brackets the root\n  172 |             nbPoints        = 2;\n  173 |             signChangeIndex = 1;\n  174 | \n  175 |         } else {\n  176 | \n  177 |             // evaluate second endpoint\n  178 |             y[2] = computeObjectiveValue(x[2]);\n  179 |             if (Precision.equals(y[2], 0.0, 1)) {\n  180 |                 // return the second endpoint if it is a perfect root.\n  181 |                 return x[2];\n  182 |             }\n  183 | \n  184 |             if (y[1] * y[2] < 0) {\n  185 |                 // use all computed point as a start sampling array for solving\n  186 |                 nbPoints        = 3;\n  187 |                 signChangeIndex = 2;\n  188 |             } else {\n  189 |                 throw new NoBracketingException(x[0], x[2], y[0], y[2]);\n  190 |             }\n  191 | \n  192 |         }\n  193 | \n  194 |         // prepare a work array for inverse polynomial interpolation\n  195 |         final double[] tmpX = new double[x.length];\n  196 | \n  197 |         // current tightest bracketing of the root\n  198 |         double xA    = x[signChangeIndex - 1];\n  199 |         double yA    = y[signChangeIndex - 1];\n  200 |         double absYA = FastMath.abs(yA);\n  201 |         int agingA   = 0;\n  202 |         double xB    = x[signChangeIndex];\n  203 |         double yB    = y[signChangeIndex];\n  204 |         double absYB = FastMath.abs(yB);\n  205 |         int agingB   = 0;\n  206 | \n  207 |         // search loop\n  208 |         while (true) {\n  209 | \n  210 |             // check convergence of bracketing interval\n  211 |             final double xTol = getAbsoluteAccuracy() +\n  212 |                                 getRelativeAccuracy() * FastMath.max(FastMath.abs(xA), FastMath.abs(xB));\n  213 |             if (((xB - xA) <= xTol) || (FastMath.max(absYA, absYB) < getFunctionValueAccuracy())) {\n  214 |                 switch (allowed) {\n  215 |                 case ANY_SIDE :\n  216 |                     return absYA < absYB ? xA : xB;\n  217 |                 case LEFT_SIDE :\n  218 |                     return xA;\n  219 |                 case RIGHT_SIDE :\n  220 |                     return xB;\n  221 |                 case BELOW_SIDE :\n  222 |                     return (yA <= 0) ? xA : xB;\n  223 |                 case ABOVE_SIDE :\n  224 |                     return (yA <  0) ? xB : xA;\n  225 |                 default :\n  226 |                     // this should never happen\n  227 |                     throw new MathInternalError(null);\n  228 |                 }\n  229 |             }\n  230 | \n  231 |             // target for the next evaluation point\n  232 |             double targetY;\n  233 |             if (agingA >= MAXIMAL_AGING) {\n  234 |                 // we keep updating the high bracket, try to compensate this\n  235 |                 targetY = -REDUCTION_FACTOR * yB;\n  236 |             } else if (agingB >= MAXIMAL_AGING) {\n  237 |                 // we keep updating the low bracket, try to compensate this\n  238 |                 targetY = -REDUCTION_FACTOR * yA;\n  239 |             } else {\n  240 |                 // bracketing is balanced, try to find the root itself\n  241 |                 targetY = 0;\n  242 |             }\n  243 | \n  244 |             // make a few attempts to guess a root,\n  245 |             double nextX;\n  246 |             int start = 0;\n  247 |             int end   = nbPoints;\n  248 |             do {\n  249 | \n  250 |                 // guess a value for current target, using inverse polynomial interpolation\n  251 |                 System.arraycopy(x, start, tmpX, start, end - start);\n  252 |                 nextX = guessX(targetY, tmpX, y, start, end);\n  253 | \n  254 |                 if (!((nextX > xA) && (nextX < xB))) {\n  255 |                     // the guessed root is not strictly inside of the tightest bracketing interval\n  256 | \n  257 |                     // the guessed root is either not strictly inside the interval or it\n  258 |                     // is a NaN (which occurs when some sampling points share the same y)\n  259 |                     // we try again with a lower interpolation order\n  260 |                     if (signChangeIndex - start >= end - signChangeIndex) {\n  261 |                         // we have more points before the sign change, drop the lowest point\n  262 |                         ++start;\n  263 |                     } else {\n  264 |                         // we have more points after sign change, drop the highest point\n  265 |                         --end;\n  266 |                     }\n  267 | \n  268 |                     // we need to do one more attempt\n  269 |                     nextX = Double.NaN;\n  270 | \n  271 |                 }\n  272 | \n  273 |             } while (Double.isNaN(nextX) && (end - start > 1));\n  274 | \n  275 |             if (Double.isNaN(nextX)) {\n  276 |                 // fall back to bisection\n  277 |                 nextX = xA + 0.5 * (xB - xA);\n  278 |                 start = signChangeIndex - 1;\n  279 |                 end   = signChangeIndex;\n  280 |             }\n  281 | \n  282 |             // evaluate the function at the guessed root\n>>283 |             final double nextY = computeObjectiveValue(nextX);\n  284 |             if (Precision.equals(nextY, 0.0, 1)) {\n  285 |                 // we have found an exact root, since it is not an approximation\n  286 |                 // we don't need to bother about the allowed solutions setting\n  287 |                 return nextX;\n  288 |             }\n  289 | \n  290 |             if ((nbPoints > 2) && (end - start != nbPoints)) {\n  291 | \n  292 |                 // we have been forced to ignore some points to keep bracketing,\n  293 |                 // they are probably too far from the root, drop them from now on\n  294 |                 nbPoints = end - start;\n  295 |                 System.arraycopy(x, start, x, 0, nbPoints);\n  296 |                 System.arraycopy(y, start, y, 0, nbPoints);\n  297 |                 signChangeIndex -= start;\n  298 | \n  299 |             } else  if (nbPoints == x.length) {\n  300 | \n  301 |                 // we have to drop one point in order to insert the new one\n  302 |                 nbPoints--;\n  303 | \n  304 |                 // keep the tightest bracketing interval as centered as possible\n  305 |                 if (signChangeIndex >= (x.length + 1) / 2) {\n  306 |                     // we drop the lowest point, we have to shift the arrays and the index\n  307 |                     System.arraycopy(x, 1, x, 0, nbPoints);\n  308 |                     System.arraycopy(y, 1, y, 0, nbPoints);\n  309 |                     --signChangeIndex;\n  310 |                 }\n  311 | \n  312 |             }\n  313 | \n  314 |             // insert the last computed point\n  315 |             //(by construction, we know it lies inside the tightest bracketing interval)\n  316 |             System.arraycopy(x, signChangeIndex, x, signChangeIndex + 1, nbPoints - signChangeIndex);\n  317 |             x[signChangeIndex] = nextX;\n  318 |             System.arraycopy(y, signChangeIndex, y, signChangeIndex + 1, nbPoints - signChangeIndex);\n  319 |             y[signChangeIndex] = nextY;\n  320 |             ++nbPoints;\n  321 | \n  322 |             // update the bracketing interval\n  323 |             if (nextY * yA <= 0) {\n  324 |                 // the sign change occurs before the inserted point\n  325 |                 xB = nextX;\n  326 |                 yB = nextY;\n  327 |                 absYB = FastMath.abs(yB);\n  328 |                 ++agingA;\n  329 |                 agingB = 0;\n  330 |             } else {\n  331 |                 // the sign change occurs after the inserted point\n  332 |                 xA = nextX;\n  333 |                 yA = nextY;\n  334 |                 absYA = FastMath.abs(yA);\n  335 |                 agingA = 0;\n  336 |                 ++agingB;\n  337 | \n  338 |                 // update the sign change index\n  339 |                 signChangeIndex++;\n  340 | \n  341 |             }\n  342 | \n  343 |         }\n  344 | \n  345 |     }\n```\n\n## C03\nmethod: org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)\nfile: src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java (lines 119-130)\n```java\n  119 | public BracketingNthOrderBrentSolver(final double relativeAccuracy,\n  120 |                                          final double absoluteAccuracy,\n  121 |                                          final double functionValueAccuracy,\n  122 |                                          final int maximalOrder)\n  123 |         throws NumberIsTooSmallException {\n  124 |         super(relativeAccuracy, absoluteAccuracy, functionValueAccuracy);\n  125 |         if (maximalOrder < 2) {\n  126 |             throw new NumberIsTooSmallException(maximalOrder, 2, true);\n  127 |         }\n  128 |         this.maximalOrder = maximalOrder;\n  129 |         this.allowed = AllowedSolution.ANY_SIDE;\n  130 |     }\n```\n\n## C04\nmethod: org.apache.commons.math.exception.MathIllegalStateException#<init>()\nfile: src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java (lines 68-70)\n```java\n  68 | public MathIllegalStateException() {\n  69 |         this(LocalizedFormats.ILLEGAL_STATE);\n  70 |     }\n```\n\n## C05\nmethod: org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()\nfile: src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java (lines 136-138)\n```java\n  136 | public String getLocalizedMessage() {\n  137 |         return getMessage(Locale.getDefault());\n  138 |     }\n```\n\n## C06\nmethod: org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)\nfile: src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java (lines 371-388)\n```java\n  371 | public String getLocalizedString(final Locale locale) {\n  372 |         try {\n  373 |             ResourceBundle bundle =\n  374 |                     ResourceBundle.getBundle(\"META-INF/localization/LocalizedFormats\", locale);\n  375 |             if (bundle.getLocale().getLanguage().equals(locale.getLanguage())) {\n  376 |                 // the value of the resource is the translated format\n  377 |                 return bundle.getString(toString());\n  378 |             }\n  379 | \n  380 |         } catch (MissingResourceException mre) {\n  381 |             // do nothing here\n  382 |         }\n  383 | \n  384 |         // either the locale is not supported or the resource is unknown\n  385 |         // don't translate and fall back to using the source format\n  386 |         return sourceFormat;\n  387 | \n  388 |     }\n```\n\n## C07\nmethod: org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)\nfile: src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java (lines 36-39)\n```java\n  36 | public TooManyEvaluationsException(Number max) {\n  37 |         super(max);\n  38 |         getContext().addMessage(LocalizedFormats.EVALUATIONS);\n  39 |     }\n```\n\n## C08\nmethod: org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()\nfile: src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java (lines 84-87)\n```java\n  84 | @Override\n  85 |     public String getLocalizedMessage() {\n  86 |         return context.getLocalizedMessage();\n  87 |     }\n```\n\n## C09\nmethod: org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)\nfile: src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java (lines 390-395)\n```java\n  390 | public double solve(int maxEval, UnivariateFunction f, double min,\n  391 |                         double max, double startValue,\n  392 |                         AllowedSolution allowedSolution) {\n  393 |         this.allowed = allowedSolution;\n>>394 |         return super.solve(maxEval, f, min, max, startValue);\n  395 |     }\n```\n\n## C10\nmethod: org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])\nfile: src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java (lines 51-56)\n```java\n  51 | public MaxCountExceededException(Localizable specific,\n  52 |                                      Number max,\n  53 |                                      Object ... args) {\n  54 |         getContext().addMessage(specific, max, args);\n  55 |         this.max = max;\n  56 |     }\n```\n\n## C11\nmethod: org.apache.commons.math.exception.MaxCountExceededException#getMax()\nfile: src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java (lines 61-63)\n```java\n  61 | public Number getMax() {\n  62 |         return max;\n  63 |     }\n```\n\n## C12\nmethod: org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)\nfile: src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java (lines 41-43)\n```java\n  41 | public MaxCountExceededException(Number max) {\n  42 |         this(LocalizedFormats.MAX_COUNT_EXCEEDED, max);\n  43 |     }\n```\n\n## C13\nmethod: org.apache.commons.math.util.Incrementor#incrementCount()\nfile: src/main/java/org/apache/commons/math/util/Incrementor.java (lines 149-153)\n```java\n  149 | public void incrementCount() {\n  150 |         if (++count > maximalCount) {\n  151 |             maxCountCallback.trigger(maximalCount);\n  152 |         }\n  153 |     }\n```\n\n## C14\nmethod: org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)\nfile: src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java (lines 146-148)\n```java\n  146 | public String getMessage(final Locale locale) {\n  147 |         return buildMessage(locale, \": \");\n  148 |     }\n```\n\n## C15\nmethod: org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])\nfile: src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java (lines 44-48)\n```java\n  44 | public MathIllegalStateException(Localizable pattern,\n  45 |                                      Object ... args) {\n  46 |         context = new ExceptionContext(this);\n  47 |         context.addMessage(pattern, args);\n  48 |     }\n```\n\n## C16\nmethod: org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)\nfile: src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java (lines 169-187)\n```java\n  169 | private String buildMessage(Locale locale,\n  170 |                                 String separator) {\n  171 |         final StringBuilder sb = new StringBuilder();\n  172 |         int count = 0;\n  173 |         final int len = msgPatterns.size();\n  174 |         for (int i = 0; i < len; i++) {\n  175 |             final Localizable pat = msgPatterns.get(i);\n  176 |             final Object[] args = msgArguments.get(i);\n  177 |             final MessageFormat fmt = new MessageFormat(pat.getLocalizedString(locale),\n  178 |                                                         locale);\n  179 |             sb.append(fmt.format(args));\n  180 |             if (++count < len) {\n  181 |                 // Add a separator if there are other messages.\n  182 |                 sb.append(separator);\n  183 |             }\n  184 |         }\n  185 | \n  186 |         return sb.toString();\n  187 |     }\n```\n\n## C17\nmethod: org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)\nfile: src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java (lines 56-60)\n```java\n  56 | protected AbstractUnivariateRealSolver(final double relativeAccuracy,\n  57 |                                            final double absoluteAccuracy,\n  58 |                                            final double functionValueAccuracy) {\n  59 |         super(relativeAccuracy, absoluteAccuracy, functionValueAccuracy);\n  60 |     }\n```\n\n## C18\nmethod: org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)\nfile: src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java (lines 361-380)\n```java\n  361 | private double guessX(final double targetY, final double[] x, final double[] y,\n  362 |                           final int start, final int end) {\n  363 | \n  364 |         // compute Q Newton coefficients by divided differences\n  365 |         for (int i = start; i < end - 1; ++i) {\n  366 |             final int delta = i + 1 - start;\n  367 |             for (int j = end - 1; j > i; --j) {\n  368 |                 x[j] = (x[j] - x[j-1]) / (y[j] - y[j - delta]);\n  369 |             }\n  370 |         }\n  371 | \n  372 |         // evaluate Q(targetY)\n  373 |         double x0 = 0;\n  374 |         for (int j = end - 1; j >= start; --j) {\n  375 |             x0 = x[j] + x0 * (targetY - y[j]);\n  376 |         }\n  377 | \n  378 |         return x0;\n  379 | \n  380 |     }\n```\n\n## C19\nmethod: org.apache.commons.math.exception.MathIllegalStateException#getContext()\nfile: src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java (lines 73-75)\n```java\n  73 | public ExceptionContext getContext() {\n  74 |         return context;\n  75 |     }\n```\n\n## C20\nmethod: org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)\nfile: src/main/java/org/apache/commons/math/util/Incrementor.java (lines 64-66)\n```java\n  64 | public void trigger(int max) {\n  65 |                      throw new MaxCountExceededException(max);\n  66 |                  }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 11862620454886432117,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "C02": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C03": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C04": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "C05": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "C06": "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "C07": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "C08": "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "C09": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "C10": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "C11": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C12": "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "C13": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "C14": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "C15": "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C16": "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "C17": "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "C18": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "C19": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "C20": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+     "label": "C13",
+     "reason": "The doSolve loop (L208-L343) only terminates on convergence or exact root, and the nextX/bracket update logic at L283 and L323-L341 with aging-based targetY (L233-L242) can keep sampling near the sharp turn without shrinking the bracket, exhausting evaluations.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       208,
+       233,
+       242,
+       283,
+       323,
+       341,
+       343
+      ],
+      "in_candidate": [
+       208,
+       233,
+       242,
+       283,
+       323,
+       341,
+       343
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       283
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+     "label": "C18",
+     "reason": "guessX's divided-difference interpolation (L365-L378) can yield NaN or points outside the bracket for the steep function, forcing repeated fallbacks that waste evaluations.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       365,
+       378
+      ],
+      "in_candidate": [
+       365,
+       378
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+     "label": "C20",
+     "reason": "solve at L393-L394 sets the allowed side and delegates with maxEval, so the RIGHT_SIDE setting feeds directly into the doSolve termination branch that may fail to converge within 100 evaluations.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       393,
+       394
+      ],
+      "in_candidate": [
+       393,
+       394
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       394
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "a103baea025c9ba988c68ee78bf430acc781fe8e24b7a3343288834bc1416b65",
+     "cache_hit": false,
+     "cost_usd": 0.0011474,
+     "paid_usd": 0.0011474,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9709,
+      "output_tokens": 353,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.799,
+     "request_id": "req_011CheFhqo6ARVfiKKZRzDUx",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C13\",\"C18\",\"C20\",\"C06\",\"C09\",\"C17\",\"C16\",\"C08\",\"C12\",\"C10\",\"C01\",\"C07\",\"C04\",\"C14\",\"C19\",\"C03\",\"C05\",\"C11\",\"C02\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C13\",\"reason\":\"The doSolve loop (L208-L343) only terminates on convergence or exact root, and the nextX/bracket update logic at L283 and L323-L341 with aging-based targetY (L233-L242) can keep sampling near the sharp turn without shrinking the bracket, exhausting evaluations.\"},{\"candidate\":\"C18\",\"reason\":\"guessX's divided-difference interpolation (L365-L378) can yield NaN or points outside the bracket for the steep function, forcing repeated fallbacks that waste evaluations.\"},{\"candidate\":\"C20\",\"reason\":\"solve at L393-L394 sets the allowed side and delegates with maxEval, so the RIGHT_SIDE setting feeds directly into the doSolve termination branch that may fail to converge within 100 evaluations.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9709,
+    "output_tokens": 353
+   },
+   "cost_usd": 0.001147,
+   "paid_usd": 0.001147,
+   "latency_s": 2.799
+  },
+  {
+   "sample_index": 2,
+   "seed": 15413490732117762090,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "C02": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "C03": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "C04": "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "C05": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "C06": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C07": "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "C08": "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "C09": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "C10": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "C11": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "C12": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "C13": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "C14": "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "C15": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C16": "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "C17": "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C18": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "C19": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "C20": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+     "label": "C09",
+     "reason": "The search loop's point bookkeeping at L290-L297 and the bracket update at L323-L341 control which samples are kept and how many evaluations occur at L283, so a wrong update here can stall convergence and exhaust the 100-evaluation budget.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       283,
+       290,
+       297,
+       323,
+       341
+      ],
+      "in_candidate": [
+       283,
+       290,
+       297,
+       323,
+       341
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       283
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+     "label": "C02",
+     "reason": "The divided-difference loop at L365-L370 and the Newton evaluation at L374-L376 produce the inverse-interpolation guess, and a bad guess here (for example from a near-degenerate y-spacing) would keep proposing points that fail to shrink the bracket.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       365,
+       370,
+       374,
+       376
+      ],
+      "in_candidate": [
+       365,
+       370,
+       374,
+       376
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+     "label": "C03",
+     "reason": "L393 stores the allowed-solution side and L394 delegates to the base solver, so the RIGHT_SIDE setting that changes the return branch at C09 L219-L220 originates here.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       219,
+       220,
+       393,
+       394
+      ],
+      "in_candidate": [
+       393,
+       394
+      ],
+      "outside_candidate": [
+       219,
+       220
+      ],
+      "sibling_candidate": [
+       219,
+       220
+      ],
+      "unverified": [],
+      "stack_marked": [
+       394
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "a59adf9ba1deefb4ab623f39360ca6e4802a1cdffd0035e553b4ea19e0ee6c0c",
+     "cache_hit": false,
+     "cost_usd": 0.0013359,
+     "paid_usd": 0.0013359,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9709,
+      "output_tokens": 730,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.431,
+     "request_id": "req_011CheFi3jC1zfwvabcwaY96",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C09\",\"C02\",\"C03\",\"C08\",\"C16\",\"C07\",\"C13\",\"C14\",\"C11\",\"C10\",\"C05\",\"C04\",\"C18\",\"C19\",\"C12\",\"C20\",\"C15\",\"C01\",\"C06\",\"C17\"],\"top3_reasons\":[{\"candidate\":\"C09\",\"reason\":\"The search loop's point bookkeeping at L290-L297 and the bracket update at L323-L341 control which samples are kept and how many evaluations occur at L283, so a wrong update here can stall convergence and exhaust the 100-evaluation budget.\"},{\"candidate\":\"C02\",\"reason\":\"The divided-difference loop at L365-L370 and the Newton evaluation at L374-L376 produce the inverse-interpolation guess, and a bad guess here (for example from a near-degenerate y-spacing) would keep proposing points that fail to shrink the bracket.\"},{\"candidate\":\"C03\",\"reason\":\"L393 stores the allowed-solution side and L394 delegates to the base solver, so the RIGHT_SIDE setting that changes the return branch at C09 L219-L220 originates here.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9709,
+    "output_tokens": 730
+   },
+   "cost_usd": 0.001336,
+   "paid_usd": 0.001336,
+   "latency_s": 4.431
+  },
+  {
+   "sample_index": 3,
+   "seed": 15303113561025919133,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "C02": "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "C03": "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "C04": "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "C05": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "C06": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C07": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "C08": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C09": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C10": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "C11": "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "C12": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "C13": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "C14": "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C15": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "C16": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "C17": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "C18": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "C19": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "C20": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+     "label": "C13",
+     "reason": "The search loop in doSolve (L233-L242 targetY selection, L252 guessX, L283 next evaluation, L290-L296 point dropping) is where the non-converging sequence of evaluations is generated, so a defect in the bracketing/aging logic would cause the 100-evaluation exhaustion.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       233,
+       242,
+       252,
+       283,
+       290,
+       296
+      ],
+      "in_candidate": [
+       233,
+       242,
+       252,
+       283,
+       290,
+       296
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       283
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+     "label": "C17",
+     "reason": "The inverse polynomial interpolation in guessX (L365-L375) produces the next guess used by C13, and a flawed divided-difference or Q evaluation could keep proposing points that fail to converge within the evaluation budget.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       365,
+       375
+      ],
+      "in_candidate": [
+       365,
+       375
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+     "label": "C15",
+     "reason": "The solve overload at L393-L394 sets the allowed side and forwards maxEval, so an incorrect RIGHT_SIDE handling or argument pass-through could contribute to the excessive evaluations.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       393,
+       394
+      ],
+      "in_candidate": [
+       393,
+       394
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       394
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "0ebac6381102866bfa8eaeb4e13df76025c801ba89cd0a86d823c0432afafb03",
+     "cache_hit": false,
+     "cost_usd": 0.0011539,
+     "paid_usd": 0.0011539,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9709,
+      "output_tokens": 366,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.798,
+     "request_id": "req_011CheFiNhCi75NXbPYxJFCi",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C13\",\"C17\",\"C15\",\"C04\",\"C16\",\"C02\",\"C03\",\"C11\",\"C07\",\"C10\",\"C20\",\"C01\",\"C09\",\"C08\",\"C05\",\"C06\",\"C18\",\"C19\",\"C12\",\"C14\"],\"top3_reasons\":[{\"candidate\":\"C13\",\"reason\":\"The search loop in doSolve (L233-L242 targetY selection, L252 guessX, L283 next evaluation, L290-L296 point dropping) is where the non-converging sequence of evaluations is generated, so a defect in the bracketing/aging logic would cause the 100-evaluation exhaustion.\"},{\"candidate\":\"C17\",\"reason\":\"The inverse polynomial interpolation in guessX (L365-L375) produces the next guess used by C13, and a flawed divided-difference or Q evaluation could keep proposing points that fail to converge within the evaluation budget.\"},{\"candidate\":\"C15\",\"reason\":\"The solve overload at L393-L394 sets the allowed side and forwards maxEval, so an incorrect RIGHT_SIDE handling or argument pass-through could contribute to the excessive evaluations.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9709,
+    "output_tokens": 366
+   },
+   "cost_usd": 0.001154,
+   "paid_usd": 0.001154,
+   "latency_s": 2.798
+  },
+  {
+   "sample_index": 4,
+   "seed": 5561027824106450684,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "C02": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C03": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "C04": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "C05": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "C06": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "C07": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "C08": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "C09": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "C10": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "C11": "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "C12": "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C13": "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "C14": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "C15": "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "C16": "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C17": "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "C18": "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C19": "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "C20": "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BaseAbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.BaseAbstractUnivariateRealSolver#incrementEvaluationCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor#incrementCount()",
+    "src/main/java/org/apache/commons/math/util/Incrementor.java::org.apache.commons.math.util.Incrementor$anonymous@62:14#trigger(int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#<init>(double,double,double,int)",
+    "src/main/java/org/apache/commons/math/analysis/solvers/AbstractUnivariateRealSolver.java::org.apache.commons.math.analysis.solvers.AbstractUnivariateRealSolver#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Localizable,Number,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/TooManyEvaluationsException.java::org.apache.commons.math.exception.TooManyEvaluationsException#<init>(Number)",
+    "src/main/java/org/apache/commons/math/exception/MaxCountExceededException.java::org.apache.commons.math.exception.MaxCountExceededException#getMax()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#<init>()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getContext()",
+    "src/main/java/org/apache/commons/math/exception/MathIllegalStateException.java::org.apache.commons.math.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math/exception/util/ExceptionContext.java::org.apache.commons.math.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#doSolve()",
+     "label": "C03",
+     "reason": "The search loop in doSolve drives the 100-evaluation exhaustion: the bisection fallback at L277-280 and the point-dropping logic at L290-296 can keep producing near-duplicate sample points on this sharp turn, so the bracket never shrinks below xTol at L213.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       213,
+       277,
+       280,
+       290,
+       296
+      ],
+      "in_candidate": [
+       213,
+       277,
+       280,
+       290,
+       296
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#guessX(double,double[],double[],int,int)",
+     "label": "C07",
+     "reason": "guessX's divided-difference interpolation at L368 and L375 can return NaN or points just outside the bracket on this steep function, which forces the fallback path in doSolve that stalls convergence.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       368,
+       375
+      ],
+      "in_candidate": [
+       368,
+       375
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/analysis/solvers/BracketingNthOrderBrentSolver.java::org.apache.commons.math.analysis.solvers.BracketingNthOrderBrentSolver#solve(int,UnivariateFunction,double,double,double,AllowedSolution)",
+     "label": "C08",
+     "reason": "solve at L394 forwards the RIGHT_SIDE allowance and the -0.9999999 start to the base solver, so the allowed-side handling it sets is the only test-specific logic on the path to the failure.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       394
+      ],
+      "in_candidate": [
+       394
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       394
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "4efe90b8b906931b93dc042267d3e3f03f2d70d7d0cd303b2dd027eac9db6bba",
+     "cache_hit": false,
+     "cost_usd": 0.0012654,
+     "paid_usd": 0.0012654,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9709,
+      "output_tokens": 589,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.099,
+     "request_id": "req_011CheFiafnDyt8oVrz4BoBw",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C03\",\"C07\",\"C08\",\"C13\",\"C17\",\"C19\",\"C04\",\"C20\",\"C05\",\"C09\",\"C11\",\"C15\",\"C06\",\"C01\",\"C14\",\"C16\",\"C10\",\"C18\",\"C02\",\"C12\"],\"top3_reasons\":[{\"candidate\":\"C03\",\"reason\":\"The search loop in doSolve drives the 100-evaluation exhaustion: the bisection fallback at L277-280 and the point-dropping logic at L290-296 can keep producing near-duplicate sample points on this sharp turn, so the bracket never shrinks below xTol at L213.\"},{\"candidate\":\"C07\",\"reason\":\"guessX's divided-difference interpolation at L368 and L375 can return NaN or points just outside the bracket on this steep function, which forces the fallback path in doSolve that stalls convergence.\"},{\"candidate\":\"C08\",\"reason\":\"solve at L394 forwards the RIGHT_SIDE allowance and the -0.9999999 start to the base solver, so the allowed-side handling it sets is the only test-specific logic on the path to the failure.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9709,
+    "output_tokens": 589
+   },
+   "cost_usd": 0.001265,
+   "paid_usd": 0.001265,
+   "latency_s": 3.099
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 9,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 48545,
+  "output_tokens": 2426,
+  "cost_usd": 0.006067,
+  "paid_usd_this_run": 0.006067,
+  "latency_s": 16.269,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

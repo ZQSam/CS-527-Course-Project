@@ -1,0 +1,1451 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "langfinal1130-haiku-v2-k20-s5",
+ "bug_id": "Lang-17",
+ "input_sha256": "24e6c244cc3375bbec9e22447d5221351309cb0ed318239ef6292cd7ccc90559",
+ "status": "complete",
+ "created_at": "2026-12-03T05:01:17Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+   "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+   "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+   "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+   "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+   "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+   "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+   "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 5151,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+   "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+   "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+   "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+   "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+   "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+   "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+   "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+   "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+   "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+   "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+   "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+   "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+   "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+   "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+   "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+   "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+   "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+   "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+   "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+   "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+   "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+   "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+   "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)": 4.6,
+   "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)": 3.0,
+   "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)": 2.0,
+   "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])": 6.0,
+   "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])": 6.4,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()": 16.8,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()": 16.4,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()": 14.2,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()": 17.0,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()": 14.6,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()": 14.8,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()": 11.8,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()": 13.8,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()": 15.0,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()": 16.4,
+   "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])": 5.0,
+   "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)": 8.4,
+   "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])": 8.6,
+   "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)": 1.0,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])": 14.2
+  },
+  "std": {
+   "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)": 0.7999999999999999,
+   "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)": 0.0,
+   "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)": 0.0,
+   "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])": 0.6324555320336759,
+   "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])": 0.7999999999999999,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()": 2.481934729198171,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()": 2.0591260281974,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()": 4.354308211415448,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()": 2.449489742783178,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()": 2.1540659228538015,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()": 3.4292856398964493,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()": 1.469693845669907,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()": 1.4696938456699067,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()": 2.6076809620810595,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()": 2.8705400188814645,
+   "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])": 1.0954451150103321,
+   "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)": 0.48989794855663565,
+   "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])": 0.48989794855663565,
+   "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)": 0.0,
+   "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])": 3.8157568056677826
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.6842,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 18084246698383452238,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "C02": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "C03": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "C04": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "C05": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "C06": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "C07": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "C08": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "C09": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "C10": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "C11": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "C12": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "C13": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "C14": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "C15": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "C16": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "C17": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "C18": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "C19": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "C20": "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+     "label": "C06",
+     "reason": "The loop advances by code points using the guard at L94 (pos < len - 2) and the else branch at L96-L97, which mis-steps over a surrogate pair near the end of the input, so the supplementary character at the start of the string is consumed incorrectly and the trailing 'A' is mangled.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       94,
+       96,
+       97
+      ],
+      "in_candidate": [
+       94,
+       96,
+       97
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+     "label": "C09",
+     "reason": "L66-L67 clamps max using input.length() while L71 takes subSequence over UTF-16 indices, so the lookup at a surrogate-pair index can behave inconsistently with the code-point-based caller.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       66,
+       67,
+       71
+      ],
+      "in_candidate": [
+       66,
+       67,
+       71
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+     "label": "C05",
+     "reason": "L52-L54 returns the first nonzero consumed count from the chain, so any mis-sized consumption from a sub-translator propagates directly to the caller's position handling.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       52,
+       54
+      ],
+      "in_candidate": [
+       52,
+       54
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "a9d0d6261b7249cda6f445c3d3349c901808c82b73da810354c625e5b5b31121",
+     "cache_hit": false,
+     "cost_usd": 0.000971,
+     "paid_usd": 0.000971,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 5570,
+      "output_tokens": 828,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.608,
+     "request_id": "req_011CheCoDSsHw3CpPPwZ2LZH",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C06\",\"C09\",\"C05\",\"C03\",\"C18\",\"C01\",\"C02\",\"C20\",\"C13\",\"C15\",\"C04\",\"C07\",\"C08\",\"C10\",\"C11\",\"C12\",\"C14\",\"C16\",\"C17\",\"C19\"],\"top3_reasons\":[{\"candidate\":\"C06\",\"reason\":\"The loop advances by code points using the guard at L94 (pos < len - 2) and the else branch at L96-L97, which mis-steps over a surrogate pair near the end of the input, so the supplementary character at the start of the string is consumed incorrectly and the trailing 'A' is mangled.\"},{\"candidate\":\"C09\",\"reason\":\"L66-L67 clamps max using input.length() while L71 takes subSequence over UTF-16 indices, so the lookup at a surrogate-pair index can behave inconsistently with the code-point-based caller.\"},{\"candidate\":\"C05\",\"reason\":\"L52-L54 returns the first nonzero consumed count from the chain, so any mis-sized consumption from a sub-translator propagates directly to the caller's position handling.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 5570,
+    "output_tokens": 828
+   },
+   "cost_usd": 0.000971,
+   "paid_usd": 0.000971,
+   "latency_s": 4.608,
+   "prompt_text": "Bug: Lang-17 (1 failing test)\n\n## Failing test 1: org.apache.commons.lang3.StringEscapeUtilsTest::testLang720\n### Error and stack trace (filtered)\n```\njunit.framework.ComparisonFailure: expected:<𠮷[A]> but was:<𠮷[?]>\n\tat junit.framework.Assert.assertEquals(Assert.java:100)\n\tat junit.framework.Assert.assertEquals(Assert.java:107)\n\tat junit.framework.TestCase.assertEquals(TestCase.java:269)\n\tat org.apache.commons.lang3.StringEscapeUtilsTest.testLang720(StringEscapeUtilsTest.java:431)\n\t... 34 framework/runner frames omitted\n```\n### Test method source\n```java\n  428 | public void testLang720() {\n  429 |         String input = new StringBuilder(\"\\ud842\\udfb7\").append(\"A\").toString();\n  430 |         String escaped = StringEscapeUtils.escapeXml(input);\n>>431 |         assertEquals(input, escaped);\n  432 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)\nfile: src/main/java/org/apache/commons/lang3/StringEscapeUtils.java (lines 505-507)\n```java\n  505 | public static final String escapeXml(String input) {\n  506 |         return ESCAPE_XML.translate(input);\n  507 |     }\n```\n\n## C02\nmethod: org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])\nfile: src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java (lines 113-118)\n```java\n  113 | public final CharSequenceTranslator with(CharSequenceTranslator... translators) {\n  114 |         CharSequenceTranslator[] newArray = new CharSequenceTranslator[translators.length + 1];\n  115 |         newArray[0] = this;\n  116 |         System.arraycopy(translators, 0, newArray, 1, translators.length);\n  117 |         return new AggregateTranslator(newArray);\n  118 |     }\n```\n\n## C03\nmethod: org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])\nfile: src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java (lines 40-58)\n```java\n  40 | public LookupTranslator(CharSequence[]... lookup) {\n  41 |         lookupMap = new HashMap<CharSequence, CharSequence>();\n  42 |         int _shortest = Integer.MAX_VALUE;\n  43 |         int _longest = 0;\n  44 |         if (lookup != null) {\n  45 |             for (CharSequence[] seq : lookup) {\n  46 |                 this.lookupMap.put(seq[0], seq[1]);\n  47 |                 int sz = seq[0].length();\n  48 |                 if (sz < _shortest) {\n  49 |                     _shortest = sz;\n  50 |                 }\n  51 |                 if (sz > _longest) {\n  52 |                     _longest = sz;\n  53 |                 }\n  54 |             }\n  55 |         }\n  56 |         shortest = _shortest;\n  57 |         longest = _longest;\n  58 |     }\n```\n\n## C04\nmethod: org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()\nfile: src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java (lines 395-395)\n```java\n  395 | public static String[][] JAVA_CTRL_CHARS_ESCAPE() { return JAVA_CTRL_CHARS_ESCAPE.clone(); }\n```\n\n## C05\nmethod: org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)\nfile: src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java (lines 49-58)\n```java\n  49 | @Override\n  50 |     public int translate(CharSequence input, int index, Writer out) throws IOException {\n  51 |         for (CharSequenceTranslator translator : translators) {\n  52 |             int consumed = translator.translate(input, index, out);\n  53 |             if(consumed != 0) {\n  54 |                 return consumed;\n  55 |             }\n  56 |         }\n  57 |         return 0;\n  58 |     }\n```\n\n## C06\nmethod: org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)\nfile: src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java (lines 75-104)\n```java\n   75 | public final void translate(CharSequence input, Writer out) throws IOException {\n   76 |         if (out == null) {\n   77 |             throw new IllegalArgumentException(\"The Writer must not be null\");\n   78 |         }\n   79 |         if (input == null) {\n   80 |             return;\n   81 |         }\n   82 |         int pos = 0;\n   83 |         int len = Character.codePointCount(input, 0, input.length());\n   84 |         while (pos < len) {\n   85 |             int consumed = translate(input, pos, out);\n   86 |             if (consumed == 0) {\n   87 |                 char[] c = Character.toChars(Character.codePointAt(input, pos));\n   88 |                 out.write(c);\n   89 |             }\n   90 |             else {\n   91 | //          // contract with translators is that they have to understand codepoints \n   92 | //          // and they just took care of a surrogate pair\n   93 |             for (int pt = 0; pt < consumed; pt++) {\n   94 |                     if (pos < len - 2) {\n   95 |                 pos += Character.charCount(Character.codePointAt(input, pos));\n   96 |                     } else {\n   97 |                         pos++;\n   98 |                     }\n   99 |                 }\n  100 |                 pos--;\n  101 |             }\n  102 |             pos++;\n  103 |         }\n  104 |     }\n```\n\n## C07\nmethod: org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()\nfile: src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java (lines 34-34)\n```java\n  34 | public static String[][] ISO8859_1_ESCAPE() { return ISO8859_1_ESCAPE.clone(); }\n```\n\n## C08\nmethod: org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()\nfile: src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java (lines 138-138)\n```java\n  138 | public static String[][] ISO8859_1_UNESCAPE() { return ISO8859_1_UNESCAPE.clone(); }\n```\n\n## C09\nmethod: org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)\nfile: src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java (lines 63-79)\n```java\n  63 | @Override\n  64 |     public int translate(CharSequence input, int index, Writer out) throws IOException {\n  65 |         int max = longest;\n  66 |         if (index + longest > input.length()) {\n  67 |             max = input.length() - index;\n  68 |         }\n  69 |         // descend so as to get a greedy algorithm\n  70 |         for (int i = max; i >= shortest; i--) {\n  71 |             CharSequence subSeq = input.subSequence(index, index + i);\n  72 |             CharSequence result = lookupMap.get(subSeq);\n  73 |             if (result != null) {\n  74 |                 out.write(result.toString());\n  75 |                 return i;\n  76 |             }\n  77 |         }\n  78 |         return 0;\n  79 |     }\n```\n\n## C10\nmethod: org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()\nfile: src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java (lines 349-349)\n```java\n  349 | public static String[][] HTML40_EXTENDED_UNESCAPE() { return HTML40_EXTENDED_UNESCAPE.clone(); }\n```\n\n## C11\nmethod: org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()\nfile: src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java (lines 408-408)\n```java\n  408 | public static String[][] JAVA_CTRL_CHARS_UNESCAPE() { return JAVA_CTRL_CHARS_UNESCAPE.clone(); }\n```\n\n## C12\nmethod: org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()\nfile: src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java (lines 147-147)\n```java\n  147 | public static String[][] HTML40_EXTENDED_ESCAPE() { return HTML40_EXTENDED_ESCAPE.clone(); }\n```\n\n## C13\nmethod: org.apache.commons.lang3.ArrayUtils#clone(Object[])\nfile: src/main/java/org/apache/commons/lang3/ArrayUtils.java (lines 316-321)\n```java\n  316 | public static <T> T[] clone(T[] array) {\n  317 |         if (array == null) {\n  318 |             return null;\n  319 |         }\n  320 |         return array.clone();\n  321 |     }\n```\n\n## C14\nmethod: org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()\nfile: src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java (lines 370-370)\n```java\n  370 | public static String[][] BASIC_UNESCAPE() { return BASIC_UNESCAPE.clone(); }\n```\n\n## C15\nmethod: org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])\nfile: src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java (lines 416-423)\n```java\n  416 | public static String[][] invert(String[][] array) {\n  417 |         String[][] newarray = new String[array.length][2];\n  418 |         for(int i = 0; i<array.length; i++) {\n  419 |             newarray[i][0] = array[i][1];\n  420 |             newarray[i][1] = array[i][0];\n  421 |         }\n  422 |         return newarray;\n  423 |     }\n```\n\n## C16\nmethod: org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()\nfile: src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java (lines 377-377)\n```java\n  377 | public static String[][] APOS_ESCAPE() { return APOS_ESCAPE.clone(); }\n```\n\n## C17\nmethod: org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()\nfile: src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java (lines 386-386)\n```java\n  386 | public static String[][] APOS_UNESCAPE() { return APOS_UNESCAPE.clone(); }\n```\n\n## C18\nmethod: org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])\nfile: src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java (lines 40-42)\n```java\n  40 | public AggregateTranslator(CharSequenceTranslator... translators) {\n  41 |         this.translators = ArrayUtils.clone(translators);\n  42 |     }\n```\n\n## C19\nmethod: org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()\nfile: src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java (lines 358-358)\n```java\n  358 | public static String[][] BASIC_ESCAPE() { return BASIC_ESCAPE.clone(); }\n```\n\n## C20\nmethod: org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)\nfile: src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java (lines 84-86)\n```java\n  84 | public static UnicodeEscaper outsideOf(int codepointLow, int codepointHigh) {\n  85 |         return new UnicodeEscaper(codepointLow, codepointHigh, false);\n  86 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 15853632436233392765,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "C02": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "C03": "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "C04": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "C05": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "C06": "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "C07": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "C08": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "C09": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "C10": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "C11": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "C12": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "C13": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "C14": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "C15": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "C16": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "C17": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "C18": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "C19": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "C20": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+     "label": "C11",
+     "reason": "L83 counts code points but L94-98 advance pos inconsistently for surrogate pairs (pos++ instead of charCount when near end), and L100 pos-- mixes char and codepoint indexing, so the supplementary character handling at the end of input corrupts the output, producing '?' instead of the trailing 'A'.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       83,
+       94,
+       98,
+       100
+      ],
+      "in_candidate": [
+       83,
+       94,
+       98,
+       100
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+     "label": "C14",
+     "reason": "L66-68 computes max using input.length() (char length) while L70 iterates over lookup lengths, and the translator returns consumed lengths that the caller treats as codepoints, so the surrogate pair lookup behavior interacts badly with the caller.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       66,
+       68,
+       70
+      ],
+      "in_candidate": [
+       66,
+       68,
+       70
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+     "label": "C12",
+     "reason": "L51-56 returns the first nonzero consumed count from sub-translators, which passes the consumed value straight back to the caller in L52-54 without normalizing it to code points.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       51,
+       52,
+       54,
+       56
+      ],
+      "in_candidate": [
+       51,
+       52,
+       54,
+       56
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "4abbfd6d4b62536a65a280b554bbf217bd50423a392a32d3074896dfb2927bb9",
+     "cache_hit": false,
+     "cost_usd": 0.0007395,
+     "paid_usd": 0.0007395,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 5570,
+      "output_tokens": 365,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.112,
+     "request_id": "req_011CheCoZ8oGE1ca7YgD3ihM",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C11\",\"C14\",\"C12\",\"C03\",\"C08\",\"C17\",\"C05\",\"C06\",\"C01\",\"C02\",\"C04\",\"C07\",\"C09\",\"C10\",\"C13\",\"C15\",\"C16\",\"C18\",\"C19\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C11\",\"reason\":\"L83 counts code points but L94-98 advance pos inconsistently for surrogate pairs (pos++ instead of charCount when near end), and L100 pos-- mixes char and codepoint indexing, so the supplementary character handling at the end of input corrupts the output, producing '?' instead of the trailing 'A'.\"},{\"candidate\":\"C14\",\"reason\":\"L66-68 computes max using input.length() (char length) while L70 iterates over lookup lengths, and the translator returns consumed lengths that the caller treats as codepoints, so the surrogate pair lookup behavior interacts badly with the caller.\"},{\"candidate\":\"C12\",\"reason\":\"L51-56 returns the first nonzero consumed count from sub-translators, which passes the consumed value straight back to the caller in L52-54 without normalizing it to code points.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 5570,
+    "output_tokens": 365
+   },
+   "cost_usd": 0.00074,
+   "paid_usd": 0.00074,
+   "latency_s": 3.112
+  },
+  {
+   "sample_index": 2,
+   "seed": 6242936371389464450,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "C02": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "C03": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "C04": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "C05": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "C06": "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "C07": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "C08": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "C09": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "C10": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "C11": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "C12": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "C13": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "C14": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "C15": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "C16": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "C17": "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "C18": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "C19": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "C20": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+     "label": "C12",
+     "reason": "L83 computes len as the code point count, but L93-L100 advance pos using char/code-point logic with an off-by-one adjustment (L94-L100), so a surrogate pair followed by 'A' is mishandled and the trailing character is processed wrongly, producing '?' instead of the 'A' kept intact.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       83,
+       93,
+       94,
+       100
+      ],
+      "in_candidate": [
+       83,
+       93,
+       94,
+       100
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+     "label": "C18",
+     "reason": "L66-L67 bound max by input.length() in chars while L70-L71 look up subsequences by char index, so the supplementary character lookup at index may return a mismatched consumed count that feeds into the translate loop.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       66,
+       67,
+       70,
+       71
+      ],
+      "in_candidate": [
+       66,
+       67,
+       70,
+       71
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+     "label": "C04",
+     "reason": "L52-L54 returns the consumed count from the first translator that consumes anything, so an incorrect consumed value from a translator propagates unchanged to the caller loop in C12.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       52,
+       54
+      ],
+      "in_candidate": [
+       52,
+       54
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "9c0d934ae5eb23c6f54c3cef79ba24662300ef33bbb88ee508d101aeb8899f52",
+     "cache_hit": false,
+     "cost_usd": 0.0007325,
+     "paid_usd": 0.0007325,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 5570,
+      "output_tokens": 351,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.487,
+     "request_id": "req_011CheConUUpwa6ABMQuerDA",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C12\",\"C18\",\"C04\",\"C10\",\"C06\",\"C01\",\"C16\",\"C20\",\"C17\",\"C05\",\"C09\",\"C11\",\"C03\",\"C02\",\"C08\",\"C07\",\"C13\",\"C14\",\"C15\",\"C19\"],\"top3_reasons\":[{\"candidate\":\"C12\",\"reason\":\"L83 computes len as the code point count, but L93-L100 advance pos using char/code-point logic with an off-by-one adjustment (L94-L100), so a surrogate pair followed by 'A' is mishandled and the trailing character is processed wrongly, producing '?' instead of the 'A' kept intact.\"},{\"candidate\":\"C18\",\"reason\":\"L66-L67 bound max by input.length() in chars while L70-L71 look up subsequences by char index, so the supplementary character lookup at index may return a mismatched consumed count that feeds into the translate loop.\"},{\"candidate\":\"C04\",\"reason\":\"L52-L54 returns the consumed count from the first translator that consumes anything, so an incorrect consumed value from a translator propagates unchanged to the caller loop in C12.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 5570,
+    "output_tokens": 351
+   },
+   "cost_usd": 0.000732,
+   "paid_usd": 0.000732,
+   "latency_s": 2.487
+  },
+  {
+   "sample_index": 3,
+   "seed": 12465691066781993180,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "C02": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "C03": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "C04": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "C05": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "C06": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "C07": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "C08": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "C09": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "C10": "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "C11": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "C12": "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "C13": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "C14": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "C15": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "C16": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "C17": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "C18": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "C19": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "C20": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+     "label": "C01",
+     "reason": "L94-L98 and L100 mishandle the len computed at L83 as a code point count: the pos bounds check at L94 uses len-2 and the surrogate pair advance at L95 can skip or mis-step, causing the trailing 'A' after the supplementary character to be replaced by '?' or lost.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       83,
+       94,
+       95,
+       98,
+       100
+      ],
+      "in_candidate": [
+       83,
+       94,
+       95,
+       98,
+       100
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+     "label": "C09",
+     "reason": "L65-L68 compute the lookup window from input.length() and L70-L75 return the consumed count, so the translator's handling of index positions for surrogate pairs feeds the wrong consumed value back to C01.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       65,
+       68,
+       70,
+       75
+      ],
+      "in_candidate": [
+       65,
+       68,
+       70,
+       75
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+     "label": "C14",
+     "reason": "L51-L58 return the consumed count from the first translator that matches, so a wrong nonzero consumed value from an earlier translator propagates into the outer translate loop.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       51,
+       58
+      ],
+      "in_candidate": [
+       51,
+       58
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "a9cab50fb5dd15570024073fc9af992a825067df4baa19ccd0643be6c4eb6db0",
+     "cache_hit": false,
+     "cost_usd": 0.000729,
+     "paid_usd": 0.000729,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 5570,
+      "output_tokens": 344,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.78,
+     "request_id": "req_011CheCoy5DQtCvJawBAiLPb",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C01\",\"C09\",\"C14\",\"C10\",\"C06\",\"C04\",\"C19\",\"C05\",\"C12\",\"C02\",\"C03\",\"C07\",\"C08\",\"C11\",\"C13\",\"C15\",\"C16\",\"C17\",\"C18\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C01\",\"reason\":\"L94-L98 and L100 mishandle the len computed at L83 as a code point count: the pos bounds check at L94 uses len-2 and the surrogate pair advance at L95 can skip or mis-step, causing the trailing 'A' after the supplementary character to be replaced by '?' or lost.\"},{\"candidate\":\"C09\",\"reason\":\"L65-L68 compute the lookup window from input.length() and L70-L75 return the consumed count, so the translator's handling of index positions for surrogate pairs feeds the wrong consumed value back to C01.\"},{\"candidate\":\"C14\",\"reason\":\"L51-L58 return the consumed count from the first translator that matches, so a wrong nonzero consumed value from an earlier translator propagates into the outer translate loop.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 5570,
+    "output_tokens": 344
+   },
+   "cost_usd": 0.000729,
+   "paid_usd": 0.000729,
+   "latency_s": 2.78
+  },
+  {
+   "sample_index": 4,
+   "seed": 8396584369563455109,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "C02": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "C03": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "C04": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "C05": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "C06": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "C07": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "C08": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "C09": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "C10": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "C11": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "C12": "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "C13": "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "C14": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "C15": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "C16": "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "C17": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "C18": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "C19": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "C20": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+    "src/main/java/org/apache/commons/lang3/StringEscapeUtils.java::org.apache.commons.lang3.StringEscapeUtils#escapeXml(String)",
+    "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#<init>(CharSequence[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#<init>(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#with(CharSequenceTranslator[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java::org.apache.commons.lang3.text.translate.UnicodeEscaper#outsideOf(int,int)",
+    "src/main/java/org/apache/commons/lang3/ArrayUtils.java::org.apache.commons.lang3.ArrayUtils#clone(Object[])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#invert(String[][])",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#JAVA_CTRL_CHARS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#ISO8859_1_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_UNESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#HTML40_EXTENDED_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#APOS_ESCAPE()",
+    "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java::org.apache.commons.lang3.text.translate.EntityArrays#BASIC_UNESCAPE()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java::org.apache.commons.lang3.text.translate.CharSequenceTranslator#translate(CharSequence,Writer)",
+     "label": "C15",
+     "reason": "L83 counts code points but L94-L100 advance pos by a mismatched scheme (pos++ at L97 and pos-- at L100 after consuming), so a surrogate pair followed by a character causes the following 'A' to be skipped or mis-indexed, producing the '?' replacement instead of the raw pair.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       83,
+       94,
+       97,
+       100
+      ],
+      "in_candidate": [
+       83,
+       94,
+       97,
+       100
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java::org.apache.commons.lang3.text.translate.LookupTranslator#translate(CharSequence,int,Writer)",
+     "label": "C03",
+     "reason": "L66-L67 computes max from input length using char-based indexing and L71 takes subSequence at index, which interacts with surrogate pairs and may fail to match or mis-consume the supplementary character during lookup.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       66,
+       67,
+       71
+      ],
+      "in_candidate": [
+       66,
+       67,
+       71
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java::org.apache.commons.lang3.text.translate.AggregateTranslator#translate(CharSequence,int,Writer)",
+     "label": "C01",
+     "reason": "L52-L54 returns the consumed count from the first translator that reports nonzero, so an incorrect consumed value from an earlier translator propagates into the caller's position handling.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       52,
+       54
+      ],
+      "in_candidate": [
+       52,
+       54
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "9a4e02b7fdd559fce88a0f6aaa893e944ace4e1b2d4e786fd3998274529c1f5f",
+     "cache_hit": false,
+     "cost_usd": 0.000732,
+     "paid_usd": 0.000732,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 5570,
+      "output_tokens": 350,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.851,
+     "request_id": "req_011CheCpB14ENoJER9m9LECY",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C15\",\"C03\",\"C01\",\"C13\",\"C14\",\"C11\",\"C17\",\"C16\",\"C12\",\"C02\",\"C04\",\"C05\",\"C06\",\"C07\",\"C08\",\"C09\",\"C10\",\"C18\",\"C19\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C15\",\"reason\":\"L83 counts code points but L94-L100 advance pos by a mismatched scheme (pos++ at L97 and pos-- at L100 after consuming), so a surrogate pair followed by a character causes the following 'A' to be skipped or mis-indexed, producing the '?' replacement instead of the raw pair.\"},{\"candidate\":\"C03\",\"reason\":\"L66-L67 computes max from input length using char-based indexing and L71 takes subSequence at index, which interacts with surrogate pairs and may fail to match or mis-consume the supplementary character during lookup.\"},{\"candidate\":\"C01\",\"reason\":\"L52-L54 returns the consumed count from the first translator that reports nonzero, so an incorrect consumed value from an earlier translator propagates into the caller's position handling.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 5570,
+    "output_tokens": 350
+   },
+   "cost_usd": 0.000732,
+   "paid_usd": 0.000732,
+   "latency_s": 2.851
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 27850,
+  "output_tokens": 2238,
+  "cost_usd": 0.003904,
+  "paid_usd_this_run": 0.003904,
+  "latency_s": 15.838,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

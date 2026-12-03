@@ -1,0 +1,1490 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-haiku-v2-k20-s5",
+ "bug_id": "Math-37",
+ "input_sha256": "6e60c044d76c320548e61e069b580f3f2f1c82e869c12943ef8fae049d1ec840",
+ "status": "complete",
+ "created_at": "2026-12-03T05:38:28Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+  ],
+  "dropped": [],
+  "truncated": [
+   {
+    "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "original_lines": 110,
+    "kept_lines": 79
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "original_lines": 116,
+    "kept_lines": 63
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "original_lines": 79,
+    "kept_lines": 71
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "original_lines": 92,
+    "kept_lines": 69
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "original_lines": 116,
+    "kept_lines": 68
+   }
+  ],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 11984,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)": 8.4,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)": 3.6,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)": 3.4,
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()": 2.0,
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()": 1.0,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])": 5.4,
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)": 8.4,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)": 10.4,
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()": 16.0,
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()": 15.4,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)": 9.8,
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)": 7.4,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)": 13.0,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)": 12.8,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)": 14.4,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)": 15.0,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)": 6.6,
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()": 19.2,
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()": 18.6,
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()": 19.2
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)": 1.4966629547095764,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()": 0.0,
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()": 0.0,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])": 0.48989794855663565,
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()": 1.5491933384829668,
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()": 1.7435595774162693,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)": 1.469693845669907,
+   "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)": 1.7204650534085253,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)": 1.0198039027185568,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()": 0.9797958971132712,
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()": 0.4
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.8421,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 2975737972129342276,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "C02": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "C03": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "C04": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "C05": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "C06": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "C07": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "C08": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "C09": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "C10": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "C11": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "C12": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "C13": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "C14": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "C15": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "C16": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "C17": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "C18": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "C19": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "C20": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+     "label": "C16",
+     "reason": "tanh computes real2 and imaginary2 at L1066-L1067 and divides sinh(real2) by d at L1070, so for large real parts cosh overflows to infinity and the quotient becomes NaN instead of the limit 1, with no infinity/overflow guard.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1066,
+       1067,
+       1070
+      ],
+      "in_candidate": [
+       1066,
+       1067,
+       1070
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+     "label": "C20",
+     "reason": "tan uses the same unguarded division pattern at L1022-L1027, so for large imaginary parts sinh(imaginary2) and cosh(imaginary2) overflow and yield NaN rather than the expected limit ±i.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1022,
+       1027
+      ],
+      "in_candidate": [
+       1022,
+       1027
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+     "label": "C07",
+     "reason": "sinh delegates to exp(x) and uses the overflow-prone hiPrec path for x above 0.25 at L472-L473 and L452-L453, so intermediate overflow feeding cosh/sinh ratios produces NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       452,
+       453,
+       472,
+       473
+      ],
+      "in_candidate": [
+       452,
+       453,
+       472,
+       473
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "e7b491b05d52c3d21fe54194d5426be491609f7e0d89f997ab8f5bb1c099f6a8",
+     "cache_hit": false,
+     "cost_usd": 0.0014919,
+     "paid_usd": 0.0014919,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 13089,
+      "output_tokens": 366,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.679,
+     "request_id": "req_011CheFdcvKWktujK1s9qWSz",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C16\",\"C20\",\"C07\",\"C08\",\"C01\",\"C19\",\"C18\",\"C03\",\"C04\",\"C05\",\"C09\",\"C06\",\"C12\",\"C14\",\"C17\",\"C10\",\"C13\",\"C02\",\"C11\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C16\",\"reason\":\"tanh computes real2 and imaginary2 at L1066-L1067 and divides sinh(real2) by d at L1070, so for large real parts cosh overflows to infinity and the quotient becomes NaN instead of the limit 1, with no infinity/overflow guard.\"},{\"candidate\":\"C20\",\"reason\":\"tan uses the same unguarded division pattern at L1022-L1027, so for large imaginary parts sinh(imaginary2) and cosh(imaginary2) overflow and yield NaN rather than the expected limit ±i.\"},{\"candidate\":\"C07\",\"reason\":\"sinh delegates to exp(x) and uses the overflow-prone hiPrec path for x above 0.25 at L472-L473 and L452-L453, so intermediate overflow feeding cosh/sinh ratios produces NaN.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 13089,
+    "output_tokens": 366
+   },
+   "cost_usd": 0.001492,
+   "paid_usd": 0.001492,
+   "latency_s": 2.679,
+   "prompt_text": "Bug: Math-37 (4 failing tests)\n\n## Failing test 1: org.apache.commons.math.complex.ComplexTest::testTanhInf\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<1.0> but was:<NaN>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math.TestUtils.assertSame(TestUtils.java:77)\n\tat org.apache.commons.math.TestUtils.assertSame(TestUtils.java:85)\n\tat org.apache.commons.math.complex.ComplexTest.testTanhInf(ComplexTest.java:1054)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  1050 | @Test\n  1051 |     public void testTanhInf() {\n  1052 |         TestUtils.assertSame(Complex.NaN, oneInf.tanh());\n  1053 |         TestUtils.assertSame(Complex.NaN, oneNegInf.tanh());\n>>1054 |         TestUtils.assertSame(Complex.valueOf(1.0, 0.0), infOne.tanh());\n  1055 |         TestUtils.assertSame(Complex.valueOf(-1.0, 0.0), negInfOne.tanh());\n  1056 |         TestUtils.assertSame(Complex.NaN, infInf.tanh());\n  1057 |         TestUtils.assertSame(Complex.NaN, infNegInf.tanh());\n  1058 |         TestUtils.assertSame(Complex.NaN, negInfInf.tanh());\n  1059 |         TestUtils.assertSame(Complex.NaN, negInfNegInf.tanh());\n  1060 |     }\n```\n\n## Failing test 2: org.apache.commons.math.complex.ComplexTest::testTan\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<1.0> but was:<NaN>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math.TestUtils.assertEquals(TestUtils.java:95)\n\tat org.apache.commons.math.complex.ComplexTest.testTan(ComplexTest.java:1002)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n   994 | @Test\n   995 |     public void testTan() {\n   996 |         Complex z = new Complex(3, 4);\n   997 |         Complex expected = new Complex(-0.000187346, 0.999356);\n   998 |         TestUtils.assertEquals(expected, z.tan(), 1.0e-5);\n   999 |         /* Check that no overflow occurs (MATH-722) */\n  1000 |         Complex actual = new Complex(3.0, 1E10).tan();\n  1001 |         expected = new Complex(0, 1);\n>>1002 |         TestUtils.assertEquals(expected, actual, 1.0e-5);\n  1003 |         actual = new Complex(3.0, -1E10).tan();\n  1004 |         expected = new Complex(0, -1);\n  1005 |         TestUtils.assertEquals(expected, actual, 1.0e-5);\n  1006 |     }\n```\n\n## Failing test 3: org.apache.commons.math.complex.ComplexTest::testTanh\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<1.0> but was:<NaN>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math.TestUtils.assertEquals(TestUtils.java:94)\n\tat org.apache.commons.math.complex.ComplexTest.testTanh(ComplexTest.java:1039)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  1031 | @Test\n  1032 |     public void testTanh() {\n  1033 |         Complex z = new Complex(3, 4);\n  1034 |         Complex expected = new Complex(1.00071, 0.00490826);\n  1035 |         TestUtils.assertEquals(expected, z.tanh(), 1.0e-5);\n  1036 |         /* Check that no overflow occurs (MATH-722) */\n  1037 |         Complex actual = new Complex(1E10, 3.0).tanh();\n  1038 |         expected = new Complex(1, 0);\n>>1039 |         TestUtils.assertEquals(expected, actual, 1.0e-5);\n  1040 |         actual = new Complex(-1E10, 3.0).tanh();\n  1041 |         expected = new Complex(-1, 0);\n  1042 |         TestUtils.assertEquals(expected, actual, 1.0e-5);\n  1043 |     }\n```\n\n## Failing test 4: org.apache.commons.math.complex.ComplexTest::testTanInf\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<1.0> but was:<NaN>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math.TestUtils.assertSame(TestUtils.java:77)\n\tat org.apache.commons.math.TestUtils.assertSame(TestUtils.java:86)\n\tat org.apache.commons.math.complex.ComplexTest.testTanInf(ComplexTest.java:1015)\n\t... 40 framework/runner frames omitted\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math.util.FastMath#exp(double,double,double[])\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 817-932)\n```java\n  817 | private static double exp(double x, double extra, double[] hiPrec) {\n  818 |         double intPartA;\n  819 |         double intPartB;\n  820 |         int intVal;\n  821 | \n  822 |         /* Lookup exp(floor(x)).\n  823 |          * intPartA will have the upper 22 bits, intPartB will have the lower\n  824 |          * 52 bits.\n  825 |          */\n  826 |         if (x < 0.0) {\n  827 |             intVal = (int) -x;\n  828 | \n  829 |             if (intVal > 746) {\n  830 |                 if (hiPrec != null) {\n  831 |                     hiPrec[0] = 0.0;\n  832 |                     hiPrec[1] = 0.0;\n  833 |                 }\n  834 |                 return 0.0;\n  835 |             }\n  836 | \n  837 |             if (intVal > 709) {\n  838 |                 /* This will produce a subnormal output */\n  839 |                 final double result = exp(x+40.19140625, extra, hiPrec) / 285040095144011776.0;\n  840 |                 if (hiPrec != null) {\n  841 |                     hiPrec[0] /= 285040095144011776.0;\n  842 |                     hiPrec[1] /= 285040095144011776.0;\n  843 |                 }\n  844 |                 return result;\n  845 |             }\n  846 | \n  847 |             if (intVal == 709) {\n  848 |                 /* exp(1.494140625) is nearly a machine number... */\n  849 |                 final double result = exp(x+1.494140625, extra, hiPrec) / 4.455505956692756620;\n  850 |                 if (hiPrec != null) {\n  851 |                     hiPrec[0] /= 4.455505956692756620;\n  852 |                     hiPrec[1] /= 4.455505956692756620;\n  853 |                 }\n  854 |                 return result;\n  855 |             }\n  856 | \n  857 |             intVal++;\n  858 | \n  859 |             intPartA = ExpIntTable.EXP_INT_TABLE_A[EXP_INT_TABLE_MAX_INDEX-intVal];\n  860 |             intPartB = ExpIntTable.EXP_INT_TABLE_B[EXP_INT_TABLE_MAX_INDEX-intVal];\n  861 | \n  862 |             intVal = -intVal;\n  863 |         } else {\n  864 |             intVal = (int) x;\n  865 | \n  866 |             if (intVal > 709) {\n  867 |                 if (hiPrec != null) {\n  868 |                     hiPrec[0] = Double.POSITIVE_INFINITY;\n  869 |                     hiPrec[1] = 0.0;\n  870 |                 }\n  871 |                 return Double.POSITIVE_INFINITY;\n  872 |             }\n  873 | \n  874 |             intPartA = ExpIntTable.EXP_INT_TABLE_A[EXP_INT_TABLE_MAX_INDEX+intVal];\n  875 |             intPartB = ExpIntTable.EXP_INT_TABLE_B[EXP_INT_TABLE_MAX_INDEX+intVal];\n  876 |         }\n  877 | \n  878 |         /* Get the fractional part of x, find the greatest multiple of 2^-10 less than\n      ... (53 lines omitted)\n  932 |     }\n```\n\n## C02\nmethod: org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()\nfile: src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java (lines 6141-6143)\n```java\n  6141 | static double[] loadExpIntA() {\n  6142 |         return EXP_INT_A.clone();\n  6143 |     }\n```\n\n## C03\nmethod: org.apache.commons.math.complex.Complex#<init>(double,double)\nfile: src/main/java/org/apache/commons/math/complex/Complex.java (lines 98-105)\n```java\n   98 | public Complex(double real, double imaginary) {\n   99 |         this.real = real;\n  100 |         this.imaginary = imaginary;\n  101 | \n  102 |         isNaN = Double.isNaN(real) || Double.isNaN(imaginary);\n  103 |         isInfinite = !isNaN &&\n  104 |             (Double.isInfinite(real) || Double.isInfinite(imaginary));\n  105 |     }\n```\n\n## C04\nmethod: org.apache.commons.math.complex.Complex#createComplex(double,double)\nfile: src/main/java/org/apache/commons/math/complex/Complex.java (lines 1164-1167)\n```java\n  1164 | protected Complex createComplex(double realPart,\n  1165 |                                     double imaginaryPart) {\n  1166 |         return new Complex(realPart, imaginaryPart);\n  1167 |     }\n```\n\n## C05\nmethod: org.apache.commons.math.util.FastMath#sin(double)\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 2134-2225)\n```java\n  2134 | public static double sin(double x) {\n  2135 |         boolean negative = false;\n  2136 |         int quadrant = 0;\n  2137 |         double xa;\n  2138 |         double xb = 0.0;\n  2139 | \n  2140 |         /* Take absolute value of the input */\n  2141 |         xa = x;\n  2142 |         if (x < 0) {\n  2143 |             negative = true;\n  2144 |             xa = -xa;\n  2145 |         }\n  2146 | \n  2147 |         /* Check for zero and negative zero */\n  2148 |         if (xa == 0.0) {\n  2149 |             long bits = Double.doubleToLongBits(x);\n  2150 |             if (bits < 0) {\n  2151 |                 return -0.0;\n  2152 |             }\n  2153 |             return 0.0;\n  2154 |         }\n  2155 | \n  2156 |         if (xa != xa || xa == Double.POSITIVE_INFINITY) {\n  2157 |             return Double.NaN;\n  2158 |         }\n  2159 | \n  2160 |         /* Perform any argument reduction */\n  2161 |         if (xa > 3294198.0) {\n  2162 |             // PI * (2**20)\n  2163 |             // Argument too big for CodyWaite reduction.  Must use\n  2164 |             // PayneHanek.\n  2165 |             double reduceResults[] = new double[3];\n  2166 |             reducePayneHanek(xa, reduceResults);\n  2167 |             quadrant = ((int) reduceResults[0]) & 3;\n  2168 |             xa = reduceResults[1];\n  2169 |             xb = reduceResults[2];\n  2170 |         } else if (xa > 1.5707963267948966) {\n  2171 |             /* Inline the Cody/Waite reduction for performance */\n  2172 | \n  2173 |             // Estimate k\n  2174 |             //k = (int)(xa / 1.5707963267948966);\n  2175 |             int k = (int)(xa * 0.6366197723675814);\n  2176 | \n  2177 |             // Compute remainder\n  2178 |             double remA;\n  2179 |             double remB;\n  2180 |             while (true) {\n  2181 |                 double a = -k * 1.570796251296997;\n  2182 |                 remA = xa + a;\n  2183 |                 remB = -(remA - xa - a);\n  2184 | \n  2185 |                 a = -k * 7.549789948768648E-8;\n  2186 |                 double b = remA;\n  2187 |                 remA = a + b;\n  2188 |                 remB += -(remA - b - a);\n  2189 | \n  2190 |                 a = -k * 6.123233995736766E-17;\n  2191 |                 b = remA;\n  2192 |                 remA = a + b;\n  2193 |                 remB += -(remA - b - a);\n  2194 | \n  2195 |                 if (remA > 0.0) {\n  2196 |                     break;\n  2197 |                 }\n  2198 | \n  2199 |                 // Remainder is negative, so decrement k and try again.\n  2200 |                 // This should only happen if the input is very close\n  2201 |                 // to an even multiple of pi/2\n       ... (23 lines omitted)\n  2225 |     }\n```\n\n## C06\nmethod: org.apache.commons.math.util.FastMath#cosQ(double,double)\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 1750-1759)\n```java\n  1750 | private static double cosQ(double xa, double xb) {\n  1751 |         final double pi2a = 1.5707963267948966;\n  1752 |         final double pi2b = 6.123233995736766E-17;\n  1753 | \n  1754 |         final double a = pi2a - xa;\n  1755 |         double b = -(a - pi2a + xa);\n  1756 |         b += pi2b - xb;\n  1757 | \n  1758 |         return sinQ(a, b);\n  1759 |     }\n```\n\n## C07\nmethod: org.apache.commons.math.util.FastMath#sinh(double)\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 441-550)\n```java\n  441 | public static double sinh(double x) {\n  442 |       boolean negate = false;\n  443 |       if (x != x) {\n  444 |           return x;\n  445 |       }\n  446 | \n  447 |       // sinh[z] = (exp(z) - exp(-z) / 2\n  448 | \n  449 |       // for values of z larger than about 20,\n  450 |       // exp(-z) can be ignored in comparison with exp(z)\n  451 | \n  452 |       if (x > 20.0) {\n  453 |           return exp(x)/2.0;\n  454 |       }\n  455 | \n  456 |       if (x < -20) {\n  457 |           return -exp(-x)/2.0;\n  458 |       }\n  459 | \n  460 |       if (x == 0) {\n  461 |           return x;\n  462 |       }\n  463 | \n  464 |       if (x < 0.0) {\n  465 |           x = -x;\n  466 |           negate = true;\n  467 |       }\n  468 | \n  469 |       double result;\n  470 | \n  471 |       if (x > 0.25) {\n  472 |           double hiPrec[] = new double[2];\n  473 |           exp(x, 0.0, hiPrec);\n  474 | \n  475 |           double ya = hiPrec[0] + hiPrec[1];\n  476 |           double yb = -(ya - hiPrec[0] - hiPrec[1]);\n  477 | \n  478 |           double temp = ya * HEX_40000000;\n  479 |           double yaa = ya + temp - temp;\n  480 |           double yab = ya - yaa;\n  481 | \n  482 |           // recip = 1/y\n  483 |           double recip = 1.0/ya;\n  484 |           temp = recip * HEX_40000000;\n  485 |           double recipa = recip + temp - temp;\n  486 |           double recipb = recip - recipa;\n  487 | \n  488 |           // Correct for rounding in division\n  489 |           recipb += (1.0 - yaa*recipa - yaa*recipb - yab*recipa - yab*recipb) * recip;\n  490 |           // Account for yb\n  491 |           recipb += -yb * recip * recip;\n  492 | \n  493 |           recipa = -recipa;\n  494 |           recipb = -recipb;\n  495 | \n  496 |           // y = y + 1/y\n  497 |           temp = ya + recipa;\n  498 |           yb += -(temp - ya - recipa);\n  499 |           ya = temp;\n  500 |           temp = ya + recipb;\n  501 |           yb += -(temp - ya - recipb);\n  502 |           ya = temp;\n  503 | \n  504 |           result = ya + yb;\n  505 |           result *= 0.5;\n  506 |       }\n  507 |       else {\n  508 |           double hiPrec[] = new double[2];\n  509 |           expm1(x, hiPrec);\n  510 | \n  511 |           double ya = hiPrec[0] + hiPrec[1];\n  512 |           double yb = -(ya - hiPrec[0] - hiPrec[1]);\n  513 | \n  514 |           /* Compute expm1(-x) = -expm1(x) / (expm1(x) + 1) */\n  515 |           double denom = 1.0 + ya;\n  516 |           double denomr = 1.0 / denom;\n  517 |           double denomb = -(denom - 1.0 - ya) + yb;\n  518 |           double ratio = ya * denomr;\n      ... (31 lines omitted)\n  550 |     }\n```\n\n## C08\nmethod: org.apache.commons.math.util.FastMath#cosh(double)\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 382-435)\n```java\n  382 | public static double cosh(double x) {\n  383 |       if (x != x) {\n  384 |           return x;\n  385 |       }\n  386 | \n  387 |       // cosh[z] = (exp(z) + exp(-z))/2\n  388 | \n  389 |       // for numbers with magnitude 20 or so,\n  390 |       // exp(-z) can be ignored in comparison with exp(z)\n  391 | \n  392 |       if (x > 20.0) {\n  393 |           return exp(x)/2.0;\n  394 |       }\n  395 | \n  396 |       if (x < -20) {\n  397 |           return exp(-x)/2.0;\n  398 |       }\n  399 | \n  400 |       double hiPrec[] = new double[2];\n  401 |       if (x < 0.0) {\n  402 |           x = -x;\n  403 |       }\n  404 |       exp(x, 0.0, hiPrec);\n  405 | \n  406 |       double ya = hiPrec[0] + hiPrec[1];\n  407 |       double yb = -(ya - hiPrec[0] - hiPrec[1]);\n  408 | \n  409 |       double temp = ya * HEX_40000000;\n  410 |       double yaa = ya + temp - temp;\n  411 |       double yab = ya - yaa;\n  412 | \n  413 |       // recip = 1/y\n  414 |       double recip = 1.0/ya;\n  415 |       temp = recip * HEX_40000000;\n  416 |       double recipa = recip + temp - temp;\n  417 |       double recipb = recip - recipa;\n  418 | \n  419 |       // Correct for rounding in division\n  420 |       recipb += (1.0 - yaa*recipa - yaa*recipb - yab*recipa - yab*recipb) * recip;\n  421 |       // Account for yb\n  422 |       recipb += -yb * recip * recip;\n  423 | \n  424 |       // y = y + 1/y\n  425 |       temp = ya + recipa;\n  426 |       yb += -(temp - ya - recipa);\n  427 |       ya = temp;\n  428 |       temp = ya + recipb;\n  429 |       yb += -(temp - ya - recipb);\n  430 |       ya = temp;\n  431 | \n  432 |       double result = ya + yb;\n  433 |       result *= 0.5;\n  434 |       return result;\n  435 |     }\n```\n\n## C09\nmethod: org.apache.commons.math.util.FastMath#cos(double)\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 2232-2310)\n```java\n  2232 | public static double cos(double x) {\n  2233 |         int quadrant = 0;\n  2234 | \n  2235 |         /* Take absolute value of the input */\n  2236 |         double xa = x;\n  2237 |         if (x < 0) {\n  2238 |             xa = -xa;\n  2239 |         }\n  2240 | \n  2241 |         if (xa != xa || xa == Double.POSITIVE_INFINITY) {\n  2242 |             return Double.NaN;\n  2243 |         }\n  2244 | \n  2245 |         /* Perform any argument reduction */\n  2246 |         double xb = 0;\n  2247 |         if (xa > 3294198.0) {\n  2248 |             // PI * (2**20)\n  2249 |             // Argument too big for CodyWaite reduction.  Must use\n  2250 |             // PayneHanek.\n  2251 |             double reduceResults[] = new double[3];\n  2252 |             reducePayneHanek(xa, reduceResults);\n  2253 |             quadrant = ((int) reduceResults[0]) & 3;\n  2254 |             xa = reduceResults[1];\n  2255 |             xb = reduceResults[2];\n  2256 |         } else if (xa > 1.5707963267948966) {\n  2257 |             /* Inline the Cody/Waite reduction for performance */\n  2258 | \n  2259 |             // Estimate k\n  2260 |             //k = (int)(xa / 1.5707963267948966);\n  2261 |             int k = (int)(xa * 0.6366197723675814);\n  2262 | \n  2263 |             // Compute remainder\n  2264 |             double remA;\n  2265 |             double remB;\n  2266 |             while (true) {\n  2267 |                 double a = -k * 1.570796251296997;\n  2268 |                 remA = xa + a;\n  2269 |                 remB = -(remA - xa - a);\n  2270 | \n  2271 |                 a = -k * 7.549789948768648E-8;\n  2272 |                 double b = remA;\n  2273 |                 remA = a + b;\n  2274 |                 remB += -(remA - b - a);\n  2275 | \n  2276 |                 a = -k * 6.123233995736766E-17;\n  2277 |                 b = remA;\n  2278 |                 remA = a + b;\n  2279 |                 remB += -(remA - b - a);\n  2280 | \n  2281 |                 if (remA > 0.0) {\n  2282 |                     break;\n  2283 |                 }\n  2284 | \n  2285 |                 // Remainder is negative, so decrement k and try again.\n  2286 |                 // This should only happen if the input is very close\n  2287 |                 // to an even multiple of pi/2\n  2288 |                 k--;\n  2289 |             }\n  2290 |             quadrant = k & 3;\n  2291 |             xa = remA;\n  2292 |             xb = remB;\n  2293 |         }\n  2294 | \n  2295 |         //if (negative)\n  2296 |         //  quadrant = (quadrant + 2) % 4;\n  2297 | \n  2298 |         switch (quadrant) {\n  2299 |             case 0:\n  2300 |                 return cosQ(xa, xb);\n  2301 |             case 1:\n       ... (8 lines omitted)\n  2310 |     }\n```\n\n## C10\nmethod: org.apache.commons.math.complex.Complex#getImaginary()\nfile: src/main/java/org/apache/commons/math/complex/Complex.java (lines 375-377)\n```java\n  375 | public double getImaginary() {\n  376 |         return imaginary;\n  377 |     }\n```\n\n## C11\nmethod: org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()\nfile: src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java (lines 6157-6159)\n```java\n  6157 | static double[] loadExpFracA() {\n  6158 |         return EXP_FRAC_A.clone();\n  6159 |     }\n```\n\n## C12\nmethod: org.apache.commons.math.util.FastMath#sinQ(double,double)\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 1626-1741)\n```java\n  1626 | private static double sinQ(double xa, double xb) {\n  1627 |         int idx = (int) ((xa * 8.0) + 0.5);\n  1628 |         final double epsilon = xa - EIGHTHS[idx]; //idx*0.125;\n  1629 | \n  1630 |         // Table lookups\n  1631 |         final double sintA = SINE_TABLE_A[idx];\n  1632 |         final double sintB = SINE_TABLE_B[idx];\n  1633 |         final double costA = COSINE_TABLE_A[idx];\n  1634 |         final double costB = COSINE_TABLE_B[idx];\n  1635 | \n  1636 |         // Polynomial eval of sin(epsilon), cos(epsilon)\n  1637 |         double sinEpsA = epsilon;\n  1638 |         double sinEpsB = polySine(epsilon);\n  1639 |         final double cosEpsA = 1.0;\n  1640 |         final double cosEpsB = polyCosine(epsilon);\n  1641 | \n  1642 |         // Split epsilon   xa + xb = x\n  1643 |         final double temp = sinEpsA * HEX_40000000;\n  1644 |         double temp2 = (sinEpsA + temp) - temp;\n  1645 |         sinEpsB +=  sinEpsA - temp2;\n  1646 |         sinEpsA = temp2;\n  1647 | \n  1648 |         /* Compute sin(x) by angle addition formula */\n  1649 |         double result;\n  1650 | \n  1651 |         /* Compute the following sum:\n  1652 |          *\n  1653 |          * result = sintA + costA*sinEpsA + sintA*cosEpsB + costA*sinEpsB +\n  1654 |          *          sintB + costB*sinEpsA + sintB*cosEpsB + costB*sinEpsB;\n  1655 |          *\n  1656 |          * Ranges of elements\n  1657 |          *\n  1658 |          * xxxtA   0            PI/2\n  1659 |          * xxxtB   -1.5e-9      1.5e-9\n  1660 |          * sinEpsA -0.0625      0.0625\n  1661 |          * sinEpsB -6e-11       6e-11\n  1662 |          * cosEpsA  1.0\n  1663 |          * cosEpsB  0           -0.0625\n  1664 |          *\n  1665 |          */\n  1666 | \n  1667 |         //result = sintA + costA*sinEpsA + sintA*cosEpsB + costA*sinEpsB +\n  1668 |         //          sintB + costB*sinEpsA + sintB*cosEpsB + costB*sinEpsB;\n  1669 | \n  1670 |         //result = sintA + sintA*cosEpsB + sintB + sintB * cosEpsB;\n  1671 |         //result += costA*sinEpsA + costA*sinEpsB + costB*sinEpsA + costB * sinEpsB;\n  1672 |         double a = 0;\n  1673 |         double b = 0;\n  1674 | \n  1675 |         double t = sintA;\n  1676 |         double c = a + t;\n  1677 |         double d = -(c - a - t);\n  1678 |         a = c;\n  1679 |         b = b + d;\n  1680 | \n  1681 |         t = costA * sinEpsA;\n  1682 |         c = a + t;\n  1683 |         d = -(c - a - t);\n  1684 |         a = c;\n  1685 |         b = b + d;\n  1686 | \n  1687 |         b = b + sintA * cosEpsB + costA * sinEpsB;\n  1688 |         /*\n  1689 |     t = sintA*cosEpsB;\n  1690 |     c = a + t;\n  1691 |     d = -(c - a - t);\n  1692 |     a = c;\n       ... (48 lines omitted)\n  1741 |     }\n```\n\n## C13\nmethod: org.apache.commons.math.complex.Complex#getReal()\nfile: src/main/java/org/apache/commons/math/complex/Complex.java (lines 384-386)\n```java\n  384 | public double getReal() {\n  385 |         return real;\n  386 |     }\n```\n\n## C14\nmethod: org.apache.commons.math.util.FastMath#polySine(double)\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 1586-1599)\n```java\n  1586 | private static double polySine(final double x)\n  1587 |     {\n  1588 |         double x2 = x*x;\n  1589 | \n  1590 |         double p = 2.7553817452272217E-6;\n  1591 |         p = p * x2 + -1.9841269659586505E-4;\n  1592 |         p = p * x2 + 0.008333333333329196;\n  1593 |         p = p * x2 + -0.16666666666666666;\n  1594 |         //p *= x2;\n  1595 |         //p *= x;\n  1596 |         p = p * x2 * x;\n  1597 | \n  1598 |         return p;\n  1599 |     }\n```\n\n## C15\nmethod: org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()\nfile: src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java (lines 6149-6151)\n```java\n  6149 | static double[] loadExpIntB() {\n  6150 |         return EXP_INT_B.clone();\n  6151 |     }\n```\n\n## C16\nmethod: org.apache.commons.math.complex.Complex#tanh()\nfile: src/main/java/org/apache/commons/math/complex/Complex.java (lines 1062-1072)\n```java\n  1062 | public Complex tanh() {\n  1063 |         if (isNaN) {\n  1064 |             return NaN;\n  1065 |         }\n  1066 |         double real2 = 2.0 * real;\n  1067 |         double imaginary2 = 2.0 * imaginary;\n  1068 |         double d = FastMath.cosh(real2) + FastMath.cos(imaginary2);\n  1069 | \n  1070 |         return createComplex(FastMath.sinh(real2) / d,\n  1071 |                              FastMath.sin(imaginary2) / d);\n  1072 |     }\n```\n\n## C17\nmethod: org.apache.commons.math.util.FastMath#polyCosine(double)\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 1607-1617)\n```java\n  1607 | private static double polyCosine(double x) {\n  1608 |         double x2 = x*x;\n  1609 | \n  1610 |         double p = 2.479773539153719E-5;\n  1611 |         p = p * x2 + -0.0013888888689039883;\n  1612 |         p = p * x2 + 0.041666666666621166;\n  1613 |         p = p * x2 + -0.49999999999999994;\n  1614 |         p *= x2;\n  1615 | \n  1616 |         return p;\n  1617 |     }\n```\n\n## C18\nmethod: org.apache.commons.math.complex.Complex#valueOf(double,double)\nfile: src/main/java/org/apache/commons/math/complex/Complex.java (lines 1176-1183)\n```java\n  1176 | public static Complex valueOf(double realPart,\n  1177 |                                   double imaginaryPart) {\n  1178 |         if (Double.isNaN(realPart) ||\n  1179 |             Double.isNaN(imaginaryPart)) {\n  1180 |             return NaN;\n  1181 |         }\n  1182 |         return new Complex(realPart, imaginaryPart);\n  1183 |     }\n```\n\n## C19\nmethod: org.apache.commons.math.util.FastMath#exp(double)\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 806-808)\n```java\n  806 | public static double exp(double x) {\n  807 |         return exp(x, 0.0, null);\n  808 |     }\n```\n\n## C20\nmethod: org.apache.commons.math.complex.Complex#tan()\nfile: src/main/java/org/apache/commons/math/complex/Complex.java (lines 1017-1028)\n```java\n  1017 | public Complex tan() {\n  1018 |         if (isNaN) {\n  1019 |             return NaN;\n  1020 |         }\n  1021 | \n  1022 |         double real2 = 2.0 * real;\n  1023 |         double imaginary2 = 2.0 * imaginary;\n  1024 |         double d = FastMath.cos(real2) + FastMath.cosh(imaginary2);\n  1025 | \n  1026 |         return createComplex(FastMath.sin(real2) / d,\n  1027 |                              FastMath.sinh(imaginary2) / d);\n  1028 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 17314766734108647755,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "C02": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "C03": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "C04": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "C05": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "C06": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "C07": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "C08": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "C09": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "C10": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "C11": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "C12": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "C13": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "C14": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "C15": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "C16": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "C17": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "C18": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "C19": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "C20": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+     "label": "C17",
+     "reason": "Complex#tanh computes d = cosh(2*real)+cos(2*imag) and divides sinh/sin by d; for infInf-like inputs such as infOne (real infinite) the cosh(inf) term yields Inf/Inf giving NaN, and no special-case handling for infinite components exists at L1062-L1072, unlike the expected 1.0 result.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1062,
+       1072
+      ],
+      "in_candidate": [
+       1062,
+       1072
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+     "label": "C14",
+     "reason": "Complex#tan has the identical structure at L1022-L1027 (d = cos(2*real)+cosh(2*imag), divide sin/sinh by d) with no infinite-value guard, so tan of (3, 1E10) overflows to NaN as reported by testTan.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1022,
+       1027
+      ],
+      "in_candidate": [
+       1022,
+       1027
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+     "label": "C13",
+     "reason": "FastMath#cosh at L392-L394 returns exp(x)/2 for large x and the hiPrec path at L404-L433 can overflow to Inf, which propagates into the division in tanh/tan producing NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       392,
+       394,
+       404,
+       433
+      ],
+      "in_candidate": [
+       392,
+       394,
+       404,
+       433
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "3baae903e40276760d090c4de0bf6fd0e96c5ed219a4c53c83ed6f63d2124296",
+     "cache_hit": false,
+     "cost_usd": 0.0015124000000000001,
+     "paid_usd": 0.0015124000000000001,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 13089,
+      "output_tokens": 407,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.905,
+     "request_id": "req_011CheFdpLQtfBiNGWL6XESd",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C17\",\"C14\",\"C13\",\"C16\",\"C12\",\"C20\",\"C06\",\"C07\",\"C08\",\"C18\",\"C15\",\"C04\",\"C05\",\"C10\",\"C19\",\"C01\",\"C02\",\"C03\",\"C09\",\"C11\"],\"top3_reasons\":[{\"candidate\":\"C17\",\"reason\":\"Complex#tanh computes d = cosh(2*real)+cos(2*imag) and divides sinh/sin by d; for infInf-like inputs such as infOne (real infinite) the cosh(inf) term yields Inf/Inf giving NaN, and no special-case handling for infinite components exists at L1062-L1072, unlike the expected 1.0 result.\"},{\"candidate\":\"C14\",\"reason\":\"Complex#tan has the identical structure at L1022-L1027 (d = cos(2*real)+cosh(2*imag), divide sin/sinh by d) with no infinite-value guard, so tan of (3, 1E10) overflows to NaN as reported by testTan.\"},{\"candidate\":\"C13\",\"reason\":\"FastMath#cosh at L392-L394 returns exp(x)/2 for large x and the hiPrec path at L404-L433 can overflow to Inf, which propagates into the division in tanh/tan producing NaN.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 13089,
+    "output_tokens": 407
+   },
+   "cost_usd": 0.001512,
+   "paid_usd": 0.001512,
+   "latency_s": 2.905
+  },
+  {
+   "sample_index": 2,
+   "seed": 13420512165488521933,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "C02": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "C03": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "C04": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "C05": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "C06": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "C07": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "C08": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "C09": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "C10": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "C11": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "C12": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "C13": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "C14": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "C15": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "C16": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "C17": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "C18": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "C19": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "C20": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+     "label": "C13",
+     "reason": "With infinite real part, L1066-L1071 compute sinh(real2)/d where both sinh and cosh of the doubled infinity are Infinity, giving Inf/Inf = NaN, and there is no infinite-input guard before this division.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1066,
+       1071
+      ],
+      "in_candidate": [
+       1066,
+       1071
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+     "label": "C17",
+     "reason": "The same pattern appears in tan at L1022-L1027, where sinh(imaginary2)/d with d = Infinity for large imaginary parts yields Inf/Inf = NaN, matching the MATH-722 overflow failures in testTan.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1022,
+       1027
+      ],
+      "in_candidate": [
+       1022,
+       1027
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+     "label": "C03",
+     "reason": "L452-L453 return exp(x)/2.0 for large x, so sinh returns Infinity rather than a finite value that would let the caller's division be well-defined, feeding the Inf/Inf NaN in the complex methods.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       452,
+       453
+      ],
+      "in_candidate": [
+       452,
+       453
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "a574ca9a473177e85895bc428e3942f1feead507e8ebb8fda772f96d47c2d0f4",
+     "cache_hit": false,
+     "cost_usd": 0.0017879,
+     "paid_usd": 0.0017879,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 13089,
+      "output_tokens": 958,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 5.132,
+     "request_id": "req_011CheFe2q16rotJv938Yn4d",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C13\",\"C17\",\"C03\",\"C12\",\"C06\",\"C16\",\"C08\",\"C02\",\"C11\",\"C18\",\"C05\",\"C04\",\"C10\",\"C14\",\"C01\",\"C07\",\"C20\",\"C09\",\"C15\",\"C19\"],\"top3_reasons\":[{\"candidate\":\"C13\",\"reason\":\"With infinite real part, L1066-L1071 compute sinh(real2)/d where both sinh and cosh of the doubled infinity are Infinity, giving Inf/Inf = NaN, and there is no infinite-input guard before this division.\"},{\"candidate\":\"C17\",\"reason\":\"The same pattern appears in tan at L1022-L1027, where sinh(imaginary2)/d with d = Infinity for large imaginary parts yields Inf/Inf = NaN, matching the MATH-722 overflow failures in testTan.\"},{\"candidate\":\"C03\",\"reason\":\"L452-L453 return exp(x)/2.0 for large x, so sinh returns Infinity rather than a finite value that would let the caller's division be well-defined, feeding the Inf/Inf NaN in the complex methods.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 13089,
+    "output_tokens": 958
+   },
+   "cost_usd": 0.001788,
+   "paid_usd": 0.001788,
+   "latency_s": 5.132
+  },
+  {
+   "sample_index": 3,
+   "seed": 8967009232587530533,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "C02": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "C03": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "C04": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "C05": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "C06": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "C07": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "C08": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "C09": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "C10": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "C11": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "C12": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "C13": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "C14": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "C15": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "C16": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "C17": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "C18": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "C19": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "C20": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+     "label": "C16",
+     "reason": "tanh() computes sinh(real2)/d and sin(imaginary2)/d directly (L1066-1071), so an infinite real part gives inf/inf = NaN instead of the limit 1.0, with no special handling for infinite inputs.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1066,
+       1071
+      ],
+      "in_candidate": [
+       1066,
+       1071
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+     "label": "C19",
+     "reason": "tan() has the same unguarded pattern at L1022-1027, dividing sin(real2) and sinh(imaginary2) by d, so infinite components produce NaN rather than the expected limit, which matches the testTan failure at MATH-722 inputs.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1022,
+       1027
+      ],
+      "in_candidate": [
+       1022,
+       1027
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+     "label": "C20",
+     "reason": "sinh() returns exp(x)/2.0 for large x at L452-453 and this is called from the tanh path, so an infinite argument yields inf, which feeds the inf/inf division that produces NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       452,
+       453
+      ],
+      "in_candidate": [
+       452,
+       453
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "6d1d009783a479dea15eb4e4dfc3c2072f71a70cf1590ead65ef8aa83ab1ea4e",
+     "cache_hit": false,
+     "cost_usd": 0.0017154000000000002,
+     "paid_usd": 0.0017154000000000002,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 13089,
+      "output_tokens": 813,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.857,
+     "request_id": "req_011CheFeQkcJ82WwFucuzZWM",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C16\",\"C19\",\"C20\",\"C10\",\"C14\",\"C13\",\"C09\",\"C06\",\"C11\",\"C04\",\"C01\",\"C07\",\"C15\",\"C05\",\"C17\",\"C02\",\"C03\",\"C08\",\"C12\",\"C18\"],\"top3_reasons\":[{\"candidate\":\"C16\",\"reason\":\"tanh() computes sinh(real2)/d and sin(imaginary2)/d directly (L1066-1071), so an infinite real part gives inf/inf = NaN instead of the limit 1.0, with no special handling for infinite inputs.\"},{\"candidate\":\"C19\",\"reason\":\"tan() has the same unguarded pattern at L1022-1027, dividing sin(real2) and sinh(imaginary2) by d, so infinite components produce NaN rather than the expected limit, which matches the testTan failure at MATH-722 inputs.\"},{\"candidate\":\"C20\",\"reason\":\"sinh() returns exp(x)/2.0 for large x at L452-453 and this is called from the tanh path, so an infinite argument yields inf, which feeds the inf/inf division that produces NaN.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 13089,
+    "output_tokens": 813
+   },
+   "cost_usd": 0.001715,
+   "paid_usd": 0.001715,
+   "latency_s": 3.857
+  },
+  {
+   "sample_index": 4,
+   "seed": 60479241491172384,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "C02": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "C03": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "C04": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "C05": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "C06": "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()",
+    "C07": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "C08": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "C09": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "C10": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "C11": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "C12": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "C13": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "C14": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "C15": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "C16": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "C17": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "C18": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "C19": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "C20": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#createComplex(double,double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#valueOf(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosQ(double,double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polyCosine(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#polySine(double)",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getImaginary()",
+    "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#getReal()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntA()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpIntB()",
+    "src/main/java/org/apache/commons/math/util/FastMathLiteralArrays.java::org.apache.commons.math.util.FastMathLiteralArrays#loadExpFracA()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tanh()",
+     "label": "C16",
+     "reason": "tanh() computes d = cosh(2*real)+cos(2*imag) and then sinh(2*real)/d; for infinite or huge real parts cosh and sinh overflow to infinity giving Inf/Inf = NaN (L1066-L1071), with no special-case handling for infinite inputs as the tests expect (1 for infInf-like cases).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1066,
+       1071
+      ],
+      "in_candidate": [
+       1066,
+       1071
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/complex/Complex.java::org.apache.commons.math.complex.Complex#tan()",
+     "label": "C03",
+     "reason": "tan() has the same structure, computing sin(2*real)/d and sinh(2*imag)/d where d = cos(2*real)+cosh(2*imag) (L1022-L1027), so large imaginary parts overflow to Inf/Inf and produce NaN instead of ±i, matching testTan's MATH-722 check.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1022,
+       1027
+      ],
+      "in_candidate": [
+       1022,
+       1027
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cosh(double)",
+     "label": "C05",
+     "reason": "cosh(x) returns exp(x)/2 for x>20 (L392-L393) and relies on exp, so overflow of exp for large arguments propagates Infinity into the complex division that yields NaN in tanh/tan.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       392,
+       393
+      ],
+      "in_candidate": [
+       392,
+       393
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "c01342cd5d96072c958b651a92c49bdcf3a2105141fbe0d97d285bf76334902c",
+     "cache_hit": false,
+     "cost_usd": 0.0015204,
+     "paid_usd": 0.0015204,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 13089,
+      "output_tokens": 423,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.509,
+     "request_id": "req_011CheFehHnXNL2HUkYHoiJN",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C16\",\"C03\",\"C05\",\"C18\",\"C10\",\"C17\",\"C12\",\"C19\",\"C09\",\"C07\",\"C11\",\"C08\",\"C14\",\"C13\",\"C15\",\"C01\",\"C20\",\"C02\",\"C04\",\"C06\"],\"top3_reasons\":[{\"candidate\":\"C16\",\"reason\":\"tanh() computes d = cosh(2*real)+cos(2*imag) and then sinh(2*real)/d; for infinite or huge real parts cosh and sinh overflow to infinity giving Inf/Inf = NaN (L1066-L1071), with no special-case handling for infinite inputs as the tests expect (1 for infInf-like cases).\"},{\"candidate\":\"C03\",\"reason\":\"tan() has the same structure, computing sin(2*real)/d and sinh(2*imag)/d where d = cos(2*real)+cosh(2*imag) (L1022-L1027), so large imaginary parts overflow to Inf/Inf and produce NaN instead of ±i, matching testTan's MATH-722 check.\"},{\"candidate\":\"C05\",\"reason\":\"cosh(x) returns exp(x)/2 for x>20 (L392-L393) and relies on exp, so overflow of exp for large arguments propagates Infinity into the complex division that yields NaN in tanh/tan.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 13089,
+    "output_tokens": 423
+   },
+   "cost_usd": 0.00152,
+   "paid_usd": 0.00152,
+   "latency_s": 2.509
+  }
+ ],
+ "degradations": [
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinh(double)",
+   "original_lines": 110,
+   "kept_lines": 79
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#exp(double,double,double[])",
+   "original_lines": 116,
+   "kept_lines": 63
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#cos(double)",
+   "original_lines": 79,
+   "kept_lines": 71
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sin(double)",
+   "original_lines": 92,
+   "kept_lines": 69
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sinQ(double,double)",
+   "original_lines": 116,
+   "kept_lines": 68
+  },
+  {
+   "kind": "test_source_omitted",
+   "stage": "context",
+   "count": 1
+  }
+ ],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 65445,
+  "output_tokens": 2967,
+  "cost_usd": 0.008027,
+  "paid_usd_this_run": 0.008027,
+  "latency_s": 17.082,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

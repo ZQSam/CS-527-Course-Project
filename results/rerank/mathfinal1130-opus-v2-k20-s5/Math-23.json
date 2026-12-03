@@ -1,0 +1,1437 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-opus-v2-k20-s5",
+ "bug_id": "Math-23",
+ "input_sha256": "1a9f3f6189f2935be634f504e07c6bba5a878a29cde8effa8592f1585a27aa2f",
+ "status": "complete",
+ "created_at": "2026-12-03T05:43:02Z",
+ "config": {
+  "model_key": "opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+   "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+   "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 9291,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": true
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+   "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+   "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+   "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+   "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+   "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])": 8.0,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)": 6.6,
+   "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])": 13.0,
+   "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)": 5.2,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()": 1.0,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()": 19.8,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)": 10.0,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)": 2.0,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)": 7.0,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()": 15.4,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()": 16.0,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)": 16.8,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)": 5.0,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()": 15.6,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()": 15.6,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()": 14.4,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()": 13.6,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()": 12.8,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)": 3.2,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)": 9.0
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])": 1.6733200530681511,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])": 3.521363372331802,
+   "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)": 1.469693845669907,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()": 0.0,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()": 0.39999999999999997,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)": 2.898275349237888,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)": 0.0,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()": 2.4166091947189146,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()": 2.898275349237888,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)": 3.1240998703626617,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)": 1.7888543819998317,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()": 2.244994432064365,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()": 1.9595917942265424,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()": 1.8547236990991407,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()": 2.0591260281974,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()": 2.1354156504062622,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)": 0.39999999999999997,
+   "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)": 2.898275349237888
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.7074,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 18028457249903671039,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "C08": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C09": "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "C17": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+     "label": "C05",
+     "reason": "doOptimize never tracks the best point seen so far (comment at L150 has no code), and at L274-277 it returns best(current, previous) only, losing the initial guess when it is better.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       150,
+       274,
+       277
+      ],
+      "in_candidate": [
+       150,
+       274,
+       277
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+     "label": "C20",
+     "reason": "best at L304-305 only compares two points, so the caller cannot retain a third (initial best) point without additional logic.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       304,
+       305
+      ],
+      "in_candidate": [
+       304,
+       305
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+     "label": "C18",
+     "reason": "optimize at L127-134 sets the start value and delegates to doOptimize, so it is only indirectly involved in the result returned.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       127,
+       134
+      ],
+      "in_candidate": [
+       127,
+       134
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "120be1b9ca5a77d7e8a306b8c8d88b1ddbb932fec4dc8c3eb1c69cc95f064282",
+     "cache_hit": false,
+     "cost_usd": 0.040908,
+     "paid_usd": 0.040908,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8922,
+      "output_tokens": 261,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.883,
+     "request_id": "req_011CheFybiTBEj1Jm1SH4paa",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C05\",\"C20\",\"C18\",\"C13\",\"C17\",\"C12\",\"C10\",\"C14\",\"C03\",\"C08\",\"C09\",\"C16\",\"C04\",\"C19\",\"C06\",\"C02\",\"C01\",\"C15\",\"C11\",\"C07\"],\"top3_reasons\":[{\"candidate\":\"C05\",\"reason\":\"doOptimize never tracks the best point seen so far (comment at L150 has no code), and at L274-277 it returns best(current, previous) only, losing the initial guess when it is better.\"},{\"candidate\":\"C20\",\"reason\":\"best at L304-305 only compares two points, so the caller cannot retain a third (initial best) point without additional logic.\"},{\"candidate\":\"C18\",\"reason\":\"optimize at L127-134 sets the start value and delegates to doOptimize, so it is only indirectly involved in the result returned.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8922,
+    "output_tokens": 261
+   },
+   "cost_usd": 0.040908,
+   "paid_usd": 0.040908,
+   "latency_s": 3.883,
+   "prompt_text": "Bug: Math-23 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.optimization.univariate.BrentOptimizerTest::testKeepInitIfBest\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: Best point not reported\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.assertTrue(Assert.java:41)\n\tat org.apache.commons.math3.optimization.univariate.BrentOptimizerTest.testKeepInitIfBest(BrentOptimizerTest.java:221)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  192 | @Test\n  193 |     public void testKeepInitIfBest() {\n  194 |         final double minSin = 3 * Math.PI / 2;\n  195 |         final double offset = 1e-8;\n  196 |         final double delta = 1e-7;\n  197 |         final UnivariateFunction f1 = new Sin();\n  198 |         final UnivariateFunction f2 = new StepFunction(new double[] { minSin, minSin + offset, minSin + 2 * offset},\n  199 |                                                        new double[] { 0, -1, 0 });\n  200 |         final UnivariateFunction f = FunctionUtils.add(f1, f2);\n  201 |         // A slightly less stringent tolerance would make the test pass\n  202 |         // even with the previous implementation.\n  203 |         final double relTol = 1e-8;\n  204 |         final UnivariateOptimizer optimizer = new BrentOptimizer(relTol, 1e-100);\n  205 |         final double init = minSin + 1.5 * offset;\n  206 |         final UnivariatePointValuePair result\n  207 |             = optimizer.optimize(200, f, GoalType.MINIMIZE,\n  208 |                                  minSin - 6.789 * delta,\n  209 |                                  minSin + 9.876 * delta,\n  210 |                                  init);\n  211 |         final int numEval = optimizer.getEvaluations();\n  212 | \n  213 |         final double sol = result.getPoint();\n  214 |         final double expected = init;\n  215 | \n  216 | //         System.out.println(\"numEval=\" + numEval);\n  217 | //         System.out.println(\"min=\" + init + \" f=\" + f.value(init));\n  218 | //         System.out.println(\"sol=\" + sol + \" f=\" + f.value(sol));\n  219 | //         System.out.println(\"exp=\" + expected + \" f=\" + f.value(expected));\n  220 | \n>>221 |         Assert.assertTrue(\"Best point not reported\", f.value(sol) <= f.value(expected));\n  222 |     }\n```\n\n## Helper methods called by the failing test(s)\n```java\n// helper value from org.apache.commons.math3.optimization.univariate.BrentOptimizerTest::testKeepInitIfBest's test class (line 75)\n            public double value(double x) {\n                if (x < lower) {\n                    throw new NumberIsTooSmallException(x, lower, true);\n                } else if (x > upper) {\n                    throw new NumberIsTooLargeException(x, upper, true);\n                } else {\n                    return x;\n                }\n            }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java (lines 72-74)\n```java\n  72 | public GoalType getGoalType() {\n  73 |         return goal;\n  74 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java (lines 84-86)\n```java\n  84 | public double getMax() {\n  85 |         return searchMax;\n  86 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java (lines 108-111)\n```java\n  108 | public BrentOptimizer(double rel,\n  109 |                           double abs) {\n  110 |         this(rel, abs, null);\n  111 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java (lines 64-66)\n```java\n  64 | public double getValue() {\n  65 |         return value;\n  66 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java (lines 114-281)\n```java\n  114 | @Override\n  115 |     protected UnivariatePointValuePair doOptimize() {\n  116 |         final boolean isMinim = getGoalType() == GoalType.MINIMIZE;\n  117 |         final double lo = getMin();\n  118 |         final double mid = getStartValue();\n  119 |         final double hi = getMax();\n  120 | \n  121 |         // Optional additional convergence criteria.\n  122 |         final ConvergenceChecker<UnivariatePointValuePair> checker\n  123 |             = getConvergenceChecker();\n  124 | \n  125 |         double a;\n  126 |         double b;\n  127 |         if (lo < hi) {\n  128 |             a = lo;\n  129 |             b = hi;\n  130 |         } else {\n  131 |             a = hi;\n  132 |             b = lo;\n  133 |         }\n  134 | \n  135 |         double x = mid;\n  136 |         double v = x;\n  137 |         double w = x;\n  138 |         double d = 0;\n  139 |         double e = 0;\n  140 |         double fx = computeObjectiveValue(x);\n  141 |         if (!isMinim) {\n  142 |             fx = -fx;\n  143 |         }\n  144 |         double fv = fx;\n  145 |         double fw = fx;\n  146 | \n  147 |         UnivariatePointValuePair previous = null;\n  148 |         UnivariatePointValuePair current\n  149 |             = new UnivariatePointValuePair(x, isMinim ? fx : -fx);\n  150 |         // Best point encountered so far (which is the initial guess).\n  151 | \n  152 |         int iter = 0;\n  153 |         while (true) {\n  154 |             final double m = 0.5 * (a + b);\n  155 |             final double tol1 = relativeThreshold * FastMath.abs(x) + absoluteThreshold;\n  156 |             final double tol2 = 2 * tol1;\n  157 | \n  158 |             // Default stopping criterion.\n  159 |             final boolean stop = FastMath.abs(x - m) <= tol2 - 0.5 * (b - a);\n  160 |             if (!stop) {\n  161 |                 double p = 0;\n  162 |                 double q = 0;\n  163 |                 double r = 0;\n  164 |                 double u = 0;\n  165 | \n  166 |                 if (FastMath.abs(e) > tol1) { // Fit parabola.\n  167 |                     r = (x - w) * (fx - fv);\n  168 |                     q = (x - v) * (fx - fw);\n  169 |                     p = (x - v) * q - (x - w) * r;\n  170 |                     q = 2 * (q - r);\n  171 | \n  172 |                     if (q > 0) {\n  173 |                         p = -p;\n  174 |                     } else {\n  175 |                         q = -q;\n  176 |                     }\n  177 | \n  178 |                     r = e;\n  179 |                     e = d;\n  180 | \n  181 |                     if (p > q * (a - x) &&\n  182 |                         p < q * (b - x) &&\n  183 |                         FastMath.abs(p) < FastMath.abs(0.5 * q * r)) {\n  184 |                         // Parabolic interpolation step.\n  185 |                         d = p / q;\n  186 |                         u = x + d;\n  187 | \n  188 |                         // f must not be evaluated too close to a or b.\n  189 |                         if (u - a < tol2 || b - u < tol2) {\n  190 |                             if (x <= m) {\n  191 |                                 d = tol1;\n  192 |                             } else {\n  193 |                                 d = -tol1;\n  194 |                             }\n  195 |                         }\n  196 |                     } else {\n  197 |                         // Golden section step.\n  198 |                         if (x < m) {\n  199 |                             e = b - x;\n  200 |                         } else {\n  201 |                             e = a - x;\n  202 |                         }\n  203 |                         d = GOLDEN_SECTION * e;\n  204 |                     }\n  205 |                 } else {\n  206 |                     // Golden section step.\n  207 |                     if (x < m) {\n  208 |                         e = b - x;\n  209 |                     } else {\n  210 |                         e = a - x;\n  211 |                     }\n  212 |                     d = GOLDEN_SECTION * e;\n  213 |                 }\n  214 | \n  215 |                 // Update by at least \"tol1\".\n  216 |                 if (FastMath.abs(d) < tol1) {\n  217 |                     if (d >= 0) {\n  218 |                         u = x + tol1;\n  219 |                     } else {\n  220 |                         u = x - tol1;\n  221 |                     }\n  222 |                 } else {\n  223 |                     u = x + d;\n  224 |                 }\n  225 | \n  226 |                 double fu = computeObjectiveValue(u);\n  227 |                 if (!isMinim) {\n  228 |                     fu = -fu;\n  229 |                 }\n  230 | \n  231 |                 // User-defined convergence checker.\n  232 |                 previous = current;\n  233 |                 current = new UnivariatePointValuePair(u, isMinim ? fu : -fu);\n  234 | \n  235 |                 if (checker != null) {\n  236 |                     if (checker.converged(iter, previous, current)) {\n  237 |                         return best(current, previous, isMinim);\n  238 |                     }\n  239 |                 }\n  240 | \n  241 |                 // Update a, b, v, w and x.\n  242 |                 if (fu <= fx) {\n  243 |                     if (u < x) {\n  244 |                         b = x;\n  245 |                     } else {\n  246 |                         a = x;\n  247 |                     }\n  248 |                     v = w;\n  249 |                     fv = fw;\n  250 |                     w = x;\n  251 |                     fw = fx;\n  252 |                     x = u;\n  253 |                     fx = fu;\n  254 |                 } else {\n  255 |                     if (u < x) {\n  256 |                         a = u;\n  257 |                     } else {\n  258 |                         b = u;\n  259 |                     }\n  260 |                     if (fu <= fw ||\n  261 |                         Precision.equals(w, x)) {\n  262 |                         v = w;\n  263 |                         fv = fw;\n  264 |                         w = u;\n  265 |                         fw = fu;\n  266 |                     } else if (fu <= fv ||\n  267 |                                Precision.equals(v, x) ||\n  268 |                                Precision.equals(v, w)) {\n  269 |                         v = u;\n  270 |                         fv = fu;\n  271 |                     }\n  272 |                 }\n  273 |             } else { // Default termination (Brent's criterion).\n  274 |                 return\n  275 |                             best(current,\n  276 |                                  previous,\n  277 |                             isMinim);\n  278 |             }\n  279 |             ++iter;\n  280 |         }\n  281 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java (lines 78-80)\n```java\n  78 | public double getMin() {\n  79 |         return searchMin;\n  80 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java (lines 65-67)\n```java\n  65 | public int getEvaluations() {\n  66 |         return evaluations.getCount();\n  67 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 140-151)\n```java\n  140 | public static UnivariateFunction add(final UnivariateFunction ... f) {\n  141 |         return new UnivariateFunction() {\n  142 |             /** {@inheritDoc} */\n  143 |             public double value(double x) {\n  144 |                 double r = f[0].value(x);\n  145 |                 for (int i = 1; i < f.length; i++) {\n  146 |                     r += f[i].value(x);\n  147 |                 }\n  148 |                 return r;\n  149 |             }\n  150 |         };\n  151 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])\nfile: src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java (lines 60-80)\n```java\n  60 | public StepFunction(double[] x,\n  61 |                         double[] y)\n  62 |         throws NullArgumentException,\n  63 |                NoDataException,\n  64 |                DimensionMismatchException {\n  65 |         if (x == null ||\n  66 |             y == null) {\n  67 |             throw new NullArgumentException();\n  68 |         }\n  69 |         if (x.length == 0 ||\n  70 |             y.length == 0) {\n  71 |             throw new NoDataException();\n  72 |         }\n  73 |         if (y.length != x.length) {\n  74 |             throw new DimensionMismatchException(y.length, x.length);\n  75 |         }\n  76 |         MathArrays.checkOrder(x);\n  77 | \n  78 |         abscissa = MathArrays.copyOf(x);\n  79 |         ordinate = MathArrays.copyOf(y);\n  80 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java (lines 44-48)\n```java\n  44 | public UnivariatePointValuePair(final double point,\n  45 |                                     final double value) {\n  46 |         this.point = point;\n  47 |         this.value = value;\n  48 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java (lines 55-57)\n```java\n  55 | protected BaseAbstractUnivariateOptimizer(ConvergenceChecker<UnivariatePointValuePair> checker) {\n  56 |         this.checker = checker;\n  57 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java (lines 102-109)\n```java\n  102 | protected double computeObjectiveValue(double point) {\n  103 |         try {\n  104 |             evaluations.incrementCount();\n  105 |         } catch (MaxCountExceededException e) {\n  106 |             throw new TooManyEvaluationsException(e.getMax());\n  107 |         }\n  108 |         return function.value(point);\n  109 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.analysis.function.StepFunction#value(double)\nfile: src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java (lines 83-100)\n```java\n   83 | public double value(double x) {\n   84 |         int index = Arrays.binarySearch(abscissa, x);\n   85 |         double fx = 0;\n   86 | \n   87 |         if (index < -1) {\n   88 |             // \"x\" is between \"abscissa[-index-2]\" and \"abscissa[-index-1]\".\n   89 |             fx = ordinate[-index-2];\n   90 |         } else if (index >= 0) {\n   91 |             // \"x\" is exactly \"abscissa[index]\".\n   92 |             fx = ordinate[index];\n   93 |         } else {\n   94 |             // Otherwise, \"x\" is smaller than the first value in \"abscissa\"\n   95 |             // (hence the returned value should be \"ordinate[0]\").\n   96 |             fx = ordinate[0];\n   97 |         }\n   98 | \n   99 |         return fx;\n  100 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java (lines 78-92)\n```java\n  78 | public BrentOptimizer(double rel,\n  79 |                           double abs,\n  80 |                           ConvergenceChecker<UnivariatePointValuePair> checker) {\n  81 |         super(checker);\n  82 | \n  83 |         if (rel < MIN_RELATIVE_TOLERANCE) {\n  84 |             throw new NumberIsTooSmallException(rel, MIN_RELATIVE_TOLERANCE, true);\n  85 |         }\n  86 |         if (abs <= 0) {\n  87 |             throw new NotStrictlyPositiveException(abs);\n  88 |         }\n  89 | \n  90 |         relativeThreshold = rel;\n  91 |         absoluteThreshold = abs;\n  92 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java (lines 148-150)\n```java\n  148 | public ConvergenceChecker<UnivariatePointValuePair> getConvergenceChecker() {\n  149 |         return checker;\n  150 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java (lines 55-57)\n```java\n  55 | public double getPoint() {\n  56 |         return point;\n  57 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 143-149)\n```java\n  143 | public double value(double x) {\n  144 |                 double r = f[0].value(x);\n  145 |                 for (int i = 1; i < f.length; i++) {\n  146 |                     r += f[i].value(x);\n  147 |                 }\n  148 |                 return r;\n  149 |             }\n```\n\n## C18\nmethod: org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java (lines 112-135)\n```java\n  112 | public UnivariatePointValuePair optimize(int maxEval, UnivariateFunction f,\n  113 |                                                  GoalType goalType,\n  114 |                                                  double min, double max,\n  115 |                                                  double startValue) {\n  116 |         // Checks.\n  117 |         if (f == null) {\n  118 |             throw new NullArgumentException();\n  119 |         }\n  120 |         if (goalType == null) {\n  121 |             throw new NullArgumentException();\n  122 |         }\n  123 | \n  124 |         // Reset.\n  125 |         searchMin = min;\n  126 |         searchMax = max;\n  127 |         searchStart = startValue;\n  128 |         goal = goalType;\n  129 |         function = f;\n  130 |         evaluations.setMaximalCount(maxEval);\n  131 |         evaluations.resetCount();\n  132 | \n  133 |         // Perform computation.\n  134 |         return doOptimize();\n  135 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java (lines 90-92)\n```java\n  90 | public double getStartValue() {\n  91 |         return searchStart;\n  92 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)\nfile: src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java (lines 294-309)\n```java\n  294 | private UnivariatePointValuePair best(UnivariatePointValuePair a,\n  295 |                                           UnivariatePointValuePair b,\n  296 |                                           boolean isMinim) {\n  297 |         if (a == null) {\n  298 |             return b;\n  299 |         }\n  300 |         if (b == null) {\n  301 |             return a;\n  302 |         }\n  303 | \n  304 |         if (isMinim) {\n  305 |             return a.getValue() <= b.getValue() ? a : b;\n  306 |         } else {\n  307 |             return a.getValue() >= b.getValue() ? a : b;\n  308 |         }\n  309 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 15917604360006835766,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "C15": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "C18": "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+     "label": "C05",
+     "reason": "L147-150 comment says the best point so far should be tracked, but no 'best' variable is kept; L232-233 and L274-277 only compare the last two points, so the initial best point can be lost.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       147,
+       150,
+       232,
+       233,
+       274,
+       277
+      ],
+      "in_candidate": [
+       147,
+       150,
+       232,
+       233,
+       274,
+       277
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+     "label": "C14",
+     "reason": "L304-305 only compares the two given pairs, so the overall best point cannot be returned unless the caller passes it in.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       304,
+       305
+      ],
+      "in_candidate": [
+       304,
+       305
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+     "label": "C01",
+     "reason": "L127-134 sets the start value and delegates to doOptimize; this is unlikely to be faulty, but it is part of the path that runs the optimization.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       127,
+       134
+      ],
+      "in_candidate": [
+       127,
+       134
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "74a6f9535e01c38c28cbd8df2902cc392f4a13ab02c83cb64f1436a887f192bd",
+     "cache_hit": false,
+     "cost_usd": 0.041128,
+     "paid_usd": 0.041128,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8922,
+      "output_tokens": 272,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.036,
+     "request_id": "req_011CheFytL5bfWHytzTibYpt",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C05\",\"C14\",\"C01\",\"C13\",\"C02\",\"C15\",\"C10\",\"C06\",\"C20\",\"C08\",\"C12\",\"C04\",\"C09\",\"C16\",\"C19\",\"C07\",\"C17\",\"C03\",\"C11\",\"C18\"],\"top3_reasons\":[{\"candidate\":\"C05\",\"reason\":\"L147-150 comment says the best point so far should be tracked, but no 'best' variable is kept; L232-233 and L274-277 only compare the last two points, so the initial best point can be lost.\"},{\"candidate\":\"C14\",\"reason\":\"L304-305 only compares the two given pairs, so the overall best point cannot be returned unless the caller passes it in.\"},{\"candidate\":\"C01\",\"reason\":\"L127-134 sets the start value and delegates to doOptimize; this is unlikely to be faulty, but it is part of the path that runs the optimization.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8922,
+    "output_tokens": 272
+   },
+   "cost_usd": 0.041128,
+   "paid_usd": 0.041128,
+   "latency_s": 4.036
+  },
+  {
+   "sample_index": 2,
+   "seed": 5573157347777841102,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+     "label": "C16",
+     "reason": "doOptimize only returns best(current, previous) at L274-277 and L237, never tracking the overall best point (the comment at L150 mentions it but no variable exists), so the initial guess with the lowest value is lost.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       150,
+       237,
+       274,
+       277
+      ],
+      "in_candidate": [
+       150,
+       237,
+       274,
+       277
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+     "label": "C07",
+     "reason": "best() at L304-305 only compares the two pairs it is given, so it cannot recover a better earlier point such as the initial guess.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       304,
+       305
+      ],
+      "in_candidate": [
+       304,
+       305
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+     "label": "C18",
+     "reason": "optimize sets the search parameters at L125-127 and delegates to doOptimize at L134; it is involved in the result but unlikely to be faulty.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       125,
+       127,
+       134
+      ],
+      "in_candidate": [
+       125,
+       127,
+       134
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "39b994915092bc28e7e60804e493b8b6c6d5aa949eef2993c489adce49de7935",
+     "cache_hit": false,
+     "cost_usd": 0.041368,
+     "paid_usd": 0.041368,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8922,
+      "output_tokens": 284,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.095,
+     "request_id": "req_011CheFzBbQc8L7YMLKcPQy5",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C16\",\"C07\",\"C18\",\"C10\",\"C20\",\"C06\",\"C15\",\"C01\",\"C19\",\"C13\",\"C05\",\"C04\",\"C09\",\"C17\",\"C02\",\"C03\",\"C12\",\"C11\",\"C08\",\"C14\"],\"top3_reasons\":[{\"candidate\":\"C16\",\"reason\":\"doOptimize only returns best(current, previous) at L274-277 and L237, never tracking the overall best point (the comment at L150 mentions it but no variable exists), so the initial guess with the lowest value is lost.\"},{\"candidate\":\"C07\",\"reason\":\"best() at L304-305 only compares the two pairs it is given, so it cannot recover a better earlier point such as the initial guess.\"},{\"candidate\":\"C18\",\"reason\":\"optimize sets the search parameters at L125-127 and delegates to doOptimize at L134; it is involved in the result but unlikely to be faulty.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8922,
+    "output_tokens": 284
+   },
+   "cost_usd": 0.041368,
+   "paid_usd": 0.041368,
+   "latency_s": 4.095
+  },
+  {
+   "sample_index": 3,
+   "seed": 9763244621544033478,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "C02": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "C14": "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "C16": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+     "label": "C06",
+     "reason": "doOptimize never tracks the overall best point (comment at L150 has no code), and at L274-277 it returns best(current, previous) only, losing the better initial guess.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       150,
+       274,
+       277
+      ],
+      "in_candidate": [
+       150,
+       274,
+       277
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+     "label": "C08",
+     "reason": "best() at L304-305 compares only the two passed points, so the overall best point is never among the candidates it compares.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       304,
+       305
+      ],
+      "in_candidate": [
+       304,
+       305
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+     "label": "C13",
+     "reason": "computeObjectiveValue at L108 supplies the values that are compared, though it simply delegates to the function correctly.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       108
+      ],
+      "in_candidate": [
+       108
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "b04aee7f3d10856b78c8bd04f870ea5d794a23a64b8f195130181002cb116ffe",
+     "cache_hit": false,
+     "cost_usd": 0.040688,
+     "paid_usd": 0.040688,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8922,
+      "output_tokens": 250,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.59,
+     "request_id": "req_011CheFzV7c3gvEnjU4BUtcU",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C06\",\"C08\",\"C13\",\"C12\",\"C10\",\"C16\",\"C02\",\"C09\",\"C01\",\"C18\",\"C14\",\"C19\",\"C07\",\"C04\",\"C20\",\"C03\",\"C05\",\"C17\",\"C11\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C06\",\"reason\":\"doOptimize never tracks the overall best point (comment at L150 has no code), and at L274-277 it returns best(current, previous) only, losing the better initial guess.\"},{\"candidate\":\"C08\",\"reason\":\"best() at L304-305 compares only the two passed points, so the overall best point is never among the candidates it compares.\"},{\"candidate\":\"C13\",\"reason\":\"computeObjectiveValue at L108 supplies the values that are compared, though it simply delegates to the function correctly.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8922,
+    "output_tokens": 250
+   },
+   "cost_usd": 0.040688,
+   "paid_usd": 0.040688,
+   "latency_s": 3.59
+  },
+  {
+   "sample_index": 4,
+   "seed": 18378137415884468310,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "C12": "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#computeObjectiveValue(double)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils$anonymous@141:16#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double,ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#<init>(ConvergenceChecker)",
+    "src/main/java/org/apache/commons/math3/analysis/function/StepFunction.java::org.apache.commons.math3.analysis.function.StepFunction#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getConvergenceChecker()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMin()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getStartValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getMax()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getPoint()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/UnivariatePointValuePair.java::org.apache.commons.math3.optimization.univariate.UnivariatePointValuePair#getValue()",
+    "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#getEvaluations()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#doOptimize()",
+     "label": "C16",
+     "reason": "doOptimize never tracks the overall best point: L150 comments 'best point so far' but no variable is kept, and L232-233/L275-277 only compare current and previous, so the initial best guess is lost.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       150,
+       232,
+       233,
+       275,
+       277
+      ],
+      "in_candidate": [
+       150,
+       232,
+       233,
+       275,
+       277
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BrentOptimizer.java::org.apache.commons.math3.optimization.univariate.BrentOptimizer#best(UnivariatePointValuePair,UnivariatePointValuePair,boolean)",
+     "label": "C18",
+     "reason": "best (L304-307) only compares two points, so it cannot return the true best when the best point was encountered earlier than the previous iteration.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       304,
+       307
+      ],
+      "in_candidate": [
+       304,
+       307
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/univariate/BaseAbstractUnivariateOptimizer.java::org.apache.commons.math3.optimization.univariate.BaseAbstractUnivariateOptimizer#optimize(int,UnivariateFunction,GoalType,double,double,double)",
+     "label": "C07",
+     "reason": "optimize sets up the search state (L125-131) and delegates to doOptimize (L134); it could only contribute indirectly to the result.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       125,
+       131,
+       134
+      ],
+      "in_candidate": [
+       125,
+       131,
+       134
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "f6cf332442e03d4b57e3af8e1c2feab396aa865a53ff8ca473b25d8d77828559",
+     "cache_hit": false,
+     "cost_usd": 0.041188,
+     "paid_usd": 0.041188,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8922,
+      "output_tokens": 275,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.098,
+     "request_id": "req_011CheFzkVL9xfi2nvJ3F4QF",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C16\",\"C18\",\"C07\",\"C06\",\"C01\",\"C13\",\"C19\",\"C10\",\"C03\",\"C05\",\"C11\",\"C12\",\"C02\",\"C04\",\"C15\",\"C20\",\"C17\",\"C08\",\"C09\",\"C14\"],\"top3_reasons\":[{\"candidate\":\"C16\",\"reason\":\"doOptimize never tracks the overall best point: L150 comments 'best point so far' but no variable is kept, and L232-233/L275-277 only compare current and previous, so the initial best guess is lost.\"},{\"candidate\":\"C18\",\"reason\":\"best (L304-307) only compares two points, so it cannot return the true best when the best point was encountered earlier than the previous iteration.\"},{\"candidate\":\"C07\",\"reason\":\"optimize sets up the search state (L125-131) and delegates to doOptimize (L134); it could only contribute indirectly to the result.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8922,
+    "output_tokens": 275
+   },
+   "cost_usd": 0.041188,
+   "paid_usd": 0.041188,
+   "latency_s": 4.098
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 44610,
+  "output_tokens": 1342,
+  "cost_usd": 0.20528,
+  "paid_usd_this_run": 0.20528,
+  "latency_s": 19.702,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

@@ -1,0 +1,1442 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-haiku-v2-k20-s5",
+ "bug_id": "Math-43",
+ "input_sha256": "1034ad03f59fd4d781001e55db2dab27e3f8acfaecc669cbba570bd88a075d9b",
+ "status": "complete",
+ "created_at": "2026-12-03T05:40:21Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 10393,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()": 14.4,
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)": 3.6,
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)": 4.8,
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)": 3.0,
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)": 1.0,
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()": 14.8,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)": 7.6,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)": 5.2,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)": 5.6,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)": 11.6,
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)": 16.2,
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)": 16.2,
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)": 15.2,
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)": 12.2,
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)": 16.2,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)": 10.4,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)": 5.4,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)": 10.2,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])": 18.4,
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()": 18.0
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()": 3.4985711369071804,
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)": 1.2000000000000002,
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)": 1.6,
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)": 2.0,
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)": 0.0,
+   "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()": 4.445222154178574,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)": 0.9797958971132712,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)": 1.0198039027185568,
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)": 0.9797958971132713,
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)": 1.469693845669907,
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)": 1.5999999999999999,
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)": 2.4,
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)": 1.5999999999999999,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)": 1.4966629547095764,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)": 1.8547236990991407,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)": 1.469693845669907,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])": 2.727636339397171,
+   "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()": 0.8944271909999159
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.6989,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 10642992340993141912,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "C02": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "C03": "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "C04": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "C05": "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "C06": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "C07": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "C08": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "C09": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "C10": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "C11": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "C12": "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "C13": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "C14": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "C15": "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "C16": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "C17": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "C18": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "C19": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "C20": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+     "label": "C14",
+     "reason": "L158, L161 and L164 skip incrementing meanImpl, varianceImpl and geoMeanImpl whenever they are instances of Mean, Variance or GeometricMean, so a user-supplied new Mean() (the test case) never receives the values and returns NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       158,
+       161,
+       164
+      ],
+      "in_candidate": [
+       158,
+       161,
+       164
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+     "label": "C06",
+     "reason": "L607 stores the user-supplied meanImpl without any check, and that stored instance is the one that later gives NaN because C14 never feeds it values.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       607
+      ],
+      "in_candidate": [
+       607
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+     "label": "C08",
+     "reason": "L578 stores the user-supplied geoMeanImpl unchanged, so the GeometricMean override path that yields NaN in the geo-mean test runs through this setter.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       578
+      ],
+      "in_candidate": [
+       578
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "36d59b181638227448f66d83986ca7e911fab470e5be31f9ac49ddcb945d200f",
+     "cache_hit": false,
+     "cost_usd": 0.0015198,
+     "paid_usd": 0.0015198,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11458,
+      "output_tokens": 748,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.273,
+     "request_id": "req_011CheFmRN1y43xHG5fZt8T5",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C14\",\"C06\",\"C08\",\"C20\",\"C02\",\"C04\",\"C18\",\"C12\",\"C13\",\"C16\",\"C11\",\"C09\",\"C15\",\"C01\",\"C03\",\"C05\",\"C07\",\"C17\",\"C19\",\"C10\"],\"top3_reasons\":[{\"candidate\":\"C14\",\"reason\":\"L158, L161 and L164 skip incrementing meanImpl, varianceImpl and geoMeanImpl whenever they are instances of Mean, Variance or GeometricMean, so a user-supplied new Mean() (the test case) never receives the values and returns NaN.\"},{\"candidate\":\"C06\",\"reason\":\"L607 stores the user-supplied meanImpl without any check, and that stored instance is the one that later gives NaN because C14 never feeds it values.\"},{\"candidate\":\"C08\",\"reason\":\"L578 stores the user-supplied geoMeanImpl unchanged, so the GeometricMean override path that yields NaN in the geo-mean test runs through this setter.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11458,
+    "output_tokens": 748
+   },
+   "cost_usd": 0.00152,
+   "paid_usd": 0.00152,
+   "latency_s": 4.273,
+   "prompt_text": "Bug: Math-43 (6 failing tests)\n\n## Failing test 1: org.apache.commons.math.stat.descriptive.SummaryStatisticsTest::testOverrideMeanWithMathClass\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<2.5> but was:<NaN>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math.stat.descriptive.SummaryStatisticsTest.testOverrideMeanWithMathClass(SummaryStatisticsTest.java:335)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  327 | @Test\n  328 |     public void testOverrideMeanWithMathClass() throws Exception {\n  329 |         double[] scores = {1, 2, 3, 4};\n  330 |         SummaryStatistics stats = new SummaryStatistics();\n  331 |         stats.setMeanImpl(new Mean()); \n  332 |         for(double i : scores) {\n  333 |           stats.addValue(i);\n  334 |         }\n>>335 |         Assert.assertEquals((new Mean()).evaluate(scores),stats.getMean(), 0); \n  336 |     }\n```\n\n## Failing test 2: org.apache.commons.math.stat.descriptive.SummaryStatisticsTest::testOverrideGeoMeanWithMathClass\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<2.213363839400643> but was:<NaN>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math.stat.descriptive.SummaryStatisticsTest.testOverrideGeoMeanWithMathClass(SummaryStatisticsTest.java:346)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  338 | @Test\n  339 |     public void testOverrideGeoMeanWithMathClass() throws Exception {\n  340 |         double[] scores = {1, 2, 3, 4};\n  341 |         SummaryStatistics stats = new SummaryStatistics();\n  342 |         stats.setGeoMeanImpl(new GeometricMean()); \n  343 |         for(double i : scores) {\n  344 |           stats.addValue(i);\n  345 |         }\n>>346 |         Assert.assertEquals((new GeometricMean()).evaluate(scores),stats.getGeometricMean(), 0); \n  347 |     }\n```\n\n## Failing test 3: org.apache.commons.math.stat.descriptive.SummaryStatisticsTest::testOverrideVarianceWithMathClass\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<1.25> but was:<NaN>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math.stat.descriptive.SummaryStatisticsTest.testOverrideVarianceWithMathClass(SummaryStatisticsTest.java:324)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  316 | @Test\n  317 |     public void testOverrideVarianceWithMathClass() throws Exception {\n  318 |         double[] scores = {1, 2, 3, 4};\n  319 |         SummaryStatistics stats = new SummaryStatistics();\n  320 |         stats.setVarianceImpl(new Variance(false)); //use \"population variance\"\n  321 |         for(double i : scores) {\n  322 |           stats.addValue(i);\n  323 |         }\n>>324 |         Assert.assertEquals((new Variance(false)).evaluate(scores),stats.getVariance(), 0); \n  325 |     }\n```\n\n## Failing test 4: org.apache.commons.math.stat.descriptive.SynchronizedSummaryStatisticsTest::testOverrideMeanWithMathClass\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<2.5> but was:<NaN>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math.stat.descriptive.SummaryStatisticsTest.testOverrideMeanWithMathClass(SummaryStatisticsTest.java:335)\n\t... 40 framework/runner frames omitted\n```\n\n## Failing test 5: org.apache.commons.math.stat.descriptive.SynchronizedSummaryStatisticsTest::testOverrideGeoMeanWithMathClass\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<2.213363839400643> but was:<NaN>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math.stat.descriptive.SummaryStatisticsTest.testOverrideGeoMeanWithMathClass(SummaryStatisticsTest.java:346)\n\t... 40 framework/runner frames omitted\n```\n\n## Failing test 6: org.apache.commons.math.stat.descriptive.SynchronizedSummaryStatisticsTest::testOverrideVarianceWithMathClass\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<1.25> but was:<NaN>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math.stat.descriptive.SummaryStatisticsTest.testOverrideVarianceWithMathClass(SummaryStatisticsTest.java:324)\n\t... 40 framework/runner frames omitted\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java (lines 74-78)\n```java\n  74 | @Override\n  75 |     public void increment(final double d) {\n  76 |         value += d;\n  77 |         n++;\n  78 |     }\n```\n\n## C02\nmethod: org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java (lines 89-92)\n```java\n  89 | public Mean(final FirstMoment m1) {\n  90 |         this.moment = m1;\n  91 |         incMoment = false;\n  92 |     }\n```\n\n## C03\nmethod: org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java (lines 73-77)\n```java\n  73 | @Override\n  74 |     public void increment(final double d) {\n  75 |         value += d * d;\n  76 |         n++;\n  77 |     }\n```\n\n## C04\nmethod: org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java (lines 124-127)\n```java\n  124 | public Variance(boolean isBiasCorrected) {\n  125 |         moment = new SecondMoment();\n  126 |         this.isBiasCorrected = isBiasCorrected;\n  127 |     }\n```\n\n## C05\nmethod: org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java (lines 82-86)\n```java\n  82 | @Override\n  83 |     public void increment(final double d) {\n  84 |         value += FastMath.log(d);\n  85 |         n++;\n  86 |     }\n```\n\n## C06\nmethod: org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java (lines 605-608)\n```java\n  605 | public void setMeanImpl(StorelessUnivariateStatistic meanImpl) {\n  606 |         checkEmpty();\n  607 |         this.meanImpl = meanImpl;\n  608 |     }\n```\n\n## C07\nmethod: org.apache.commons.math.stat.descriptive.rank.Min#increment(double)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java (lines 74-80)\n```java\n  74 | @Override\n  75 |     public void increment(final double d) {\n  76 |         if (d < value || Double.isNaN(value)) {\n  77 |             value = d;\n  78 |         }\n  79 |         n++;\n  80 |     }\n```\n\n## C08\nmethod: org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java (lines 576-579)\n```java\n  576 | public void setGeoMeanImpl(StorelessUnivariateStatistic geoMeanImpl) {\n  577 |         checkEmpty();\n  578 |         this.geoMeanImpl = geoMeanImpl;\n  579 |     }\n```\n\n## C09\nmethod: org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java (lines 399-425)\n```java\n  399 | public double evaluate(final double[] values, final double mean,\n  400 |             final int begin, final int length) {\n  401 | \n  402 |         double var = Double.NaN;\n  403 | \n  404 |         if (test(values, begin, length)) {\n  405 |             if (length == 1) {\n  406 |                 var = 0.0;\n  407 |             } else if (length > 1) {\n  408 |                 double accum = 0.0;\n  409 |                 double dev = 0.0;\n  410 |                 double accum2 = 0.0;\n  411 |                 for (int i = begin; i < begin + length; i++) {\n  412 |                     dev = values[i] - mean;\n  413 |                     accum += dev * dev;\n  414 |                     accum2 += dev;\n  415 |                 }\n  416 |                 double len = length;\n  417 |                 if (isBiasCorrected) {\n  418 |                     var = (accum - (accum2 * accum2 / len)) / (len - 1.0);\n  419 |                 } else {\n  420 |                     var = (accum - (accum2 * accum2 / len)) / len;\n  421 |                 }\n  422 |             }\n  423 |         }\n  424 |         return var;\n  425 |     }\n```\n\n## C10\nmethod: org.apache.commons.math.util.FastMath#log(double,double[])\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 1105-1325)\n```java\n  1105 | private static double log(final double x, final double[] hiPrec) {\n  1106 |         if (x==0) { // Handle special case of +0/-0\n  1107 |             return Double.NEGATIVE_INFINITY;\n  1108 |         }\n  1109 |         long bits = Double.doubleToLongBits(x);\n  1110 | \n  1111 |         /* Handle special cases of negative input, and NaN */\n  1112 |         if ((bits & 0x8000000000000000L) != 0 || x != x) {\n  1113 |             if (x != 0.0) {\n  1114 |                 if (hiPrec != null) {\n  1115 |                     hiPrec[0] = Double.NaN;\n  1116 |                 }\n  1117 | \n  1118 |                 return Double.NaN;\n  1119 |             }\n  1120 |         }\n  1121 | \n  1122 |         /* Handle special cases of Positive infinity. */\n  1123 |         if (x == Double.POSITIVE_INFINITY) {\n  1124 |             if (hiPrec != null) {\n  1125 |                 hiPrec[0] = Double.POSITIVE_INFINITY;\n  1126 |             }\n  1127 | \n  1128 |             return Double.POSITIVE_INFINITY;\n  1129 |         }\n  1130 | \n  1131 |         /* Extract the exponent */\n  1132 |         int exp = (int)(bits >> 52)-1023;\n  1133 | \n  1134 |         if ((bits & 0x7ff0000000000000L) == 0) {\n  1135 |             // Subnormal!\n  1136 |             if (x == 0) {\n  1137 |                 // Zero\n  1138 |                 if (hiPrec != null) {\n  1139 |                     hiPrec[0] = Double.NEGATIVE_INFINITY;\n  1140 |                 }\n  1141 | \n  1142 |                 return Double.NEGATIVE_INFINITY;\n  1143 |             }\n  1144 | \n  1145 |             /* Normalize the subnormal number. */\n  1146 |             bits <<= 1;\n  1147 |             while ( (bits & 0x0010000000000000L) == 0) {\n  1148 |                 exp--;\n  1149 |                 bits <<= 1;\n  1150 |             }\n  1151 |         }\n  1152 | \n  1153 | \n  1154 |         if (exp == -1 || exp == 0) {\n  1155 |             if (x < 1.01 && x > 0.99 && hiPrec == null) {\n  1156 |                 /* The normal method doesn't work well in the range [0.99, 1.01], so call do a straight\n  1157 |            polynomial expansion in higer precision. */\n  1158 | \n  1159 |                /* Compute x - 1.0 and split it */\n  1160 |                 double xa = x - 1.0;\n  1161 |                 double xb = xa - x + 1.0;\n  1162 |                 double tmp = xa * HEX_40000000;\n  1163 |                 double aa = xa + tmp - tmp;\n  1164 |                 double ab = xa - aa;\n  1165 |                 xa = aa;\n  1166 |                 xb = ab;\n  1167 | \n  1168 |                 double ya = LN_QUICK_COEF[LN_QUICK_COEF.length-1][0];\n  1169 |                 double yb = LN_QUICK_COEF[LN_QUICK_COEF.length-1][1];\n  1170 | \n  1171 |                 for (int i = LN_QUICK_COEF.length - 2; i >= 0; i--) {\n  1172 |                     /* Multiply a = y * x */\n  1173 |                     aa = ya * xa;\n  1174 |                     ab = ya * xb + yb * xa + yb * xb;\n  1175 |                     /* split, so now y = a */\n  1176 |                     tmp = aa * HEX_40000000;\n  1177 |                     ya = aa + tmp - tmp;\n  1178 |                     yb = aa - ya + ab;\n  1179 | \n  1180 |                     /* Add  a = y + lnQuickCoef */\n  1181 |                     aa = ya + LN_QUICK_COEF[i][0];\n  1182 |                     ab = yb + LN_QUICK_COEF[i][1];\n  1183 |                     /* Split y = a */\n  1184 |                     tmp = aa * HEX_40000000;\n  1185 |                     ya = aa + tmp - tmp;\n  1186 |                     yb = aa - ya + ab;\n  1187 |                 }\n  1188 | \n  1189 |                 /* Multiply a = y * x */\n  1190 |                 aa = ya * xa;\n  1191 |                 ab = ya * xb + yb * xa + yb * xb;\n  1192 |                 /* split, so now y = a */\n  1193 |                 tmp = aa * HEX_40000000;\n  1194 |                 ya = aa + tmp - tmp;\n  1195 |                 yb = aa - ya + ab;\n  1196 | \n  1197 |                 return ya + yb;\n  1198 |             }\n  1199 |         }\n  1200 | \n  1201 |         // lnm is a log of a number in the range of 1.0 - 2.0, so 0 <= lnm < ln(2)\n  1202 |         double lnm[] = lnMant.LN_MANT[(int)((bits & 0x000ffc0000000000L) >> 42)];\n  1203 | \n  1204 |         /*\n  1205 |     double epsilon = x / Double.longBitsToDouble(bits & 0xfffffc0000000000L);\n  1206 | \n  1207 |     epsilon -= 1.0;\n  1208 |          */\n  1209 | \n  1210 |         // y is the most significant 10 bits of the mantissa\n  1211 |         //double y = Double.longBitsToDouble(bits & 0xfffffc0000000000L);\n  1212 |         //double epsilon = (x - y) / y;\n  1213 |         double epsilon = (bits & 0x3ffffffffffL) / (TWO_POWER_52 + (bits & 0x000ffc0000000000L));\n  1214 | \n  1215 |         double lnza = 0.0;\n  1216 |         double lnzb = 0.0;\n  1217 | \n  1218 |         if (hiPrec != null) {\n  1219 |             /* split epsilon -> x */\n  1220 |             double tmp = epsilon * HEX_40000000;\n  1221 |             double aa = epsilon + tmp - tmp;\n  1222 |             double ab = epsilon - aa;\n  1223 |             double xa = aa;\n  1224 |             double xb = ab;\n  1225 | \n  1226 |             /* Need a more accurate epsilon, so adjust the division. */\n  1227 |             double numer = bits & 0x3ffffffffffL;\n  1228 |             double denom = TWO_POWER_52 + (bits & 0x000ffc0000000000L);\n  1229 |             aa = numer - xa*denom - xb * denom;\n  1230 |             xb += aa / denom;\n  1231 | \n  1232 |             /* Remez polynomial evaluation */\n  1233 |             double ya = LN_HI_PREC_COEF[LN_HI_PREC_COEF.length-1][0];\n  1234 |             double yb = LN_HI_PREC_COEF[LN_HI_PREC_COEF.length-1][1];\n  1235 | \n  1236 |             for (int i = LN_HI_PREC_COEF.length - 2; i >= 0; i--) {\n  1237 |                 /* Multiply a = y * x */\n  1238 |                 aa = ya * xa;\n  1239 |                 ab = ya * xb + yb * xa + yb * xb;\n  1240 |                 /* split, so now y = a */\n  1241 |                 tmp = aa * HEX_40000000;\n  1242 |                 ya = aa + tmp - tmp;\n  1243 |                 yb = aa - ya + ab;\n  1244 | \n  1245 |                 /* Add  a = y + lnHiPrecCoef */\n  1246 |                 aa = ya + LN_HI_PREC_COEF[i][0];\n  1247 |                 ab = yb + LN_HI_PREC_COEF[i][1];\n  1248 |                 /* Split y = a */\n  1249 |                 tmp = aa * HEX_40000000;\n  1250 |                 ya = aa + tmp - tmp;\n  1251 |                 yb = aa - ya + ab;\n  1252 |             }\n  1253 | \n  1254 |             /* Multiply a = y * x */\n  1255 |             aa = ya * xa;\n  1256 |             ab = ya * xb + yb * xa + yb * xb;\n  1257 | \n  1258 |             /* split, so now lnz = a */\n  1259 |             /*\n  1260 |       tmp = aa * 1073741824.0;\n  1261 |       lnza = aa + tmp - tmp;\n  1262 |       lnzb = aa - lnza + ab;\n  1263 |              */\n  1264 |             lnza = aa + ab;\n  1265 |             lnzb = -(lnza - aa - ab);\n  1266 |         } else {\n  1267 |             /* High precision not required.  Eval Remez polynomial\n  1268 |          using standard double precision */\n  1269 |             lnza = -0.16624882440418567;\n  1270 |             lnza = lnza * epsilon + 0.19999954120254515;\n  1271 |             lnza = lnza * epsilon + -0.2499999997677497;\n  1272 |             lnza = lnza * epsilon + 0.3333333333332802;\n  1273 |             lnza = lnza * epsilon + -0.5;\n  1274 |             lnza = lnza * epsilon + 1.0;\n  1275 |             lnza = lnza * epsilon;\n  1276 |         }\n  1277 | \n  1278 |         /* Relative sizes:\n  1279 |          * lnzb     [0, 2.33E-10]\n  1280 |          * lnm[1]   [0, 1.17E-7]\n  1281 |          * ln2B*exp [0, 1.12E-4]\n  1282 |          * lnza      [0, 9.7E-4]\n  1283 |          * lnm[0]   [0, 0.692]\n  1284 |          * ln2A*exp [0, 709]\n  1285 |          */\n  1286 | \n  1287 |         /* Compute the following sum:\n  1288 |          * lnzb + lnm[1] + ln2B*exp + lnza + lnm[0] + ln2A*exp;\n  1289 |          */\n  1290 | \n  1291 |         //return lnzb + lnm[1] + ln2B*exp + lnza + lnm[0] + ln2A*exp;\n  1292 |         double a = LN_2_A*exp;\n  1293 |         double b = 0.0;\n  1294 |         double c = a+lnm[0];\n  1295 |         double d = -(c-a-lnm[0]);\n  1296 |         a = c;\n  1297 |         b = b + d;\n  1298 | \n  1299 |         c = a + lnza;\n  1300 |         d = -(c - a - lnza);\n  1301 |         a = c;\n  1302 |         b = b + d;\n  1303 | \n  1304 |         c = a + LN_2_B*exp;\n  1305 |         d = -(c - a - LN_2_B*exp);\n  1306 |         a = c;\n  1307 |         b = b + d;\n  1308 | \n  1309 |         c = a + lnm[1];\n  1310 |         d = -(c - a - lnm[1]);\n  1311 |         a = c;\n  1312 |         b = b + d;\n  1313 | \n  1314 |         c = a + lnzb;\n  1315 |         d = -(c - a - lnzb);\n  1316 |         a = c;\n  1317 |         b = b + d;\n  1318 | \n  1319 |         if (hiPrec != null) {\n  1320 |             hiPrec[0] = a;\n  1321 |             hiPrec[1] = b;\n  1322 |         }\n  1323 | \n  1324 |         return a + b;\n  1325 |     }\n```\n\n## C11\nmethod: org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java (lines 78-85)\n```java\n  78 | @Override\n  79 |     public void increment(final double d) {\n  80 |         if (n < 1) {\n  81 |             m1 = m2 = 0.0;\n  82 |         }\n  83 |         super.increment(d);\n  84 |         m2 += ((double) n - 1) * dev * nDev;\n  85 |     }\n```\n\n## C12\nmethod: org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java (lines 84-86)\n```java\n  84 | public GeometricMean(SumOfLogs sumOfLogs) {\n  85 |         this.sumOfLogs = sumOfLogs;\n  86 |     }\n```\n\n## C13\nmethod: org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()\nfile: src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java (lines 123-124)\n```java\n  123 | public SummaryStatistics() {\n  124 |     }\n```\n\n## C14\nmethod: org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java (lines 149-168)\n```java\n  149 | public void addValue(double value) {\n  150 |         sumImpl.increment(value);\n  151 |         sumsqImpl.increment(value);\n  152 |         minImpl.increment(value);\n  153 |         maxImpl.increment(value);\n  154 |         sumLogImpl.increment(value);\n  155 |         secondMoment.increment(value);\n  156 |         // If mean, variance or geomean have been overridden,\n  157 |         // need to increment these\n  158 |         if (!(meanImpl instanceof Mean)) {\n  159 |             meanImpl.increment(value);\n  160 |         }\n  161 |         if (!(varianceImpl instanceof Variance)) {\n  162 |             varianceImpl.increment(value);\n  163 |         }\n  164 |         if (!(geoMeanImpl instanceof GeometricMean)) {\n  165 |             geoMeanImpl.increment(value);\n  166 |         }\n  167 |         n++;\n  168 |     }\n```\n\n## C15\nmethod: org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java (lines 142-147)\n```java\n  142 | @Override\n  143 |     public double evaluate(\n  144 |         final double[] values, final int begin, final int length) {\n  145 |         return FastMath.exp(\n  146 |             sumOfLogs.evaluate(values, begin, length) / length);\n  147 |     }\n```\n\n## C16\nmethod: org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()\nfile: src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java (lines 642-647)\n```java\n  642 | private void checkEmpty() {\n  643 |         if (n > 0) {\n  644 |             throw new MathIllegalStateException(\n  645 |                 LocalizedFormats.VALUES_ADDED_BEFORE_CONFIGURING_STATISTIC, n);\n  646 |         }\n  647 |     }\n```\n\n## C17\nmethod: org.apache.commons.math.stat.descriptive.rank.Max#increment(double)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java (lines 74-80)\n```java\n  74 | @Override\n  75 |     public void increment(final double d) {\n  76 |         if (d > value || Double.isNaN(value)) {\n  77 |             value = d;\n  78 |         }\n  79 |         n++;\n  80 |     }\n```\n\n## C18\nmethod: org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java (lines 111-114)\n```java\n  111 | public Variance(final SecondMoment m2) {\n  112 |         incMoment = false;\n  113 |         this.moment = m2;\n  114 |     }\n```\n\n## C19\nmethod: org.apache.commons.math.stat.descriptive.rank.Max#<init>()\nfile: src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java (lines 56-59)\n```java\n  56 | public Max() {\n  57 |         n = 0;\n  58 |         value = Double.NaN;\n  59 |     }\n```\n\n## C20\nmethod: org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java (lines 634-637)\n```java\n  634 | public void setVarianceImpl(StorelessUnivariateStatistic varianceImpl) {\n  635 |         checkEmpty();\n  636 |         this.varianceImpl = varianceImpl;\n  637 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 321166191123703648,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "C02": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "C03": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "C04": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "C05": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "C06": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "C07": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "C08": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "C09": "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "C10": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "C11": "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "C12": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "C13": "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "C14": "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "C15": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "C16": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "C17": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "C18": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "C19": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "C20": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+     "label": "C20",
+     "reason": "L158, L161 and L164 skip incrementing an overridden impl when it is an instance of Mean, Variance or GeometricMean, so passing the default Mean, Variance or GeometricMean class leaves the stat empty and it returns NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       158,
+       161,
+       164
+      ],
+      "in_candidate": [
+       158,
+       161,
+       164
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+     "label": "C04",
+     "reason": "L607 stores the user-supplied meanImpl that the faulty instanceof check in addValue then fails to feed, so the override path is where the NaN originates.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       607
+      ],
+      "in_candidate": [
+       607
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+     "label": "C10",
+     "reason": "L578 stores the user-supplied geoMeanImpl, which the same instanceof skip in addValue (C20 L164) never increments, producing the NaN geometric mean.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       164,
+       578
+      ],
+      "in_candidate": [
+       578
+      ],
+      "outside_candidate": [
+       164
+      ],
+      "sibling_candidate": [
+       164
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "4161a53d39d4be3973e3f9899c1daa1613aeaf87b29330213b9a47f7b1f0bf7a",
+     "cache_hit": false,
+     "cost_usd": 0.0016288,
+     "paid_usd": 0.0016288,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11458,
+      "output_tokens": 966,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.5,
+     "request_id": "req_011CheFmjnnk3kX1SJe1PVVX",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C20\",\"C04\",\"C10\",\"C01\",\"C12\",\"C19\",\"C16\",\"C14\",\"C11\",\"C07\",\"C15\",\"C05\",\"C17\",\"C09\",\"C03\",\"C18\",\"C02\",\"C06\",\"C13\",\"C08\"],\"top3_reasons\":[{\"candidate\":\"C20\",\"reason\":\"L158, L161 and L164 skip incrementing an overridden impl when it is an instance of Mean, Variance or GeometricMean, so passing the default Mean, Variance or GeometricMean class leaves the stat empty and it returns NaN.\"},{\"candidate\":\"C04\",\"reason\":\"L607 stores the user-supplied meanImpl that the faulty instanceof check in addValue then fails to feed, so the override path is where the NaN originates.\"},{\"candidate\":\"C10\",\"reason\":\"L578 stores the user-supplied geoMeanImpl, which the same instanceof skip in addValue (C20 L164) never increments, producing the NaN geometric mean.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11458,
+    "output_tokens": 966
+   },
+   "cost_usd": 0.001629,
+   "paid_usd": 0.001629,
+   "latency_s": 4.5
+  },
+  {
+   "sample_index": 2,
+   "seed": 16646459536536006927,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "C02": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "C03": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "C04": "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "C05": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "C06": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "C07": "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "C08": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "C09": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "C10": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "C11": "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "C12": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "C13": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "C14": "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "C15": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "C16": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "C17": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "C18": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "C19": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "C20": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+     "label": "C12",
+     "reason": "L158, L161 and L164 skip meanImpl, varianceImpl and geoMeanImpl increment when they are instances of Mean, Variance or GeometricMean, so the default-constructed overrides never receive values and return NaN, matching the failing tests.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       158,
+       161,
+       164
+      ],
+      "in_candidate": [
+       158,
+       161,
+       164
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+     "label": "C09",
+     "reason": "L125-L126 build a default SecondMoment that the Variance(boolean) override relies on, and the test's Variance(false) instance is never fed values because of the skip in addValue.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       125,
+       126
+      ],
+      "in_candidate": [
+       125,
+       126
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+     "label": "C05",
+     "reason": "L112-L113 set incMoment to false and reuse the passed SecondMoment, so the Variance wrapper never increments its own moment, which is relevant to the NaN result.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       112,
+       113
+      ],
+      "in_candidate": [
+       112,
+       113
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "77573730ea3600bccf9eb5d81ea3c90ae2d8348ecb212d511061f4cfcb9451ab",
+     "cache_hit": false,
+     "cost_usd": 0.0016238,
+     "paid_usd": 0.0016238,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11458,
+      "output_tokens": 956,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 5.492,
+     "request_id": "req_011CheFn4wj7u3LokLrvWyvN",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C12\",\"C09\",\"C05\",\"C01\",\"C07\",\"C08\",\"C15\",\"C19\",\"C18\",\"C14\",\"C04\",\"C03\",\"C16\",\"C02\",\"C13\",\"C10\",\"C11\",\"C17\",\"C06\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C12\",\"reason\":\"L158, L161 and L164 skip meanImpl, varianceImpl and geoMeanImpl increment when they are instances of Mean, Variance or GeometricMean, so the default-constructed overrides never receive values and return NaN, matching the failing tests.\"},{\"candidate\":\"C09\",\"reason\":\"L125-L126 build a default SecondMoment that the Variance(boolean) override relies on, and the test's Variance(false) instance is never fed values because of the skip in addValue.\"},{\"candidate\":\"C05\",\"reason\":\"L112-L113 set incMoment to false and reuse the passed SecondMoment, so the Variance wrapper never increments its own moment, which is relevant to the NaN result.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11458,
+    "output_tokens": 956
+   },
+   "cost_usd": 0.001624,
+   "paid_usd": 0.001624,
+   "latency_s": 5.492
+  },
+  {
+   "sample_index": 3,
+   "seed": 11691453112488957145,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "C02": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "C03": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "C04": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "C05": "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "C06": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "C07": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "C08": "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "C09": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "C10": "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "C11": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "C12": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "C13": "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "C14": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "C15": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "C16": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "C17": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "C18": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "C19": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "C20": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+     "label": "C04",
+     "reason": "L158, L161 and L164 skip incrementing a user-supplied Mean, Variance or GeometricMean whenever it is an instance of the default class, so an explicitly set impl like new Mean() never receives data and evaluates to NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       158,
+       161,
+       164
+      ],
+      "in_candidate": [
+       158,
+       161,
+       164
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+     "label": "C12",
+     "reason": "L606-L607 install the caller-supplied meanImpl without any check, so the faulty state comes only from how addValue later treats that instance (L158-L160).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       158,
+       160,
+       606,
+       607
+      ],
+      "in_candidate": [
+       606,
+       607
+      ],
+      "outside_candidate": [
+       158,
+       160
+      ],
+      "sibling_candidate": [
+       158,
+       160
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+     "label": "C11",
+     "reason": "L578 stores the supplied geoMeanImpl directly, and the NaN result comes from addValue never feeding it data (L164-L166).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       164,
+       166,
+       578
+      ],
+      "in_candidate": [
+       578
+      ],
+      "outside_candidate": [
+       164,
+       166
+      ],
+      "sibling_candidate": [
+       164,
+       166
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "2097410726c8aba618bbe92de08fe8045d505956a8502711895a62161e458f1e",
+     "cache_hit": false,
+     "cost_usd": 0.0015647999999999999,
+     "paid_usd": 0.0015647999999999999,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11458,
+      "output_tokens": 838,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 5.046,
+     "request_id": "req_011CheFnUVKJ6awLwKUWdTjR",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C04\",\"C12\",\"C11\",\"C17\",\"C06\",\"C03\",\"C07\",\"C13\",\"C05\",\"C10\",\"C15\",\"C14\",\"C19\",\"C16\",\"C08\",\"C18\",\"C20\",\"C02\",\"C01\",\"C09\"],\"top3_reasons\":[{\"candidate\":\"C04\",\"reason\":\"L158, L161 and L164 skip incrementing a user-supplied Mean, Variance or GeometricMean whenever it is an instance of the default class, so an explicitly set impl like new Mean() never receives data and evaluates to NaN.\"},{\"candidate\":\"C12\",\"reason\":\"L606-L607 install the caller-supplied meanImpl without any check, so the faulty state comes only from how addValue later treats that instance (L158-L160).\"},{\"candidate\":\"C11\",\"reason\":\"L578 stores the supplied geoMeanImpl directly, and the NaN result comes from addValue never feeding it data (L164-L166).\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11458,
+    "output_tokens": 838
+   },
+   "cost_usd": 0.001565,
+   "paid_usd": 0.001565,
+   "latency_s": 5.046
+  },
+  {
+   "sample_index": 4,
+   "seed": 13919050280481358498,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "C02": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "C03": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "C04": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()",
+    "C05": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "C06": "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "C07": "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "C08": "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "C09": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "C10": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "C11": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "C12": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "C13": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "C14": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "C15": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "C16": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "C17": "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "C18": "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "C19": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "C20": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setVarianceImpl(StorelessUnivariateStatistic)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>(FirstMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(SecondMoment)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>(boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#<init>(SumOfLogs)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfLogs.java::org.apache.commons.math.stat.descriptive.summary.SumOfLogs#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/GeometricMean.java::org.apache.commons.math.stat.descriptive.moment.GeometricMean#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#log(double,double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/SumOfSquares.java::org.apache.commons.math.stat.descriptive.summary.SumOfSquares#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Max.java::org.apache.commons.math.stat.descriptive.rank.Max#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/rank/Min.java::org.apache.commons.math.stat.descriptive.rank.Min#increment(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#checkEmpty()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#addValue(double)",
+     "label": "C11",
+     "reason": "The guards at L158-L166 skip calling increment on the user-supplied meanImpl, varianceImpl, and geoMeanImpl whenever they are instances of Mean, Variance, or GeometricMean, so an injected Math-class instance never receives the data and evaluates to NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       158,
+       166
+      ],
+      "in_candidate": [
+       158,
+       166
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setMeanImpl(StorelessUnivariateStatistic)",
+     "label": "C14",
+     "reason": "setMeanImpl at L607 stores the injected statistic, which addValue then fails to feed because of the instanceof check in C11, so this setter is only a secondary suspect.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       607
+      ],
+      "in_candidate": [
+       607
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/SummaryStatistics.java::org.apache.commons.math.stat.descriptive.SummaryStatistics#setGeoMeanImpl(StorelessUnivariateStatistic)",
+     "label": "C12",
+     "reason": "setGeoMeanImpl at L578 stores the injected GeometricMean, which is never incremented due to the guard at L164-L166, so it is a secondary suspect for the geometric-mean failure.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       164,
+       166,
+       578
+      ],
+      "in_candidate": [
+       578
+      ],
+      "outside_candidate": [
+       164,
+       166
+      ],
+      "sibling_candidate": [
+       164,
+       166
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "46672a1d23b519588d883cd677f1cdddcfa2cf0633a231b76c82c6a2c0d3de3f",
+     "cache_hit": false,
+     "cost_usd": 0.0015503,
+     "paid_usd": 0.0015503,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11458,
+      "output_tokens": 809,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.087,
+     "request_id": "req_011CheFnr2crKukpkqTMxX7x",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C11\",\"C14\",\"C12\",\"C01\",\"C20\",\"C16\",\"C13\",\"C02\",\"C07\",\"C08\",\"C18\",\"C19\",\"C03\",\"C05\",\"C06\",\"C09\",\"C10\",\"C17\",\"C15\",\"C04\"],\"top3_reasons\":[{\"candidate\":\"C11\",\"reason\":\"The guards at L158-L166 skip calling increment on the user-supplied meanImpl, varianceImpl, and geoMeanImpl whenever they are instances of Mean, Variance, or GeometricMean, so an injected Math-class instance never receives the data and evaluates to NaN.\"},{\"candidate\":\"C14\",\"reason\":\"setMeanImpl at L607 stores the injected statistic, which addValue then fails to feed because of the instanceof check in C11, so this setter is only a secondary suspect.\"},{\"candidate\":\"C12\",\"reason\":\"setGeoMeanImpl at L578 stores the injected GeometricMean, which is never incremented due to the guard at L164-L166, so it is a secondary suspect for the geometric-mean failure.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11458,
+    "output_tokens": 809
+   },
+   "cost_usd": 0.00155,
+   "paid_usd": 0.00155,
+   "latency_s": 4.087
+  }
+ ],
+ "degradations": [
+  {
+   "kind": "test_source_omitted",
+   "stage": "context",
+   "count": 3
+  }
+ ],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 57290,
+  "output_tokens": 4317,
+  "cost_usd": 0.007888,
+  "paid_usd_this_run": 0.007888,
+  "latency_s": 23.398,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

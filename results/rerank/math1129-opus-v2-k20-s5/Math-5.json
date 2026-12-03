@@ -1,0 +1,1413 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "math1129-opus-v2-k20-s5",
+ "bug_id": "Math-5",
+ "input_sha256": "cd5bcbc03a8ee1b90aa21f2d4b2fc3f3cf2bcc83e210a8d61ed4440dd3008b32",
+ "status": "complete",
+ "created_at": "2026-12-03T05:30:17Z",
+ "config": {
+  "model_key": "opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 8411,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()": 1.0,
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()": 4.0,
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)": 2.0,
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)": 3.0,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()": 13.8,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])": 14.0,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])": 12.2,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])": 11.6,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)": 16.0,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)": 9.8,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)": 11.4,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])": 14.2,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])": 16.4,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])": 13.4,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)": 9.2,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)": 11.2,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])": 13.0,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])": 13.6,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])": 10.8,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)": 9.4
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()": 0.0,
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()": 0.0,
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)": 0.0,
+   "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)": 0.0,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()": 5.491812087098393,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])": 3.63318042491699,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])": 4.534313619501853,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])": 5.314132102234569,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)": 2.0,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)": 5.192301994298868,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)": 3.6660605559646724,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])": 3.1874754901018454,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])": 2.4166091947189146,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])": 4.6303347611160905,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)": 3.4292856398964493,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)": 2.481934729198171,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])": 4.979959839195493,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])": 3.8781438859330635,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])": 3.7094473981982814,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)": 4.841487374764082
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.3705,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 4047253331261417583,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C02": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "C03": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "C04": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "C05": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "C06": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "C07": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "C08": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "C09": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "C11": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "C12": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "C14": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "C15": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "C16": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "C17": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "C18": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "C20": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+     "label": "C05",
+     "reason": "L304-L305 returns NaN for the zero reciprocal, whereas the test expects Complex.INF.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       304,
+       305
+      ],
+      "in_candidate": [
+       304,
+       305
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+     "label": "C12",
+     "reason": "The equality check at L345-L348 decides the assertion outcome, but it behaves correctly for NaN versus INF.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       345,
+       348
+      ],
+      "in_candidate": [
+       345,
+       348
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+     "label": "C04",
+     "reason": "The constructor sets the isNaN/isInfinite flags at L102-L104 that reciprocal relies on, but this logic looks correct.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       102,
+       104
+      ],
+      "in_candidate": [
+       102,
+       104
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "413566b64501b58056d803b03f1cfee381855376f5f505e8be2222103892151b",
+     "cache_hit": false,
+     "cost_usd": 0.037224,
+     "paid_usd": 0.037224,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8086,
+      "output_tokens": 244,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.524,
+     "request_id": "req_011CheF1R89u9cs2jww2VETs",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C05\",\"C12\",\"C04\",\"C20\",\"C01\",\"C02\",\"C03\",\"C06\",\"C07\",\"C08\",\"C09\",\"C10\",\"C11\",\"C13\",\"C14\",\"C15\",\"C16\",\"C17\",\"C18\",\"C19\"],\"top3_reasons\":[{\"candidate\":\"C05\",\"reason\":\"L304-L305 returns NaN for the zero reciprocal, whereas the test expects Complex.INF.\"},{\"candidate\":\"C12\",\"reason\":\"The equality check at L345-L348 decides the assertion outcome, but it behaves correctly for NaN versus INF.\"},{\"candidate\":\"C04\",\"reason\":\"The constructor sets the isNaN/isInfinite flags at L102-L104 that reciprocal relies on, but this logic looks correct.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8086,
+    "output_tokens": 244
+   },
+   "cost_usd": 0.037224,
+   "paid_usd": 0.037224,
+   "latency_s": 3.524,
+   "prompt_text": "Bug: Math-5 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.complex.ComplexTest::testReciprocalZero\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<(NaN, NaN)> but was:<(Infinity, Infinity)>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:118)\n\tat org.junit.Assert.assertEquals(Assert.java:144)\n\tat org.apache.commons.math3.complex.ComplexTest.testReciprocalZero(ComplexTest.java:334)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  332 | @Test\n  333 |     public void testReciprocalZero() {\n>>334 |         Assert.assertEquals(Complex.ZERO.reciprocal(), Complex.INF);\n  335 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 143-154)\n```java\n  143 | public static UnivariateFunction add(final UnivariateFunction ... f) {\n  144 |         return new UnivariateFunction() {\n  145 |             /** {@inheritDoc} */\n  146 |             public double value(double x) {\n  147 |                 double r = f[0].value(x);\n  148 |                 for (int i = 1; i < f.length; i++) {\n  149 |                     r += f[i].value(x);\n  150 |                 }\n  151 |                 return r;\n  152 |             }\n  153 |         };\n  154 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 381-389)\n```java\n  381 | public static UnivariateFunction fix1stArgument(final BivariateFunction f,\n  382 |                                                     final double fixed) {\n  383 |         return new UnivariateFunction() {\n  384 |             /** {@inheritDoc} */\n  385 |             public double value(double x) {\n  386 |                 return f.value(fixed, x);\n  387 |             }\n  388 |         };\n  389 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 231-242)\n```java\n  231 | public static UnivariateFunction multiply(final UnivariateFunction ... f) {\n  232 |         return new UnivariateFunction() {\n  233 |             /** {@inheritDoc} */\n  234 |             public double value(double x) {\n  235 |                 double r = f[0].value(x);\n  236 |                 for (int i = 1; i < f.length; i++) {\n  237 |                     r *= f[i].value(x);\n  238 |                 }\n  239 |                 return r;\n  240 |             }\n  241 |         };\n  242 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.complex.Complex#<init>(double,double)\nfile: src/main/java/org/apache/commons/math3/complex/Complex.java (lines 98-105)\n```java\n   98 | public Complex(double real, double imaginary) {\n   99 |         this.real = real;\n  100 |         this.imaginary = imaginary;\n  101 | \n  102 |         isNaN = Double.isNaN(real) || Double.isNaN(imaginary);\n  103 |         isInfinite = !isNaN &&\n  104 |             (Double.isInfinite(real) || Double.isInfinite(imaginary));\n  105 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.complex.Complex#reciprocal()\nfile: src/main/java/org/apache/commons/math3/complex/Complex.java (lines 299-321)\n```java\n  299 | public Complex reciprocal() {\n  300 |         if (isNaN) {\n  301 |             return NaN;\n  302 |         }\n  303 | \n  304 |         if (real == 0.0 && imaginary == 0.0) {\n  305 |             return NaN;\n  306 |         }\n  307 | \n  308 |         if (isInfinite) {\n  309 |             return ZERO;\n  310 |         }\n  311 | \n  312 |         if (FastMath.abs(real) < FastMath.abs(imaginary)) {\n  313 |             double q = real / imaginary;\n  314 |             double scale = 1. / (real * q + imaginary);\n  315 |             return createComplex(scale * q, -scale);\n  316 |         } else {\n  317 |             double q = imaginary / real;\n  318 |             double scale = 1. / (imaginary * q + real);\n  319 |             return createComplex(scale, -scale * q);\n  320 |         }\n  321 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 424-442)\n```java\n  424 | public static double[] sample(UnivariateFunction f, double min, double max, int n)\n  425 |        throws NumberIsTooLargeException, NotStrictlyPositiveException {\n  426 | \n  427 |         if (n <= 0) {\n  428 |             throw new NotStrictlyPositiveException(\n  429 |                     LocalizedFormats.NOT_POSITIVE_NUMBER_OF_SAMPLES,\n  430 |                     Integer.valueOf(n));\n  431 |         }\n  432 |         if (min >= max) {\n  433 |             throw new NumberIsTooLargeException(min, max, false);\n  434 |         }\n  435 | \n  436 |         final double[] s = new double[n];\n  437 |         final double h = (max - min) / n;\n  438 |         for (int i = 0; i < n; i++) {\n  439 |             s[i] = f.value(min + i * h);\n  440 |         }\n  441 |         return s;\n  442 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 369-372)\n```java\n  369 | public static MultivariateFunction collector(final BivariateFunction combiner,\n  370 |                                                  final double initialValue) {\n  371 |         return collector(combiner, new Identity(), initialValue);\n  372 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 282-313)\n```java\n  282 | public static DifferentiableUnivariateFunction multiply(final DifferentiableUnivariateFunction ... f) {\n  283 |         return new DifferentiableUnivariateFunction() {\n  284 |             /** {@inheritDoc} */\n  285 |             public double value(double x) {\n  286 |                 double r = f[0].value(x);\n  287 |                 for (int i = 1; i < f.length; i++) {\n  288 |                     r *= f[i].value(x);\n  289 |                 }\n  290 |                 return r;\n  291 |             }\n  292 | \n  293 |             /** {@inheritDoc} */\n  294 |             public UnivariateFunction derivative() {\n  295 |                 return new UnivariateFunction() {\n  296 |                     /** {@inheritDoc} */\n  297 |                     public double value(double x) {\n  298 |                         double sum = 0;\n  299 |                         for (int i = 0; i < f.length; i++) {\n  300 |                             double prod = f[i].derivative().value(x);\n  301 |                             for (int j = 0; j < f.length; j++) {\n  302 |                                 if (i != j) {\n  303 |                                     prod *= f[j].value(x);\n  304 |                                 }\n  305 |                             }\n  306 |                             sum += prod;\n  307 |                         }\n  308 |                         return sum;\n  309 |                     }\n  310 |                 };\n  311 |             }\n  312 |         };\n  313 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 163-188)\n```java\n  163 | public static UnivariateDifferentiableFunction add(final UnivariateDifferentiableFunction ... f) {\n  164 |         return new UnivariateDifferentiableFunction() {\n  165 | \n  166 |             /** {@inheritDoc} */\n  167 |             public double value(final double t) {\n  168 |                 double r = f[0].value(t);\n  169 |                 for (int i = 1; i < f.length; i++) {\n  170 |                     r += f[i].value(t);\n  171 |                 }\n  172 |                 return r;\n  173 |             }\n  174 | \n  175 |             /** {@inheritDoc}\n  176 |              * @throws DimensionMismatchException if functions are not consistent with each other\n  177 |              */\n  178 |             public DerivativeStructure value(final DerivativeStructure t)\n  179 |                 throws DimensionMismatchException {\n  180 |                 DerivativeStructure r = f[0].value(t);\n  181 |                 for (int i = 1; i < f.length; i++) {\n  182 |                     r = r.add(f[i].value(t));\n  183 |                 }\n  184 |                 return r;\n  185 |             }\n  186 | \n  187 |         };\n  188 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 74-96)\n```java\n  74 | public static UnivariateDifferentiableFunction compose(final UnivariateDifferentiableFunction ... f) {\n  75 |         return new UnivariateDifferentiableFunction() {\n  76 | \n  77 |             /** {@inheritDoc} */\n  78 |             public double value(final double t) {\n  79 |                 double r = t;\n  80 |                 for (int i = f.length - 1; i >= 0; i--) {\n  81 |                     r = f[i].value(r);\n  82 |                 }\n  83 |                 return r;\n  84 |             }\n  85 | \n  86 |             /** {@inheritDoc} */\n  87 |             public DerivativeStructure value(final DerivativeStructure t) {\n  88 |                 DerivativeStructure r = t;\n  89 |                 for (int i = f.length - 1; i >= 0; i--) {\n  90 |                     r = f[i].value(r);\n  91 |                 }\n  92 |                 return r;\n  93 |             }\n  94 | \n  95 |         };\n  96 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 345-358)\n```java\n  345 | public static MultivariateFunction collector(final BivariateFunction combiner,\n  346 |                                                  final UnivariateFunction f,\n  347 |                                                  final double initialValue) {\n  348 |         return new MultivariateFunction() {\n  349 |             /** {@inheritDoc} */\n  350 |             public double value(double[] point) {\n  351 |                 double result = combiner.value(initialValue, f.value(point[0]));\n  352 |                 for (int i = 1; i < point.length; i++) {\n  353 |                     result = combiner.value(result, f.value(point[i]));\n  354 |                 }\n  355 |                 return result;\n  356 |             }\n  357 |         };\n  358 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.complex.Complex#equals(Object)\nfile: src/main/java/org/apache/commons/math3/complex/Complex.java (lines 338-352)\n```java\n  338 | @Override\n  339 |     public boolean equals(Object other) {\n  340 |         if (this == other) {\n  341 |             return true;\n  342 |         }\n  343 |         if (other instanceof Complex){\n  344 |             Complex c = (Complex)other;\n  345 |             if (c.isNaN) {\n  346 |                 return isNaN;\n  347 |             } else {\n  348 |                 return (real == c.real) && (imaginary == c.imaginary);\n  349 |             }\n  350 |         }\n  351 |         return false;\n  352 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 397-405)\n```java\n  397 | public static UnivariateFunction fix2ndArgument(final BivariateFunction f,\n  398 |                                                     final double fixed) {\n  399 |         return new UnivariateFunction() {\n  400 |             /** {@inheritDoc} */\n  401 |             public double value(double x) {\n  402 |                 return f.value(x, fixed);\n  403 |             }\n  404 |         };\n  405 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 251-273)\n```java\n  251 | public static UnivariateDifferentiableFunction multiply(final UnivariateDifferentiableFunction ... f) {\n  252 |         return new UnivariateDifferentiableFunction() {\n  253 | \n  254 |             /** {@inheritDoc} */\n  255 |             public double value(final double t) {\n  256 |                 double r = f[0].value(t);\n  257 |                 for (int i = 1; i < f.length; i++) {\n  258 |                     r  *= f[i].value(t);\n  259 |                 }\n  260 |                 return r;\n  261 |             }\n  262 | \n  263 |             /** {@inheritDoc} */\n  264 |             public DerivativeStructure value(final DerivativeStructure t) {\n  265 |                 DerivativeStructure r = f[0].value(t);\n  266 |                 for (int i = 1; i < f.length; i++) {\n  267 |                     r = r.multiply(f[i].value(t));\n  268 |                 }\n  269 |                 return r;\n  270 |             }\n  271 | \n  272 |         };\n  273 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 197-223)\n```java\n  197 | @Deprecated\n  198 |     public static DifferentiableUnivariateFunction add(final DifferentiableUnivariateFunction ... f) {\n  199 |         return new DifferentiableUnivariateFunction() {\n  200 |             /** {@inheritDoc} */\n  201 |             public double value(double x) {\n  202 |                 double r = f[0].value(x);\n  203 |                 for (int i = 1; i < f.length; i++) {\n  204 |                     r += f[i].value(x);\n  205 |                 }\n  206 |                 return r;\n  207 |             }\n  208 | \n  209 |             /** {@inheritDoc} */\n  210 |             public UnivariateFunction derivative() {\n  211 |                 return new UnivariateFunction() {\n  212 |                     /** {@inheritDoc} */\n  213 |                     public double value(double x) {\n  214 |                         double r = f[0].derivative().value(x);\n  215 |                         for (int i = 1; i < f.length; i++) {\n  216 |                             r += f[i].derivative().value(x);\n  217 |                         }\n  218 |                         return r;\n  219 |                     }\n  220 |                 };\n  221 |             }\n  222 |         };\n  223 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 108-135)\n```java\n  108 | public static DifferentiableUnivariateFunction compose(final DifferentiableUnivariateFunction ... f) {\n  109 |         return new DifferentiableUnivariateFunction() {\n  110 |             /** {@inheritDoc} */\n  111 |             public double value(double x) {\n  112 |                 double r = x;\n  113 |                 for (int i = f.length - 1; i >= 0; i--) {\n  114 |                     r = f[i].value(r);\n  115 |                 }\n  116 |                 return r;\n  117 |             }\n  118 | \n  119 |             /** {@inheritDoc} */\n  120 |             public UnivariateFunction derivative() {\n  121 |                 return new UnivariateFunction() {\n  122 |                     /** {@inheritDoc} */\n  123 |                     public double value(double x) {\n  124 |                         double p = 1;\n  125 |                         double r = x;\n  126 |                         for (int i = f.length - 1; i >= 0; i--) {\n  127 |                             p *= f[i].derivative().value(r);\n  128 |                             r = f[i].value(r);\n  129 |                         }\n  130 |                         return p;\n  131 |                     }\n  132 |                 };\n  133 |             }\n  134 |         };\n  135 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 324-333)\n```java\n  324 | public static UnivariateFunction combine(final BivariateFunction combiner,\n  325 |                                              final UnivariateFunction f,\n  326 |                                              final UnivariateFunction g) {\n  327 |         return new UnivariateFunction() {\n  328 |             /** {@inheritDoc} */\n  329 |             public double value(double x) {\n  330 |                 return combiner.value(f.value(x), g.value(x));\n  331 |             }\n  332 |         };\n  333 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.analysis.FunctionUtils#<init>()\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 40-40)\n```java\n  40 | private FunctionUtils() {}\n```\n\n## C19\nmethod: org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 51-62)\n```java\n  51 | public static UnivariateFunction compose(final UnivariateFunction ... f) {\n  52 |         return new UnivariateFunction() {\n  53 |             /** {@inheritDoc} */\n  54 |             public double value(double x) {\n  55 |                 double r = x;\n  56 |                 for (int i = f.length - 1; i >= 0; i--) {\n  57 |                     r = f[i].value(r);\n  58 |                 }\n  59 |                 return r;\n  60 |             }\n  61 |         };\n  62 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.complex.Complex#toString()\nfile: src/main/java/org/apache/commons/math3/complex/Complex.java (lines 1226-1229)\n```java\n  1226 | @Override\n  1227 |     public String toString() {\n  1228 |         return \"(\" + real + \", \" + imaginary + \")\";\n  1229 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 15331730019881647350,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "C02": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C03": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "C04": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "C06": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "C07": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "C08": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "C09": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "C11": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "C12": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "C14": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "C15": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "C16": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "C17": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "C18": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "C20": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+     "label": "C17",
+     "reason": "L304-L305 return NaN for the reciprocal of zero, but the test expects INF.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       304,
+       305
+      ],
+      "in_candidate": [
+       304,
+       305
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+     "label": "C15",
+     "reason": "L345-L348 handle NaN specially in the equality check used by the assertion, but they compare correctly and so are only a secondary suspect.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       345,
+       348
+      ],
+      "in_candidate": [
+       345,
+       348
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+     "label": "C11",
+     "reason": "L102-L104 set the isNaN and isInfinite flags that the reciprocal and equals logic depend on, though they appear correct.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       102,
+       104
+      ],
+      "in_candidate": [
+       102,
+       104
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "9cc85bd383a394d0b192d2e1338724a0daedd7991c0ce8c1c86d0da9e79a6729",
+     "cache_hit": false,
+     "cost_usd": 0.037184,
+     "paid_usd": 0.037184,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8086,
+      "output_tokens": 242,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.419,
+     "request_id": "req_011CheF1gCXGkzs9NcNC5oqG",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C17\",\"C15\",\"C11\",\"C14\",\"C01\",\"C02\",\"C03\",\"C04\",\"C05\",\"C06\",\"C07\",\"C08\",\"C09\",\"C10\",\"C12\",\"C13\",\"C16\",\"C18\",\"C19\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C17\",\"reason\":\"L304-L305 return NaN for the reciprocal of zero, but the test expects INF.\"},{\"candidate\":\"C15\",\"reason\":\"L345-L348 handle NaN specially in the equality check used by the assertion, but they compare correctly and so are only a secondary suspect.\"},{\"candidate\":\"C11\",\"reason\":\"L102-L104 set the isNaN and isInfinite flags that the reciprocal and equals logic depend on, though they appear correct.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8086,
+    "output_tokens": 242
+   },
+   "cost_usd": 0.037184,
+   "paid_usd": 0.037184,
+   "latency_s": 3.419
+  },
+  {
+   "sample_index": 2,
+   "seed": 9403655188839367944,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "C02": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "C03": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "C04": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "C06": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "C07": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "C08": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "C09": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "C11": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "C12": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "C14": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "C15": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "C16": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "C17": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "C18": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "C19": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "C20": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+     "label": "C16",
+     "reason": "L304-L305 return NaN for the reciprocal of zero, whereas the test expects INF.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       304,
+       305
+      ],
+      "in_candidate": [
+       304,
+       305
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+     "label": "C06",
+     "reason": "L345-L348 compare the NaN result against INF, so this is the check that reports the mismatch, but the comparison logic itself is fine.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       345,
+       348
+      ],
+      "in_candidate": [
+       345,
+       348
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+     "label": "C19",
+     "reason": "L102-L104 set the isNaN and isInfinite flags that reciprocal relies on; they look correct, so this is only a minor suspect.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       102,
+       104
+      ],
+      "in_candidate": [
+       102,
+       104
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "5653f337ebd736e4db199abd4605af627b3a03b591f3aedb99974ee668ff81a4",
+     "cache_hit": false,
+     "cost_usd": 0.037284,
+     "paid_usd": 0.037284,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8086,
+      "output_tokens": 247,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.325,
+     "request_id": "req_011CheF1vt4XmEoswXiWJveh",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C16\",\"C06\",\"C19\",\"C09\",\"C01\",\"C02\",\"C03\",\"C04\",\"C05\",\"C07\",\"C08\",\"C10\",\"C11\",\"C12\",\"C13\",\"C14\",\"C15\",\"C17\",\"C18\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C16\",\"reason\":\"L304-L305 return NaN for the reciprocal of zero, whereas the test expects INF.\"},{\"candidate\":\"C06\",\"reason\":\"L345-L348 compare the NaN result against INF, so this is the check that reports the mismatch, but the comparison logic itself is fine.\"},{\"candidate\":\"C19\",\"reason\":\"L102-L104 set the isNaN and isInfinite flags that reciprocal relies on; they look correct, so this is only a minor suspect.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8086,
+    "output_tokens": 247
+   },
+   "cost_usd": 0.037284,
+   "paid_usd": 0.037284,
+   "latency_s": 3.325
+  },
+  {
+   "sample_index": 3,
+   "seed": 17311344377756412975,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "C02": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "C03": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "C04": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "C06": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "C07": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "C08": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "C09": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "C11": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "C12": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "C14": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "C15": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "C16": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "C17": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "C18": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C20": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+     "label": "C09",
+     "reason": "L304-L305 returns NaN for zero input, but the test expects Complex.INF as the reciprocal of zero.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       304,
+       305
+      ],
+      "in_candidate": [
+       304,
+       305
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+     "label": "C11",
+     "reason": "L345-L348 handles the equality comparison of the expected and actual values, though its logic appears correct for this case.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       345,
+       348
+      ],
+      "in_candidate": [
+       345,
+       348
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+     "label": "C01",
+     "reason": "L102-L104 compute the isNaN/isInfinite flags that reciprocal and equals rely on, but they look correct.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       102,
+       104
+      ],
+      "in_candidate": [
+       102,
+       104
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "e2de0499f37154d4b84d9c34c73b45e5bee81a9f2a8cdcd1a18d72c20b75d328",
+     "cache_hit": false,
+     "cost_usd": 0.037124,
+     "paid_usd": 0.037124,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8086,
+      "output_tokens": 239,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.136,
+     "request_id": "req_011CheF2B7peMDu6jjLsCMrm",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C09\",\"C11\",\"C01\",\"C08\",\"C02\",\"C03\",\"C04\",\"C05\",\"C06\",\"C07\",\"C10\",\"C12\",\"C13\",\"C14\",\"C15\",\"C16\",\"C17\",\"C18\",\"C19\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C09\",\"reason\":\"L304-L305 returns NaN for zero input, but the test expects Complex.INF as the reciprocal of zero.\"},{\"candidate\":\"C11\",\"reason\":\"L345-L348 handles the equality comparison of the expected and actual values, though its logic appears correct for this case.\"},{\"candidate\":\"C01\",\"reason\":\"L102-L104 compute the isNaN/isInfinite flags that reciprocal and equals rely on, but they look correct.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8086,
+    "output_tokens": 239
+   },
+   "cost_usd": 0.037124,
+   "paid_usd": 0.037124,
+   "latency_s": 3.136
+  },
+  {
+   "sample_index": 4,
+   "seed": 15381667231785669113,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "C02": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "C03": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "C04": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "C06": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "C07": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "C08": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "C09": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "C11": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "C12": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "C14": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "C15": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "C16": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "C17": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "C18": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "C19": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "C20": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#toString()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix2ndArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#combine(BivariateFunction,UnivariateFunction,UnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#fix1stArgument(BivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#sample(UnivariateFunction,double,double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#collector(BivariateFunction,UnivariateFunction,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(UnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#multiply(DifferentiableUnivariateFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#compose(UnivariateDifferentiableFunction[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#add(UnivariateDifferentiableFunction[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#reciprocal()",
+     "label": "C06",
+     "reason": "L304-L305 return NaN for the reciprocal of zero, but the test expects INF.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       304,
+       305
+      ],
+      "in_candidate": [
+       304,
+       305
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#equals(Object)",
+     "label": "C08",
+     "reason": "L345-L348 perform the equality comparison used by the assertion; it is involved but appears correct.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       345,
+       348
+      ],
+      "in_candidate": [
+       345,
+       348
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/complex/Complex.java::org.apache.commons.math3.complex.Complex#<init>(double,double)",
+     "label": "C18",
+     "reason": "L102-L104 set the isNaN/isInfinite flags used by reciprocal and equals; they are involved but appear correct.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       102,
+       104
+      ],
+      "in_candidate": [
+       102,
+       104
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "192dfaacd5c3719b9df2c4475e610be1bdf0a10cb67a2d661e52986ae1eac2aa",
+     "cache_hit": false,
+     "cost_usd": 0.036884,
+     "paid_usd": 0.036884,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8086,
+      "output_tokens": 227,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.835,
+     "request_id": "req_011CheF2QUFUYCNNe8bJHBKz",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C06\",\"C08\",\"C18\",\"C19\",\"C01\",\"C02\",\"C03\",\"C04\",\"C05\",\"C07\",\"C09\",\"C10\",\"C11\",\"C12\",\"C13\",\"C14\",\"C15\",\"C16\",\"C17\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C06\",\"reason\":\"L304-L305 return NaN for the reciprocal of zero, but the test expects INF.\"},{\"candidate\":\"C08\",\"reason\":\"L345-L348 perform the equality comparison used by the assertion; it is involved but appears correct.\"},{\"candidate\":\"C18\",\"reason\":\"L102-L104 set the isNaN/isInfinite flags used by reciprocal and equals; they are involved but appear correct.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8086,
+    "output_tokens": 227
+   },
+   "cost_usd": 0.036884,
+   "paid_usd": 0.036884,
+   "latency_s": 2.835
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 40430,
+  "output_tokens": 1199,
+  "cost_usd": 0.1857,
+  "paid_usd_this_run": 0.1857,
+  "latency_s": 16.239,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

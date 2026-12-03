@@ -1,0 +1,1464 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "langfinal1130-haiku-v2-k20-s5",
+ "bug_id": "Lang-36",
+ "input_sha256": "91a34040a1df2b5dcfbaf25d4b61ddc0697e7f3da2ae188980acda33749c4d61",
+ "status": "complete",
+ "created_at": "2026-12-03T05:06:48Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+   "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+   "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+  ],
+  "dropped": [],
+  "truncated": [
+   {
+    "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "original_lines": 148,
+    "kept_lines": 30
+   },
+   {
+    "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "original_lines": 95,
+    "kept_lines": 30
+   }
+  ],
+  "stack_marked_candidates": [
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)"
+  ],
+  "estimated_tokens": 12080,
+  "helpers_omitted_for_budget": true,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+   "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+   "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+  ],
+  "mean": [
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+   "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+   "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+  ],
+  "single": [
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+   "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+   "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)": 1.4,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)": 8.2,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)": 9.8,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)": 5.6,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)": 5.4,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)": 8.2,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)": 7.2,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)": 8.6,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)": 5.6,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)": 1.6,
+   "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)": 8.2,
+   "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)": 8.2,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)": 15.2,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()": 13.6,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()": 14.2,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)": 17.2,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()": 16.4,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)": 18.2,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)": 18.0,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)": 19.2
+  },
+  "std": {
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)": 0.4898979485566356,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)": 3.54400902933387,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)": 1.4696938456699067,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)": 1.624807680927192,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)": 2.0591260281974,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)": 1.1661903789690602,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)": 3.3105890714493698,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)": 2.1540659228538015,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)": 2.939387691339814,
+   "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)": 0.4898979485566356,
+   "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)": 2.1354156504062622,
+   "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)": 3.249615361854384,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)": 2.5612496949731396,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()": 0.4898979485566356,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()": 0.7483314773547882,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)": 1.5999999999999999,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()": 0.7999999999999999,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)": 1.32664991614216,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)": 0.8944271909999159,
+   "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)": 0.7483314773547882
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.6842,
+   "top1_agreement": 0.6,
+   "top1_mode": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+   ],
+   "0.25": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+   ],
+   "0.50": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+   ],
+   "0.75": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+   ],
+   "1.00": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+   ],
+   "0.25": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)"
+   ],
+   "0.50": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)"
+   ],
+   "0.75": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)"
+   ],
+   "1.00": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 1426409625192480132,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()"
+   ],
+   "labels": {
+    "C01": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "C02": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "C03": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "C04": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "C05": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "C06": "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "C07": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "C08": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "C09": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "C10": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "C11": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "C12": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "C13": "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "C14": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "C15": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "C16": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "C17": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "C18": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "C19": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "C20": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+     "label": "C18",
+     "reason": "createNumber throws 'is not a valid number' at L546 for \"2.\" because the decimal-handling branch (not visible here) does not accept a trailing decimal point with no following digits before falling to the default case.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       546
+      ],
+      "in_candidate": [
+       546
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       546
+      ]
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+     "label": "C10",
+     "reason": "isNumber returns true for \"2.\" in the LANG-521 test, so its decimal/digit validation logic in the hidden lines around L1340-L1406 is likely the same faulty check that must reject or accept a trailing dot consistently with createNumber.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1340,
+       1406
+      ],
+      "in_candidate": [
+       1340,
+       1406
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+     "label": "C03",
+     "reason": "createBigDecimal at L717 delegates directly to new BigDecimal(str) with no handling of trailing-dot input, so it is a secondary path that could be involved in the \"2.\" float/decimal creation flow.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       717
+      ],
+      "in_candidate": [
+       717
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "0254638765afdd050823400076f8182fa3f97f8ac32fd46ef7d47e5ce5ee6284",
+     "cache_hit": false,
+     "cost_usd": 0.0014648000000000003,
+     "paid_usd": 0.0014648000000000003,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12913,
+      "output_tokens": 347,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.491,
+     "request_id": "req_011CheDDvS8b7j9p9BCjr57Y",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C18\",\"C10\",\"C03\",\"C05\",\"C08\",\"C01\",\"C11\",\"C19\",\"C07\",\"C13\",\"C15\",\"C06\",\"C09\",\"C20\",\"C02\",\"C04\",\"C12\",\"C14\",\"C16\",\"C17\"],\"top3_reasons\":[{\"candidate\":\"C18\",\"reason\":\"createNumber throws 'is not a valid number' at L546 for \\\"2.\\\" because the decimal-handling branch (not visible here) does not accept a trailing decimal point with no following digits before falling to the default case.\"},{\"candidate\":\"C10\",\"reason\":\"isNumber returns true for \\\"2.\\\" in the LANG-521 test, so its decimal/digit validation logic in the hidden lines around L1340-L1406 is likely the same faulty check that must reject or accept a trailing dot consistently with createNumber.\"},{\"candidate\":\"C03\",\"reason\":\"createBigDecimal at L717 delegates directly to new BigDecimal(str) with no handling of trailing-dot input, so it is a secondary path that could be involved in the \\\"2.\\\" float/decimal creation flow.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12913,
+    "output_tokens": 347
+   },
+   "cost_usd": 0.001465,
+   "paid_usd": 0.001465,
+   "latency_s": 2.491,
+   "prompt_text": "Bug: Lang-36 (2 failing tests)\n\n## Failing test 1: org.apache.commons.lang3.math.NumberUtilsTest::testCreateNumber\n### Error and stack trace (filtered)\n```\njava.lang.NumberFormatException: 2. is not a valid number.\n\tat org.apache.commons.lang3.math.NumberUtils.createNumber(NumberUtils.java:546)\n\tat org.apache.commons.lang3.math.NumberUtilsTest.testCreateNumber(NumberUtilsTest.java:213)\n\t... 34 framework/runner frames omitted\n```\n### Test method source\n```java\n  176 | public void testCreateNumber() {\n  177 |         // a lot of things can go wrong\n  178 |         assertEquals(\"createNumber(String) 1 failed\", new Float(\"1234.5\"), NumberUtils.createNumber(\"1234.5\"));\n  179 |         assertEquals(\"createNumber(String) 2 failed\", new Integer(\"12345\"), NumberUtils.createNumber(\"12345\"));\n  180 |         assertEquals(\"createNumber(String) 3 failed\", new Double(\"1234.5\"), NumberUtils.createNumber(\"1234.5D\"));\n  181 |         assertEquals(\"createNumber(String) 3 failed\", new Double(\"1234.5\"), NumberUtils.createNumber(\"1234.5d\"));\n  182 |         assertEquals(\"createNumber(String) 4 failed\", new Float(\"1234.5\"), NumberUtils.createNumber(\"1234.5F\"));\n  183 |         assertEquals(\"createNumber(String) 4 failed\", new Float(\"1234.5\"), NumberUtils.createNumber(\"1234.5f\"));\n  184 |         assertEquals(\"createNumber(String) 5 failed\", new Long(Integer.MAX_VALUE + 1L), NumberUtils.createNumber(\"\"\n  185 |             + (Integer.MAX_VALUE + 1L)));\n  186 |         assertEquals(\"createNumber(String) 6 failed\", new Long(12345), NumberUtils.createNumber(\"12345L\"));\n  187 |         assertEquals(\"createNumber(String) 6 failed\", new Long(12345), NumberUtils.createNumber(\"12345l\"));\n  188 |         assertEquals(\"createNumber(String) 7 failed\", new Float(\"-1234.5\"), NumberUtils.createNumber(\"-1234.5\"));\n  189 |         assertEquals(\"createNumber(String) 8 failed\", new Integer(\"-12345\"), NumberUtils.createNumber(\"-12345\"));\n  190 |         assertTrue(\"createNumber(String) 9 failed\", 0xFADE == NumberUtils.createNumber(\"0xFADE\").intValue());\n  191 |         assertTrue(\"createNumber(String) 10 failed\", -0xFADE == NumberUtils.createNumber(\"-0xFADE\").intValue());\n  192 |         assertEquals(\"createNumber(String) 11 failed\", new Double(\"1.1E200\"), NumberUtils.createNumber(\"1.1E200\"));\n  193 |         assertEquals(\"createNumber(String) 12 failed\", new Float(\"1.1E20\"), NumberUtils.createNumber(\"1.1E20\"));\n  194 |         assertEquals(\"createNumber(String) 13 failed\", new Double(\"-1.1E200\"), NumberUtils.createNumber(\"-1.1E200\"));\n  195 |         assertEquals(\"createNumber(String) 14 failed\", new Double(\"1.1E-200\"), NumberUtils.createNumber(\"1.1E-200\"));\n  196 |         assertEquals(\"createNumber(null) failed\", null, NumberUtils.createNumber(null));\n  197 |         assertEquals(\"createNumber(String) failed\", new BigInteger(\"12345678901234567890\"), NumberUtils\n  198 |                 .createNumber(\"12345678901234567890L\"));\n  199 | \n  200 |         // jdk 1.2 doesn't support this. unsure about jdk 1.2.2\n  201 |         if (SystemUtils.isJavaVersionAtLeast(1.3f)) {\n  202 |             assertEquals(\"createNumber(String) 15 failed\", new BigDecimal(\"1.1E-700\"), NumberUtils\n  203 |                     .createNumber(\"1.1E-700F\"));\n  204 |         }\n  205 |         assertEquals(\"createNumber(String) 16 failed\", new Long(\"10\" + Integer.MAX_VALUE), NumberUtils\n  206 |                 .createNumber(\"10\" + Integer.MAX_VALUE + \"L\"));\n  207 |         assertEquals(\"createNumber(String) 17 failed\", new Long(\"10\" + Integer.MAX_VALUE), NumberUtils\n  208 |                 .createNumber(\"10\" + Integer.MAX_VALUE));\n  209 |         assertEquals(\"createNumber(String) 18 failed\", new BigInteger(\"10\" + Long.MAX_VALUE), NumberUtils\n  210 |                 .createNumber(\"10\" + Long.MAX_VALUE));\n  211 | \n  212 |         // LANG-521\n>>213 |         assertEquals(\"createNumber(String) LANG-521 failed\", new Float(\"2.\"), NumberUtils.createNumber(\"2.\"));\n  214 |     }\n```\n\n## Failing test 2: org.apache.commons.lang3.math.NumberUtilsTest::testIsNumber\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: isNumber(String) LANG-521 failed\n\tat junit.framework.Assert.fail(Assert.java:57)\n\tat junit.framework.Assert.assertTrue(Assert.java:22)\n\tat junit.framework.TestCase.assertTrue(TestCase.java:192)\n\tat org.apache.commons.lang3.math.NumberUtilsTest.testIsNumber(NumberUtilsTest.java:1138)\n\t... 34 framework/runner frames omitted\n```\n### Test method source\n```java\n  1002 | public void testIsNumber() {\n  1003 |         String val = \"12345\";\n  1004 |         assertTrue(\"isNumber(String) 1 failed\", NumberUtils.isNumber(val));\n  1005 |         assertTrue(\"isNumber(String)/createNumber(String) 1 failed\", checkCreateNumber(val));\n  1006 |         val = \"1234.5\";\n  1007 |         assertTrue(\"isNumber(String) 2 failed\", NumberUtils.isNumber(val));\n  1008 |         assertTrue(\"isNumber(String)/createNumber(String) 2 failed\", checkCreateNumber(val));\n  1009 |         val = \".12345\";\n  1010 |         assertTrue(\"isNumber(String) 3 failed\", NumberUtils.isNumber(val));\n  1011 |         assertTrue(\"isNumber(String)/createNumber(String) 3 failed\", checkCreateNumber(val));\n  1012 |         val = \"1234E5\";\n  1013 |         assertTrue(\"isNumber(String) 4 failed\", NumberUtils.isNumber(val));\n  1014 |         assertTrue(\"isNumber(String)/createNumber(String) 4 failed\", checkCreateNumber(val));\n  1015 |         val = \"1234E+5\";\n  1016 |         assertTrue(\"isNumber(String) 5 failed\", NumberUtils.isNumber(val));\n  1017 |         assertTrue(\"isNumber(String)/createNumber(String) 5 failed\", checkCreateNumber(val));\n  1018 |         val = \"1234E-5\";\n  1019 |         assertTrue(\"isNumber(String) 6 failed\", NumberUtils.isNumber(val));\n  1020 |         assertTrue(\"isNumber(String)/createNumber(String) 6 failed\", checkCreateNumber(val));\n  1021 |         val = \"123.4E5\";\n  1022 |         assertTrue(\"isNumber(String) 7 failed\", NumberUtils.isNumber(val));\n  1023 |         assertTrue(\"isNumber(String)/createNumber(String) 7 failed\", checkCreateNumber(val));\n  1024 |         val = \"-1234\";\n  1025 |         assertTrue(\"isNumber(String) 8 failed\", NumberUtils.isNumber(val));\n  1026 |         assertTrue(\"isNumber(String)/createNumber(String) 8 failed\", checkCreateNumber(val));\n  1027 |         val = \"-1234.5\";\n  1028 |         assertTrue(\"isNumber(String) 9 failed\", NumberUtils.isNumber(val));\n  1029 |         assertTrue(\"isNumber(String)/createNumber(String) 9 failed\", checkCreateNumber(val));\n  1030 |         val = \"-.12345\";\n  1031 |         assertTrue(\"isNumber(String) 10 failed\", NumberUtils.isNumber(val));\n  1032 |         assertTrue(\"isNumber(String)/createNumber(String) 10 failed\", checkCreateNumber(val));\n  1033 |         val = \"-1234E5\";\n  1034 |         assertTrue(\"isNumber(String) 11 failed\", NumberUtils.isNumber(val));\n  1035 |         assertTrue(\"isNumber(String)/createNumber(String) 11 failed\", checkCreateNumber(val));\n  1036 |         val = \"0\";\n  1037 |         assertTrue(\"isNumber(String) 12 failed\", NumberUtils.isNumber(val));\n  1038 |         assertTrue(\"isNumber(String)/createNumber(String) 12 failed\", checkCreateNumber(val));\n  1039 |         val = \"-0\";\n  1040 |         assertTrue(\"isNumber(String) 13 failed\", NumberUtils.isNumber(val));\n  1041 |         assertTrue(\"isNumber(String)/createNumber(String) 13 failed\", checkCreateNumber(val));\n  1042 |         val = \"01234\";\n  1043 |         assertTrue(\"isNumber(String) 14 failed\", NumberUtils.isNumber(val));\n  1044 |         assertTrue(\"isNumber(String)/createNumber(String) 14 failed\", checkCreateNumber(val));\n  1045 |         val = \"-01234\";\n  1046 |         assertTrue(\"isNumber(String) 15 failed\", NumberUtils.isNumber(val));\n  1047 |         assertTrue(\"isNumber(String)/createNumber(String) 15 failed\", checkCreateNumber(val));\n  1048 |         val = \"0xABC123\";\n  1049 |         assertTrue(\"isNumber(String) 16 failed\", NumberUtils.isNumber(val));\n  1050 |         assertTrue(\"isNumber(String)/createNumber(String) 16 failed\", checkCreateNumber(val));\n  1051 |         val = \"0x0\";\n  1052 |         assertTrue(\"isNumber(String) 17 failed\", NumberUtils.isNumber(val));\n  1053 |         assertTrue(\"isNumber(String)/createNumber(String) 17 failed\", checkCreateNumber(val));\n  1054 |         val = \"123.4E21D\";\n  1055 |         assertTrue(\"isNumber(String) 19 failed\", NumberUtils.isNumber(val));\n  1056 |         assertTrue(\"isNumber(String)/createNumber(String) 19 failed\", checkCreateNumber(val));\n  1057 |         val = \"-221.23F\";\n  1058 |         assertTrue(\"isNumber(String) 20 failed\", NumberUtils.isNumber(val));\n  1059 |         assertTrue(\"isNumber(String)/createNumber(String) 20 failed\", checkCreateNumber(val));\n  1060 |         val = \"22338L\";\n  1061 |         assertTrue(\"isNumber(String) 21 failed\", NumberUtils.isNumber(val));\n  1062 |         assertTrue(\"isNumber(String)/createNumber(String) 21 failed\", checkCreateNumber(val));\n  1063 |         val = null;\n  1064 |         assertTrue(\"isNumber(String) 1 Neg failed\", !NumberUtils.isNumber(val));\n  1065 |         assertTrue(\"isNumber(String)/createNumber(String) 1 Neg failed\", !checkCreateNumber(val));\n  1066 |         val = \"\";\n  1067 |         assertTrue(\"isNumber(String) 2 Neg failed\", !NumberUtils.isNumber(val));\n  1068 |         assertTrue(\"isNumber(String)/createNumber(String) 2 Neg failed\", !checkCreateNumber(val));\n  1069 |         val = \"--2.3\";\n  1070 |         assertTrue(\"isNumber(String) 3 Neg failed\", !NumberUtils.isNumber(val));\n  1071 |         assertTrue(\"isNumber(String)/createNumber(String) 3 Neg failed\", !checkCreateNumber(val));\n  1072 |         val = \".12.3\";\n  1073 |         assertTrue(\"isNumber(String) 4 Neg failed\", !NumberUtils.isNumber(val));\n  1074 |         assertTrue(\"isNumber(String)/createNumber(String) 4 Neg failed\", !checkCreateNumber(val));\n  1075 |         val = \"-123E\";\n  1076 |         assertTrue(\"isNumber(String) 5 Neg failed\", !NumberUtils.isNumber(val));\n  1077 |         assertTrue(\"isNumber(String)/createNumber(String) 5 Neg failed\", !checkCreateNumber(val));\n  1078 |         val = \"-123E+-212\";\n  1079 |         assertTrue(\"isNumber(String) 6 Neg failed\", !NumberUtils.isNumber(val));\n  1080 |         assertTrue(\"isNumber(String)/createNumber(String) 6 Neg failed\", !checkCreateNumber(val));\n  1081 |         val = \"-123E2.12\";\n  1082 |         assertTrue(\"isNumber(String) 7 Neg failed\", !NumberUtils.isNumber(val));\n  1083 |         assertTrue(\"isNumber(String)/createNumber(String) 7 Neg failed\", !checkCreateNumber(val));\n  1084 |         val = \"0xGF\";\n  1085 |         assertTrue(\"isNumber(String) 8 Neg failed\", !NumberUtils.isNumber(val));\n  1086 |         assertTrue(\"isNumber(String)/createNumber(String) 8 Neg failed\", !checkCreateNumber(val));\n  1087 |         val = \"0xFAE-1\";\n  1088 |         assertTrue(\"isNumber(String) 9 Neg failed\", !NumberUtils.isNumber(val));\n  1089 |         assertTrue(\"isNumber(String)/createNumber(String) 9 Neg failed\", !checkCreateNumber(val));\n  1090 |         val = \".\";\n  1091 |         assertTrue(\"isNumber(String) 10 Neg failed\", !NumberUtils.isNumber(val));\n  1092 |         assertTrue(\"isNumber(String)/createNumber(String) 10 Neg failed\", !checkCreateNumber(val));\n  1093 |         val = \"-0ABC123\";\n  1094 |         assertTrue(\"isNumber(String) 11 Neg failed\", !NumberUtils.isNumber(val));\n  1095 |         assertTrue(\"isNumber(String)/createNumber(String) 11 Neg failed\", !checkCreateNumber(val));\n  1096 |         val = \"123.4E-D\";\n  1097 |         assertTrue(\"isNumber(String) 12 Neg failed\", !NumberUtils.isNumber(val));\n  1098 |         assertTrue(\"isNumber(String)/createNumber(String) 12 Neg failed\", !checkCreateNumber(val));\n  1099 |         val = \"123.4ED\";\n  1100 |         assertTrue(\"isNumber(String) 13 Neg failed\", !NumberUtils.isNumber(val));\n  1101 |         assertTrue(\"isNumber(String)/createNumber(String) 13 Neg failed\", !checkCreateNumber(val));\n  1102 |         val = \"1234E5l\";\n  1103 |         assertTrue(\"isNumber(String) 14 Neg failed\", !NumberUtils.isNumber(val));\n  1104 |         assertTrue(\"isNumber(String)/createNumber(String) 14 Neg failed\", !checkCreateNumber(val));\n  1105 |         val = \"11a\";\n  1106 |         assertTrue(\"isNumber(String) 15 Neg failed\", !NumberUtils.isNumber(val));\n  1107 |         assertTrue(\"isNumber(String)/createNumber(String) 15 Neg failed\", !checkCreateNumber(val)); \n  1108 |         val = \"1a\";\n  1109 |         assertTrue(\"isNumber(String) 16 Neg failed\", !NumberUtils.isNumber(val));\n  1110 |         assertTrue(\"isNumber(String)/createNumber(String) 16 Neg failed\", !checkCreateNumber(val)); \n  1111 |         val = \"a\";\n  1112 |         assertTrue(\"isNumber(String) 17 Neg failed\", !NumberUtils.isNumber(val));\n  1113 |         assertTrue(\"isNumber(String)/createNumber(String) 17 Neg failed\", !checkCreateNumber(val)); \n  1114 |         val = \"11g\";\n  1115 |         assertTrue(\"isNumber(String) 18 Neg failed\", !NumberUtils.isNumber(val));\n  1116 |         assertTrue(\"isNumber(String)/createNumber(String) 18 Neg failed\", !checkCreateNumber(val)); \n  1117 |         val = \"11z\";\n  1118 |         assertTrue(\"isNumber(String) 19 Neg failed\", !NumberUtils.isNumber(val));\n  1119 |         assertTrue(\"isNumber(String)/createNumber(String) 19 Neg failed\", !checkCreateNumber(val)); \n  1120 |         val = \"11def\";\n  1121 |         assertTrue(\"isNumber(String) 20 Neg failed\", !NumberUtils.isNumber(val));\n  1122 |         assertTrue(\"isNumber(String)/createNumber(String) 20 Neg failed\", !checkCreateNumber(val)); \n  1123 |         val = \"11d11\";\n  1124 |         assertTrue(\"isNumber(String) 21 Neg failed\", !NumberUtils.isNumber(val));\n  1125 |         assertTrue(\"isNumber(String)/createNumber(String) 21 Neg failed\", !checkCreateNumber(val)); \n  1126 |         val = \"11 11\";\n  1127 |         assertTrue(\"isNumber(String) 22 Neg failed\", !NumberUtils.isNumber(val));\n  1128 |         assertTrue(\"isNumber(String)/createNumber(String) 22 Neg failed\", !checkCreateNumber(val));\n  1129 |         val = \" 1111\";\n  1130 |         assertTrue(\"isNumber(String) 23 Neg failed\", !NumberUtils.isNumber(val));\n  1131 |         assertTrue(\"isNumber(String)/createNumber(String) 23 Neg failed\", !checkCreateNumber(val));\n  1132 |         val = \"1111 \";\n  1133 |         assertTrue(\"isNumber(String) 24 Neg failed\", !NumberUtils.isNumber(val));\n  1134 |         assertTrue(\"isNumber(String)/createNumber(String) 24 Neg failed\", !checkCreateNumber(val));\n  1135 | \n  1136 |         // LANG-521\n  1137 |         val = \"2.\";\n>>1138 |         assertTrue(\"isNumber(String) LANG-521 failed\", NumberUtils.isNumber(val));\n  1139 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.lang3.math.NumberUtils#createLong(String)\nfile: src/java/org/apache/commons/lang3/math/NumberUtils.java (lines 677-682)\n```java\n  677 | public static Long createLong(String str) {\n  678 |         if (str == null) {\n  679 |             return null;\n  680 |         }\n  681 |         return Long.valueOf(str);\n  682 |     }\n```\n\n## C02\nmethod: org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)\nfile: src/java/org/apache/commons/lang3/SystemUtils.java (lines 1273-1275)\n```java\n  1273 | public static boolean isJavaVersionAtLeast(float requiredVersion) {\n  1274 |         return JAVA_VERSION_FLOAT >= requiredVersion;\n  1275 |     }\n```\n\n## C03\nmethod: org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)\nfile: src/java/org/apache/commons/lang3/math/NumberUtils.java (lines 709-718)\n```java\n  709 | public static BigDecimal createBigDecimal(String str) {\n  710 |         if (str == null) {\n  711 |             return null;\n  712 |         }\n  713 |         // handle JDK1.3.1 bug where \"\" throws IndexOutOfBoundsException\n  714 |         if (StringUtils.isBlank(str)) {\n  715 |             throw new NumberFormatException(\"A blank string is not a valid number\");\n  716 |         }  \n  717 |         return new BigDecimal(str);\n  718 |     }\n```\n\n## C04\nmethod: org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()\nfile: src/java/org/apache/commons/lang3/SystemUtils.java (lines 1184-1194)\n```java\n  1184 | private static String getJavaVersionTrimmed() {\n  1185 |         if (JAVA_VERSION != null) {\n  1186 |             for (int i = 0; i < JAVA_VERSION.length(); i++) {\n  1187 |                 char ch = JAVA_VERSION.charAt(i);\n  1188 |                 if (ch >= '0' && ch <= '9') {\n  1189 |                     return JAVA_VERSION.substring(i);\n  1190 |                 }\n  1191 |             }\n  1192 |         }\n  1193 |         return null;\n  1194 |     }\n```\n\n## C05\nmethod: org.apache.commons.lang3.math.NumberUtils#createDouble(String)\nfile: src/java/org/apache/commons/lang3/math/NumberUtils.java (lines 643-648)\n```java\n  643 | public static Double createDouble(String str) {\n  644 |         if (str == null) {\n  645 |             return null;\n  646 |         }\n  647 |         return Double.valueOf(str);\n  648 |     }\n```\n\n## C06\nmethod: org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)\nfile: src/java/org/apache/commons/lang3/StringUtils.java (lines 190-192)\n```java\n  190 | public static boolean isEmpty(CharSequence str) {\n  191 |         return str == null || str.length() == 0;\n  192 |     }\n```\n\n## C07\nmethod: org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)\nfile: src/java/org/apache/commons/lang3/math/NumberUtils.java (lines 605-615)\n```java\n  605 | private static boolean isAllZeros(String str) {\n  606 |         if (str == null) {\n  607 |             return true;\n  608 |         }\n  609 |         for (int i = str.length() - 1; i >= 0; i--) {\n  610 |             if (str.charAt(i) != '0') {\n  611 |                 return false;\n  612 |             }\n  613 |         }\n  614 |         return str.length() > 0;\n  615 |     }\n```\n\n## C08\nmethod: org.apache.commons.lang3.math.NumberUtils#createFloat(String)\nfile: src/java/org/apache/commons/lang3/math/NumberUtils.java (lines 627-632)\n```java\n  627 | public static Float createFloat(String str) {\n  628 |         if (str == null) {\n  629 |             return null;\n  630 |         }\n  631 |         return Float.valueOf(str);\n  632 |     }\n```\n\n## C09\nmethod: org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()\nfile: src/java/org/apache/commons/lang3/SystemUtils.java (lines 1132-1145)\n```java\n  1132 | private static float getJavaVersionAsFloat() {\n  1133 |         if (JAVA_VERSION_TRIMMED == null) {\n  1134 |             return 0f;\n  1135 |         }\n  1136 |         String str = JAVA_VERSION_TRIMMED.substring(0, 3);\n  1137 |         if (JAVA_VERSION_TRIMMED.length() >= 5) {\n  1138 |             str = str + JAVA_VERSION_TRIMMED.substring(4, 5);\n  1139 |         }\n  1140 |         try {\n  1141 |             return Float.parseFloat(str);\n  1142 |         } catch (Exception ex) {\n  1143 |             return 0;\n  1144 |         }\n  1145 |     }\n```\n\n## C10\nmethod: org.apache.commons.lang3.math.NumberUtils#isNumber(String)\nfile: src/java/org/apache/commons/lang3/math/NumberUtils.java (lines 1312-1406)\n```java\n  1312 | public static boolean isNumber(String str) {\n  1313 |         if (StringUtils.isEmpty(str)) {\n  1314 |             return false;\n  1315 |         }\n  1316 |         char[] chars = str.toCharArray();\n  1317 |         int sz = chars.length;\n  1318 |         boolean hasExp = false;\n  1319 |         boolean hasDecPoint = false;\n  1320 |         boolean allowSigns = false;\n  1321 |         boolean foundDigit = false;\n  1322 |         // deal with any possible sign up front\n  1323 |         int start = (chars[0] == '-') ? 1 : 0;\n  1324 |         if (sz > start + 1) {\n  1325 |             if (chars[start] == '0' && chars[start + 1] == 'x') {\n  1326 |                 int i = start + 2;\n  1327 |                 if (i == sz) {\n  1328 |                     return false; // str == \"0x\"\n  1329 |                 }\n  1330 |                 // checking hex (it can't be anything else)\n  1331 |                 for (; i < chars.length; i++) {\n  1332 |                     if ((chars[i] < '0' || chars[i] > '9')\n  1333 |                         && (chars[i] < 'a' || chars[i] > 'f')\n  1334 |                         && (chars[i] < 'A' || chars[i] > 'F')) {\n  1335 |                         return false;\n  1336 |                     }\n  1337 |                 }\n  1338 |                 return true;\n  1339 |             }\n  1340 |         }\n       ... (65 lines omitted)\n  1406 |     }\n```\n\n## C11\nmethod: org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)\nfile: src/java/org/apache/commons/lang3/math/NumberUtils.java (lines 693-698)\n```java\n  693 | public static BigInteger createBigInteger(String str) {\n  694 |         if (str == null) {\n  695 |             return null;\n  696 |         }\n  697 |         return new BigInteger(str);\n  698 |     }\n```\n\n## C12\nmethod: org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)\nfile: src/java/org/apache/commons/lang3/SystemUtils.java (lines 1229-1234)\n```java\n  1229 | private static boolean getOSMatches(String osNamePrefix, String osVersionPrefix) {\n  1230 |         if (OS_NAME == null || OS_VERSION == null) {\n  1231 |             return false;\n  1232 |         }\n  1233 |         return OS_NAME.startsWith(osNamePrefix) && OS_VERSION.startsWith(osVersionPrefix);\n  1234 |     }\n```\n\n## C13\nmethod: org.apache.commons.lang3.StringUtils#isBlank(CharSequence)\nfile: src/java/org/apache/commons/lang3/StringUtils.java (lines 227-238)\n```java\n  227 | public static boolean isBlank(CharSequence str) {\n  228 |         int strLen;\n  229 |         if (str == null || (strLen = str.length()) == 0) {\n  230 |             return true;\n  231 |         }\n  232 |         for (int i = 0; i < strLen; i++) {\n  233 |             if ((Character.isWhitespace(str.charAt(i)) == false)) {\n  234 |                 return false;\n  235 |             }\n  236 |         }\n  237 |         return true;\n  238 |     }\n```\n\n## C14\nmethod: org.apache.commons.lang3.SystemUtils#getSystemProperty(String)\nfile: src/java/org/apache/commons/lang3/SystemUtils.java (lines 1247-1258)\n```java\n  1247 | private static String getSystemProperty(String property) {\n  1248 |         try {\n  1249 |             return System.getProperty(property);\n  1250 |         } catch (SecurityException ex) {\n  1251 |             // we are not allowed to look at this property\n  1252 |             System.err.println(\n  1253 |                 \"Caught a SecurityException reading the system property '\" + property \n  1254 |                 + \"'; the SystemUtils property value will default to null.\"\n  1255 |             );\n  1256 |             return null;\n  1257 |         }\n  1258 |     }\n```\n\n## C15\nmethod: org.apache.commons.lang3.math.NumberUtils#isDigits(String)\nfile: src/java/org/apache/commons/lang3/math/NumberUtils.java (lines 1287-1297)\n```java\n  1287 | public static boolean isDigits(String str) {\n  1288 |         if (StringUtils.isEmpty(str)) {\n  1289 |             return false;\n  1290 |         }\n  1291 |         for (int i = 0; i < str.length(); i++) {\n  1292 |             if (!Character.isDigit(str.charAt(i))) {\n  1293 |                 return false;\n  1294 |             }\n  1295 |         }\n  1296 |         return true;\n  1297 |     }\n```\n\n## C16\nmethod: org.apache.commons.lang3.SystemUtils#getOSMatches(String)\nfile: src/java/org/apache/commons/lang3/SystemUtils.java (lines 1215-1220)\n```java\n  1215 | private static boolean getOSMatches(String osNamePrefix) {\n  1216 |         if (OS_NAME == null) {\n  1217 |             return false;\n  1218 |         }\n  1219 |         return OS_NAME.startsWith(osNamePrefix);\n  1220 |     }\n```\n\n## C17\nmethod: org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)\nfile: src/java/org/apache/commons/lang3/SystemUtils.java (lines 1202-1207)\n```java\n  1202 | private static boolean getJavaVersionMatches(String versionPrefix) {\n  1203 |         if (JAVA_VERSION_TRIMMED == null) {\n  1204 |             return false;\n  1205 |         }\n  1206 |         return JAVA_VERSION_TRIMMED.startsWith(versionPrefix);\n  1207 |     }\n```\n\n## C18\nmethod: org.apache.commons.lang3.math.NumberUtils#createNumber(String)\nfile: src/java/org/apache/commons/lang3/math/NumberUtils.java (lines 448-595)\n```java\n  448 | public static Number createNumber(String str) throws NumberFormatException {\n  449 |         if (str == null) {\n  450 |             return null;\n  451 |         }\n  452 |         if (StringUtils.isBlank(str)) {\n  453 |             throw new NumberFormatException(\"A blank string is not a valid number\");\n  454 |         }  \n  455 |         if (str.startsWith(\"--\")) {\n  456 |             // this is protection for poorness in java.lang.BigDecimal.\n  457 |             // it accepts this as a legal value, but it does not appear \n  458 |             // to be in specification of class. OS X Java parses it to \n  459 |             // a wrong value.\n  460 |             return null;\n  461 |         }\n  462 |         if (str.startsWith(\"0x\") || str.startsWith(\"-0x\")) {\n  463 |             return createInteger(str);\n  464 |         }   \n  465 |         char lastChar = str.charAt(str.length() - 1);\n  466 |         String mant;\n  467 |         String dec;\n  468 |         String exp;\n  469 |         int decPos = str.indexOf('.');\n      ... (73 lines omitted)\n  543 |                     }\n  544 |                     //$FALL-THROUGH$\n  545 |                 default :\n>>546 |                     throw new NumberFormatException(str + \" is not a valid number.\");\n  547 | \n  548 |             }\n  549 |         } else {\n      ... (45 lines omitted)\n  595 |     }\n```\n\n## C19\nmethod: org.apache.commons.lang3.math.NumberUtils#createInteger(String)\nfile: src/java/org/apache/commons/lang3/math/NumberUtils.java (lines 660-666)\n```java\n  660 | public static Integer createInteger(String str) {\n  661 |         if (str == null) {\n  662 |             return null;\n  663 |         }\n  664 |         // decode() handles 0xAABD and 0777 (hex and octal) as well.\n  665 |         return Integer.decode(str);\n  666 |     }\n```\n\n## C20\nmethod: org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()\nfile: src/java/org/apache/commons/lang3/SystemUtils.java (lines 1161-1177)\n```java\n  1161 | private static int getJavaVersionAsInt() {\n  1162 |         if (JAVA_VERSION_TRIMMED == null) {\n  1163 |             return 0;\n  1164 |         }\n  1165 |         String str = JAVA_VERSION_TRIMMED.substring(0, 1);\n  1166 |         str = str + JAVA_VERSION_TRIMMED.substring(2, 3);\n  1167 |         if (JAVA_VERSION_TRIMMED.length() >= 5) {\n  1168 |             str = str + JAVA_VERSION_TRIMMED.substring(4, 5);\n  1169 |         } else {\n  1170 |             str = str + \"0\";\n  1171 |         }\n  1172 |         try {\n  1173 |             return Integer.parseInt(str);\n  1174 |         } catch (Exception ex) {\n  1175 |             return 0;\n  1176 |         }\n  1177 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 1132807247667827552,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)"
+   ],
+   "labels": {
+    "C01": "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "C02": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "C03": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "C04": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "C05": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "C06": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "C07": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "C08": "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "C09": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "C10": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "C11": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "C12": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "C13": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "C14": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "C15": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "C16": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "C17": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "C18": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "C19": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "C20": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+     "label": "C04",
+     "reason": "createNumber throws at L546 for the input \"2.\" because the trailing-decimal case falls through to the default branch, so the defect is in its type-suffix/decimal handling logic around L469-L545.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       469,
+       545,
+       546
+      ],
+      "in_candidate": [
+       469,
+       545,
+       546
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       546
+      ]
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+     "label": "C18",
+     "reason": "isNumber must return true for \"2.\" (LANG-521) but its decimal-point and digit handling in the omitted body around L1340-L1406 apparently rejects a trailing decimal point with no following digits.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1340,
+       1406
+      ],
+      "in_candidate": [
+       1340,
+       1406
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+     "label": "C03",
+     "reason": "isDigits at L1291-L1296 is used in the number-validation path and would be the wrong helper if it rejects or mishandles inputs without a digit check, though it is less directly implicated than the parsing methods.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1291,
+       1296
+      ],
+      "in_candidate": [
+       1291,
+       1296
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "21d2f05e435da8f18d02e4a3f95c86c27477ca8279337dd4b21e58c20916f74f",
+     "cache_hit": false,
+     "cost_usd": 0.0014543000000000002,
+     "paid_usd": 0.0014543000000000002,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12913,
+      "output_tokens": 326,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.55,
+     "request_id": "req_011CheDE74bZsdkwxvkSHYSm",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C04\",\"C18\",\"C03\",\"C08\",\"C01\",\"C06\",\"C05\",\"C13\",\"C19\",\"C10\",\"C15\",\"C12\",\"C07\",\"C17\",\"C09\",\"C16\",\"C11\",\"C02\",\"C14\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C04\",\"reason\":\"createNumber throws at L546 for the input \\\"2.\\\" because the trailing-decimal case falls through to the default branch, so the defect is in its type-suffix/decimal handling logic around L469-L545.\"},{\"candidate\":\"C18\",\"reason\":\"isNumber must return true for \\\"2.\\\" (LANG-521) but its decimal-point and digit handling in the omitted body around L1340-L1406 apparently rejects a trailing decimal point with no following digits.\"},{\"candidate\":\"C03\",\"reason\":\"isDigits at L1291-L1296 is used in the number-validation path and would be the wrong helper if it rejects or mishandles inputs without a digit check, though it is less directly implicated than the parsing methods.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12913,
+    "output_tokens": 326
+   },
+   "cost_usd": 0.001454,
+   "paid_usd": 0.001454,
+   "latency_s": 2.55
+  },
+  {
+   "sample_index": 2,
+   "seed": 11135081353237161805,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)"
+   ],
+   "labels": {
+    "C01": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "C02": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "C03": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "C04": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "C05": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "C06": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "C07": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "C08": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "C09": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "C10": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "C11": "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "C12": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "C13": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "C14": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "C15": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "C16": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "C17": "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "C18": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "C19": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "C20": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+     "label": "C09",
+     "reason": "isNumber at L1324-L1340 and the omitted body handling decimal points and exponents is the likely place where \"2.\" is wrongly rejected, since the LANG-521 test expects it to be a valid number.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1324,
+       1340
+      ],
+      "in_candidate": [
+       1324,
+       1340
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+     "label": "C04",
+     "reason": "createNumber throws at L546 for \"2.\" instead of returning a Float, so the trailing-decimal case is mishandled in its omitted decimal/mantissa branch between L469 and L595.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       469,
+       546,
+       595
+      ],
+      "in_candidate": [
+       469,
+       546,
+       595
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       546
+      ]
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+     "label": "C03",
+     "reason": "isAllZeros at L609-L614 is used by createNumber's type-selection logic for strings with decimal or exponent parts, and an incorrect result there could route \"2.\" into the wrong branch.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       609,
+       614
+      ],
+      "in_candidate": [
+       609,
+       614
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "05d365d754080fb2e99c7278dbff63200a7c8f34030c2c201ae8ccf9ea49d0df",
+     "cache_hit": false,
+     "cost_usd": 0.0014533000000000003,
+     "paid_usd": 0.0014533000000000003,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12913,
+      "output_tokens": 324,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.043,
+     "request_id": "req_011CheDEJ2QZdPjej8KVAiSE",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C09\",\"C04\",\"C03\",\"C12\",\"C15\",\"C07\",\"C11\",\"C17\",\"C20\",\"C14\",\"C06\",\"C08\",\"C01\",\"C05\",\"C18\",\"C19\",\"C16\",\"C02\",\"C10\",\"C13\"],\"top3_reasons\":[{\"candidate\":\"C09\",\"reason\":\"isNumber at L1324-L1340 and the omitted body handling decimal points and exponents is the likely place where \\\"2.\\\" is wrongly rejected, since the LANG-521 test expects it to be a valid number.\"},{\"candidate\":\"C04\",\"reason\":\"createNumber throws at L546 for \\\"2.\\\" instead of returning a Float, so the trailing-decimal case is mishandled in its omitted decimal/mantissa branch between L469 and L595.\"},{\"candidate\":\"C03\",\"reason\":\"isAllZeros at L609-L614 is used by createNumber's type-selection logic for strings with decimal or exponent parts, and an incorrect result there could route \\\"2.\\\" into the wrong branch.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12913,
+    "output_tokens": 324
+   },
+   "cost_usd": 0.001453,
+   "paid_usd": 0.001453,
+   "latency_s": 2.043
+  },
+  {
+   "sample_index": 3,
+   "seed": 14915691100060196912,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)"
+   ],
+   "labels": {
+    "C01": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "C02": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "C03": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "C04": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "C05": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "C06": "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "C07": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "C08": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "C09": "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "C10": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "C11": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "C12": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "C13": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "C14": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "C15": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "C16": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "C17": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "C18": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "C19": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "C20": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+     "label": "C19",
+     "reason": "createNumber throws 'is not a valid number' at L546 for input \"2.\" because the trailing-dot case falls through to the default branch without a float/double fallback (the omitted lines govern the type-suffix/decimal handling that rejects \"2.\").",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       546
+      ],
+      "in_candidate": [
+       546
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       546
+      ]
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+     "label": "C16",
+     "reason": "isNumber returns true for \"2.\" only if its decimal-point/digit logic in the omitted body accepts a trailing dot without requiring a following digit, which the test at L1138 expects to be true; the shown lines L1323-L1338 handle only signs and hex.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1138,
+       1323,
+       1338
+      ],
+      "in_candidate": [
+       1323,
+       1338
+      ],
+      "outside_candidate": [
+       1138
+      ],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+     "label": "C10",
+     "reason": "isDigits at L1291-L1296 is a helper used in number checks and rejects the '.' character, so an incorrect digit-based branch in the caller path could cause the LANG-521 case to be misclassified.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1291,
+       1296
+      ],
+      "in_candidate": [
+       1291,
+       1296
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "1cf0f264761e73ee100a4642e0bfad7be643467fc8948a3348bc9ecff959fdd7",
+     "cache_hit": false,
+     "cost_usd": 0.0014733,
+     "paid_usd": 0.0014733,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12913,
+      "output_tokens": 364,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.258,
+     "request_id": "req_011CheDESkX65EvUKsZq4TA1",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C19\",\"C16\",\"C10\",\"C01\",\"C17\",\"C18\",\"C20\",\"C07\",\"C08\",\"C12\",\"C06\",\"C09\",\"C02\",\"C11\",\"C04\",\"C05\",\"C13\",\"C14\",\"C03\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C19\",\"reason\":\"createNumber throws 'is not a valid number' at L546 for input \\\"2.\\\" because the trailing-dot case falls through to the default branch without a float/double fallback (the omitted lines govern the type-suffix/decimal handling that rejects \\\"2.\\\").\"},{\"candidate\":\"C16\",\"reason\":\"isNumber returns true for \\\"2.\\\" only if its decimal-point/digit logic in the omitted body accepts a trailing dot without requiring a following digit, which the test at L1138 expects to be true; the shown lines L1323-L1338 handle only signs and hex.\"},{\"candidate\":\"C10\",\"reason\":\"isDigits at L1291-L1296 is a helper used in number checks and rejects the '.' character, so an incorrect digit-based branch in the caller path could cause the LANG-521 case to be misclassified.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12913,
+    "output_tokens": 364
+   },
+   "cost_usd": 0.001473,
+   "paid_usd": 0.001473,
+   "latency_s": 2.258
+  },
+  {
+   "sample_index": 4,
+   "seed": 5590794860411407748,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)"
+   ],
+   "labels": {
+    "C01": "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "C02": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "C03": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "C04": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "C05": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "C06": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "C07": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "C08": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "C09": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "C10": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "C11": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "C12": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "C13": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "C14": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "C15": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "C16": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "C17": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "C18": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "C19": "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "C20": "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createDouble(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isDigits(String)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isEmpty(CharSequence)",
+    "src/java/org/apache/commons/lang3/StringUtils.java::org.apache.commons.lang3.StringUtils#isBlank(CharSequence)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isAllZeros(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigInteger(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createBigDecimal(String)",
+    "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createLong(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsFloat()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionAsInt()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#isJavaVersionAtLeast(float)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionTrimmed()",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getJavaVersionMatches(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String,String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getSystemProperty(String)",
+    "src/java/org/apache/commons/lang3/SystemUtils.java::org.apache.commons.lang3.SystemUtils#getOSMatches(String)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+     "label": "C18",
+     "reason": "isNumber must accept \"2.\" (L1138 test expects true), but the hidden remainder of the method (L1340-1406 region) likely rejects a trailing decimal point with no following digits, so the decimal/digit state logic is the root cause.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1138,
+       1340,
+       1406
+      ],
+      "in_candidate": [
+       1340,
+       1406
+      ],
+      "outside_candidate": [
+       1138
+      ],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+     "label": "C16",
+     "reason": "createNumber throws at L546 for \"2.\" because the decimal-point handling in the omitted section falls through to the default case, failing to produce a Float as the test expects at L213.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       213,
+       546
+      ],
+      "in_candidate": [
+       546
+      ],
+      "outside_candidate": [
+       213
+      ],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       546
+      ]
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createFloat(String)",
+     "label": "C08",
+     "reason": "createFloat at L631 delegates to Float.valueOf which accepts \"2.\", so it is a correct path that createNumber should reach for the float-type branch, making it a plausible but less likely defect site.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       631
+      ],
+      "in_candidate": [
+       631
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "896c3189d8d608b37de832cf0b2e291ee469f64b311ee792e9766638381ace27",
+     "cache_hit": false,
+     "cost_usd": 0.0014558000000000001,
+     "paid_usd": 0.0014558000000000001,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12913,
+      "output_tokens": 329,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.817,
+     "request_id": "req_011CheDEcUfXCrwjYQAV9Myc",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C18\",\"C16\",\"C08\",\"C10\",\"C04\",\"C19\",\"C01\",\"C14\",\"C12\",\"C11\",\"C15\",\"C09\",\"C07\",\"C17\",\"C03\",\"C05\",\"C13\",\"C02\",\"C06\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C18\",\"reason\":\"isNumber must accept \\\"2.\\\" (L1138 test expects true), but the hidden remainder of the method (L1340-1406 region) likely rejects a trailing decimal point with no following digits, so the decimal/digit state logic is the root cause.\"},{\"candidate\":\"C16\",\"reason\":\"createNumber throws at L546 for \\\"2.\\\" because the decimal-point handling in the omitted section falls through to the default case, failing to produce a Float as the test expects at L213.\"},{\"candidate\":\"C08\",\"reason\":\"createFloat at L631 delegates to Float.valueOf which accepts \\\"2.\\\", so it is a correct path that createNumber should reach for the float-type branch, making it a plausible but less likely defect site.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12913,
+    "output_tokens": 329
+   },
+   "cost_usd": 0.001456,
+   "paid_usd": 0.001456,
+   "latency_s": 2.817
+  }
+ ],
+ "degradations": [
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#createNumber(String)",
+   "original_lines": 148,
+   "kept_lines": 30
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/java/org/apache/commons/lang3/math/NumberUtils.java::org.apache.commons.lang3.math.NumberUtils#isNumber(String)",
+   "original_lines": 95,
+   "kept_lines": 30
+  },
+  {
+   "kind": "helpers_omitted_for_budget",
+   "stage": "context"
+  },
+  {
+   "kind": "context_over_budget",
+   "stage": "context",
+   "estimated_tokens": 12080,
+   "token_budget": 12000
+  }
+ ],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 5,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 64565,
+  "output_tokens": 1690,
+  "cost_usd": 0.007301,
+  "paid_usd_this_run": 0.007301,
+  "latency_s": 12.159,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

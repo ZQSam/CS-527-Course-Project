@@ -1,0 +1,1520 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "math1129-haiku-v2-k20-s5",
+ "bug_id": "Math-15",
+ "input_sha256": "41affcb580fe9fcb98cbba370b5da6f02ddd2c04486626cd0f2eff534c926b11",
+ "status": "complete",
+ "created_at": "2026-12-03T05:27:22Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()"
+  ],
+  "dropped": [],
+  "truncated": [
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "original_lines": 159,
+    "kept_lines": 58
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "original_lines": 200,
+    "kept_lines": 52
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "original_lines": 144,
+    "kept_lines": 49
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "original_lines": 69,
+    "kept_lines": 57
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "original_lines": 209,
+    "kept_lines": 41
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "original_lines": 59,
+    "kept_lines": 48
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "original_lines": 58,
+    "kept_lines": 44
+   }
+  ],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 12133,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)": 1.0,
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)": 16.0,
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)": 18.4,
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])": 17.0,
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)": 18.6,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)": 12.2,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)": 6.4,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)": 8.4,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)": 6.0,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)": 5.0,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)": 7.4,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)": 11.4,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)": 7.8,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()": 12.0,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)": 5.8,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)": 6.4,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)": 7.8,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)": 11.0,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()": 15.4,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()": 16.0
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)": 0.0,
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)": 4.560701700396552,
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])": 2.756809750418044,
+   "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)": 1.7435595774162693,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)": 4.308131845707604,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)": 3.006659275674582,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)": 4.882622246293481,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)": 2.6076809620810595,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)": 2.8284271247461903,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)": 3.261901286060018,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)": 4.5431266766402185,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)": 2.3151673805580453,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)": 4.445222154178573,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)": 3.8678159211627436,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)": 2.0976176963403033,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()": 1.0198039027185568,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()": 1.0954451150103321
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.52,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 15497160921031476154,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "C02": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "C03": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "C04": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "C05": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "C06": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "C07": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "C08": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "C09": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "C10": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "C11": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "C12": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "C13": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "C14": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "C15": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "C16": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "C17": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "C18": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "C19": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "C20": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)"
+   },
+   "status": "repaired",
+   "issues": [
+    "top3_reasons do not match the first ranked labels"
+   ],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+     "label": "C01",
+     "reason": "FastMath.pow(double,double) handles negative x with large integral y through its general path; the test expects pow(-1, 6e15+...) to be 1.0 vs -1.0 mismatch, and the sign/odd-integer logic for huge y (lines 1441-1599 region around the NaN/zero/infinity checks at L1448-L1497) is the most likely place the wrong sign is produced.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1441,
+       1448,
+       1497,
+       1599
+      ],
+      "in_candidate": [
+       1441,
+       1448,
+       1497,
+       1599
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+     "label": "C02",
+     "reason": "Dfp(DfpField,int) at L202 only delegates to the long constructor, so it is unlikely to be the root cause of a pow sign error.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       202
+      ],
+      "in_candidate": [
+       202
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+     "label": "C04",
+     "reason": "Dfp(DfpField,long) at L225-L230 sets the sign, but it is a lower-probability helper for this double-based pow failure.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       225,
+       230
+      ],
+      "in_candidate": [
+       225,
+       230
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "f916d31d147ea06a49451772be97783052a6eb7d5f1146522aef60af1e9fa4dc",
+     "cache_hit": false,
+     "cost_usd": 0.0014709,
+     "paid_usd": 0.0014709,
+     "status": "repaired",
+     "issues": [
+      "top3_reasons do not match the first ranked labels"
+     ],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12964,
+      "output_tokens": 349,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.31,
+     "request_id": "req_011CheEndK22ofVXVhhZZax3",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C01\",\"C02\",\"C03\",\"C04\",\"C05\",\"C06\",\"C07\",\"C08\",\"C09\",\"C10\",\"C11\",\"C12\",\"C13\",\"C14\",\"C15\",\"C16\",\"C17\",\"C18\",\"C19\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C01\",\"reason\":\"FastMath.pow(double,double) handles negative x with large integral y through its general path; the test expects pow(-1, 6e15+...) to be 1.0 vs -1.0 mismatch, and the sign/odd-integer logic for huge y (lines 1441-1599 region around the NaN/zero/infinity checks at L1448-L1497) is the most likely place the wrong sign is produced.\"},{\"candidate\":\"C02\",\"reason\":\"Dfp(DfpField,int) at L202 only delegates to the long constructor, so it is unlikely to be the root cause of a pow sign error.\"},{\"candidate\":\"C04\",\"reason\":\"Dfp(DfpField,long) at L225-L230 sets the sign, but it is a lower-probability helper for this double-based pow failure.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12964,
+    "output_tokens": 349
+   },
+   "cost_usd": 0.001471,
+   "paid_usd": 0.001471,
+   "latency_s": 2.31,
+   "prompt_text": "Bug: Math-15 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.util.FastMathTest::testMath904\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<-1.0> but was:<1.0>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math3.util.FastMathTest.testMath904(FastMathTest.java:164)\n\t... 41 framework/runner frames omitted\n```\n### Test method source\n```java\n  160 | @Test\n  161 |     public void testMath904() {\n  162 |         final double x = -1;\n  163 |         final double y = (5 + 1e-15) * 1e15;\n>>164 |         Assert.assertEquals(Math.pow(x, y),\n  165 |                             FastMath.pow(x, y), 0);\n  166 |         Assert.assertEquals(Math.pow(x, -y),\n  167 |                             FastMath.pow(x, -y), 0);\n  168 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.util.FastMath#pow(double,double)\nfile: src/main/java/org/apache/commons/math3/util/FastMath.java (lines 1441-1599)\n```java\n  1441 | public static double pow(double x, double y) {\n  1442 |         final double lns[] = new double[2];\n  1443 | \n  1444 |         if (y == 0.0) {\n  1445 |             return 1.0;\n  1446 |         }\n  1447 | \n  1448 |         if (x != x) { // X is NaN\n  1449 |             return x;\n  1450 |         }\n  1451 | \n  1452 | \n  1453 |         if (x == 0) {\n  1454 |             long bits = Double.doubleToLongBits(x);\n  1455 |             if ((bits & 0x8000000000000000L) != 0) {\n  1456 |                 // -zero\n  1457 |                 long yi = (long) y;\n  1458 | \n  1459 |                 if (y < 0 && y == yi && (yi & 1) == 1) {\n  1460 |                     return Double.NEGATIVE_INFINITY;\n  1461 |                 }\n  1462 | \n  1463 |                 if (y > 0 && y == yi && (yi & 1) == 1) {\n  1464 |                     return -0.0;\n  1465 |                 }\n  1466 |             }\n  1467 | \n  1468 |             if (y < 0) {\n  1469 |                 return Double.POSITIVE_INFINITY;\n  1470 |             }\n  1471 |             if (y > 0) {\n  1472 |                 return 0.0;\n  1473 |             }\n  1474 | \n  1475 |             return Double.NaN;\n  1476 |         }\n  1477 | \n  1478 |         if (x == Double.POSITIVE_INFINITY) {\n  1479 |             if (y != y) { // y is NaN\n  1480 |                 return y;\n  1481 |             }\n  1482 |             if (y < 0.0) {\n  1483 |                 return 0.0;\n  1484 |             } else {\n  1485 |                 return Double.POSITIVE_INFINITY;\n  1486 |             }\n  1487 |         }\n  1488 | \n  1489 |         if (y == Double.POSITIVE_INFINITY) {\n  1490 |             if (x * x == 1.0) {\n  1491 |                 return Double.NaN;\n  1492 |             }\n  1493 | \n  1494 |             if (x * x > 1.0) {\n  1495 |                 return Double.POSITIVE_INFINITY;\n  1496 |             } else {\n  1497 |                 return 0.0;\n       ... (101 lines omitted)\n  1599 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 201-203)\n```java\n  201 | protected Dfp(final DfpField field, int x) {\n  202 |         this(field, (long) x);\n  203 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 334-533)\n```java\n  334 | protected Dfp(final DfpField field, final String s) {\n  335 | \n  336 |         // initialize as if 0\n  337 |         mant = new int[field.getRadixDigits()];\n  338 |         sign = 1;\n  339 |         exp = 0;\n  340 |         nans = FINITE;\n  341 |         this.field = field;\n  342 | \n  343 |         boolean decimalFound = false;\n  344 |         final int rsize = 4;   // size of radix in decimal digits\n  345 |         final int offset = 4;  // Starting offset into Striped\n  346 |         final char[] striped = new char[getRadixDigits() * rsize + offset * 2];\n  347 | \n  348 |         // Check some special cases\n  349 |         if (s.equals(POS_INFINITY_STRING)) {\n  350 |             sign = (byte) 1;\n  351 |             nans = INFINITE;\n  352 |             return;\n  353 |         }\n  354 | \n  355 |         if (s.equals(NEG_INFINITY_STRING)) {\n  356 |             sign = (byte) -1;\n  357 |             nans = INFINITE;\n  358 |             return;\n  359 |         }\n  360 | \n  361 |         if (s.equals(NAN_STRING)) {\n  362 |             sign = (byte) 1;\n  363 |             nans = QNAN;\n  364 |             return;\n  365 |         }\n  366 | \n  367 |         // Check for scientific notation\n  368 |         int p = s.indexOf(\"e\");\n  369 |         if (p == -1) { // try upper case?\n  370 |             p = s.indexOf(\"E\");\n  371 |         }\n  372 | \n  373 |         final String fpdecimal;\n  374 |         int sciexp = 0;\n  375 |         if (p != -1) {\n  376 |             // scientific notation\n  377 |             fpdecimal = s.substring(0, p);\n  378 |             String fpexp = s.substring(p+1);\n  379 |             boolean negative = false;\n  380 | \n  381 |             for (int i=0; i<fpexp.length(); i++)\n  382 |             {\n  383 |                 if (fpexp.charAt(i) == '-')\n  384 |                 {\n      ... (148 lines omitted)\n  533 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 209-250)\n```java\n  209 | protected Dfp(final DfpField field, long x) {\n  210 | \n  211 |         // initialize as if 0\n  212 |         mant = new int[field.getRadixDigits()];\n  213 |         nans = FINITE;\n  214 |         this.field = field;\n  215 | \n  216 |         boolean isLongMin = false;\n  217 |         if (x == Long.MIN_VALUE) {\n  218 |             // special case for Long.MIN_VALUE (-9223372036854775808)\n  219 |             // we must shift it before taking its absolute value\n  220 |             isLongMin = true;\n  221 |             ++x;\n  222 |         }\n  223 | \n  224 |         // set the sign\n  225 |         if (x < 0) {\n  226 |             sign = -1;\n  227 |             x = -x;\n  228 |         } else {\n  229 |             sign = 1;\n  230 |         }\n  231 | \n  232 |         exp = 0;\n  233 |         while (x != 0) {\n  234 |             System.arraycopy(mant, mant.length - exp, mant, mant.length - 1 - exp, exp);\n  235 |             mant[mant.length - 1] = (int) (x % RADIX);\n  236 |             x /= RADIX;\n  237 |             exp++;\n  238 |         }\n  239 | \n  240 |         if (isLongMin) {\n  241 |             // remove the shift added for Long.MIN_VALUE\n  242 |             // we know in this case that fixing the last digit is sufficient\n  243 |             for (int i = 0; i < mant.length - 1; i++) {\n  244 |                 if (mant[i] != 0) {\n  245 |                     mant[i]++;\n  246 |                     break;\n  247 |                 }\n  248 |             }\n  249 |         }\n  250 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.dfp.Dfp#complement(int)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 1229-1245)\n```java\n  1229 | protected int complement(int extra) {\n  1230 | \n  1231 |         extra = RADIX-extra;\n  1232 |         for (int i = 0; i < mant.length; i++) {\n  1233 |             mant[i] = RADIX-mant[i]-1;\n  1234 |         }\n  1235 | \n  1236 |         int rh = extra / RADIX;\n  1237 |         extra = extra - rh * RADIX;\n  1238 |         for (int i = 0; i < mant.length; i++) {\n  1239 |             final int r = mant[i] + rh;\n  1240 |             rh = r / RADIX;\n  1241 |             mant[i] = r - rh * RADIX;\n  1242 |         }\n  1243 | \n  1244 |         return extra;\n  1245 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 2236-2293)\n```java\n  2236 | public Dfp dotrap(int type, String what, Dfp oper, Dfp result) {\n  2237 |         Dfp def = result;\n  2238 | \n  2239 |         switch (type) {\n  2240 |             case DfpField.FLAG_INVALID:\n  2241 |                 def = newInstance(getZero());\n  2242 |                 def.sign = result.sign;\n  2243 |                 def.nans = QNAN;\n  2244 |                 break;\n  2245 | \n  2246 |             case DfpField.FLAG_DIV_ZERO:\n  2247 |                 if (nans == FINITE && mant[mant.length-1] != 0) {\n  2248 |                     // normal case, we are finite, non-zero\n  2249 |                     def = newInstance(getZero());\n  2250 |                     def.sign = (byte)(sign*oper.sign);\n  2251 |                     def.nans = INFINITE;\n  2252 |                 }\n  2253 | \n  2254 |                 if (nans == FINITE && mant[mant.length-1] == 0) {\n  2255 |                     //  0/0\n  2256 |                     def = newInstance(getZero());\n  2257 |                     def.nans = QNAN;\n  2258 |                 }\n  2259 | \n  2260 |                 if (nans == INFINITE || nans == QNAN) {\n  2261 |                     def = newInstance(getZero());\n  2262 |                     def.nans = QNAN;\n  2263 |                 }\n  2264 | \n  2265 |                 if (nans == INFINITE || nans == SNAN) {\n  2266 |                     def = newInstance(getZero());\n  2267 |                     def.nans = QNAN;\n  2268 |                 }\n  2269 |                 break;\n  2270 | \n  2271 |             case DfpField.FLAG_UNDERFLOW:\n  2272 |                 if ( (result.exp+mant.length) < MIN_EXP) {\n  2273 |                     def = newInstance(getZero());\n  2274 |                     def.sign = result.sign;\n  2275 |                 } else {\n  2276 |                     def = newInstance(result);  // gradual underflow\n  2277 |                 }\n  2278 |                 result.exp = result.exp + ERR_SCALE;\n       ... (14 lines omitted)\n  2293 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.random.MersenneTwister#<init>(long)\nfile: src/main/java/org/apache/commons/math3/random/MersenneTwister.java (lines 131-134)\n```java\n  131 | public MersenneTwister(long seed) {\n  132 |         mt = new int[N];\n  133 |         setSeed(seed);\n  134 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.dfp.Dfp#divide(int)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 1892-1950)\n```java\n  1892 | public Dfp divide(int divisor) {\n  1893 | \n  1894 |         // Handle special cases\n  1895 |         if (nans != FINITE) {\n  1896 |             if (isNaN()) {\n  1897 |                 return this;\n  1898 |             }\n  1899 | \n  1900 |             if (nans == INFINITE) {\n  1901 |                 return newInstance(this);\n  1902 |             }\n  1903 |         }\n  1904 | \n  1905 |         // Test for divide by zero\n  1906 |         if (divisor == 0) {\n  1907 |             field.setIEEEFlagsBits(DfpField.FLAG_DIV_ZERO);\n  1908 |             Dfp result = newInstance(getZero());\n  1909 |             result.sign = sign;\n  1910 |             result.nans = INFINITE;\n  1911 |             result = dotrap(DfpField.FLAG_DIV_ZERO, DIVIDE_TRAP, getZero(), result);\n  1912 |             return result;\n  1913 |         }\n  1914 | \n  1915 |         // range check divisor\n  1916 |         if (divisor < 0 || divisor >= RADIX) {\n  1917 |             field.setIEEEFlagsBits(DfpField.FLAG_INVALID);\n  1918 |             Dfp result = newInstance(getZero());\n  1919 |             result.nans = QNAN;\n  1920 |             result = dotrap(DfpField.FLAG_INVALID, DIVIDE_TRAP, result, result);\n  1921 |             return result;\n  1922 |         }\n  1923 | \n  1924 |         Dfp result = newInstance(this);\n  1925 | \n  1926 |         int rl = 0;\n  1927 |         for (int i = mant.length-1; i >= 0; i--) {\n  1928 |             final int r = rl*RADIX + result.mant[i];\n  1929 |             final int rh = r / divisor;\n  1930 |             rl = r - rh * divisor;\n  1931 |             result.mant[i] = rh;\n  1932 |         }\n  1933 | \n  1934 |         if (result.mant[mant.length-1] == 0) {\n  1935 |             // normalize\n  1936 |             result.shiftLeft();\n  1937 |             final int r = rl * RADIX;        // compute the next digit and put it in\n  1938 |             final int rh = r / divisor;\n       ... (11 lines omitted)\n  1950 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.dfp.Dfp#equals(Object)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 901-915)\n```java\n  901 | @Override\n  902 |     public boolean equals(final Object other) {\n  903 | \n  904 |         if (other instanceof Dfp) {\n  905 |             final Dfp x = (Dfp) other;\n  906 |             if (isNaN() || x.isNaN() || field.getRadixDigits() != x.field.getRadixDigits()) {\n  907 |                 return false;\n  908 |             }\n  909 | \n  910 |             return compare(this, x) == 0;\n  911 |         }\n  912 | \n  913 |         return false;\n  914 | \n  915 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.dfp.Dfp#add(Dfp)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 1251-1394)\n```java\n  1251 | public Dfp add(final Dfp x) {\n  1252 | \n  1253 |         // make sure we don't mix number with different precision\n  1254 |         if (field.getRadixDigits() != x.field.getRadixDigits()) {\n  1255 |             field.setIEEEFlagsBits(DfpField.FLAG_INVALID);\n  1256 |             final Dfp result = newInstance(getZero());\n  1257 |             result.nans = QNAN;\n  1258 |             return dotrap(DfpField.FLAG_INVALID, ADD_TRAP, x, result);\n  1259 |         }\n  1260 | \n  1261 |         /* handle special cases */\n  1262 |         if (nans != FINITE || x.nans != FINITE) {\n  1263 |             if (isNaN()) {\n  1264 |                 return this;\n  1265 |             }\n  1266 | \n  1267 |             if (x.isNaN()) {\n  1268 |                 return x;\n  1269 |             }\n  1270 | \n  1271 |             if (nans == INFINITE && x.nans == FINITE) {\n  1272 |                 return this;\n  1273 |             }\n  1274 | \n  1275 |             if (x.nans == INFINITE && nans == FINITE) {\n  1276 |                 return x;\n  1277 |             }\n  1278 | \n  1279 |             if (x.nans == INFINITE && nans == INFINITE && sign == x.sign) {\n  1280 |                 return x;\n  1281 |             }\n  1282 | \n  1283 |             if (x.nans == INFINITE && nans == INFINITE && sign != x.sign) {\n  1284 |                 field.setIEEEFlagsBits(DfpField.FLAG_INVALID);\n  1285 |                 Dfp result = newInstance(getZero());\n  1286 |                 result.nans = QNAN;\n  1287 |                 result = dotrap(DfpField.FLAG_INVALID, ADD_TRAP, x, result);\n  1288 |                 return result;\n  1289 |             }\n  1290 |         }\n  1291 | \n  1292 |         /* copy this and the arg */\n  1293 |         Dfp a = newInstance(this);\n  1294 |         Dfp b = newInstance(x);\n  1295 | \n  1296 |         /* initialize the result object */\n  1297 |         Dfp result = newInstance(getZero());\n  1298 | \n       ... (95 lines omitted)\n  1394 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.dfp.Dfp#dfp2string()\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 2159-2227)\n```java\n  2159 | protected String dfp2string() {\n  2160 |         char buffer[] = new char[mant.length*4 + 20];\n  2161 |         int p = 1;\n  2162 |         int q;\n  2163 |         int e = exp;\n  2164 |         boolean pointInserted = false;\n  2165 | \n  2166 |         buffer[0] = ' ';\n  2167 | \n  2168 |         if (e <= 0) {\n  2169 |             buffer[p++] = '0';\n  2170 |             buffer[p++] = '.';\n  2171 |             pointInserted = true;\n  2172 |         }\n  2173 | \n  2174 |         while (e < 0) {\n  2175 |             buffer[p++] = '0';\n  2176 |             buffer[p++] = '0';\n  2177 |             buffer[p++] = '0';\n  2178 |             buffer[p++] = '0';\n  2179 |             e++;\n  2180 |         }\n  2181 | \n  2182 |         for (int i = mant.length - 1; i >= 0; i--) {\n  2183 |             buffer[p++] = (char) ((mant[i] / 1000) + '0');\n  2184 |             buffer[p++] = (char) (((mant[i] / 100) % 10) + '0');\n  2185 |             buffer[p++] = (char) (((mant[i] / 10) % 10) + '0');\n  2186 |             buffer[p++] = (char) (((mant[i]) % 10) + '0');\n  2187 |             if (--e == 0) {\n  2188 |                 buffer[p++] = '.';\n  2189 |                 pointInserted = true;\n  2190 |             }\n  2191 |         }\n  2192 | \n  2193 |         while (e > 0) {\n  2194 |             buffer[p++] = '0';\n  2195 |             buffer[p++] = '0';\n  2196 |             buffer[p++] = '0';\n  2197 |             buffer[p++] = '0';\n  2198 |             e--;\n  2199 |         }\n  2200 | \n  2201 |         if (!pointInserted) {\n  2202 |             // Ensure we have a radix point!\n  2203 |             buffer[p++] = '.';\n  2204 |         }\n  2205 | \n  2206 |         // Suppress leading zeros\n  2207 |         q = 1;\n  2208 |         while (buffer[q] == '0') {\n  2209 |             q++;\n  2210 |         }\n  2211 |         if (buffer[q] == '.') {\n  2212 |             q--;\n  2213 |         }\n  2214 | \n       ... (12 lines omitted)\n  2227 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.random.MersenneTwister#setSeed(int[])\nfile: src/main/java/org/apache/commons/math3/random/MersenneTwister.java (lines 164-207)\n```java\n  164 | @Override\n  165 |     public void setSeed(int[] seed) {\n  166 | \n  167 |         if (seed == null) {\n  168 |             setSeed(System.currentTimeMillis() + System.identityHashCode(this));\n  169 |             return;\n  170 |         }\n  171 | \n  172 |         setSeed(19650218);\n  173 |         int i = 1;\n  174 |         int j = 0;\n  175 | \n  176 |         for (int k = FastMath.max(N, seed.length); k != 0; k--) {\n  177 |             long l0 = (mt[i] & 0x7fffffffl)   | ((mt[i]   < 0) ? 0x80000000l : 0x0l);\n  178 |             long l1 = (mt[i-1] & 0x7fffffffl) | ((mt[i-1] < 0) ? 0x80000000l : 0x0l);\n  179 |             long l  = (l0 ^ ((l1 ^ (l1 >> 30)) * 1664525l)) + seed[j] + j; // non linear\n  180 |             mt[i]   = (int) (l & 0xffffffffl);\n  181 |             i++; j++;\n  182 |             if (i >= N) {\n  183 |                 mt[0] = mt[N - 1];\n  184 |                 i = 1;\n  185 |             }\n  186 |             if (j >= seed.length) {\n  187 |                 j = 0;\n  188 |             }\n  189 |         }\n  190 | \n  191 |         for (int k = N - 1; k != 0; k--) {\n  192 |             long l0 = (mt[i] & 0x7fffffffl)   | ((mt[i]   < 0) ? 0x80000000l : 0x0l);\n  193 |             long l1 = (mt[i-1] & 0x7fffffffl) | ((mt[i-1] < 0) ? 0x80000000l : 0x0l);\n  194 |             long l  = (l0 ^ ((l1 ^ (l1 >> 30)) * 1566083941l)) - i; // non linear\n  195 |             mt[i]   = (int) (l & 0xffffffffL);\n  196 |             i++;\n  197 |             if (i >= N) {\n  198 |                 mt[0] = mt[N - 1];\n  199 |                 i = 1;\n  200 |             }\n  201 |         }\n  202 | \n  203 |         mt[0] = 0x80000000; // MSB is 1; assuring non-zero initial array\n  204 | \n  205 |         clear(); // Clear normal deviate cache\n  206 | \n  207 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.dfp.Dfp#align(int)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 696-747)\n```java\n  696 | protected int align(int e) {\n  697 |         int lostdigit = 0;\n  698 |         boolean inexact = false;\n  699 | \n  700 |         int diff = exp - e;\n  701 | \n  702 |         int adiff = diff;\n  703 |         if (adiff < 0) {\n  704 |             adiff = -adiff;\n  705 |         }\n  706 | \n  707 |         if (diff == 0) {\n  708 |             return 0;\n  709 |         }\n  710 | \n  711 |         if (adiff > (mant.length + 1)) {\n  712 |             // Special case\n  713 |             Arrays.fill(mant, 0);\n  714 |             exp = e;\n  715 | \n  716 |             field.setIEEEFlagsBits(DfpField.FLAG_INEXACT);\n  717 |             dotrap(DfpField.FLAG_INEXACT, ALIGN_TRAP, this, this);\n  718 | \n  719 |             return 0;\n  720 |         }\n  721 | \n  722 |         for (int i = 0; i < adiff; i++) {\n  723 |             if (diff < 0) {\n  724 |                 /* Keep track of loss -- only signal inexact after losing 2 digits.\n  725 |                  * the first lost digit is returned to add() and may be incorporated\n  726 |                  * into the result.\n  727 |                  */\n  728 |                 if (lostdigit != 0) {\n  729 |                     inexact = true;\n  730 |                 }\n  731 | \n  732 |                 lostdigit = mant[0];\n  733 | \n  734 |                 shiftRight();\n  735 |             } else {\n  736 |                 shiftLeft();\n  737 |             }\n  738 |         }\n  739 | \n  740 |         if (inexact) {\n  741 |             field.setIEEEFlagsBits(DfpField.FLAG_INEXACT);\n  742 |             dotrap(DfpField.FLAG_INEXACT, ALIGN_TRAP, this, this);\n  743 |         }\n  744 | \n  745 |         return lostdigit;\n  746 | \n  747 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.dfp.Dfp#divide(Dfp)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 1677-1885)\n```java\n  1677 | public Dfp divide(Dfp divisor) {\n  1678 |         int dividend[]; // current status of the dividend\n  1679 |         int quotient[]; // quotient\n  1680 |         int remainder[];// remainder\n  1681 |         int qd;         // current quotient digit we're working with\n  1682 |         int nsqd;       // number of significant quotient digits we have\n  1683 |         int trial=0;    // trial quotient digit\n  1684 |         int minadj;     // minimum adjustment\n  1685 |         boolean trialgood; // Flag to indicate a good trail digit\n  1686 |         int md=0;       // most sig digit in result\n  1687 |         int excp;       // exceptions\n  1688 | \n  1689 |         // make sure we don't mix number with different precision\n  1690 |         if (field.getRadixDigits() != divisor.field.getRadixDigits()) {\n  1691 |             field.setIEEEFlagsBits(DfpField.FLAG_INVALID);\n  1692 |             final Dfp result = newInstance(getZero());\n  1693 |             result.nans = QNAN;\n  1694 |             return dotrap(DfpField.FLAG_INVALID, DIVIDE_TRAP, divisor, result);\n  1695 |         }\n  1696 | \n  1697 |         Dfp result = newInstance(getZero());\n  1698 | \n  1699 |         /* handle special cases */\n  1700 |         if (nans != FINITE || divisor.nans != FINITE) {\n  1701 |             if (isNaN()) {\n  1702 |                 return this;\n  1703 |             }\n  1704 | \n  1705 |             if (divisor.isNaN()) {\n  1706 |                 return divisor;\n  1707 |             }\n  1708 | \n  1709 |             if (nans == INFINITE && divisor.nans == FINITE) {\n  1710 |                 result = newInstance(this);\n  1711 |                 result.sign = (byte) (sign * divisor.sign);\n  1712 |                 return result;\n  1713 |             }\n  1714 | \n  1715 |             if (divisor.nans == INFINITE && nans == FINITE) {\n  1716 |                 result = newInstance(getZero());\n       ... (168 lines omitted)\n  1885 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.dfp.Dfp#<init>(Dfp)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 322-328)\n```java\n  322 | public Dfp(final Dfp d) {\n  323 |         mant  = d.mant.clone();\n  324 |         sign  = d.sign;\n  325 |         exp   = d.exp;\n  326 |         nans  = d.nans;\n  327 |         field = d.field;\n  328 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.random.MersenneTwister#setSeed(long)\nfile: src/main/java/org/apache/commons/math3/random/MersenneTwister.java (lines 214-217)\n```java\n  214 | @Override\n  215 |     public void setSeed(long seed) {\n  216 |         setSeed(new int[] { (int) (seed >>> 32), (int) (seed & 0xffffffffl) });\n  217 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.dfp.Dfp#getField()\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 634-636)\n```java\n  634 | public DfpField getField() {\n  635 |         return field;\n  636 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.dfp.Dfp#getRadixDigits()\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 641-643)\n```java\n  641 | public int getRadixDigits() {\n  642 |         return field.getRadixDigits();\n  643 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.random.MersenneTwister#setSeed(int)\nfile: src/main/java/org/apache/commons/math3/random/MersenneTwister.java (lines 141-155)\n```java\n  141 | @Override\n  142 |     public void setSeed(int seed) {\n  143 |         // we use a long masked by 0xffffffffL as a poor man unsigned int\n  144 |         long longMT = seed;\n  145 |         // NB: unlike original C code, we are working with java longs, the cast below makes masking unnecessary\n  146 |         mt[0]= (int) longMT;\n  147 |         for (mti = 1; mti < N; ++mti) {\n  148 |             // See Knuth TAOCP Vol2. 3rd Ed. P.106 for multiplier.\n  149 |             // initializer from the 2002-01-09 C version by Makoto Matsumoto\n  150 |             longMT = (1812433253l * (longMT ^ (longMT >> 30)) + mti) & 0xffffffffL;\n  151 |             mt[mti]= (int) longMT;\n  152 |         }\n  153 | \n  154 |         clear(); // Clear normal deviate cache\n  155 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 944-996)\n```java\n  944 | private static int compare(final Dfp a, final Dfp b) {\n  945 |         // Ignore the sign of zero\n  946 |         if (a.mant[a.mant.length - 1] == 0 && b.mant[b.mant.length - 1] == 0 &&\n  947 |             a.nans == FINITE && b.nans == FINITE) {\n  948 |             return 0;\n  949 |         }\n  950 | \n  951 |         if (a.sign != b.sign) {\n  952 |             if (a.sign == -1) {\n  953 |                 return -1;\n  954 |             } else {\n  955 |                 return 1;\n  956 |             }\n  957 |         }\n  958 | \n  959 |         // deal with the infinities\n  960 |         if (a.nans == INFINITE && b.nans == FINITE) {\n  961 |             return a.sign;\n  962 |         }\n  963 | \n  964 |         if (a.nans == FINITE && b.nans == INFINITE) {\n  965 |             return -b.sign;\n  966 |         }\n  967 | \n  968 |         if (a.nans == INFINITE && b.nans == INFINITE) {\n  969 |             return 0;\n  970 |         }\n  971 | \n  972 |         // Handle special case when a or b is zero, by ignoring the exponents\n  973 |         if (b.mant[b.mant.length-1] != 0 && a.mant[b.mant.length-1] != 0) {\n  974 |             if (a.exp < b.exp) {\n  975 |                 return -a.sign;\n  976 |             }\n  977 | \n  978 |             if (a.exp > b.exp) {\n  979 |                 return a.sign;\n  980 |             }\n  981 |         }\n  982 | \n  983 |         // compare the mantissas\n  984 |         for (int i = a.mant.length - 1; i >= 0; i--) {\n  985 |             if (a.mant[i] > b.mant[i]) {\n  986 |                 return a.sign;\n  987 |             }\n  988 | \n  989 |             if (a.mant[i] < b.mant[i]) {\n  990 |                 return -a.sign;\n  991 |             }\n  992 |         }\n  993 | \n  994 |         return 0;\n  995 | \n  996 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 3019041913901444889,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "C02": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "C03": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "C04": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "C05": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "C06": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "C07": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "C08": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "C09": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "C10": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "C11": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "C12": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "C13": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "C14": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "C15": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "C16": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "C17": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "C18": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "C19": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "C20": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+     "label": "C06",
+     "reason": "FastMath.pow(-1, 5e15+...) must return -1 for an odd-integer large exponent, yet the special-case handling shown (L1441-L1497) does not cover negative x with huge integral y, so the sign logic in the omitted body (not displayed) is the likely defect site.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1441,
+       1497
+      ],
+      "in_candidate": [
+       1441,
+       1497
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+     "label": "C18",
+     "reason": "The Dfp(DfpField,long) constructor (L233-L238) is used for Dfp-based pow paths and its digit-extraction loop is a plausible source of wrong integer-valued results for large exponents.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       233,
+       238
+      ],
+      "in_candidate": [
+       233,
+       238
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+     "label": "C20",
+     "reason": "Dfp(DfpField,int) at L202 simply delegates to the long constructor, so any integer conversion problem for large exponent values would pass through here.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       202
+      ],
+      "in_candidate": [
+       202
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "5701b12b3b596b66a0a79c4a35094493fa0a52acd4602ffb92464ee0989cee1d",
+     "cache_hit": false,
+     "cost_usd": 0.0014649,
+     "paid_usd": 0.0014649,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12964,
+      "output_tokens": 337,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.475,
+     "request_id": "req_011CheEnoBrNUcq4ego1aVA1",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C06\",\"C18\",\"C20\",\"C03\",\"C09\",\"C02\",\"C13\",\"C12\",\"C14\",\"C05\",\"C16\",\"C10\",\"C17\",\"C07\",\"C08\",\"C01\",\"C15\",\"C04\",\"C11\",\"C19\"],\"top3_reasons\":[{\"candidate\":\"C06\",\"reason\":\"FastMath.pow(-1, 5e15+...) must return -1 for an odd-integer large exponent, yet the special-case handling shown (L1441-L1497) does not cover negative x with huge integral y, so the sign logic in the omitted body (not displayed) is the likely defect site.\"},{\"candidate\":\"C18\",\"reason\":\"The Dfp(DfpField,long) constructor (L233-L238) is used for Dfp-based pow paths and its digit-extraction loop is a plausible source of wrong integer-valued results for large exponents.\"},{\"candidate\":\"C20\",\"reason\":\"Dfp(DfpField,int) at L202 simply delegates to the long constructor, so any integer conversion problem for large exponent values would pass through here.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12964,
+    "output_tokens": 337
+   },
+   "cost_usd": 0.001465,
+   "paid_usd": 0.001465,
+   "latency_s": 2.475
+  },
+  {
+   "sample_index": 2,
+   "seed": 7795370174893234271,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "C02": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "C03": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "C04": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "C05": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "C06": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "C07": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "C08": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "C09": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "C10": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "C11": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "C12": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "C13": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "C14": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "C15": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "C16": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "C17": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "C18": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "C19": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "C20": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+     "label": "C05",
+     "reason": "The test sends x=-1 with a large odd integer y (about 5e15), and the visible pow code at L1459-L1463 handles the odd-integer sign only for zero base, so the sign logic for negative x and integer y is the likely defect in the omitted section.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1459,
+       1463
+      ],
+      "in_candidate": [
+       1459,
+       1463
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+     "label": "C02",
+     "reason": "Dfp.divide is used by the Dfp-based pow path, and its special-case handling at L1700-L1716 could produce a wrong sign for the result of the extended-precision computation.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1700,
+       1716
+      ],
+      "in_candidate": [
+       1700,
+       1716
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+     "label": "C06",
+     "reason": "Dfp.add sits on the same Dfp arithmetic path used when computing the power, and its sign handling for infinities at L1271-L1283 could propagate a wrong sign to the result.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1271,
+       1283
+      ],
+      "in_candidate": [
+       1271,
+       1283
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "0edbd0870568605a25d7dc6bbbada6714ca46076b1916aa8a2ae95b717aa1cd6",
+     "cache_hit": false,
+     "cost_usd": 0.0017119000000000001,
+     "paid_usd": 0.0017119000000000001,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12964,
+      "output_tokens": 831,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.882,
+     "request_id": "req_011CheEnyqJZouNLxyicQ4iV",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C05\",\"C02\",\"C06\",\"C01\",\"C19\",\"C14\",\"C10\",\"C12\",\"C11\",\"C13\",\"C08\",\"C15\",\"C16\",\"C03\",\"C04\",\"C07\",\"C09\",\"C17\",\"C18\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C05\",\"reason\":\"The test sends x=-1 with a large odd integer y (about 5e15), and the visible pow code at L1459-L1463 handles the odd-integer sign only for zero base, so the sign logic for negative x and integer y is the likely defect in the omitted section.\"},{\"candidate\":\"C02\",\"reason\":\"Dfp.divide is used by the Dfp-based pow path, and its special-case handling at L1700-L1716 could produce a wrong sign for the result of the extended-precision computation.\"},{\"candidate\":\"C06\",\"reason\":\"Dfp.add sits on the same Dfp arithmetic path used when computing the power, and its sign handling for infinities at L1271-L1283 could propagate a wrong sign to the result.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12964,
+    "output_tokens": 831
+   },
+   "cost_usd": 0.001712,
+   "paid_usd": 0.001712,
+   "latency_s": 4.882
+  },
+  {
+   "sample_index": 3,
+   "seed": 13436669822446804862,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "C02": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "C03": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "C04": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "C05": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "C06": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "C07": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "C08": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "C09": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "C10": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "C11": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "C12": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "C13": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "C14": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "C15": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "C16": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "C17": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "C18": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "C19": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "C20": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+     "label": "C04",
+     "reason": "FastMath.pow(double,double) handles negative x with integer-valued huge y (L1441-L1599 region, special cases at L1453-L1476 only cover zero), so the sign of (-1)^y for large odd-looking doubles is likely computed incorrectly in the omitted general path.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1441,
+       1453,
+       1476,
+       1599
+      ],
+      "in_candidate": [
+       1441,
+       1453,
+       1476,
+       1599
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+     "label": "C08",
+     "reason": "Dfp.add is a low-ranked suspect because Dfp arithmetic is used internally by FastMath pow for extended precision, and special-case handling at L1262-L1290 may propagate wrong sign.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1262,
+       1290
+      ],
+      "in_candidate": [
+       1262,
+       1290
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+     "label": "C18",
+     "reason": "Dfp.divide(Dfp) special-case and sign logic around L1709-L1716 could produce a wrong sign in the reciprocal path used for negative exponents, matching the -y assertion.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1709,
+       1716
+      ],
+      "in_candidate": [
+       1709,
+       1716
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "9e702bafb6fc73b2a402fd8787914540812ee8d9b13c012cc3cb37d15f3b50e7",
+     "cache_hit": false,
+     "cost_usd": 0.0014724,
+     "paid_usd": 0.0014724,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12964,
+      "output_tokens": 352,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.774,
+     "request_id": "req_011CheEoLhRMH5mKVjPaXUUX",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C04\",\"C08\",\"C18\",\"C02\",\"C03\",\"C07\",\"C19\",\"C20\",\"C09\",\"C05\",\"C12\",\"C13\",\"C15\",\"C01\",\"C16\",\"C17\",\"C10\",\"C06\",\"C11\",\"C14\"],\"top3_reasons\":[{\"candidate\":\"C04\",\"reason\":\"FastMath.pow(double,double) handles negative x with integer-valued huge y (L1441-L1599 region, special cases at L1453-L1476 only cover zero), so the sign of (-1)^y for large odd-looking doubles is likely computed incorrectly in the omitted general path.\"},{\"candidate\":\"C08\",\"reason\":\"Dfp.add is a low-ranked suspect because Dfp arithmetic is used internally by FastMath pow for extended precision, and special-case handling at L1262-L1290 may propagate wrong sign.\"},{\"candidate\":\"C18\",\"reason\":\"Dfp.divide(Dfp) special-case and sign logic around L1709-L1716 could produce a wrong sign in the reciprocal path used for negative exponents, matching the -y assertion.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12964,
+    "output_tokens": 352
+   },
+   "cost_usd": 0.001472,
+   "paid_usd": 0.001472,
+   "latency_s": 2.774
+  },
+  {
+   "sample_index": 4,
+   "seed": 11913362225979600439,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "C02": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "C03": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "C04": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "C05": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "C06": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "C07": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "C08": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "C09": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "C10": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "C11": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "C12": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "C13": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "C14": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "C15": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "C16": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "C17": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "C18": "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)",
+    "C19": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "C20": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#align(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#complement(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getRadixDigits()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#getField()",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(int)",
+    "src/main/java/org/apache/commons/math3/random/MersenneTwister.java::org.apache.commons.math3.random.MersenneTwister#setSeed(long)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+     "label": "C11",
+     "reason": "FastMath.pow(double,double) is the method directly under test; the x == -1 with huge odd-integer y path (around L1441-L1599) is where the sign of a negative base is decided, and the returned 1.0 instead of -1.0 points to this sign handling being wrong.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1441,
+       1599
+      ],
+      "in_candidate": [
+       1441,
+       1599
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+     "label": "C07",
+     "reason": "dotrap is involved in the Dfp-based pow fallback used for precise computation, and its switch at L2236-L2243 can return results with wrong sign assignments, which could propagate a wrong sign into the result.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       2236,
+       2243
+      ],
+      "in_candidate": [
+       2236,
+       2243
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+     "label": "C16",
+     "reason": "Dfp.divide(Dfp) handles sign via sign*divisor.sign in special cases (L1711), so an incorrect sign or parity-related result from division in the pow computation could flip -1 to 1.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1711
+      ],
+      "in_candidate": [
+       1711
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "f25ce1b8e1d118a2026b41d3bf87771f37f021b4520f7e2e07cb36090de9d35b",
+     "cache_hit": false,
+     "cost_usd": 0.0014719000000000002,
+     "paid_usd": 0.0014719000000000002,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12964,
+      "output_tokens": 351,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.821,
+     "request_id": "req_011CheEoYe2GZbAwr4AZKm49",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C11\",\"C07\",\"C16\",\"C05\",\"C13\",\"C17\",\"C14\",\"C15\",\"C02\",\"C12\",\"C19\",\"C01\",\"C10\",\"C20\",\"C09\",\"C03\",\"C04\",\"C06\",\"C08\",\"C18\"],\"top3_reasons\":[{\"candidate\":\"C11\",\"reason\":\"FastMath.pow(double,double) is the method directly under test; the x == -1 with huge odd-integer y path (around L1441-L1599) is where the sign of a negative base is decided, and the returned 1.0 instead of -1.0 points to this sign handling being wrong.\"},{\"candidate\":\"C07\",\"reason\":\"dotrap is involved in the Dfp-based pow fallback used for precise computation, and its switch at L2236-L2243 can return results with wrong sign assignments, which could propagate a wrong sign into the result.\"},{\"candidate\":\"C16\",\"reason\":\"Dfp.divide(Dfp) handles sign via sign*divisor.sign in special cases (L1711), so an incorrect sign or parity-related result from division in the pow computation could flip -1 to 1.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12964,
+    "output_tokens": 351
+   },
+   "cost_usd": 0.001472,
+   "paid_usd": 0.001472,
+   "latency_s": 2.821
+  }
+ ],
+ "degradations": [
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,double)",
+   "original_lines": 159,
+   "kept_lines": 58
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+   "original_lines": 200,
+   "kept_lines": 52
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#add(Dfp)",
+   "original_lines": 144,
+   "kept_lines": 49
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+   "original_lines": 69,
+   "kept_lines": 57
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+   "original_lines": 209,
+   "kept_lines": 41
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(int)",
+   "original_lines": 59,
+   "kept_lines": 48
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+   "original_lines": 58,
+   "kept_lines": 44
+  },
+  {
+   "kind": "context_over_budget",
+   "stage": "context",
+   "estimated_tokens": 12133,
+   "token_budget": 12000
+  },
+  {
+   "kind": "sample_repaired",
+   "stage": "model",
+   "sample_index": 0,
+   "issues": [
+    "top3_reasons do not match the first ranked labels"
+   ],
+   "filled_from_sbfl": 0
+  }
+ ],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 64820,
+  "output_tokens": 2220,
+  "cost_usd": 0.007592,
+  "paid_usd_this_run": 0.007592,
+  "latency_s": 15.262,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}
