@@ -1,0 +1,1429 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "math1129-opus-v2-k20-s5",
+ "bug_id": "Math-13",
+ "input_sha256": "0b668dd26a917b172db298cd8c4cabab2598d87ee9dfef7585108d98703f9ffb",
+ "status": "complete",
+ "created_at": "2026-12-03T05:32:58Z",
+ "config": {
+  "model_key": "opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+   "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+   "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+   "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+   "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+   "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [
+   "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])"
+  ],
+  "estimated_tokens": 8944,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": true
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+   "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+   "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+   "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+   "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+   "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+   "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+   "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+   "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+   "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+   "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+   "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)": 9.6,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])": 5.0,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])": 4.0,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])": 2.6,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)": 13.6,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()": 16.6,
+   "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])": 2.4,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)": 12.6,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()": 16.4,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)": 15.0,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)": 9.8,
+   "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()": 11.2,
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)": 19.6,
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)": 19.4,
+   "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)": 11.0,
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])": 18.0,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)": 8.2,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)": 6.8,
+   "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()": 1.0,
+   "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])": 7.2
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)": 1.8547236990991407,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])": 0.0,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])": 0.0,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)": 0.48989794855663565,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)": 0.0,
+   "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)": 1.9390719429665317,
+   "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()": 1.469693845669907,
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)": 1.4142135623730951,
+   "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])": 0.0,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)": 0.39999999999999997,
+   "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()": 0.0,
+   "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])": 1.4696938456699071
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.8884,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 359272116451391593,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "C07": "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "C09": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "C14": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "C16": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+     "label": "C07",
+     "reason": "L204 allocates a dense dim x dim array for a 40000-dimension diagonal weight matrix, causing the OutOfMemoryError; the diagonal case should be handled specially (e.g., squareRoot computing sqrt of diagonal directly).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       204
+      ],
+      "in_candidate": [
+       204
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       204
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+     "label": "C01",
+     "reason": "L423-427 route the weights into a full Weight matrix and the optimizer path that computes an eigen-decomposition square root on it, leading to huge memory use.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       423,
+       427
+      ],
+      "in_candidate": [
+       423,
+       427
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       423
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+     "label": "C04",
+     "reason": "L176-190 build a weights array with one entry per observation (40000) and pass it to the optimizer, which turns it into a massive weight matrix.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       176,
+       190
+      ],
+      "in_candidate": [
+       176,
+       190
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "55ea32a48db4c81f5a0657eb5f1dcee460356539356a38da96a43ada0a69e97f",
+     "cache_hit": false,
+     "cost_usd": 0.041596,
+     "paid_usd": 0.041596,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8864,
+      "output_tokens": 307,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 5.096,
+     "request_id": "req_011CheFCwTqwA5gu3Lf7Jc7Y",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C07\",\"C01\",\"C04\",\"C13\",\"C15\",\"C19\",\"C18\",\"C09\",\"C20\",\"C11\",\"C06\",\"C02\",\"C03\",\"C08\",\"C17\",\"C05\",\"C12\",\"C10\",\"C14\",\"C16\"],\"top3_reasons\":[{\"candidate\":\"C07\",\"reason\":\"L204 allocates a dense dim x dim array for a 40000-dimension diagonal weight matrix, causing the OutOfMemoryError; the diagonal case should be handled specially (e.g., squareRoot computing sqrt of diagonal directly).\"},{\"candidate\":\"C01\",\"reason\":\"L423-427 route the weights into a full Weight matrix and the optimizer path that computes an eigen-decomposition square root on it, leading to huge memory use.\"},{\"candidate\":\"C04\",\"reason\":\"L176-190 build a weights array with one entry per observation (40000) and pass it to the optimizer, which turns it into a massive weight matrix.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8864,
+    "output_tokens": 307
+   },
+   "cost_usd": 0.041596,
+   "paid_usd": 0.041596,
+   "latency_s": 5.096,
+   "prompt_text": "Bug: Math-13 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.optimization.fitting.PolynomialFitterTest::testLargeSample\n### Error and stack trace (filtered)\n```\njava.lang.OutOfMemoryError: Java heap space\n\tat org.apache.commons.math3.linear.DiagonalMatrix.getData(DiagonalMatrix.java:204)\n\tat org.apache.commons.math3.linear.TriDiagonalTransformer.<init>(TriDiagonalTransformer.java:69)\n\tat org.apache.commons.math3.linear.EigenDecomposition.transformToTridiagonal(EigenDecomposition.java:561)\n\tat org.apache.commons.math3.linear.EigenDecomposition.<init>(EigenDecomposition.java:122)\n\tat org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer.squareRoot(AbstractLeastSquaresOptimizer.java:562)\n\tat org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer.setUp(AbstractLeastSquaresOptimizer.java:508)\n\tat org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateVectorOptimizer.optimizeInternal(BaseAbstractMultivariateVectorOptimizer.java:239)\n\tat org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer.optimizeInternal(AbstractLeastSquaresOptimizer.java:496)\n\tat org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer.optimize(AbstractLeastSquaresOptimizer.java:423)\n\tat org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer.optimize(AbstractLeastSquaresOptimizer.java:62)\n\tat org.apache.commons.math3.optimization.fitting.CurveFitter.fit(CurveFitter.java:189)\n\tat org.apache.commons.math3.optimization.fitting.CurveFitter.fit(CurveFitter.java:153)\n\t... 20 framework/runner frames omitted\n```\n### Test method source\n```java\n  226 | @Test\n  227 |     public void testLargeSample() {\n  228 |         Random randomizer = new Random(0x5551480dca5b369bl);\n  229 |         double maxError = 0;\n  230 |         for (int degree = 0; degree < 10; ++degree) {\n  231 |             PolynomialFunction p = buildRandomPolynomial(degree, randomizer);\n  232 | \n  233 |             PolynomialFitter fitter = new PolynomialFitter(new LevenbergMarquardtOptimizer());\n  234 |             for (int i = 0; i < 40000; ++i) {\n  235 |                 double x = -1.0 + i / 20000.0;\n  236 |                 fitter.addObservedPoint(1.0, x,\n  237 |                                         p.value(x) + 0.1 * randomizer.nextGaussian());\n  238 |             }\n  239 | \n  240 |             final double[] init = new double[degree + 1];\n>>241 |             PolynomialFunction fitted = new PolynomialFunction(fitter.fit(init));\n  242 | \n  243 |             for (double x = -1.0; x < 1.0; x += 0.01) {\n  244 |                 double error = FastMath.abs(p.value(x) - fitted.value(x)) /\n  245 |                               (1.0 + FastMath.abs(p.value(x)));\n  246 |                 maxError = FastMath.max(maxError, error);\n  247 |                 Assert.assertTrue(FastMath.abs(error) < 0.01);\n  248 |             }\n  249 |         }\n  250 |         Assert.assertTrue(maxError > 0.001);\n  251 |     }\n```\n\n## Helper methods called by the failing test(s)\n```java\n// helper buildRandomPolynomial from org.apache.commons.math3.optimization.fitting.PolynomialFitterTest::testLargeSample's test class (line 279)\n    private PolynomialFunction buildRandomPolynomial(int degree, Random randomizer) {\n        final double[] coefficients = new double[degree + 1];\n        for (int i = 0; i <= degree; ++i) {\n            coefficients[i] = randomizer.nextGaussian();\n        }\n        return new PolynomialFunction(coefficients);\n    }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])\nfile: src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java (lines 417-428)\n```java\n  417 | @Override\n  418 |     @Deprecated\n  419 |     public PointVectorValuePair optimize(int maxEval,\n  420 |                                          final DifferentiableMultivariateVectorFunction f,\n  421 |                                          final double[] target, final double[] weights,\n  422 |                                          final double[] startPoint) {\n>>423 |         return optimizeInternal(maxEval,\n  424 |                                 FunctionUtils.toMultivariateDifferentiableVectorFunction(f),\n  425 |                                 new Target(target),\n  426 |                                 new Weight(weights),\n  427 |                                 new InitialGuess(startPoint));\n  428 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)\nfile: src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java (lines 69-73)\n```java\n  69 | public CurveFitter(final DifferentiableMultivariateVectorOptimizer optimizer) {\n  70 |         this.oldOptimizer = optimizer;\n  71 |         this.optimizer    = null;\n  72 |         observations      = new ArrayList<WeightedObservedPoint>();\n  73 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)\nfile: src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java (lines 210-212)\n```java\n  210 | public OldTheoreticalValuesFunction(final ParametricUnivariateFunction f) {\n  211 |             this.f = f;\n  212 |         }\n```\n\n## C04\nmethod: org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])\nfile: src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java (lines 173-198)\n```java\n  173 | public double[] fit(int maxEval, T f,\n  174 |                         final double[] initialGuess) {\n  175 |         // prepare least squares problem\n  176 |         double[] target  = new double[observations.size()];\n  177 |         double[] weights = new double[observations.size()];\n  178 |         int i = 0;\n  179 |         for (WeightedObservedPoint point : observations) {\n  180 |             target[i]  = point.getY();\n  181 |             weights[i] = point.getWeight();\n  182 |             ++i;\n  183 |         }\n  184 | \n  185 |         // perform the fit\n  186 |         final PointVectorValuePair optimum;\n  187 |         if (optimizer == null) {\n  188 |             // to be removed in 4.0\n>>189 |             optimum = oldOptimizer.optimize(maxEval, new OldTheoreticalValuesFunction(f),\n  190 |                                             target, weights, initialGuess);\n  191 |         } else {\n  192 |             optimum = optimizer.optimize(maxEval, new TheoreticalValuesFunction(f),\n  193 |                                          target, weights, initialGuess);\n  194 |         }\n  195 | \n  196 |         // extract the coefficients\n  197 |         return optimum.getPointRef();\n  198 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()\nfile: src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java (lines 72-74)\n```java\n  72 | public double getY() {\n  73 |         return y;\n  74 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)\nfile: src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java (lines 62-65)\n```java\n  62 | public PolynomialFitter(DifferentiableMultivariateVectorOptimizer optimizer) {\n  63 |         super(optimizer);\n  64 |         degree = -1; // To avoid compilation error until the instance variable is removed.\n  65 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.linear.DiagonalMatrix#getData()\nfile: src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java (lines 201-211)\n```java\n  201 | @Override\n  202 |     public double[][] getData() {\n  203 |         final int dim = getRowDimension();\n>>204 |         final double[][] out = new double[dim][dim];\n  205 | \n  206 |         for (int i = 0; i < dim; i++) {\n  207 |             out[i][i] = data[i];\n  208 |         }\n  209 | \n  210 |         return out;\n  211 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)\nfile: src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java (lines 108-110)\n```java\n  108 | public void addObservedPoint(double weight, double x, double y) {\n  109 |         observations.add(new WeightedObservedPoint(weight, x, y));\n  110 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 670-711)\n```java\n  670 | @Deprecated\n  671 |     public static DifferentiableMultivariateVectorFunction toDifferentiableMultivariateVectorFunction(final MultivariateDifferentiableVectorFunction f) {\n  672 |         return new DifferentiableMultivariateVectorFunction() {\n  673 | \n  674 |             /** {@inheritDoc} */\n  675 |             public double[] value(final double[] x) {\n  676 |                 return f.value(x);\n  677 |             }\n  678 | \n  679 |             public MultivariateMatrixFunction jacobian() {\n  680 |                 return new MultivariateMatrixFunction() {\n  681 |                     /** {@inheritDoc} */\n  682 |                     public double[][] value(final double[] x) {\n  683 | \n  684 |                         final int n = x.length;\n  685 | \n  686 |                         // delegate computation to underlying function\n  687 |                         final DerivativeStructure[] dsX = new DerivativeStructure[n];\n  688 |                         for (int i = 0; i < n; ++i) {\n  689 |                             dsX[i] = new DerivativeStructure(n, 1, i, x[i]);\n  690 |                         }\n  691 |                         final DerivativeStructure[] y = f.value(dsX);\n  692 | \n  693 |                         // extract Jacobian\n  694 |                         final double[][] jacobian = new double[y.length][n];\n  695 |                         final int[] orders = new int[n];\n  696 |                         for (int i = 0; i < y.length; ++i) {\n  697 |                             for (int j = 0; j < n; ++j) {\n  698 |                                 orders[j]      = 1;\n  699 |                                 jacobian[i][j] = y[i].getPartialDerivative(orders);\n  700 |                                 orders[j]      = 0;\n  701 |                             }\n  702 |                         }\n  703 | \n  704 |                         return jacobian;\n  705 | \n  706 |                     }\n  707 |                 };\n  708 |             }\n  709 | \n  710 |         };\n  711 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])\nfile: src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java (lines 67-80)\n```java\n  67 | public PolynomialFunction(double c[])\n  68 |         throws NullArgumentException, NoDataException {\n  69 |         super();\n  70 |         MathUtils.checkNotNull(c);\n  71 |         int n = c.length;\n  72 |         if (n == 0) {\n  73 |             throw new NoDataException(LocalizedFormats.EMPTY_POLYNOMIALS_COEFFICIENTS_ARRAY);\n  74 |         }\n  75 |         while ((n > 1) && (c[n - 1] == 0)) {\n  76 |             --n;\n  77 |         }\n  78 |         this.coefficients = new double[n];\n  79 |         System.arraycopy(c, 0, this.coefficients, 0, n);\n  80 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()\nfile: src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java (lines 157-159)\n```java\n  157 | public LevenbergMarquardtOptimizer() {\n  158 |         this(100, 1e-10, 1e-10, 1e-10, Precision.SAFE_MIN);\n  159 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()\nfile: src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java (lines 58-60)\n```java\n  58 | public double getWeight() {\n  59 |         return weight;\n  60 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])\nfile: src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java (lines 152-154)\n```java\n  152 | public double[] fit(T f, final double[] initialGuess) {\n>>153 |         return fit(Integer.MAX_VALUE, f, initialGuess);\n  154 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)\nfile: src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java (lines 93-95)\n```java\n  93 | public double value(double x) {\n  94 |        return evaluate(coefficients, x);\n  95 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java (lines 109-111)\n```java\n  109 | public double[] fit(double[] guess) {\n>>110 |         return fit(new PolynomialFunction.Parametric(), guess);\n  111 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)\nfile: src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java (lines 128-140)\n```java\n  128 | protected static double evaluate(double[] coefficients, double argument)\n  129 |         throws NullArgumentException, NoDataException {\n  130 |         MathUtils.checkNotNull(coefficients);\n  131 |         int n = coefficients.length;\n  132 |         if (n == 0) {\n  133 |             throw new NoDataException(LocalizedFormats.EMPTY_POLYNOMIALS_COEFFICIENTS_ARRAY);\n  134 |         }\n  135 |         double result = coefficients[n - 1];\n  136 |         for (int j = n - 2; j >= 0; j--) {\n  137 |             result = argument * result + coefficients[j];\n  138 |         }\n  139 |         return result;\n  140 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)\nfile: src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java (lines 49-53)\n```java\n  49 | public WeightedObservedPoint(final double weight, final double x, final double y) {\n  50 |         this.weight = weight;\n  51 |         this.x      = x;\n  52 |         this.y      = y;\n  53 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.optimization.Target#<init>(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/Target.java (lines 39-41)\n```java\n  39 | public Target(double[] observations) {\n  40 |         target = observations.clone();\n  41 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)\nfile: src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java (lines 725-789)\n```java\n  725 | @Deprecated\n  726 |     public static MultivariateDifferentiableVectorFunction toMultivariateDifferentiableVectorFunction(final DifferentiableMultivariateVectorFunction f) {\n  727 |         return new MultivariateDifferentiableVectorFunction() {\n  728 | \n  729 |             /** {@inheritDoc} */\n  730 |             public double[] value(final double[] x) {\n  731 |                 return f.value(x);\n  732 |             }\n  733 | \n  734 |             /** {@inheritDoc}\n  735 |              * @exception DimensionMismatchException if number of parameters or derivation\n  736 |              * order are higher than 1\n  737 |              */\n  738 |             public DerivativeStructure[] value(final DerivativeStructure[] t)\n  739 |                 throws DimensionMismatchException, NumberIsTooLargeException {\n  740 | \n  741 |                 // check parameters and orders limits\n  742 |                 final int parameters = t[0].getFreeParameters();\n  743 |                 final int order      = t[0].getOrder();\n  744 |                 final int n          = t.length;\n  745 |                 if (order > 1) {\n  746 |                     throw new NumberIsTooLargeException(order, 1, true);\n  747 |                 }\n  748 | \n  749 |                 // check all elements in the array are consistent\n  750 |                 for (int i = 0; i < n; ++i) {\n  751 |                     if (t[i].getFreeParameters() != parameters) {\n  752 |                         throw new DimensionMismatchException(t[i].getFreeParameters(), parameters);\n  753 |                     }\n  754 | \n  755 |                     if (t[i].getOrder() != order) {\n  756 |                         throw new DimensionMismatchException(t[i].getOrder(), order);\n  757 |                     }\n  758 |                 }\n  759 | \n  760 |                 // delegate computation to underlying function\n  761 |                 final double[] point = new double[n];\n  762 |                 for (int i = 0; i < n; ++i) {\n  763 |                     point[i] = t[i].getValue();\n  764 |                 }\n  765 |                 final double[] value      = f.value(point);\n  766 |                 final double[][] jacobian = f.jacobian().value(point);\n  767 | \n  768 |                 // merge value and Jacobian into a DerivativeStructure array\n  769 |                 final DerivativeStructure[] merged = new DerivativeStructure[value.length];\n  770 |                 for (int k = 0; k < merged.length; ++k) {\n  771 |                     final double[] derivatives = new double[parameters + 1];\n  772 |                     derivatives[0] = value[k];\n  773 |                     final int[] orders = new int[parameters];\n  774 |                     for (int i = 0; i < parameters; ++i) {\n  775 |                         orders[i] = 1;\n  776 |                         for (int j = 0; j < n; ++j) {\n  777 |                             derivatives[i + 1] += jacobian[k][j] * t[j].getPartialDerivative(orders);\n  778 |                         }\n  779 |                         orders[i] = 0;\n  780 |                     }\n  781 |                     merged[k] = new DerivativeStructure(parameters, order, derivatives);\n  782 |                 }\n  783 | \n  784 |                 return merged;\n  785 | \n  786 |             }\n  787 | \n  788 |         };\n  789 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)\nfile: src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java (lines 265-276)\n```java\n  265 | public LevenbergMarquardtOptimizer(double initialStepBoundFactor,\n  266 |                                        double costRelativeTolerance,\n  267 |                                        double parRelativeTolerance,\n  268 |                                        double orthoTolerance,\n  269 |                                        double threshold) {\n  270 |         super(null); // No custom convergence criterion.\n  271 |         this.initialStepBoundFactor = initialStepBoundFactor;\n  272 |         this.costRelativeTolerance = costRelativeTolerance;\n  273 |         this.parRelativeTolerance = parRelativeTolerance;\n  274 |         this.orthoTolerance = orthoTolerance;\n  275 |         this.qrRankingThreshold = threshold;\n  276 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 5849325039708206485,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "C06": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "C07": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "C11": "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "C17": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+     "label": "C11",
+     "reason": "L204 allocates a dense dim x dim array (40000x40000) for a diagonal weight matrix, causing the OutOfMemoryError; the square root of a diagonal matrix should be computed without densifying via EigenDecomposition.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       204
+      ],
+      "in_candidate": [
+       204
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       204
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+     "label": "C03",
+     "reason": "L177-L190 builds 40000 weights and passes them to the optimizer, which turns them into a huge weight matrix that is decomposed.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       177,
+       190
+      ],
+      "in_candidate": [
+       177,
+       190
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+     "label": "C02",
+     "reason": "L426 wraps the weights array into a Weight (diagonal matrix) that leads to the dense square-root computation in setUp.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       426
+      ],
+      "in_candidate": [
+       426
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "33f9d6f462fba9c7ba1c07c666e0402e69ee8c0d0558e1e7c98d3e8e36291ea6",
+     "cache_hit": false,
+     "cost_usd": 0.041236,
+     "paid_usd": 0.041236,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8864,
+      "output_tokens": 289,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.366,
+     "request_id": "req_011CheFDKJza2BhpT1pSSoD6",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C11\",\"C03\",\"C02\",\"C12\",\"C19\",\"C20\",\"C13\",\"C07\",\"C14\",\"C18\",\"C08\",\"C04\",\"C15\",\"C16\",\"C01\",\"C05\",\"C09\",\"C06\",\"C10\",\"C17\"],\"top3_reasons\":[{\"candidate\":\"C11\",\"reason\":\"L204 allocates a dense dim x dim array (40000x40000) for a diagonal weight matrix, causing the OutOfMemoryError; the square root of a diagonal matrix should be computed without densifying via EigenDecomposition.\"},{\"candidate\":\"C03\",\"reason\":\"L177-L190 builds 40000 weights and passes them to the optimizer, which turns them into a huge weight matrix that is decomposed.\"},{\"candidate\":\"C02\",\"reason\":\"L426 wraps the weights array into a Weight (diagonal matrix) that leads to the dense square-root computation in setUp.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8864,
+    "output_tokens": 289
+   },
+   "cost_usd": 0.041236,
+   "paid_usd": 0.041236,
+   "latency_s": 4.366
+  },
+  {
+   "sample_index": 2,
+   "seed": 498629708946038035,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "C03": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "C12": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "C15": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "C17": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+     "label": "C01",
+     "reason": "L204 allocates a dense dim x dim array for a 40000-element diagonal weight matrix, exhausting the heap; the squareRoot path should avoid this dense materialization for diagonal matrices.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       204
+      ],
+      "in_candidate": [
+       204
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       204
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+     "label": "C05",
+     "reason": "L177-L190 build a 40000-length weights array that is passed into the optimizer, which then forms a huge weight matrix whose square root is computed densely.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       177,
+       190
+      ],
+      "in_candidate": [
+       177,
+       190
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+     "label": "C06",
+     "reason": "L423-L427 wrap the weights into a Weight object without any special diagonal handling, leading to the dense eigen-decomposition in setUp.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       423,
+       427
+      ],
+      "in_candidate": [
+       423,
+       427
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       423
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "39652f7dbe886f11d8f02181211c9bcbab708d0bf03a51430986e97a7e713c9c",
+     "cache_hit": false,
+     "cost_usd": 0.041216,
+     "paid_usd": 0.041216,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8864,
+      "output_tokens": 288,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.023,
+     "request_id": "req_011CheFDdvwAedijSpd1fGRz",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C01\",\"C05\",\"C06\",\"C07\",\"C08\",\"C04\",\"C02\",\"C19\",\"C12\",\"C16\",\"C11\",\"C13\",\"C20\",\"C18\",\"C09\",\"C10\",\"C14\",\"C15\",\"C17\",\"C03\"],\"top3_reasons\":[{\"candidate\":\"C01\",\"reason\":\"L204 allocates a dense dim x dim array for a 40000-element diagonal weight matrix, exhausting the heap; the squareRoot path should avoid this dense materialization for diagonal matrices.\"},{\"candidate\":\"C05\",\"reason\":\"L177-L190 build a 40000-length weights array that is passed into the optimizer, which then forms a huge weight matrix whose square root is computed densely.\"},{\"candidate\":\"C06\",\"reason\":\"L423-L427 wrap the weights into a Weight object without any special diagonal handling, leading to the dense eigen-decomposition in setUp.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8864,
+    "output_tokens": 288
+   },
+   "cost_usd": 0.041216,
+   "paid_usd": 0.041216,
+   "latency_s": 4.023
+  },
+  {
+   "sample_index": 3,
+   "seed": 18098335568369725960,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "C07": "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "C08": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "C15": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+     "label": "C07",
+     "reason": "L204 allocates a dense dim x dim array (40000x40000) for a diagonal weight matrix, causing the OutOfMemoryError; the square root of a diagonal matrix should be computed directly without dense conversion.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       204
+      ],
+      "in_candidate": [
+       204
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       204
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+     "label": "C11",
+     "reason": "L423-L426 wraps the weights into a Weight (diagonal matrix) that is then square-rooted via eigen decomposition in setUp, triggering the dense path.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       423,
+       426
+      ],
+      "in_candidate": [
+       423,
+       426
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       423
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+     "label": "C17",
+     "reason": "L176-L190 builds a 40000-length weights array and passes it to the optimizer, which leads to the huge weight matrix.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       176,
+       190
+      ],
+      "in_candidate": [
+       176,
+       190
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "cdf0e5a53b8a1428c486f7ae9c22315e5655a27cf27cda3fefb9b2e994fa737b",
+     "cache_hit": false,
+     "cost_usd": 0.041336,
+     "paid_usd": 0.041336,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8864,
+      "output_tokens": 294,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.093,
+     "request_id": "req_011CheFDwEVNKJYKyPXzZPiA",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C07\",\"C11\",\"C17\",\"C12\",\"C02\",\"C04\",\"C08\",\"C01\",\"C09\",\"C13\",\"C06\",\"C18\",\"C14\",\"C16\",\"C19\",\"C20\",\"C03\",\"C05\",\"C10\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C07\",\"reason\":\"L204 allocates a dense dim x dim array (40000x40000) for a diagonal weight matrix, causing the OutOfMemoryError; the square root of a diagonal matrix should be computed directly without dense conversion.\"},{\"candidate\":\"C11\",\"reason\":\"L423-L426 wraps the weights into a Weight (diagonal matrix) that is then square-rooted via eigen decomposition in setUp, triggering the dense path.\"},{\"candidate\":\"C17\",\"reason\":\"L176-L190 builds a 40000-length weights array and passes it to the optimizer, which leads to the huge weight matrix.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8864,
+    "output_tokens": 294
+   },
+   "cost_usd": 0.041336,
+   "paid_usd": 0.041336,
+   "latency_s": 4.093
+  },
+  {
+   "sample_index": 4,
+   "seed": 4581673321558227379,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "C04": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "C11": "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "C14": "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+    "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(ParametricUnivariateFunction,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#fit(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toMultivariateDifferentiableVectorFunction(DifferentiableMultivariateVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/Target.java::org.apache.commons.math3.optimization.Target#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/FunctionUtils.java::org.apache.commons.math3.analysis.FunctionUtils#toDifferentiableMultivariateVectorFunction(MultivariateDifferentiableVectorFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/general/LevenbergMarquardtOptimizer.java::org.apache.commons.math3.optimization.general.LevenbergMarquardtOptimizer#<init>(double,double,double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/PolynomialFitter.java::org.apache.commons.math3.optimization.fitting.PolynomialFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#<init>(DifferentiableMultivariateVectorOptimizer)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#addObservedPoint(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter$OldTheoreticalValuesFunction#<init>(ParametricUnivariateFunction)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getWeight()",
+    "src/main/java/org/apache/commons/math3/optimization/fitting/WeightedObservedPoint.java::org.apache.commons.math3.optimization.fitting.WeightedObservedPoint#getY()",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#<init>(double[])",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#value(double)",
+    "src/main/java/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.java::org.apache.commons.math3.analysis.polynomials.PolynomialFunction#evaluate(double[],double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/DiagonalMatrix.java::org.apache.commons.math3.linear.DiagonalMatrix#getData()",
+     "label": "C01",
+     "reason": "L204 allocates a dense dim x dim array (40000x40000) for a diagonal weight matrix, causing the OOM; the squareRoot path should avoid dense materialization of diagonal matrices.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       204
+      ],
+      "in_candidate": [
+       204
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       204
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/general/AbstractLeastSquaresOptimizer.java::org.apache.commons.math3.optimization.general.AbstractLeastSquaresOptimizer#optimize(int,DifferentiableMultivariateVectorFunction,double[],double[],double[])",
+     "label": "C20",
+     "reason": "L423-426 wraps weights into a Weight (diagonal matrix) passed to optimizeInternal, which leads to the square-root eigen decomposition of a huge diagonal matrix.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       423,
+       426
+      ],
+      "in_candidate": [
+       423,
+       426
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       423
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/fitting/CurveFitter.java::org.apache.commons.math3.optimization.fitting.CurveFitter#fit(int,ParametricUnivariateFunction,double[])",
+     "label": "C03",
+     "reason": "L177-181 builds a weight per observation (40000) and L189 passes them to the optimizer, producing the huge weight matrix.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       177,
+       181,
+       189
+      ],
+      "in_candidate": [
+       177,
+       181,
+       189
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       189
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "d2086058fd01078ce230a69e532e4321308926ec3fb40333dd2c72b02e9a9d9f",
+     "cache_hit": false,
+     "cost_usd": 0.041376,
+     "paid_usd": 0.041376,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 8864,
+      "output_tokens": 296,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.983,
+     "request_id": "req_011CheFEEhi2pYMWA262pkbU",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C01\",\"C20\",\"C03\",\"C19\",\"C09\",\"C10\",\"C18\",\"C14\",\"C17\",\"C16\",\"C13\",\"C07\",\"C08\",\"C15\",\"C06\",\"C02\",\"C12\",\"C11\",\"C05\",\"C04\"],\"top3_reasons\":[{\"candidate\":\"C01\",\"reason\":\"L204 allocates a dense dim x dim array (40000x40000) for a diagonal weight matrix, causing the OOM; the squareRoot path should avoid dense materialization of diagonal matrices.\"},{\"candidate\":\"C20\",\"reason\":\"L423-426 wraps weights into a Weight (diagonal matrix) passed to optimizeInternal, which leads to the square-root eigen decomposition of a huge diagonal matrix.\"},{\"candidate\":\"C03\",\"reason\":\"L177-181 builds a weight per observation (40000) and L189 passes them to the optimizer, producing the huge weight matrix.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 8864,
+    "output_tokens": 296
+   },
+   "cost_usd": 0.041376,
+   "paid_usd": 0.041376,
+   "latency_s": 3.983
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 10,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 44320,
+  "output_tokens": 1474,
+  "cost_usd": 0.20676,
+  "paid_usd_this_run": 0.20676,
+  "latency_s": 21.561,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

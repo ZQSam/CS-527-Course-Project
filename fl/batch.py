@@ -10,7 +10,7 @@ def collect_attempts(repository: Path, relative_root: str, requested: list[str],
     repository = repository.resolve()
     latest, failures, paths = {}, [], []
     root = repo_path(repository, relative_root)
-    for path in sorted(root.glob("runs/*/Lang-*/result.json")):
+    for path in sorted(root.glob("runs/*/*-*/result.json")):
         value = json.loads(path.read_text(encoding="utf-8"))
         bug = value["bug_id"]
         require(bug in requested, f"Unregistered bug in {phase}: {bug}")

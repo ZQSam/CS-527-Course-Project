@@ -1,0 +1,1467 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-opus-v2-k20-s5",
+ "bug_id": "Math-38",
+ "input_sha256": "f7e046a3d7fad6a4dea7b01eb753d508c48e2165fea077e3717f963d345a2d88",
+ "status": "complete",
+ "created_at": "2026-12-03T05:45:53Z",
+ "config": {
+  "model_key": "opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+   "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+   "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()"
+  ],
+  "dropped": [],
+  "truncated": [
+   {
+    "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "original_lines": 174,
+    "kept_lines": 78
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "original_lines": 846,
+    "kept_lines": 85
+   }
+  ],
+  "stack_marked_candidates": [
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])"
+  ],
+  "estimated_tokens": 12050,
+  "helpers_omitted_for_budget": true,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+   "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+   "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+   "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+   "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)": 7.0,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])": 1.0,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()": 4.8,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])": 4.0,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])": 9.4,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])": 4.0,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])": 2.0,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()": 5.2,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()": 12.6,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()": 15.6,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()": 15.8,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)": 10.6,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)": 9.6,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()": 18.4,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()": 19.0,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()": 10.8,
+   "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()": 19.6,
+   "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)": 13.4,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])": 10.6,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()": 16.6
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)": 0.0,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])": 0.0,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()": 1.469693845669907,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])": 0.6324555320336759,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])": 0.8,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])": 0.8944271909999159,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])": 0.0,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()": 2.33238075793812,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()": 0.4,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)": 1.624807680927192,
+   "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)": 1.624807680927192,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()": 0.8944271909999159,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()": 1.5999999999999999,
+   "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)": 0.48989794855663565,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()": 0.7999999999999999
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.8632,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 8980070962231799788,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "C02": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "C03": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "C04": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "C05": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "C06": "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "C07": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "C08": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "C09": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "C10": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "C11": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "C12": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "C13": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "C14": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C15": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "C16": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "C17": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "C18": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "C19": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "C20": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+     "label": "C15",
+     "reason": "prelim throws PathIsExploredException at L1752 in the branch for points beyond 2n+1, and the index computations around L1749-L1751 are the likely defect for larger interpolation point counts.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1749,
+       1751,
+       1752
+      ],
+      "in_candidate": [
+       1749,
+       1751,
+       1752
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       1752
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+     "label": "C11",
+     "reason": "bobyqb calls prelim at L407 and consumes the interpolation setup, so errors there would compound.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       407
+      ],
+      "in_candidate": [
+       407
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       407
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+     "label": "C05",
+     "reason": "setup sizes the matrices for numberOfInterpolationPoints (L2417-L2434), which feed prelim's extra-point loop.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       2417,
+       2434
+      ],
+      "in_candidate": [
+       2417,
+       2434
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "1166b7bb4ea1a3336342687ce9f1fbeaa6da2a1efe0c0d7353d3660b82ca3b70",
+     "cache_hit": false,
+     "cost_usd": 0.054928,
+     "paid_usd": 0.054928,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12387,
+      "output_tokens": 269,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.706,
+     "request_id": "req_011CheGCESeVUX5khtWgA3rp",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C15\",\"C11\",\"C05\",\"C07\",\"C17\",\"C12\",\"C16\",\"C08\",\"C02\",\"C14\",\"C19\",\"C13\",\"C01\",\"C20\",\"C18\",\"C03\",\"C10\",\"C04\",\"C06\",\"C09\"],\"top3_reasons\":[{\"candidate\":\"C15\",\"reason\":\"prelim throws PathIsExploredException at L1752 in the branch for points beyond 2n+1, and the index computations around L1749-L1751 are the likely defect for larger interpolation point counts.\"},{\"candidate\":\"C11\",\"reason\":\"bobyqb calls prelim at L407 and consumes the interpolation setup, so errors there would compound.\"},{\"candidate\":\"C05\",\"reason\":\"setup sizes the matrices for numberOfInterpolationPoints (L2417-L2434), which feed prelim's extra-point loop.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12387,
+    "output_tokens": 269
+   },
+   "cost_usd": 0.054928,
+   "paid_usd": 0.054928,
+   "latency_s": 3.706,
+   "prompt_text": "Bug: Math-38 (1 failing test)\n\n## Failing test 1: org.apache.commons.math.optimization.direct.BOBYQAOptimizerTest::testConstrainedRosenWithMoreInterpolationPoints\n### Error and stack trace (filtered)\n```\norg.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException: If this exception is thrown, just remove it from the code prelim (at line 1752)\n\tat org.apache.commons.math.optimization.direct.BOBYQAOptimizer.prelim(BOBYQAOptimizer.java:1752)\n\tat org.apache.commons.math.optimization.direct.BOBYQAOptimizer.bobyqb(BOBYQAOptimizer.java:407)\n\tat org.apache.commons.math.optimization.direct.BOBYQAOptimizer.bobyqa(BOBYQAOptimizer.java:332)\n\tat org.apache.commons.math.optimization.direct.BOBYQAOptimizer.doOptimize(BOBYQAOptimizer.java:244)\n\tat org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer.optimize(BaseAbstractMultivariateOptimizer.java:125)\n\tat org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer.optimize(BaseAbstractMultivariateSimpleBoundsOptimizer.java:138)\n\tat org.apache.commons.math.optimization.direct.BOBYQAOptimizerTest.doTest(BOBYQAOptimizerTest.java:327)\n\t... 41 framework/runner frames omitted\n```\n### Test method source\n```java\n  241 | @Test\n  242 |     public void testConstrainedRosenWithMoreInterpolationPoints() {\n  243 |         final double[] startPoint = point(DIM, 0.1);\n  244 |         final double[][] boundaries = boundaries(DIM, -1, 2);\n  245 |         final RealPointValuePair expected = new RealPointValuePair(point(DIM, 1.0), 0.0);\n  246 | \n  247 |         // This should have been 78 because in the code the hard limit is\n  248 |         // said to be\n  249 |         //   ((DIM + 1) * (DIM + 2)) / 2 - (2 * DIM + 1)\n  250 |         // i.e. 78 in this case, but the test fails for 48, 59, 62, 63, 64,\n  251 |         // 65, 66, ...\n  252 |         final int maxAdditionalPoints = 47;\n  253 | \n  254 |         for (int num = 1; num <= maxAdditionalPoints; num++) {\n>>255 |             doTest(new Rosen(), startPoint, boundaries,\n  256 |                    GoalType.MINIMIZE,\n  257 |                    1e-12, 1e-6, 2000,\n  258 |                    num,\n  259 |                    expected,\n  260 |                    \"num=\" + num);\n  261 |         }\n  262 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)\nfile: src/main/java/org/apache/commons/math/linear/ArrayRealVector.java (lines 674-681)\n```java\n  674 | @Override\n  675 |     public void setEntry(int index, double value) {\n  676 |         try {\n  677 |             data[index] = value;\n  678 |         } catch (IndexOutOfBoundsException e) {\n  679 |             checkIndex(index);\n  680 |         }\n  681 |     }\n```\n\n## C02\nmethod: org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)\nfile: src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java (lines 210-214)\n```java\n  210 | public BOBYQAOptimizer(int numberOfInterpolationPoints) {\n  211 |         this(numberOfInterpolationPoints,\n  212 |              DEFAULT_INITIAL_RADIUS,\n  213 |              DEFAULT_STOPPING_RADIUS);\n  214 |     }\n```\n\n## C03\nmethod: org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()\nfile: src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java (lines 78-80)\n```java\n  78 | public double[] getUpperBound() {\n  79 |         return upperBound.clone();\n  80 |     }\n```\n\n## C04\nmethod: org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()\nfile: src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java (lines 59-61)\n```java\n  59 | protected BaseAbstractMultivariateOptimizer() {\n  60 |         this(new SimpleScalarValueChecker());\n  61 |     }\n```\n\n## C05\nmethod: org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])\nfile: src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java (lines 2382-2435)\n```java\n  2382 | private void setup(double[] lowerBound,\n  2383 |                        double[] upperBound) {\n  2384 |         printMethod(); // XXX\n  2385 | \n  2386 |         double[] init = getStartPoint();\n  2387 |         final int dimension = init.length;\n  2388 | \n  2389 |         // Check problem dimension.\n  2390 |         if (dimension < MINIMUM_PROBLEM_DIMENSION) {\n  2391 |             throw new NumberIsTooSmallException(dimension, MINIMUM_PROBLEM_DIMENSION, true);\n  2392 |         }\n  2393 |         // Check number of interpolation points.\n  2394 |         final int[] nPointsInterval = { dimension + 2, (dimension + 2) * (dimension + 1) / 2 };\n  2395 |         if (numberOfInterpolationPoints < nPointsInterval[0] ||\n  2396 |             numberOfInterpolationPoints > nPointsInterval[1]) {\n  2397 |             throw new OutOfRangeException(LocalizedFormats.NUMBER_OF_INTERPOLATION_POINTS,\n  2398 |                                           numberOfInterpolationPoints,\n  2399 |                                           nPointsInterval[0],\n  2400 |                                           nPointsInterval[1]);\n  2401 |         }\n  2402 | \n  2403 |         // Initialize bound differences.\n  2404 |         boundDifference = new double[dimension];\n  2405 | \n  2406 |         double requiredMinDiff = 2 * initialTrustRegionRadius;\n  2407 |         double minDiff = Double.POSITIVE_INFINITY;\n  2408 |         for (int i = 0; i < dimension; i++) {\n  2409 |             boundDifference[i] = upperBound[i] - lowerBound[i];\n  2410 |             minDiff = Math.min(minDiff, boundDifference[i]);\n  2411 |         }\n  2412 |         if (minDiff < requiredMinDiff) {\n  2413 |             initialTrustRegionRadius = minDiff / 3.0;\n  2414 |         }\n  2415 | \n  2416 |         // Initialize the data structures used by the \"bobyqa\" method.\n  2417 |         bMatrix = new Array2DRowRealMatrix(dimension + numberOfInterpolationPoints,\n  2418 |                                            dimension);\n  2419 |         zMatrix = new Array2DRowRealMatrix(numberOfInterpolationPoints,\n  2420 |                                            numberOfInterpolationPoints - dimension - 1);\n  2421 |         interpolationPoints = new Array2DRowRealMatrix(numberOfInterpolationPoints,\n  2422 |                                                        dimension);\n  2423 |         originShift = new ArrayRealVector(dimension);\n  2424 |         fAtInterpolationPoints = new ArrayRealVector(numberOfInterpolationPoints);\n  2425 |         trustRegionCenterOffset = new ArrayRealVector(dimension);\n  2426 |         gradientAtTrustRegionCenter = new ArrayRealVector(dimension);\n  2427 |         lowerDifference = new ArrayRealVector(dimension);\n  2428 |         upperDifference = new ArrayRealVector(dimension);\n  2429 |         modelSecondDerivativesParameters = new ArrayRealVector(numberOfInterpolationPoints);\n  2430 |         newPoint = new ArrayRealVector(dimension);\n  2431 |         alternativeNewPoint = new ArrayRealVector(dimension);\n  2432 |         trialStepPoint = new ArrayRealVector(dimension);\n  2433 |         lagrangeValuesAtNewPoint = new ArrayRealVector(dimension + numberOfInterpolationPoints);\n  2434 |         modelSecondDerivativesValues = new ArrayRealVector(dimension * (dimension + 1) / 2);\n  2435 |     }\n```\n\n## C06\nmethod: org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()\nfile: src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java (lines 39-39)\n```java\n  39 | public SimpleScalarValueChecker() {}\n```\n\n## C07\nmethod: org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])\nfile: src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java (lines 285-333)\n```java\n  285 | private double bobyqa(double[] lowerBound,\n  286 |                           double[] upperBound) {\n  287 |         printMethod(); // XXX\n  288 | \n  289 |         final int n = currentBest.getDimension();\n  290 | \n  291 |         // Return if there is insufficient space between the bounds. Modify the\n  292 |         // initial X if necessary in order to avoid conflicts between the bounds\n  293 |         // and the construction of the first quadratic model. The lower and upper\n  294 |         // bounds on moves from the updated X are set now, in the ISL and ISU\n  295 |         // partitions of W, in order to provide useful and exact information about\n  296 |         // components of X that become within distance RHOBEG from their bounds.\n  297 | \n  298 |         for (int j = 0; j < n; j++) {\n  299 |             final double boundDiff = boundDifference[j];\n  300 |             lowerDifference.setEntry(j, lowerBound[j] - currentBest.getEntry(j));\n  301 |             upperDifference.setEntry(j, upperBound[j] - currentBest.getEntry(j));\n  302 |             if (lowerDifference.getEntry(j) >= -initialTrustRegionRadius) {\n  303 |                 if (lowerDifference.getEntry(j) >= ZERO) {\n  304 |                     currentBest.setEntry(j, lowerBound[j]);\n  305 |                     lowerDifference.setEntry(j, ZERO);\n  306 |                     upperDifference.setEntry(j, boundDiff);\n  307 |                 } else {\n  308 |                     currentBest.setEntry(j, lowerBound[j] + initialTrustRegionRadius);\n  309 |                     lowerDifference.setEntry(j, -initialTrustRegionRadius);\n  310 |                     // Computing MAX\n  311 |                     final double deltaOne = upperBound[j] - currentBest.getEntry(j);\n  312 |                     upperDifference.setEntry(j, Math.max(deltaOne, initialTrustRegionRadius));\n  313 |                 }\n  314 |             } else if (upperDifference.getEntry(j) <= initialTrustRegionRadius) {\n  315 |                 if (upperDifference.getEntry(j) <= ZERO) {\n  316 |                     currentBest.setEntry(j, upperBound[j]);\n  317 |                     lowerDifference.setEntry(j, -boundDiff);\n  318 |                     upperDifference.setEntry(j, ZERO);\n  319 |                 } else {\n  320 |                     currentBest.setEntry(j, upperBound[j] - initialTrustRegionRadius);\n  321 |                     // Computing MIN\n  322 |                     final double deltaOne = lowerBound[j] - currentBest.getEntry(j);\n  323 |                     final double deltaTwo = -initialTrustRegionRadius;\n  324 |                     lowerDifference.setEntry(j, Math.min(deltaOne, deltaTwo));\n  325 |                     upperDifference.setEntry(j, initialTrustRegionRadius);\n  326 |                 }\n  327 |             }\n  328 |         }\n  329 | \n  330 |         // Make the call of BOBYQB.\n  331 | \n>>332 |         return bobyqb(lowerBound, upperBound);\n  333 |     }\n```\n\n## C08\nmethod: org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)\nfile: src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java (lines 224-230)\n```java\n  224 | public BOBYQAOptimizer(int numberOfInterpolationPoints,\n  225 |                            double initialTrustRegionRadius,\n  226 |                            double stoppingTrustRegionRadius) {\n  227 |         this.numberOfInterpolationPoints = numberOfInterpolationPoints;\n  228 |         this.initialTrustRegionRadius = initialTrustRegionRadius;\n  229 |         this.stoppingTrustRegionRadius = stoppingTrustRegionRadius;\n  230 |     }\n```\n\n## C09\nmethod: org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()\nfile: src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java (lines 59-59)\n```java\n  59 | protected BaseAbstractMultivariateSimpleBoundsOptimizer() {}\n```\n\n## C10\nmethod: org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()\nfile: src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java (lines 131-133)\n```java\n  131 | public GoalType getGoalType() {\n  132 |         return goal;\n  133 |     }\n```\n\n## C11\nmethod: org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])\nfile: src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java (lines 374-1219)\n```java\n   374 | private double bobyqb(double[] lowerBound,\n   375 |                           double[] upperBound) {\n   376 |         printMethod(); // XXX\n   377 | \n   378 |         final int n = currentBest.getDimension();\n   379 |         final int npt = numberOfInterpolationPoints;\n   380 |         final int np = n + 1;\n   381 |         final int nptm = npt - np;\n   382 |         final int nh = n * np / 2;\n   383 | \n   384 |         final ArrayRealVector work1 = new ArrayRealVector(n);\n   385 |         final ArrayRealVector work2 = new ArrayRealVector(npt);\n   386 |         final ArrayRealVector work3 = new ArrayRealVector(npt);\n   387 | \n   388 |         double cauchy = Double.NaN;\n   389 |         double alpha = Double.NaN;\n   390 |         double dsq = Double.NaN;\n   391 |         double crvmin = Double.NaN;\n   392 | \n   393 |         // Set some constants.\n   394 |         // Parameter adjustments\n   395 | \n   396 |         // Function Body\n   397 | \n   398 |         // The call of PRELIM sets the elements of XBASE, XPT, FVAL, GOPT, HQ, PQ,\n   399 |         // BMAT and ZMAT for the first iteration, with the corresponding values of\n   400 |         // of NF and KOPT, which are the number of calls of CALFUN so far and the\n   401 |         // index of the interpolation point at the trust region centre. Then the\n   402 |         // initial XOPT is set too. The branch to label 720 occurs if MAXFUN is\n   403 |         // less than NPT. GOPT will be updated if KOPT is different from KBASE.\n   404 | \n   405 |         trustRegionCenterInterpolationPointIndex = 0;\n   406 | \n>> 407 |         prelim(lowerBound, upperBound);\n   408 |         double xoptsq = ZERO;\n   409 |         for (int i = 0; i < n; i++) {\n   410 |             trustRegionCenterOffset.setEntry(i, interpolationPoints.getEntry(trustRegionCenterInterpolationPointIndex, i));\n   411 |             // Computing 2nd power\n   412 |             final double deltaOne = trustRegionCenterOffset.getEntry(i);\n   413 |             xoptsq += deltaOne * deltaOne;\n   414 |         }\n   415 |         double fsave = fAtInterpolationPoints.getEntry(0);\n   416 |         final int kbase = 0;\n   417 | \n   418 |         // Complete the settings that are required for the iterative procedure.\n   419 | \n   420 |         int ntrits = 0;\n   421 |         int itest = 0;\n   422 |         int knew = 0;\n   423 |         int nfsav = getEvaluations();\n   424 |         double rho = initialTrustRegionRadius;\n   425 |         double delta = rho;\n   426 |         double diffa = ZERO;\n   427 |         double diffb = ZERO;\n   428 |         double diffc = ZERO;\n   429 |         double f = ZERO;\n   430 |         double beta = ZERO;\n   431 |         double adelt = ZERO;\n   432 |         double denom = ZERO;\n   433 |         double ratio = ZERO;\n   434 |         double dnorm = ZERO;\n   435 |         double scaden = ZERO;\n   436 |         double biglsq = ZERO;\n   437 |         double distsq = ZERO;\n   438 | \n   439 |         // Update GOPT if necessary before the first iteration and after each\n   440 |         // call of RESCUE that makes a call of CALFUN.\n   441 | \n   442 |         int state = 20;\n   443 |         for(;;) switch (state) {\n   444 |         case 20: {\n   445 |             printState(20); // XXX\n   446 |             if (trustRegionCenterInterpolationPointIndex != kbase) {\n   447 |                 int ih = 0;\n   448 |                 for (int j = 0; j < n; j++) {\n   449 |                     for (int i = 0; i <= j; i++) {\n   450 |                         if (i < j) {\n   451 |                             gradientAtTrustRegionCenter.setEntry(j,  gradientAtTrustRegionCenter.getEntry(j) + modelSecondDerivativesValues.getEntry(ih) * trustRegionCenterOffset.getEntry(i));\n   452 |                         }\n   453 |                         gradientAtTrustRegionCenter.setEntry(i,  gradientAtTrustRegionCenter.getEntry(i) + modelSecondDerivativesValues.getEntry(ih) * trustRegionCenterOffset.getEntry(j));\n   454 |                         ih++;\n   455 |                     }\n   456 |                 }\n   457 |                 if (getEvaluations() > npt) {\n       ... (761 lines omitted)\n  1219 |     }\n```\n\n## C12\nmethod: org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()\nfile: src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java (lines 2478-2480)\n```java\n  2478 | PathIsExploredException() {\n  2479 |             super(PATH_IS_EXPLORED + \" \" + BOBYQAOptimizer.caller(3));\n  2480 |         }\n```\n\n## C13\nmethod: org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()\nfile: src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java (lines 75-77)\n```java\n  75 | public int getEvaluations() {\n  76 |         return evaluations.getCount();\n  77 |     }\n```\n\n## C14\nmethod: org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])\nfile: src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java (lines 89-139)\n```java\n   89 | public RealPointValuePair optimize(int maxEval, FUNC f, GoalType goalType,\n   90 |                                        double[] startPoint,\n   91 |                                        double[] lower, double[] upper) {\n   92 |         // Checks.\n   93 |         final int dim = startPoint.length;\n   94 |         if (lower != null) {\n   95 |             if (lower.length != dim) {\n   96 |                 throw new DimensionMismatchException(lower.length, dim);\n   97 |             }\n   98 |             for (int i = 0; i < dim; i++) {\n   99 |                 final double v = startPoint[i];\n  100 |                 final double lo = lower[i];\n  101 |                 if (v < lo) {\n  102 |                     throw new NumberIsTooSmallException(v, lo, true);\n  103 |                 }\n  104 |             }\n  105 |         }\n  106 |         if (upper != null) {\n  107 |             if (upper.length != dim) {\n  108 |                 throw new DimensionMismatchException(upper.length, dim);\n  109 |             }\n  110 |             for (int i = 0; i < dim; i++) {\n  111 |                 final double v = startPoint[i];\n  112 |                 final double hi = upper[i];\n  113 |                 if (v > hi) {\n  114 |                     throw new NumberIsTooLargeException(v, hi, true);\n  115 |                 }\n  116 |             }\n  117 |         }\n  118 | \n  119 |         // Initialization.\n  120 |         if (lower == null) {\n  121 |             lowerBound = new double[dim];\n  122 |             for (int i = 0; i < dim; i++) {\n  123 |                 lowerBound[i] = Double.NEGATIVE_INFINITY;\n  124 |             }\n  125 |         } else {\n  126 |             lowerBound = lower.clone();\n  127 |         }\n  128 |         if (upper == null) {\n  129 |             upperBound = new double[dim];\n  130 |             for (int i = 0; i < dim; i++) {\n  131 |                 upperBound[i] = Double.POSITIVE_INFINITY;\n  132 |             }\n  133 |         } else {\n  134 |             upperBound = upper.clone();\n  135 |         }\n  136 | \n  137 |         // Base class method performs the non bound-specific initializations.\n>>138 |         return super.optimize(maxEval, f, goalType, startPoint);\n  139 |     }\n```\n\n## C15\nmethod: org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])\nfile: src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java (lines 1582-1755)\n```java\n  1582 | private void prelim(double[] lowerBound,\n  1583 |                         double[] upperBound) {\n  1584 |         printMethod(); // XXX\n  1585 | \n  1586 |         final int n = currentBest.getDimension();\n  1587 |         final int npt = numberOfInterpolationPoints;\n  1588 |         final int ndim = bMatrix.getRowDimension();\n  1589 | \n  1590 |         final double rhosq = initialTrustRegionRadius * initialTrustRegionRadius;\n  1591 |         final double recip = 1d / rhosq;\n  1592 |         final int np = n + 1;\n  1593 | \n  1594 |         // Set XBASE to the initial vector of variables, and set the initial\n  1595 |         // elements of XPT, BMAT, HQ, PQ and ZMAT to zero.\n  1596 | \n  1597 |         for (int j = 0; j < n; j++) {\n  1598 |             originShift.setEntry(j, currentBest.getEntry(j));\n  1599 |             for (int k = 0; k < npt; k++) {\n  1600 |                 interpolationPoints.setEntry(k, j, ZERO);\n  1601 |             }\n  1602 |             for (int i = 0; i < ndim; i++) {\n  1603 |                 bMatrix.setEntry(i, j, ZERO);\n  1604 |             }\n  1605 |         }\n  1606 |         for (int i = 0, max = n * np / 2; i < max; i++) {\n  1607 |             modelSecondDerivativesValues.setEntry(i, ZERO);\n  1608 |         }\n  1609 |         for (int k = 0; k < npt; k++) {\n  1610 |             modelSecondDerivativesParameters.setEntry(k, ZERO);\n  1611 |             for (int j = 0, max = npt - np; j < max; j++) {\n  1612 |                 zMatrix.setEntry(k, j, ZERO);\n  1613 |             }\n  1614 |         }\n  1615 | \n  1616 |         // Begin the initialization procedure. NF becomes one more than the number\n  1617 |         // of function values so far. The coordinates of the displacement of the\n  1618 |         // next initial interpolation point from XBASE are set in XPT(NF+1,.).\n  1619 | \n  1620 |         int ipt = 0;\n  1621 |         int jpt = 0;\n  1622 |         double fbeg = Double.NaN;\n  1623 |         do {\n  1624 |             final int nfm = getEvaluations();\n  1625 |             final int nfx = nfm - n;\n  1626 |             final int nfmm = nfm - 1;\n  1627 |             final int nfxm = nfx - 1;\n  1628 |             double stepa = 0;\n  1629 |             double stepb = 0;\n  1630 |             if (nfm <= 2 * n) {\n  1631 |                 if (nfm >= 1 &&\n  1632 |                     nfm <= n) {\n  1633 |                     stepa = initialTrustRegionRadius;\n  1634 |                     if (upperDifference.getEntry(nfmm) == ZERO) {\n  1635 |                         stepa = -stepa;\n  1636 |                         throw new PathIsExploredException(); // XXX\n  1637 |                     }\n  1638 |                     interpolationPoints.setEntry(nfm, nfmm, stepa);\n  1639 |                 } else if (nfm > n) {\n  1640 |                     stepa = interpolationPoints.getEntry(nfx, nfxm);\n  1641 |                     stepb = -initialTrustRegionRadius;\n  1642 |                     if (lowerDifference.getEntry(nfxm) == ZERO) {\n  1643 |                         stepb = Math.min(TWO * initialTrustRegionRadius, upperDifference.getEntry(nfxm));\n  1644 |                         throw new PathIsExploredException(); // XXX\n  1645 |                     }\n  1646 |                     if (upperDifference.getEntry(nfxm) == ZERO) {\n  1647 |                         stepb = Math.max(-TWO * initialTrustRegionRadius, lowerDifference.getEntry(nfxm));\n  1648 |                         throw new PathIsExploredException(); // XXX\n  1649 |                     }\n  1650 |                     interpolationPoints.setEntry(nfm, nfxm, stepb);\n  1651 |                 }\n  1652 |             } else {\n       ... (96 lines omitted)\n  1749 |                 final int ih = ipt * (ipt - 1) / 2 + jpt - 1;\n  1750 |                 final double tmp = interpolationPoints.getEntry(nfm, ipt - 1) * interpolationPoints.getEntry(nfm, jpt - 1);\n  1751 |                 modelSecondDerivativesValues.setEntry(ih, (fbeg - fAtInterpolationPoints.getEntry(ipt) - fAtInterpolationPoints.getEntry(jpt) + f) / tmp);\n>>1752 |                 throw new PathIsExploredException(); // XXX\n  1753 |             }\n  1754 |         } while (getEvaluations() < npt);\n  1755 |     }\n```\n\n## C16\nmethod: org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)\nfile: src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java (lines 2453-2458)\n```java\n  2453 | private static String caller(int n) {\n  2454 |         final Throwable t = new Throwable();\n  2455 |         final StackTraceElement[] elements = t.getStackTrace();\n  2456 |         final StackTraceElement e = elements[n];\n  2457 |         return e.getMethodName() + \" (at line \" + e.getLineNumber() + \")\";\n  2458 |     }\n```\n\n## C17\nmethod: org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()\nfile: src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java (lines 233-248)\n```java\n  233 | @Override\n  234 |     protected RealPointValuePair doOptimize() {\n  235 |         final double[] lowerBound = getLowerBound();\n  236 |         final double[] upperBound = getUpperBound();\n  237 | \n  238 |         // Validity checks.\n  239 |         setup(lowerBound, upperBound);\n  240 | \n  241 |         isMinimize = (getGoalType() == GoalType.MINIMIZE);\n  242 |         currentBest = new ArrayRealVector(getStartPoint());\n  243 | \n>>244 |         final double value = bobyqa(lowerBound, upperBound);\n  245 | \n  246 |         return new RealPointValuePair(currentBest.getDataRef(),\n  247 |                                       isMinimize ? value : -value);\n  248 |     }\n```\n\n## C18\nmethod: org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()\nfile: src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java (lines 71-73)\n```java\n  71 | public double[] getLowerBound() {\n  72 |         return lowerBound.clone();\n  73 |     }\n```\n\n## C19\nmethod: org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])\nfile: src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java (lines 92-99)\n```java\n  92 | protected double computeObjectiveValue(double[] point) {\n  93 |         try {\n  94 |             evaluations.incrementCount();\n  95 |         } catch (MaxCountExceededException e) {\n  96 |             throw new TooManyEvaluationsException(e.getMax());\n  97 |         }\n  98 |         return function.value(point);\n  99 |     }\n```\n\n## C20\nmethod: org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()\nfile: src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java (lines 2464-2466)\n```java\n  2464 | private static void printMethod() {\n  2465 |         //        System.out.println(caller(2));\n  2466 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 15338771487493066999,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "C02": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "C03": "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "C04": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "C05": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C06": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "C07": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "C08": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "C09": "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "C10": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "C11": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "C12": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "C13": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "C14": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "C15": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "C16": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "C17": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "C18": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "C19": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "C20": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+     "label": "C19",
+     "reason": "L1752 throws PathIsExploredException unconditionally after computing the off-diagonal second-derivative entry when npt > 2n+1, so the defect is in prelim.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1752
+      ],
+      "in_candidate": [
+       1752
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       1752
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+     "label": "C13",
+     "reason": "L407 invokes prelim, which aborts for configurations with more interpolation points; the caller is next in line but likely fine.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       407
+      ],
+      "in_candidate": [
+       407
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       407
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+     "label": "C20",
+     "reason": "L2479 constructs the exception that surfaces in the failure; it is only the reporting mechanism, not the root cause.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       2479
+      ],
+      "in_candidate": [
+       2479
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "d0c7308ac858c87405a5ad2ed19d999b371eef7692cb395b8eac8aac698cd9c3",
+     "cache_hit": false,
+     "cost_usd": 0.054728,
+     "paid_usd": 0.054728,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12387,
+      "output_tokens": 259,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.638,
+     "request_id": "req_011CheGCWGeVCFsYkKFe6Vdn",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C19\",\"C13\",\"C20\",\"C12\",\"C04\",\"C02\",\"C15\",\"C11\",\"C06\",\"C05\",\"C01\",\"C08\",\"C17\",\"C09\",\"C07\",\"C18\",\"C16\",\"C10\",\"C14\",\"C03\"],\"top3_reasons\":[{\"candidate\":\"C19\",\"reason\":\"L1752 throws PathIsExploredException unconditionally after computing the off-diagonal second-derivative entry when npt > 2n+1, so the defect is in prelim.\"},{\"candidate\":\"C13\",\"reason\":\"L407 invokes prelim, which aborts for configurations with more interpolation points; the caller is next in line but likely fine.\"},{\"candidate\":\"C20\",\"reason\":\"L2479 constructs the exception that surfaces in the failure; it is only the reporting mechanism, not the root cause.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12387,
+    "output_tokens": 259
+   },
+   "cost_usd": 0.054728,
+   "paid_usd": 0.054728,
+   "latency_s": 3.638
+  },
+  {
+   "sample_index": 2,
+   "seed": 13431348067739283580,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "C02": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "C03": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "C04": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "C05": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "C06": "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "C07": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "C08": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "C09": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "C10": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "C11": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "C12": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "C13": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "C14": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C15": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "C16": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "C17": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "C18": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "C19": "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "C20": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+     "label": "C07",
+     "reason": "L1749-1752 computes the second-derivative entry for additional interpolation points and then unconditionally throws PathIsExploredException; the leftover throw (and likely an incorrect index computation for ipt/jpt) is the defect.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1749,
+       1752
+      ],
+      "in_candidate": [
+       1749,
+       1752
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       1752
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+     "label": "C02",
+     "reason": "L407 calls prelim, which sets up the model for the extra interpolation points; bobyqb consumes that state and may share related index errors.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       407
+      ],
+      "in_candidate": [
+       407
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       407
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+     "label": "C11",
+     "reason": "L298-328 set lowerDifference/upperDifference that prelim branches on before L332 calls bobyqb.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       298,
+       328,
+       332
+      ],
+      "in_candidate": [
+       298,
+       328,
+       332
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       332
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "ec019327dfe23629a64c0f6888f07c45802b8899dc5cf3d4baa222ea58535222",
+     "cache_hit": false,
+     "cost_usd": 0.055168,
+     "paid_usd": 0.055168,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12387,
+      "output_tokens": 281,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.985,
+     "request_id": "req_011CheGCmsVuRt8zX1Cd44NB",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C07\",\"C02\",\"C11\",\"C18\",\"C05\",\"C17\",\"C12\",\"C16\",\"C20\",\"C14\",\"C13\",\"C04\",\"C06\",\"C03\",\"C01\",\"C08\",\"C10\",\"C09\",\"C15\",\"C19\"],\"top3_reasons\":[{\"candidate\":\"C07\",\"reason\":\"L1749-1752 computes the second-derivative entry for additional interpolation points and then unconditionally throws PathIsExploredException; the leftover throw (and likely an incorrect index computation for ipt/jpt) is the defect.\"},{\"candidate\":\"C02\",\"reason\":\"L407 calls prelim, which sets up the model for the extra interpolation points; bobyqb consumes that state and may share related index errors.\"},{\"candidate\":\"C11\",\"reason\":\"L298-328 set lowerDifference/upperDifference that prelim branches on before L332 calls bobyqb.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12387,
+    "output_tokens": 281
+   },
+   "cost_usd": 0.055168,
+   "paid_usd": 0.055168,
+   "latency_s": 3.985
+  },
+  {
+   "sample_index": 3,
+   "seed": 15047587465526994827,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "C02": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "C03": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "C04": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "C05": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "C06": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "C07": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "C08": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "C09": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "C10": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "C11": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "C12": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "C13": "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "C14": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "C15": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "C16": "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "C17": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "C18": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "C19": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "C20": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+     "label": "C03",
+     "reason": "L1749-1752 compute the second-derivative entry for extra interpolation points (npt > 2n+1) and then throw PathIsExploredException, so this path is wrongly flagged and its index/logic is likely buggy.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1749,
+       1752
+      ],
+      "in_candidate": [
+       1749,
+       1752
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       1752
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+     "label": "C19",
+     "reason": "L407 calls prelim, and the rest of bobyqb consumes the prelim state, so it could also hold related unexplored-path code.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       407
+      ],
+      "in_candidate": [
+       407
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       407
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+     "label": "C12",
+     "reason": "L2479 builds the thrown exception's message, which ties it directly to the failure but makes it only a reporting artifact.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       2479
+      ],
+      "in_candidate": [
+       2479
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "1b6490df7a68e4c03834ee540db1a1f9f7144b365844aed0fa76986b7792920c",
+     "cache_hit": false,
+     "cost_usd": 0.055128,
+     "paid_usd": 0.055128,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12387,
+      "output_tokens": 279,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.895,
+     "request_id": "req_011CheGD4thZEoQ5jssRRK21",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C03\",\"C19\",\"C12\",\"C10\",\"C15\",\"C05\",\"C06\",\"C04\",\"C20\",\"C09\",\"C02\",\"C17\",\"C07\",\"C16\",\"C01\",\"C08\",\"C14\",\"C11\",\"C13\",\"C18\"],\"top3_reasons\":[{\"candidate\":\"C03\",\"reason\":\"L1749-1752 compute the second-derivative entry for extra interpolation points (npt > 2n+1) and then throw PathIsExploredException, so this path is wrongly flagged and its index/logic is likely buggy.\"},{\"candidate\":\"C19\",\"reason\":\"L407 calls prelim, and the rest of bobyqb consumes the prelim state, so it could also hold related unexplored-path code.\"},{\"candidate\":\"C12\",\"reason\":\"L2479 builds the thrown exception's message, which ties it directly to the failure but makes it only a reporting artifact.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12387,
+    "output_tokens": 279
+   },
+   "cost_usd": 0.055128,
+   "paid_usd": 0.055128,
+   "latency_s": 3.895
+  },
+  {
+   "sample_index": 4,
+   "seed": 163477088385254317,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "C02": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "C03": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "C04": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "C05": "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "C06": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "C07": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "C08": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "C09": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C10": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "C11": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "C12": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "C13": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "C14": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "C15": "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()",
+    "C16": "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "C17": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "C18": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "C19": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "C20": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#setup(double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer$PathIsExploredException#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#caller(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int,double,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#computeObjectiveValue(double[])",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getEvaluations()",
+    "src/main/java/org/apache/commons/math/linear/ArrayRealVector.java::org.apache.commons.math.linear.ArrayRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#printMethod()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getUpperBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#getLowerBound()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#getGoalType()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/direct/BaseAbstractMultivariateOptimizer.java::org.apache.commons.math.optimization.direct.BaseAbstractMultivariateOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math/optimization/SimpleScalarValueChecker.java::org.apache.commons.math.optimization.SimpleScalarValueChecker#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+     "label": "C18",
+     "reason": "L1752 throws PathIsExploredException in the npt > 2n+1 initialization branch, so this code path is mishandled when extra interpolation points are used and must be edited to fix the bug.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1752
+      ],
+      "in_candidate": [
+       1752
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       1752
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+     "label": "C11",
+     "reason": "L407 calls prelim and later uses its interpolation setup, so it could mishandle state for larger npt.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       407
+      ],
+      "in_candidate": [
+       407
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       407
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqa(double[],double[])",
+     "label": "C01",
+     "reason": "L298-L327 adjust the bounds and the start point before calling bobyqb at L332, which affects the bound differences that prelim relies on.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       298,
+       327,
+       332
+      ],
+      "in_candidate": [
+       298,
+       327,
+       332
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       332
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "baa546d3506d56ddf261e2a43f7c9293960cbd5fe680cf1179f6cd9c0670c085",
+     "cache_hit": false,
+     "cost_usd": 0.054888,
+     "paid_usd": 0.054888,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12387,
+      "output_tokens": 267,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.388,
+     "request_id": "req_011CheGDMdkmQDfNy7tH1zq2",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C18\",\"C11\",\"C01\",\"C17\",\"C12\",\"C04\",\"C03\",\"C09\",\"C06\",\"C20\",\"C13\",\"C02\",\"C05\",\"C19\",\"C07\",\"C08\",\"C14\",\"C10\",\"C16\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C18\",\"reason\":\"L1752 throws PathIsExploredException in the npt > 2n+1 initialization branch, so this code path is mishandled when extra interpolation points are used and must be edited to fix the bug.\"},{\"candidate\":\"C11\",\"reason\":\"L407 calls prelim and later uses its interpolation setup, so it could mishandle state for larger npt.\"},{\"candidate\":\"C01\",\"reason\":\"L298-L327 adjust the bounds and the start point before calling bobyqb at L332, which affects the bound differences that prelim relies on.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12387,
+    "output_tokens": 267
+   },
+   "cost_usd": 0.054888,
+   "paid_usd": 0.054888,
+   "latency_s": 4.388
+  }
+ ],
+ "degradations": [
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#prelim(double[],double[])",
+   "original_lines": 174,
+   "kept_lines": 78
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math/optimization/direct/BOBYQAOptimizer.java::org.apache.commons.math.optimization.direct.BOBYQAOptimizer#bobyqb(double[],double[])",
+   "original_lines": 846,
+   "kept_lines": 85
+  },
+  {
+   "kind": "helpers_omitted_for_budget",
+   "stage": "context"
+  },
+  {
+   "kind": "context_over_budget",
+   "stage": "context",
+   "estimated_tokens": 12050,
+   "token_budget": 12000
+  }
+ ],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 12,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 61935,
+  "output_tokens": 1355,
+  "cost_usd": 0.27484,
+  "paid_usd_this_run": 0.27484,
+  "latency_s": 19.612,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

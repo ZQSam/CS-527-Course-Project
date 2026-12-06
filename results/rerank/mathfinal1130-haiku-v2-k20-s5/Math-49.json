@@ -1,0 +1,1429 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-haiku-v2-k20-s5",
+ "bug_id": "Math-49",
+ "input_sha256": "473b8011e7c6b2ab57df697d60dcc38b08a6d8104cb77d0e761a119ca5faf628",
+ "status": "complete",
+ "created_at": "2026-12-03T05:42:02Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+   "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+   "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()"
+  ],
+  "estimated_tokens": 7000,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": true
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+   "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+   "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+   "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+   "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+   "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+   "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+   "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])": 18.4,
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()": 18.4,
+   "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)": 15.6,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)": 1.0,
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()": 4.2,
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])": 16.2,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)": 2.8,
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)": 10.6,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)": 5.0,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)": 11.2,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()": 10.8,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)": 10.6,
+   "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)": 15.8,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()": 13.8,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)": 12.8,
+   "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)": 19.8,
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)": 4.8,
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)": 5.4,
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)": 6.0,
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()": 6.8
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)": 1.0198039027185568,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)": 0.0,
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])": 1.5999999999999999,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)": 1.16619037896906,
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)": 2.727636339397171,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)": 2.280350850198276,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)": 0.39999999999999997,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()": 1.1661903789690602,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)": 1.2,
+   "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)": 1.1661903789690602,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)": 1.469693845669907,
+   "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)": 0.39999999999999997,
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)": 2.3151673805580453,
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)": 1.7435595774162693,
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)": 1.2649110640673518,
+   "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()": 0.9797958971132712
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.8021,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 2744478298303935837,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "C02": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "C03": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "C04": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "C05": "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "C06": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "C07": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "C08": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "C09": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "C10": "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C11": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "C12": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "C13": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "C14": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "C15": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "C16": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "C17": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "C18": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "C19": "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "C20": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+     "label": "C18",
+     "reason": "L370 creates an iterator over res.entries and L373 calls res.setEntry on that same map inside the loop, so removals from zero-valued updates trigger the modification check at L372.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       370,
+       372,
+       373
+      ],
+      "in_candidate": [
+       370,
+       372,
+       373
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       372
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+     "label": "C15",
+     "reason": "L666-667 calls entries.remove when the new value is default, structurally modifying the map that ebeMultiply is iterating and bumping the count checked by advance.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       666,
+       667
+      ],
+      "in_candidate": [
+       666,
+       667
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+     "label": "C02",
+     "reason": "L563-564 throws the ConcurrentModificationException when referenceCount differs from count, which is the observed failure but reflects a caller that modifies the map during iteration.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       563,
+       564
+      ],
+      "in_candidate": [
+       563,
+       564
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       564
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "c31f41bb2d5d2e80ca985f39bd8c707b408c43985f053580fbbf53a995468eef",
+     "cache_hit": false,
+     "cost_usd": 0.0010585999999999998,
+     "paid_usd": 0.0010585999999999998,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7161,
+      "output_tokens": 685,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.186,
+     "request_id": "req_011CheFuGZfX9De1Bj9jtAnf",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C18\",\"C15\",\"C02\",\"C09\",\"C06\",\"C03\",\"C12\",\"C08\",\"C11\",\"C04\",\"C17\",\"C14\",\"C16\",\"C13\",\"C19\",\"C05\",\"C01\",\"C07\",\"C10\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C18\",\"reason\":\"L370 creates an iterator over res.entries and L373 calls res.setEntry on that same map inside the loop, so removals from zero-valued updates trigger the modification check at L372.\"},{\"candidate\":\"C15\",\"reason\":\"L666-667 calls entries.remove when the new value is default, structurally modifying the map that ebeMultiply is iterating and bumping the count checked by advance.\"},{\"candidate\":\"C02\",\"reason\":\"L563-564 throws the ConcurrentModificationException when referenceCount differs from count, which is the observed failure but reflects a caller that modifies the map during iteration.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7161,
+    "output_tokens": 685
+   },
+   "cost_usd": 0.001059,
+   "paid_usd": 0.001059,
+   "latency_s": 4.186,
+   "prompt_text": "Bug: Math-49 (1 failing test)\n\n## Failing test 1: org.apache.commons.math.linear.SparseRealVectorTest::testConcurrentModification\n### Error and stack trace (filtered)\n```\norg.apache.commons.math.MathRuntimeException$6: map has been modified while iterating\n\tat org.apache.commons.math.MathRuntimeException.createConcurrentModificationException(MathRuntimeException.java:373)\n\tat org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator.advance(OpenIntToDoubleHashMap.java:564)\n\tat org.apache.commons.math.linear.OpenMapRealVector.ebeMultiply(OpenMapRealVector.java:372)\n\tat org.apache.commons.math.linear.OpenMapRealVector.ebeMultiply(OpenMapRealVector.java:33)\n\tat org.apache.commons.math.linear.SparseRealVectorTest.testConcurrentModification(SparseRealVectorTest.java:1021)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  1003 | @Test\n  1004 |     public void testConcurrentModification() {\n  1005 |         final RealVector u = new OpenMapRealVector(3, 1e-6);\n  1006 |         u.setEntry(0, 1);\n  1007 |         u.setEntry(1, 0);\n  1008 |         u.setEntry(2, 2);\n  1009 | \n  1010 |         final RealVector v1 = new OpenMapRealVector(3, 1e-6);\n  1011 |         final double[] v2 = new double[3];\n  1012 |         v1.setEntry(0, 0);\n  1013 |         v2[0] = 0;\n  1014 |         v1.setEntry(1, 3);\n  1015 |         v2[1] = 3;\n  1016 |         v1.setEntry(2, 0);\n  1017 |         v2[2] = 0;\n  1018 | \n  1019 |         RealVector w;\n  1020 | \n>>1021 |         w = u.ebeMultiply(v1);\n  1022 |         w = u.ebeMultiply(v2);\n  1023 | \n  1024 |         w = u.ebeDivide(v1);\n  1025 |         w = u.ebeDivide(v2);\n  1026 |     }\n```\n\n## Helper methods called by the failing test(s)\n```java\n// helper ebeDivide from org.apache.commons.math.linear.SparseRealVectorTest::testConcurrentModification's test class (line 186)\n        public RealVector ebeDivide(RealVector v) {\n            throw unsupported();\n        }\n\n// helper ebeMultiply from org.apache.commons.math.linear.SparseRealVectorTest::testConcurrentModification's test class (line 177)\n        public RealVector ebeMultiply(RealVector v) {\n            throw unsupported();\n        }\n\n// helper setEntry from org.apache.commons.math.linear.SparseRealVectorTest::testConcurrentModification's test class (line 316)\n        public void setEntry(int index, double value) {\n            data[index] = value;\n        }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])\nfile: src/main/java/org/apache/commons/math/MathRuntimeException.java (lines 371-391)\n```java\n  371 | public static ConcurrentModificationException createConcurrentModificationException(final Localizable pattern,\n  372 |                                                                                         final Object ... arguments) {\n>>373 |         return new ConcurrentModificationException() {\n  374 | \n  375 |             /** Serializable version identifier. */\n  376 |             private static final long serialVersionUID = -1878427236170442052L;\n  377 | \n  378 |             /** {@inheritDoc} */\n  379 |             @Override\n  380 |             public String getMessage() {\n  381 |                 return buildMessage(Locale.US, pattern, arguments);\n  382 |             }\n  383 | \n  384 |             /** {@inheritDoc} */\n  385 |             @Override\n  386 |             public String getLocalizedMessage() {\n  387 |                 return buildMessage(Locale.getDefault(), pattern, arguments);\n  388 |             }\n  389 | \n  390 |         };\n  391 |     }\n```\n\n## C02\nmethod: org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()\nfile: src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java (lines 560-582)\n```java\n  560 | public void advance()\n  561 |             throws ConcurrentModificationException, NoSuchElementException {\n  562 | \n  563 |             if (referenceCount != count) {\n>>564 |                 throw MathRuntimeException.createConcurrentModificationException(LocalizedFormats.MAP_MODIFIED_WHILE_ITERATING);\n  565 |             }\n  566 | \n  567 |             // advance on step\n  568 |             current = next;\n  569 | \n  570 |             // prepare next step\n  571 |             try {\n  572 |                 while (states[++next] != FULL) {\n  573 |                     // nothing to do\n  574 |                 }\n  575 |             } catch (ArrayIndexOutOfBoundsException e) {\n  576 |                 next = -2;\n  577 |                 if (current < 0) {\n  578 |                     throw MathRuntimeException.createNoSuchElementException(LocalizedFormats.ITERATOR_EXHAUSTED);\n  579 |                 }\n  580 |             }\n  581 | \n  582 |         }\n```\n\n## C03\nmethod: org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()\nfile: src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java (lines 527-536)\n```java\n  527 | public int key()\n  528 |             throws ConcurrentModificationException, NoSuchElementException {\n  529 |             if (referenceCount != count) {\n  530 |                 throw MathRuntimeException.createConcurrentModificationException(LocalizedFormats.MAP_MODIFIED_WHILE_ITERATING);\n  531 |             }\n  532 |             if (current < 0) {\n  533 |                 throw MathRuntimeException.createNoSuchElementException(LocalizedFormats.ITERATOR_EXHAUSTED);\n  534 |             }\n  535 |             return keys[current];\n  536 |         }\n```\n\n## C04\nmethod: org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)\nfile: src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java (lines 478-481)\n```java\n  478 | public double getEntry(int index) {\n  479 |         checkIndex(index);\n  480 |         return entries.get(index);\n  481 |     }\n```\n\n## C05\nmethod: org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)\nfile: src/main/java/org/apache/commons/math/linear/AbstractRealVector.java (lines 62-67)\n```java\n  62 | protected void checkVectorDimensions(int n) {\n  63 |         int d = getDimension();\n  64 |         if (d != n) {\n  65 |             throw new DimensionMismatchException(d, n);\n  66 |         }\n  67 |     }\n```\n\n## C06\nmethod: org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)\nfile: src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java (lines 352-375)\n```java\n  352 | public double remove(final int key) {\n  353 | \n  354 |         final int hash  = hashOf(key);\n  355 |         int index = hash & mask;\n  356 |         if (containsKey(key, index)) {\n  357 |             return doRemove(index);\n  358 |         }\n  359 | \n  360 |         if (states[index] == FREE) {\n  361 |             return missingEntries;\n  362 |         }\n  363 | \n  364 |         int j = index;\n  365 |         for (int perturb = perturb(hash); states[index] != FREE; perturb >>= PERTURB_SHIFT) {\n  366 |             j = probe(perturb, j);\n  367 |             index = j & mask;\n  368 |             if (containsKey(key, index)) {\n  369 |                 return doRemove(index);\n  370 |             }\n  371 |         }\n  372 | \n  373 |         return missingEntries;\n  374 | \n  375 |     }\n```\n\n## C07\nmethod: org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])\nfile: src/main/java/org/apache/commons/math/MathRuntimeException.java (lines 130-133)\n```java\n  130 | private static String buildMessage(final Locale locale, final Localizable pattern,\n  131 |                                        final Object ... arguments) {\n  132 |         return new MessageFormat(pattern.getLocalizedString(locale), locale).format(arguments);\n  133 |     }\n```\n\n## C08\nmethod: org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)\nfile: src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java (lines 179-183)\n```java\n  179 | public OpenMapRealVector(OpenMapRealVector v) {\n  180 |         virtualSize = v.getDimension();\n  181 |         entries = new OpenIntToDoubleHashMap(v.getEntries());\n  182 |         epsilon = v.epsilon;\n  183 |     }\n```\n\n## C09\nmethod: org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)\nfile: src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java (lines 393-401)\n```java\n  393 | private double doRemove(int index) {\n  394 |         keys[index]   = 0;\n  395 |         states[index] = REMOVED;\n  396 |         final double previous = values[index];\n  397 |         values[index] = missingEntries;\n  398 |         --size;\n  399 |         ++count;\n  400 |         return previous;\n  401 |     }\n```\n\n## C10\nmethod: org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)\nfile: src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java (lines 365-382)\n```java\n  365 | public String getLocalizedString(final Locale locale) {\n  366 |         try {\n  367 |             ResourceBundle bundle =\n  368 |                     ResourceBundle.getBundle(\"META-INF/localization/LocalizedFormats\", locale);\n  369 |             if (bundle.getLocale().getLanguage().equals(locale.getLanguage())) {\n  370 |                 // the value of the resource is the translated format\n  371 |                 return bundle.getString(toString());\n  372 |             }\n  373 | \n  374 |         } catch (MissingResourceException mre) {\n  375 |             // do nothing here\n  376 |         }\n  377 | \n  378 |         // either the locale is not supported or the resource is unknown\n  379 |         // don't translate and fall back to using the source format\n  380 |         return sourceFormat;\n  381 | \n  382 |     }\n```\n\n## C11\nmethod: org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)\nfile: src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java (lines 208-231)\n```java\n  208 | public boolean containsKey(final int key) {\n  209 | \n  210 |         final int hash  = hashOf(key);\n  211 |         int index = hash & mask;\n  212 |         if (containsKey(key, index)) {\n  213 |             return true;\n  214 |         }\n  215 | \n  216 |         if (states[index] == FREE) {\n  217 |             return false;\n  218 |         }\n  219 | \n  220 |         int j = index;\n  221 |         for (int perturb = perturb(hash); states[index] != FREE; perturb >>= PERTURB_SHIFT) {\n  222 |             j = probe(perturb, j);\n  223 |             index = j & mask;\n  224 |             if (containsKey(key, index)) {\n  225 |                 return true;\n  226 |             }\n  227 |         }\n  228 | \n  229 |         return false;\n  230 | \n  231 |     }\n```\n\n## C12\nmethod: org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)\nfile: src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java (lines 133-145)\n```java\n  133 | public OpenIntToDoubleHashMap(final OpenIntToDoubleHashMap source) {\n  134 |         final int length = source.keys.length;\n  135 |         keys = new int[length];\n  136 |         System.arraycopy(source.keys, 0, keys, 0, length);\n  137 |         values = new double[length];\n  138 |         System.arraycopy(source.values, 0, values, 0, length);\n  139 |         states = new byte[length];\n  140 |         System.arraycopy(source.states, 0, states, 0, length);\n  141 |         missingEntries = source.missingEntries;\n  142 |         size  = source.size;\n  143 |         mask  = source.mask;\n  144 |         count = source.count;\n  145 |     }\n```\n\n## C13\nmethod: org.apache.commons.math.linear.OpenMapRealVector#getDimension()\nfile: src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java (lines 421-423)\n```java\n  421 | public int getDimension() {\n  422 |         return virtualSize;\n  423 |     }\n```\n\n## C14\nmethod: org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)\nfile: src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java (lines 74-78)\n```java\n  74 | public OpenMapRealVector(int dimension, double epsilon) {\n  75 |         virtualSize = dimension;\n  76 |         entries = new OpenIntToDoubleHashMap(0.0);\n  77 |         this.epsilon = epsilon;\n  78 |     }\n```\n\n## C15\nmethod: org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)\nfile: src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java (lines 662-669)\n```java\n  662 | public void setEntry(int index, double value) {\n  663 |         checkIndex(index);\n  664 |         if (!isDefaultValue(value)) {\n  665 |             entries.put(index, value);\n  666 |         } else if (entries.containsKey(index)) {\n  667 |             entries.remove(index);\n  668 |         }\n  669 |     }\n```\n\n## C16\nmethod: org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)\nfile: src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java (lines 219-221)\n```java\n  219 | protected boolean isDefaultValue(double value) {\n  220 |         return FastMath.abs(value) < epsilon;\n  221 |     }\n```\n\n## C17\nmethod: org.apache.commons.math.linear.OpenMapRealVector#getEntries()\nfile: src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java (lines 207-209)\n```java\n  207 | private OpenIntToDoubleHashMap getEntries() {\n  208 |         return entries;\n  209 |     }\n```\n\n## C18\nmethod: org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)\nfile: src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java (lines 367-376)\n```java\n  367 | public OpenMapRealVector ebeMultiply(RealVector v) {\n  368 |         checkVectorDimensions(v.getDimension());\n  369 |         OpenMapRealVector res = new OpenMapRealVector(this);\n  370 |         Iterator iter = res.entries.iterator();\n  371 |         while (iter.hasNext()) {\n>>372 |             iter.advance();\n  373 |             res.setEntry(iter.key(), iter.value() * v.getEntry(iter.key()));\n  374 |         }\n  375 |         return res;\n  376 |     }\n```\n\n## C19\nmethod: org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)\nfile: src/main/java/org/apache/commons/math/linear/AbstractRealVector.java (lines 75-81)\n```java\n  75 | protected void checkIndex(final int index) {\n  76 |         if (index < 0 ||\n  77 |             index >= getDimension()) {\n  78 |             throw new OutOfRangeException(LocalizedFormats.INDEX,\n  79 |                                           index, 0, getDimension() - 1);\n  80 |         }\n  81 |     }\n```\n\n## C20\nmethod: org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()\nfile: src/main/java/org/apache/commons/math/MathRuntimeException.java (lines 385-388)\n```java\n  385 | @Override\n  386 |             public String getLocalizedMessage() {\n  387 |                 return buildMessage(Locale.getDefault(), pattern, arguments);\n  388 |             }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 8741516860349981489,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "C02": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "C03": "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "C04": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "C05": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "C06": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "C07": "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "C08": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "C09": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "C10": "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C11": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "C12": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "C13": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "C14": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "C15": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "C16": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "C17": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "C18": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "C19": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "C20": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+     "label": "C17",
+     "reason": "L372-373 calls setEntry on the same map (res) being iterated, and setEntry with a zero product removes entries, so the iterator's reference count goes stale and advance throws.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       372,
+       373
+      ],
+      "in_candidate": [
+       372,
+       373
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       372
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+     "label": "C15",
+     "reason": "L664-667 removes an entry via entries.remove when the value is default, which modifies the map and bumps its count while the caller is iterating over it.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       664,
+       667
+      ],
+      "in_candidate": [
+       664,
+       667
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+     "label": "C05",
+     "reason": "L398-399 increments the modification count on every removal, which is what makes the outstanding iterator in ebeMultiply detect a concurrent modification.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       398,
+       399
+      ],
+      "in_candidate": [
+       398,
+       399
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "7e9f7e7e8a8c367b89020d6b247dd737de292727ab9a6653fc4ce830f800d8bc",
+     "cache_hit": false,
+     "cost_usd": 0.0010611,
+     "paid_usd": 0.0010611,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7161,
+      "output_tokens": 690,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.09,
+     "request_id": "req_011CheFuaVfesPRDVMMhZjjs",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C17\",\"C15\",\"C05\",\"C19\",\"C11\",\"C16\",\"C18\",\"C04\",\"C09\",\"C02\",\"C13\",\"C14\",\"C06\",\"C12\",\"C03\",\"C07\",\"C20\",\"C01\",\"C08\",\"C10\"],\"top3_reasons\":[{\"candidate\":\"C17\",\"reason\":\"L372-373 calls setEntry on the same map (res) being iterated, and setEntry with a zero product removes entries, so the iterator's reference count goes stale and advance throws.\"},{\"candidate\":\"C15\",\"reason\":\"L664-667 removes an entry via entries.remove when the value is default, which modifies the map and bumps its count while the caller is iterating over it.\"},{\"candidate\":\"C05\",\"reason\":\"L398-399 increments the modification count on every removal, which is what makes the outstanding iterator in ebeMultiply detect a concurrent modification.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7161,
+    "output_tokens": 690
+   },
+   "cost_usd": 0.001061,
+   "paid_usd": 0.001061,
+   "latency_s": 4.09
+  },
+  {
+   "sample_index": 2,
+   "seed": 11510518117354785919,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "C02": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "C03": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "C04": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "C05": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "C06": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "C07": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "C08": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "C09": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "C10": "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C11": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "C12": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "C13": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "C14": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "C15": "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "C16": "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "C17": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "C18": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "C19": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "C20": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+     "label": "C08",
+     "reason": "L370 iterates over res.entries, the copy being mutated, while L373 calls res.setEntry, which changes the map and triggers the concurrent-modification check at L372; it should iterate over this.entries.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       370,
+       372,
+       373
+      ],
+      "in_candidate": [
+       370,
+       372,
+       373
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       372
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+     "label": "C12",
+     "reason": "L181 builds the copied map via the copy constructor, which is the source of the shared count state that the iterator later compares against.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       181
+      ],
+      "in_candidate": [
+       181
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+     "label": "C20",
+     "reason": "L144 copies the modification count from the source map, so the copy starts with a count that makes iterator checks fail after any mutation.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       144
+      ],
+      "in_candidate": [
+       144
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "f71d7cc65a34e2468b0c92c9591b4823eed1e304ab3acb759c6438a475d8771e",
+     "cache_hit": false,
+     "cost_usd": 0.0009991,
+     "paid_usd": 0.0009991,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7161,
+      "output_tokens": 566,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.069,
+     "request_id": "req_011CheFut56Mna47Y8j3E3b9",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C08\",\"C12\",\"C20\",\"C09\",\"C19\",\"C02\",\"C14\",\"C17\",\"C07\",\"C06\",\"C11\",\"C18\",\"C05\",\"C03\",\"C04\",\"C13\",\"C16\",\"C15\",\"C01\",\"C10\"],\"top3_reasons\":[{\"candidate\":\"C08\",\"reason\":\"L370 iterates over res.entries, the copy being mutated, while L373 calls res.setEntry, which changes the map and triggers the concurrent-modification check at L372; it should iterate over this.entries.\"},{\"candidate\":\"C12\",\"reason\":\"L181 builds the copied map via the copy constructor, which is the source of the shared count state that the iterator later compares against.\"},{\"candidate\":\"C20\",\"reason\":\"L144 copies the modification count from the source map, so the copy starts with a count that makes iterator checks fail after any mutation.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7161,
+    "output_tokens": 566
+   },
+   "cost_usd": 0.000999,
+   "paid_usd": 0.000999,
+   "latency_s": 3.069
+  },
+  {
+   "sample_index": 3,
+   "seed": 12228155638553210467,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "C02": "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "C03": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "C04": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "C05": "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "C06": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "C07": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "C08": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "C09": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "C10": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "C11": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "C12": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "C13": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "C14": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "C15": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "C16": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "C17": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "C18": "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C19": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "C20": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+     "label": "C01",
+     "reason": "L369 copies the vector into res and L371-L373 iterate res.entries while calling res.setEntry, which can remove entries and bump the map's modification count, so the iterator's concurrent-modification check at L372 fires.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       369,
+       371,
+       372,
+       373
+      ],
+      "in_candidate": [
+       369,
+       371,
+       372,
+       373
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       372
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+     "label": "C09",
+     "reason": "L664-L667 removes entries from the map when the value is default, which increments the modification count and is the mutation that invalidates an active iterator over the same map.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       664,
+       667
+      ],
+      "in_candidate": [
+       664,
+       667
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+     "label": "C03",
+     "reason": "L181 copies the source map including its modification count via the copy constructor, so the new map's count state determines whether iterators created on res are considered stale.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       181
+      ],
+      "in_candidate": [
+       181
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "b7ffb1170ecdf2e4a6b766b67e9f263cbe0581c2c169f2ab62301184546c7f0e",
+     "cache_hit": false,
+     "cost_usd": 0.0010146,
+     "paid_usd": 0.0010146,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7161,
+      "output_tokens": 597,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.26,
+     "request_id": "req_011CheFv7BPktDKHNvAETPoh",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C01\",\"C09\",\"C03\",\"C15\",\"C17\",\"C12\",\"C14\",\"C07\",\"C08\",\"C16\",\"C13\",\"C20\",\"C04\",\"C02\",\"C05\",\"C06\",\"C10\",\"C19\",\"C11\",\"C18\"],\"top3_reasons\":[{\"candidate\":\"C01\",\"reason\":\"L369 copies the vector into res and L371-L373 iterate res.entries while calling res.setEntry, which can remove entries and bump the map's modification count, so the iterator's concurrent-modification check at L372 fires.\"},{\"candidate\":\"C09\",\"reason\":\"L664-L667 removes entries from the map when the value is default, which increments the modification count and is the mutation that invalidates an active iterator over the same map.\"},{\"candidate\":\"C03\",\"reason\":\"L181 copies the source map including its modification count via the copy constructor, so the new map's count state determines whether iterators created on res are considered stale.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7161,
+    "output_tokens": 597
+   },
+   "cost_usd": 0.001015,
+   "paid_usd": 0.001015,
+   "latency_s": 3.26
+  },
+  {
+   "sample_index": 4,
+   "seed": 1651846799054214392,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "C02": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "C03": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "C04": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "C05": "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "C06": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "C07": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "C08": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "C09": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "C10": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "C11": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "C12": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "C13": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "C14": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "C15": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "C16": "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "C17": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "C18": "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "C19": "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C20": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#advance()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(OpenMapRealVector)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#doRemove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#remove(int)",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap$Iterator#key()",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntries()",
+    "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#containsKey(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#<init>(int,double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getEntry(int)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#isDefaultValue(double)",
+    "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#getDimension()",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkIndex(int)",
+    "src/main/java/org/apache/commons/math/linear/AbstractRealVector.java::org.apache.commons.math.linear.AbstractRealVector#checkVectorDimensions(int)",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#createConcurrentModificationException(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException#buildMessage(Locale,Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathRuntimeException.java::org.apache.commons.math.MathRuntimeException$anonymous@373:16#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math/exception/util/LocalizedFormats.java::org.apache.commons.math.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#ebeMultiply(RealVector)",
+     "label": "C12",
+     "reason": "L370 creates an iterator over res.entries and L373 calls res.setEntry inside the loop, which can remove entries (changing count) while iterating, triggering the ConcurrentModification at L372.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       370,
+       372,
+       373
+      ],
+      "in_candidate": [
+       370,
+       372,
+       373
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       372
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/util/OpenIntToDoubleHashMap.java::org.apache.commons.math.util.OpenIntToDoubleHashMap#<init>(OpenIntToDoubleHashMap)",
+     "label": "C17",
+     "reason": "L144 copies source.count into the new map, so the copy's modification counter stays out of sync with the iterator's reference count, making the fresh copy's iteration fragile.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       144
+      ],
+      "in_candidate": [
+       144
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/linear/OpenMapRealVector.java::org.apache.commons.math.linear.OpenMapRealVector#setEntry(int,double)",
+     "label": "C13",
+     "reason": "L667 calls entries.remove for zero-valued entries during setEntry, which increments the map's count and is the operation that invalidates the active iterator in C12.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       667
+      ],
+      "in_candidate": [
+       667
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "04241d937908c72c36f1d507481c91f6827c22a110288f3f3e94861923deb079",
+     "cache_hit": false,
+     "cost_usd": 0.0010876,
+     "paid_usd": 0.0010876,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7161,
+      "output_tokens": 743,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.977,
+     "request_id": "req_011CheFvMAkwcr25wTyCMzUf",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C12\",\"C17\",\"C13\",\"C09\",\"C10\",\"C20\",\"C08\",\"C14\",\"C03\",\"C15\",\"C06\",\"C07\",\"C01\",\"C02\",\"C05\",\"C16\",\"C04\",\"C11\",\"C18\",\"C19\"],\"top3_reasons\":[{\"candidate\":\"C12\",\"reason\":\"L370 creates an iterator over res.entries and L373 calls res.setEntry inside the loop, which can remove entries (changing count) while iterating, triggering the ConcurrentModification at L372.\"},{\"candidate\":\"C17\",\"reason\":\"L144 copies source.count into the new map, so the copy's modification counter stays out of sync with the iterator's reference count, making the fresh copy's iteration fragile.\"},{\"candidate\":\"C13\",\"reason\":\"L667 calls entries.remove for zero-valued entries during setEntry, which increments the map's count and is the operation that invalidates the active iterator in C12.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7161,
+    "output_tokens": 743
+   },
+   "cost_usd": 0.001088,
+   "paid_usd": 0.001088,
+   "latency_s": 3.977
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 6,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 35805,
+  "output_tokens": 3281,
+  "cost_usd": 0.005222,
+  "paid_usd_this_run": 0.005222,
+  "latency_s": 18.582,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

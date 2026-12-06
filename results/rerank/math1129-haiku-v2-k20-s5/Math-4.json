@@ -1,0 +1,1443 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "math1129-haiku-v2-k20-s5",
+ "bug_id": "Math-4",
+ "input_sha256": "541beed4db9f7621e22a775a2bfc61a25d7039b67df7d5727f271500341a4fb2",
+ "status": "complete",
+ "created_at": "2026-12-03T05:24:07Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)"
+  ],
+  "estimated_tokens": 6891,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)": 10.6,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)": 2.4,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)": 2.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)": 5.6,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)": 3.6,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)": 5.0,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)": 8.6,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)": 8.4,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)": 4.6,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)": 7.4,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)": 13.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)": 13.4,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)": 9.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)": 18.4,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()": 17.2,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)": 16.8,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)": 11.8,
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)": 19.4,
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)": 16.6,
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)": 15.8
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)": 1.019803902718557,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)": 2.3323807579381204,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)": 0.6324555320336759,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)": 3.7735924528226414,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)": 1.7435595774162693,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)": 2.244994432064365,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)": 1.9390719429665315,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)": 1.0198039027185568,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)": 2.85657137141714,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)": 1.5999999999999999,
+   "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)": 1.5999999999999999,
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)": 1.2000000000000002,
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)": 2.0591260281974,
+   "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)": 1.7204650534085253
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.7284,
+   "top1_agreement": 0.4,
+   "top1_mode": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 17963842262674402426,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "C03": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "C06": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "C09": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "C13": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "C15": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "C18": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+     "label": "C07",
+     "reason": "L56 builds the 2D SubLine's Line and interval set from start and end; for parallel/degenerate input the resulting line and remaining region can be inconsistent, which feeds the null toSubSpace path in the failing test.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       56
+      ],
+      "in_candidate": [
+       56
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+     "label": "C04",
+     "reason": "L117-L120 calls line1.intersection(line2), which returns null for parallel lines, and then passes that null v2D to line1.toSubSpace without a null check, causing the NullPointerException.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       117,
+       120
+      ],
+      "in_candidate": [
+       117,
+       120
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       120
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+     "label": "C15",
+     "reason": "L139-L141 uses line.toSubSpace on start and end to build the interval set, so a faulty line construction here would propagate into the subline's remaining region used at L120.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       120,
+       139,
+       141
+      ],
+      "in_candidate": [
+       139,
+       141
+      ],
+      "outside_candidate": [
+       120
+      ],
+      "sibling_candidate": [
+       120
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "de56d38701e13ebb2696b2876831a93370ac1e845dcd5b2496b307d2f4810da1",
+     "cache_hit": false,
+     "cost_usd": 0.0008936,
+     "paid_usd": 0.0008936,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7361,
+      "output_tokens": 315,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.326,
+     "request_id": "req_011CheEY8gwKmuU9EonXvnmo",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C07\",\"C04\",\"C15\",\"C13\",\"C03\",\"C18\",\"C08\",\"C05\",\"C11\",\"C12\",\"C17\",\"C19\",\"C10\",\"C16\",\"C02\",\"C06\",\"C09\",\"C14\",\"C20\",\"C01\"],\"top3_reasons\":[{\"candidate\":\"C07\",\"reason\":\"L56 builds the 2D SubLine's Line and interval set from start and end; for parallel/degenerate input the resulting line and remaining region can be inconsistent, which feeds the null toSubSpace path in the failing test.\"},{\"candidate\":\"C04\",\"reason\":\"L117-L120 calls line1.intersection(line2), which returns null for parallel lines, and then passes that null v2D to line1.toSubSpace without a null check, causing the NullPointerException.\"},{\"candidate\":\"C15\",\"reason\":\"L139-L141 uses line.toSubSpace on start and end to build the interval set, so a faulty line construction here would propagate into the subline's remaining region used at L120.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7361,
+    "output_tokens": 315
+   },
+   "cost_usd": 0.000894,
+   "paid_usd": 0.000894,
+   "latency_s": 2.326,
+   "prompt_text": "Bug: Math-4 (2 failing tests)\n\n## Failing test 1: org.apache.commons.math3.geometry.euclidean.threed.SubLineTest::testIntersectionNotIntersecting\n### Error and stack trace (filtered)\n```\njava.lang.NullPointerException\n\tat org.apache.commons.math3.geometry.euclidean.threed.Line.getAbscissa(Line.java:114)\n\tat org.apache.commons.math3.geometry.euclidean.threed.Line.toSubSpace(Line.java:129)\n\tat org.apache.commons.math3.geometry.euclidean.threed.SubLine.intersection(SubLine.java:116)\n\tat org.apache.commons.math3.geometry.euclidean.threed.SubLineTest.testIntersectionNotIntersecting(SubLineTest.java:160)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  156 | @Test\n  157 |     public void testIntersectionNotIntersecting() throws MathIllegalArgumentException {\n  158 |         SubLine sub1 = new SubLine(new Vector3D(1, 1, 1), new Vector3D(1.5, 1, 1));\n  159 |         SubLine sub2 = new SubLine(new Vector3D(2, 3, 0), new Vector3D(2, 3, 0.5));\n>>160 |         Assert.assertNull(sub1.intersection(sub2, true));\n  161 |         Assert.assertNull(sub1.intersection(sub2, false));\n  162 |     }\n```\n\n## Failing test 2: org.apache.commons.math3.geometry.euclidean.twod.SubLineTest::testIntersectionParallel\n### Error and stack trace (filtered)\n```\njava.lang.NullPointerException\n\tat org.apache.commons.math3.geometry.euclidean.twod.Line.toSubSpace(Line.java:182)\n\tat org.apache.commons.math3.geometry.euclidean.twod.SubLine.intersection(SubLine.java:120)\n\tat org.apache.commons.math3.geometry.euclidean.twod.SubLineTest.testIntersectionParallel(SubLineTest.java:151)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  147 | @Test\n  148 |     public void testIntersectionParallel() {\n  149 |         final SubLine sub1 = new SubLine(new Vector2D(0, 1), new Vector2D(0, 2));\n  150 |         final SubLine sub2 = new SubLine(new Vector2D(66, 3), new Vector2D(66, 4));\n>>151 |         Assert.assertNull(sub1.intersection(sub2, true));\n  152 |         Assert.assertNull(sub1.intersection(sub2, false));\n  153 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)\nfile: src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java (lines 114-123)\n```java\n  114 | public BSPTree(final SubHyperplane<S> cut, final BSPTree<S> plus, final BSPTree<S> minus,\n  115 |                    final Object attribute) {\n  116 |         this.cut       = cut;\n  117 |         this.plus      = plus;\n  118 |         this.minus     = minus;\n  119 |         this.parent    = null;\n  120 |         this.attribute = attribute;\n  121 |         plus.parent    = this;\n  122 |         minus.parent   = this;\n  123 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java (lines 37-40)\n```java\n  37 | public SubOrientedPoint(final Hyperplane<Euclidean1D> hyperplane,\n  38 |                             final Region<Euclidean1D> remainingRegion) {\n  39 |         super(hyperplane, remainingRegion);\n  40 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java (lines 128-130)\n```java\n  128 | public Vector1D toSubSpace(final Vector<Euclidean3D> point) {\n>>129 |         return new Vector1D(getAbscissa((Vector3D) point));\n  130 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java (lines 110-131)\n```java\n  110 | public Vector2D intersection(final SubLine subLine, final boolean includeEndPoints) {\n  111 | \n  112 |         // retrieve the underlying lines\n  113 |         Line line1 = (Line) getHyperplane();\n  114 |         Line line2 = (Line) subLine.getHyperplane();\n  115 | \n  116 |         // compute the intersection on infinite line\n  117 |         Vector2D v2D = line1.intersection(line2);\n  118 | \n  119 |         // check location of point with respect to first sub-line\n>>120 |         Location loc1 = getRemainingRegion().checkPoint(line1.toSubSpace(v2D));\n  121 | \n  122 |         // check location of point with respect to second sub-line\n  123 |         Location loc2 = subLine.getRemainingRegion().checkPoint(line2.toSubSpace(v2D));\n  124 | \n  125 |         if (includeEndPoints) {\n  126 |             return ((loc1 != Location.OUTSIDE) && (loc2 != Location.OUTSIDE)) ? v2D : null;\n  127 |         } else {\n  128 |             return ((loc1 == Location.INSIDE) && (loc2 == Location.INSIDE)) ? v2D : null;\n  129 |         }\n  130 | \n  131 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java (lines 215-218)\n```java\n  215 | public Vector3D intersection(final Line line) {\n  216 |         final Vector3D closest = closestPoint(line);\n  217 |         return line.contains(closest) ? closest : null;\n  218 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java (lines 42-45)\n```java\n  42 | public OrientedPoint(final Vector1D location, final boolean direct) {\n  43 |         this.location = location;\n  44 |         this.direct   = direct;\n  45 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java (lines 55-57)\n```java\n  55 | public SubLine(final Vector2D start, final Vector2D end) {\n  56 |         super(new Line(start, end), buildIntervalSet(start, end));\n  57 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java (lines 193-208)\n```java\n  193 | public Vector3D closestPoint(final Line line) {\n  194 | \n  195 |         final double cos = direction.dotProduct(line.direction);\n  196 |         final double n = 1 - cos * cos;\n  197 |         if (n < Precision.EPSILON) {\n  198 |             // the lines are parallel\n  199 |             return zero;\n  200 |         }\n  201 | \n  202 |         final Vector3D delta0 = line.zero.subtract(zero);\n  203 |         final double a        = delta0.dotProduct(direction);\n  204 |         final double b        = delta0.dotProduct(line.direction);\n  205 | \n  206 |         return new Vector3D(1, zero, (a - b * cos) / n, direction);\n  207 | \n  208 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java (lines 73-75)\n```java\n  73 | public SubOrientedPoint wholeHyperplane() {\n  74 |         return new SubOrientedPoint(this, null);\n  75 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java (lines 93-128)\n```java\n   93 | private static BSPTree<Euclidean1D> buildTree(final double lower, final double upper) {\n   94 |         if (Double.isInfinite(lower) && (lower < 0)) {\n   95 |             if (Double.isInfinite(upper) && (upper > 0)) {\n   96 |                 // the tree must cover the whole real line\n   97 |                 return new BSPTree<Euclidean1D>(Boolean.TRUE);\n   98 |             }\n   99 |             // the tree must be open on the negative infinity side\n  100 |             final SubHyperplane<Euclidean1D> upperCut =\n  101 |                 new OrientedPoint(new Vector1D(upper), true).wholeHyperplane();\n  102 |             return new BSPTree<Euclidean1D>(upperCut,\n  103 |                                new BSPTree<Euclidean1D>(Boolean.FALSE),\n  104 |                                new BSPTree<Euclidean1D>(Boolean.TRUE),\n  105 |                                null);\n  106 |         }\n  107 |         final SubHyperplane<Euclidean1D> lowerCut =\n  108 |             new OrientedPoint(new Vector1D(lower), false).wholeHyperplane();\n  109 |         if (Double.isInfinite(upper) && (upper > 0)) {\n  110 |             // the tree must be open on the positive infinity side\n  111 |             return new BSPTree<Euclidean1D>(lowerCut,\n  112 |                                             new BSPTree<Euclidean1D>(Boolean.FALSE),\n  113 |                                             new BSPTree<Euclidean1D>(Boolean.TRUE),\n  114 |                                             null);\n  115 |         }\n  116 | \n  117 |         // the tree must be bounded on the two sides\n  118 |         final SubHyperplane<Euclidean1D> upperCut =\n  119 |             new OrientedPoint(new Vector1D(upper), true).wholeHyperplane();\n  120 |         return new BSPTree<Euclidean1D>(lowerCut,\n  121 |                                         new BSPTree<Euclidean1D>(Boolean.FALSE),\n  122 |                                         new BSPTree<Euclidean1D>(upperCut,\n  123 |                                                                  new BSPTree<Euclidean1D>(Boolean.FALSE),\n  124 |                                                                  new BSPTree<Euclidean1D>(Boolean.TRUE),\n  125 |                                                                  null),\n  126 |                                         null);\n  127 | \n  128 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java (lines 44-47)\n```java\n  44 | public SubLine(final Line line, final IntervalsSet remainingRegion) {\n  45 |         this.line            = line;\n  46 |         this.remainingRegion = remainingRegion;\n  47 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java (lines 54-57)\n```java\n  54 | public SubLine(final Vector3D start, final Vector3D end)\n  55 |         throws MathIllegalArgumentException {\n  56 |         this(new Line(start, end), buildIntervalSet(start, end));\n  57 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java (lines 110-127)\n```java\n  110 | public Vector3D intersection(final SubLine subLine, final boolean includeEndPoints) {\n  111 | \n  112 |         // compute the intersection on infinite line\n  113 |         Vector3D v1D = line.intersection(subLine.line);\n  114 | \n  115 |         // check location of point with respect to first sub-line\n>>116 |         Location loc1 = remainingRegion.checkPoint(line.toSubSpace(v1D));\n  117 | \n  118 |         // check location of point with respect to second sub-line\n  119 |         Location loc2 = subLine.remainingRegion.checkPoint(subLine.line.toSubSpace(v1D));\n  120 | \n  121 |         if (includeEndPoints) {\n  122 |             return ((loc1 != Location.OUTSIDE) && (loc2 != Location.OUTSIDE)) ? v1D : null;\n  123 |         } else {\n  124 |             return ((loc1 == Location.INSIDE) && (loc2 == Location.INSIDE)) ? v1D : null;\n  125 |         }\n  126 | \n  127 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)\nfile: src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java (lines 49-53)\n```java\n  49 | protected AbstractSubHyperplane(final Hyperplane<S> hyperplane,\n  50 |                                     final Region<T> remainingRegion) {\n  51 |         this.hyperplane      = hyperplane;\n  52 |         this.remainingRegion = remainingRegion;\n  53 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java (lines 138-142)\n```java\n  138 | private static IntervalsSet buildIntervalSet(final Vector2D start, final Vector2D end) {\n  139 |         final Line line = new Line(start, end);\n  140 |         return new IntervalsSet(line.toSubSpace(start).getX(),\n  141 |                                 line.toSubSpace(end).getX());\n  142 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java (lines 155-157)\n```java\n  155 | public boolean contains(final Vector3D p) {\n  156 |         return distance(p) < 1.0e-10;\n  157 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java (lines 135-140)\n```java\n  135 | private static IntervalsSet buildIntervalSet(final Vector3D start, final Vector3D end)\n  136 |         throws MathIllegalArgumentException {\n  137 |         final Line line = new Line(start, end);\n  138 |         return new IntervalsSet(line.toSubSpace(start).getX(),\n  139 |                                 line.toSubSpace(end).getX());\n  140 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java (lines 113-115)\n```java\n  113 | public double getAbscissa(final Vector3D point) {\n>>114 |         return point.subtract(zero).dotProduct(direction);\n  115 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)\nfile: src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java (lines 46-48)\n```java\n  46 | public IntervalsSet(final double lower, final double upper) {\n  47 |         super(buildTree(lower, upper));\n  48 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)\nfile: src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java (lines 67-69)\n```java\n  67 | protected AbstractRegion(final BSPTree<S> tree) {\n  68 |         this.tree = tree;\n  69 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 3781725643845376643,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "C03": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "C06": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "C09": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "C13": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "C15": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "C18": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+     "label": "C11",
+     "reason": "L117 can yield null for parallel lines, and L120 passes that null straight into line1.toSubSpace(v2D) with no null check, which is the NPE seen in the 2D test.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       117,
+       120
+      ],
+      "in_candidate": [
+       117,
+       120
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       120
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+     "label": "C19",
+     "reason": "L113 can return null for parallel or non-intersecting lines, and L116 and L119 call toSubSpace on that result without a null guard, matching the 3D NPE path.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       113,
+       116,
+       119
+      ],
+      "in_candidate": [
+       113,
+       116,
+       119
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       116
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+     "label": "C17",
+     "reason": "L217 returns null when the closest point is not on the other line, so callers such as SubLine.intersection receive null and must handle it.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       217
+      ],
+      "in_candidate": [
+       217
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "678161cc4a98d6bdc8a6d7b08052b68ee71ea9994977023f79a87c7966719372",
+     "cache_hit": false,
+     "cost_usd": 0.0010815999999999998,
+     "paid_usd": 0.0010815999999999998,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7361,
+      "output_tokens": 691,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.761,
+     "request_id": "req_011CheEYJhwgaerVtggLAQ5i",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C11\",\"C19\",\"C17\",\"C13\",\"C18\",\"C04\",\"C14\",\"C03\",\"C07\",\"C20\",\"C02\",\"C06\",\"C01\",\"C15\",\"C16\",\"C08\",\"C09\",\"C10\",\"C12\",\"C05\"],\"top3_reasons\":[{\"candidate\":\"C11\",\"reason\":\"L117 can yield null for parallel lines, and L120 passes that null straight into line1.toSubSpace(v2D) with no null check, which is the NPE seen in the 2D test.\"},{\"candidate\":\"C19\",\"reason\":\"L113 can return null for parallel or non-intersecting lines, and L116 and L119 call toSubSpace on that result without a null guard, matching the 3D NPE path.\"},{\"candidate\":\"C17\",\"reason\":\"L217 returns null when the closest point is not on the other line, so callers such as SubLine.intersection receive null and must handle it.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7361,
+    "output_tokens": 691
+   },
+   "cost_usd": 0.001082,
+   "paid_usd": 0.001082,
+   "latency_s": 3.761
+  },
+  {
+   "sample_index": 2,
+   "seed": 14686466111560664201,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "C03": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "C06": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "C09": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "C13": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "C15": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "C18": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+     "label": "C04",
+     "reason": "L117 can return null for parallel lines and L120 passes that null straight into line1.toSubSpace(v2D) with no null check, which matches the 2D NPE at Line.toSubSpace.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       117,
+       120
+      ],
+      "in_candidate": [
+       117,
+       120
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       120
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+     "label": "C10",
+     "reason": "L113 can return null for parallel or non-intersecting lines, and L116 and L119 call toSubSpace on that null without a guard, producing the 3D NPE seen in the test.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       113,
+       116,
+       119
+      ],
+      "in_candidate": [
+       113,
+       116,
+       119
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       116
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+     "label": "C05",
+     "reason": "L217 returns null when the closest point is not on the other line, so this is the source of the null value that the callers fail to handle.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       217
+      ],
+      "in_candidate": [
+       217
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "cd6b86e163d6985268ecdca3c7d83b1b6de9afd04307a780d469611e91da269f",
+     "cache_hit": false,
+     "cost_usd": 0.0010835999999999999,
+     "paid_usd": 0.0010835999999999999,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7361,
+      "output_tokens": 695,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.174,
+     "request_id": "req_011CheEYakLtnMfHXp8tk33r",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C04\",\"C10\",\"C05\",\"C20\",\"C12\",\"C03\",\"C01\",\"C16\",\"C09\",\"C19\",\"C02\",\"C06\",\"C18\",\"C17\",\"C07\",\"C15\",\"C11\",\"C14\",\"C13\",\"C08\"],\"top3_reasons\":[{\"candidate\":\"C04\",\"reason\":\"L117 can return null for parallel lines and L120 passes that null straight into line1.toSubSpace(v2D) with no null check, which matches the 2D NPE at Line.toSubSpace.\"},{\"candidate\":\"C10\",\"reason\":\"L113 can return null for parallel or non-intersecting lines, and L116 and L119 call toSubSpace on that null without a guard, producing the 3D NPE seen in the test.\"},{\"candidate\":\"C05\",\"reason\":\"L217 returns null when the closest point is not on the other line, so this is the source of the null value that the callers fail to handle.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7361,
+    "output_tokens": 695
+   },
+   "cost_usd": 0.001084,
+   "paid_usd": 0.001084,
+   "latency_s": 4.174
+  },
+  {
+   "sample_index": 3,
+   "seed": 12081053863488241091,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "C03": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "C06": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "C09": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "C13": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "C15": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "C18": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+     "label": "C15",
+     "reason": "L113 takes the possibly-null result of line.intersection and passes it to toSubSpace at L116 with no null check, which causes the NPE for non-intersecting lines.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       113,
+       116
+      ],
+      "in_candidate": [
+       113,
+       116
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       116
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+     "label": "C20",
+     "reason": "L117 can produce a null v2D for parallel lines, and L120 and L123 pass it straight into toSubSpace without a null guard, which causes the NPE in the 2D parallel test.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       117,
+       120,
+       123
+      ],
+      "in_candidate": [
+       117,
+       120,
+       123
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       120
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+     "label": "C03",
+     "reason": "L217 returns null when the closest point is not on the other line, and that null is what the callers in C15 and C20 then dereference.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       217
+      ],
+      "in_candidate": [
+       217
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "38b9706d20548462bc5b600da57edd527e69dad337e821a4c1bfa2dc018354a6",
+     "cache_hit": false,
+     "cost_usd": 0.0011541,
+     "paid_usd": 0.0011541,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7361,
+      "output_tokens": 836,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.765,
+     "request_id": "req_011CheEYtc8iLKx39KWDZBUv",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C15\",\"C20\",\"C03\",\"C05\",\"C08\",\"C18\",\"C13\",\"C12\",\"C11\",\"C14\",\"C16\",\"C10\",\"C07\",\"C04\",\"C06\",\"C19\",\"C17\",\"C09\",\"C02\",\"C01\"],\"top3_reasons\":[{\"candidate\":\"C15\",\"reason\":\"L113 takes the possibly-null result of line.intersection and passes it to toSubSpace at L116 with no null check, which causes the NPE for non-intersecting lines.\"},{\"candidate\":\"C20\",\"reason\":\"L117 can produce a null v2D for parallel lines, and L120 and L123 pass it straight into toSubSpace without a null guard, which causes the NPE in the 2D parallel test.\"},{\"candidate\":\"C03\",\"reason\":\"L217 returns null when the closest point is not on the other line, and that null is what the callers in C15 and C20 then dereference.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7361,
+    "output_tokens": 836
+   },
+   "cost_usd": 0.001154,
+   "paid_usd": 0.001154,
+   "latency_s": 4.765
+  },
+  {
+   "sample_index": 4,
+   "seed": 4793941773776895189,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "C02": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "C03": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "C04": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "C05": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "C06": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "C07": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "C08": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "C09": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "C10": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "C11": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "C12": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "C13": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "C14": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "C15": "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)",
+    "C16": "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "C17": "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "C18": "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "C19": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "C20": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#intersection(SubLine,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#getAbscissa(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#toSubSpace(Vector)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#buildIntervalSet(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#buildIntervalSet(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/twod/SubLine.java::org.apache.commons.math3.geometry.euclidean.twod.SubLine#<init>(Vector2D,Vector2D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Vector3D,Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#contains(Vector3D)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#<init>(Line,IntervalsSet)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractSubHyperplane.java::org.apache.commons.math3.geometry.partitioning.AbstractSubHyperplane#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/AbstractRegion.java::org.apache.commons.math3.geometry.partitioning.AbstractRegion#<init>(BSPTree)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/IntervalsSet.java::org.apache.commons.math3.geometry.euclidean.oned.IntervalsSet#buildTree(double,double)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#wholeHyperplane()",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/SubOrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.SubOrientedPoint#<init>(Hyperplane,Region)",
+    "src/main/java/org/apache/commons/math3/geometry/euclidean/oned/OrientedPoint.java::org.apache.commons.math3.geometry.euclidean.oned.OrientedPoint#<init>(Vector1D,boolean)",
+    "src/main/java/org/apache/commons/math3/geometry/partitioning/BSPTree.java::org.apache.commons.math3.geometry.partitioning.BSPTree#<init>(SubHyperplane,BSPTree,BSPTree,Object)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#intersection(Line)",
+     "label": "C10",
+     "reason": "L217 returns line.contains(closest) ? closest : null, and when lines are parallel L199 returns zero from closestPoint, which is a non-null point that is wrongly treated as an intersection, so the null-returning path yields a bogus point that later causes null/invalid abscissa handling.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       199,
+       217
+      ],
+      "in_candidate": [
+       217
+      ],
+      "outside_candidate": [
+       199
+      ],
+      "sibling_candidate": [
+       199
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/Line.java::org.apache.commons.math3.geometry.euclidean.threed.Line#closestPoint(Line)",
+     "label": "C09",
+     "reason": "L199 returns the stored zero vector for parallel lines instead of signaling no closest point, which feeds the NullPointerException path via L216 in intersection and produces an invalid intersection point.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       199,
+       216
+      ],
+      "in_candidate": [
+       199
+      ],
+      "outside_candidate": [
+       216
+      ],
+      "sibling_candidate": [
+       216
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/geometry/euclidean/threed/SubLine.java::org.apache.commons.math3.geometry.euclidean.threed.SubLine#intersection(SubLine,boolean)",
+     "label": "C01",
+     "reason": "L113 computes v1D from line.intersection and L116 passes its possibly null result straight into line.toSubSpace without a null check, so the null from parallel lines is dereferenced.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       113,
+       116
+      ],
+      "in_candidate": [
+       113,
+       116
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       116
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "a67e2a7400166e55417257d176ea308a722a01880a7486679018bfa4427ea2d6",
+     "cache_hit": false,
+     "cost_usd": 0.0009051,
+     "paid_usd": 0.0009051,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7361,
+      "output_tokens": 338,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.245,
+     "request_id": "req_011CheEZF2TrbtHBw25FdQg6",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C10\",\"C09\",\"C01\",\"C05\",\"C20\",\"C03\",\"C14\",\"C13\",\"C16\",\"C02\",\"C19\",\"C11\",\"C17\",\"C06\",\"C18\",\"C07\",\"C08\",\"C12\",\"C04\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C10\",\"reason\":\"L217 returns line.contains(closest) ? closest : null, and when lines are parallel L199 returns zero from closestPoint, which is a non-null point that is wrongly treated as an intersection, so the null-returning path yields a bogus point that later causes null/invalid abscissa handling.\"},{\"candidate\":\"C09\",\"reason\":\"L199 returns the stored zero vector for parallel lines instead of signaling no closest point, which feeds the NullPointerException path via L216 in intersection and produces an invalid intersection point.\"},{\"candidate\":\"C01\",\"reason\":\"L113 computes v1D from line.intersection and L116 passes its possibly null result straight into line.toSubSpace without a null check, so the null from parallel lines is dereferenced.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7361,
+    "output_tokens": 338
+   },
+   "cost_usd": 0.000905,
+   "paid_usd": 0.000905,
+   "latency_s": 2.245
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 8,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 36805,
+  "output_tokens": 2875,
+  "cost_usd": 0.005119,
+  "paid_usd_this_run": 0.005119,
+  "latency_s": 17.271,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

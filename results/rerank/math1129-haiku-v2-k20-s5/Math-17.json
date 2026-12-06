@@ -1,0 +1,1529 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "math1129-haiku-v2-k20-s5",
+ "bug_id": "Math-17",
+ "input_sha256": "d9682982e5fd0eff7b1fdeca0feb7e6c36cffbe44ea9ae52743a4574652c8920",
+ "status": "complete",
+ "created_at": "2026-12-03T05:27:54Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)"
+  ],
+  "dropped": [],
+  "truncated": [
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "original_lines": 101,
+    "kept_lines": 41
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "original_lines": 57,
+    "kept_lines": 42
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "original_lines": 74,
+    "kept_lines": 44
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "original_lines": 58,
+    "kept_lines": 39
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "original_lines": 200,
+    "kept_lines": 46
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "original_lines": 53,
+    "kept_lines": 46
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "original_lines": 69,
+    "kept_lines": 48
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "original_lines": 209,
+    "kept_lines": 35
+   }
+  ],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 12148,
+  "helpers_omitted_for_budget": true,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)": 2.6,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)": 1.4,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)": 5.8,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)": 7.6,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)": 7.2,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)": 15.6,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()": 12.6,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)": 17.4,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)": 12.0,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()": 9.6,
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()": 18.8,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)": 2.0,
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)": 12.8,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)": 14.6,
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)": 14.4,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)": 11.8,
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()": 19.4,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)": 12.6,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)": 6.4,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)": 5.4
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)": 0.8,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)": 1.16619037896906,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)": 1.0198039027185568,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)": 1.9390719429665317,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)": 2.1540659228538015,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()": 2.5768197453450252,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)": 1.7435595774162693,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)": 2.898275349237888,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()": 1.0198039027185568,
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()": 0.9797958971132712,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)": 0.6324555320336759,
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)": 3.867815921162743,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)": 1.624807680927192,
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)": 2.4166091947189146,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)": 4.874423042781576,
+   "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()": 0.8,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)": 2.1540659228538015,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)": 1.7435595774162693,
+   "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)": 1.7435595774162693
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.6842,
+   "top1_agreement": 0.6,
+   "top1_mode": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 17562398511190420712,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "C02": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "C03": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "C04": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "C05": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "C06": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "C07": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "C08": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "C09": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "C10": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "C11": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "C12": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "C13": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "C14": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "C15": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "C16": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "C17": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "C18": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "C19": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "C20": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+     "label": "C04",
+     "reason": "multiplyFast(int) is the path for multiply(10000) and the test expects 10000 but gets NaN; L1635-L1641 range check x >= RADIX (10000 >= RADIX) wrongly flags INVALID and returns NaN for valid single-digit-range multipliers, and L1645-L1647 digit loop is the fast path that must handle multi-digit ints.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1635,
+       1641,
+       1645,
+       1647
+      ],
+      "in_candidate": [
+       1635,
+       1641,
+       1645,
+       1647
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+     "label": "C09",
+     "reason": "multiply(int) at L1603 delegates directly to multiplyFast without any fallback, so the NaN result for x=10000 originates from this int path.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1603
+      ],
+      "in_candidate": [
+       1603
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+     "label": "C07",
+     "reason": "multiply(Dfp) at L1496-L1596 is the general path the int version should mirror; a fix might route int multiplication through Dfp multiplication, so its special-case handling is a plausible defect site.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1496,
+       1596
+      ],
+      "in_candidate": [
+       1496,
+       1596
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "46f5237c22bc6b9a3472301ec313d846d0ad485e683d6def5709071c4970734b",
+     "cache_hit": false,
+     "cost_usd": 0.0014807,
+     "paid_usd": 0.0014807,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12987,
+      "output_tokens": 364,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.978,
+     "request_id": "req_011CheEq89fx3xYdcDuVK3Yh",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C04\",\"C09\",\"C07\",\"C06\",\"C12\",\"C08\",\"C02\",\"C05\",\"C18\",\"C11\",\"C17\",\"C13\",\"C03\",\"C14\",\"C16\",\"C19\",\"C15\",\"C20\",\"C01\",\"C10\"],\"top3_reasons\":[{\"candidate\":\"C04\",\"reason\":\"multiplyFast(int) is the path for multiply(10000) and the test expects 10000 but gets NaN; L1635-L1641 range check x >= RADIX (10000 >= RADIX) wrongly flags INVALID and returns NaN for valid single-digit-range multipliers, and L1645-L1647 digit loop is the fast path that must handle multi-digit ints.\"},{\"candidate\":\"C09\",\"reason\":\"multiply(int) at L1603 delegates directly to multiplyFast without any fallback, so the NaN result for x=10000 originates from this int path.\"},{\"candidate\":\"C07\",\"reason\":\"multiply(Dfp) at L1496-L1596 is the general path the int version should mirror; a fix might route int multiplication through Dfp multiplication, so its special-case handling is a plausible defect site.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12987,
+    "output_tokens": 364
+   },
+   "cost_usd": 0.001481,
+   "paid_usd": 0.001481,
+   "latency_s": 2.978,
+   "prompt_text": "Bug: Math-17 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.dfp.DfpTest::testMultiply\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: assersion failed Multiply #37 x = NaN flags = 1\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.assertTrue(Assert.java:41)\n\tat org.apache.commons.math3.dfp.DfpTest.test(DfpTest.java:74)\n\t... 43 framework/runner frames omitted\n```\n### Test method source\n```java\n  755 | @Test\n  756 |     public void testMultiply()\n  757 |     {\n  758 |         test(field.newDfp(\"1\").multiply(field.newDfp(\"1\")),      // Basic tests   1*1 = 1\n  759 |              field.newDfp(\"1\"),\n  760 |              0, \"Multiply #1\");\n  761 | \n  762 |         test(field.newDfp(\"1\").multiply(1),             // Basic tests   1*1 = 1\n  763 |              field.newDfp(\"1\"),\n  764 |              0, \"Multiply #2\");\n  765 | \n  766 |         test(field.newDfp(\"-1\").multiply(field.newDfp(\"1\")),     // Basic tests   -1*1 = -1\n  767 |              field.newDfp(\"-1\"),\n  768 |              0, \"Multiply #3\");\n  769 | \n  770 |         test(field.newDfp(\"-1\").multiply(1),            // Basic tests   -1*1 = -1\n  771 |              field.newDfp(\"-1\"),\n  772 |              0, \"Multiply #4\");\n  773 | \n  774 |         // basic tests with integers\n  775 |         test(field.newDfp(\"2\").multiply(field.newDfp(\"3\")),\n  776 |              field.newDfp(\"6\"),\n  777 |              0, \"Multiply #5\");\n  778 | \n  779 |         test(field.newDfp(\"2\").multiply(3),\n  780 |              field.newDfp(\"6\"),\n  781 |              0, \"Multiply #6\");\n  782 | \n  783 |         test(field.newDfp(\"-2\").multiply(field.newDfp(\"3\")),\n  784 |              field.newDfp(\"-6\"),\n  785 |              0, \"Multiply #7\");\n  786 | \n  787 |         test(field.newDfp(\"-2\").multiply(3),\n  788 |              field.newDfp(\"-6\"),\n  789 |              0, \"Multiply #8\");\n  790 | \n  791 |         test(field.newDfp(\"2\").multiply(field.newDfp(\"-3\")),\n  792 |              field.newDfp(\"-6\"),\n  793 |              0, \"Multiply #9\");\n  794 | \n  795 |         test(field.newDfp(\"-2\").multiply(field.newDfp(\"-3\")),\n  796 |              field.newDfp(\"6\"),\n  797 |              0, \"Multiply #10\");\n  798 | \n  799 |         //multiply by zero\n  800 | \n  801 |         test(field.newDfp(\"-2\").multiply(field.newDfp(\"0\")),\n  802 |              field.newDfp(\"-0\"),\n  803 |              0, \"Multiply #11\");\n  804 | \n  805 |         test(field.newDfp(\"-2\").multiply(0),\n  806 |              field.newDfp(\"-0\"),\n  807 |              0, \"Multiply #12\");\n  808 | \n  809 |         test(field.newDfp(\"2\").multiply(field.newDfp(\"0\")),\n  810 |              field.newDfp(\"0\"),\n  811 |              0, \"Multiply #13\");\n  812 | \n  813 |         test(field.newDfp(\"2\").multiply(0),\n  814 |              field.newDfp(\"0\"),\n  815 |              0, \"Multiply #14\");\n  816 | \n  817 |         test(field.newDfp(\"2\").multiply(pinf),\n  818 |              pinf,\n  819 |              0, \"Multiply #15\");\n  820 | \n  821 |         test(field.newDfp(\"2\").multiply(ninf),\n  822 |              ninf,\n  823 |              0, \"Multiply #16\");\n  824 | \n  825 |         test(field.newDfp(\"-2\").multiply(pinf),\n  826 |              ninf,\n  827 |              0, \"Multiply #17\");\n  828 | \n  829 |         test(field.newDfp(\"-2\").multiply(ninf),\n  830 |              pinf,\n  831 |              0, \"Multiply #18\");\n  832 | \n  833 |         test(ninf.multiply(field.newDfp(\"-2\")),\n  834 |              pinf,\n  835 |              0, \"Multiply #18.1\");\n  836 | \n  837 |         test(field.newDfp(\"5e131071\").multiply(2),\n  838 |              pinf,\n  839 |              DfpField.FLAG_OVERFLOW, \"Multiply #19\");\n  840 | \n  841 |         test(field.newDfp(\"5e131071\").multiply(field.newDfp(\"1.999999999999999\")),\n  842 |              field.newDfp(\"9.9999999999999950000e131071\"),\n  843 |              0, \"Multiply #20\");\n  844 | \n  845 |         test(field.newDfp(\"-5e131071\").multiply(2),\n  846 |              ninf,\n  847 |              DfpField.FLAG_OVERFLOW, \"Multiply #22\");\n  848 | \n  849 |         test(field.newDfp(\"-5e131071\").multiply(field.newDfp(\"1.999999999999999\")),\n  850 |              field.newDfp(\"-9.9999999999999950000e131071\"),\n  851 |              0, \"Multiply #23\");\n  852 | \n  853 |         test(field.newDfp(\"1e-65539\").multiply(field.newDfp(\"1e-65539\")),\n  854 |              field.newDfp(\"1e-131078\"),\n  855 |              DfpField.FLAG_UNDERFLOW, \"Multiply #24\");\n  856 | \n  857 |         test(field.newDfp(\"1\").multiply(nan),\n  858 |              nan,\n  859 |              0, \"Multiply #25\");\n  860 | \n  861 |         test(nan.multiply(field.newDfp(\"1\")),\n  862 |              nan,\n  863 |              0, \"Multiply #26\");\n  864 | \n  865 |         test(nan.multiply(pinf),\n  866 |              nan,\n  867 |              0, \"Multiply #27\");\n  868 | \n  869 |         test(pinf.multiply(nan),\n  870 |              nan,\n  871 |              0, \"Multiply #27\");\n  872 | \n  873 |         test(pinf.multiply(field.newDfp(\"0\")),\n  874 |              nan,\n  875 |              DfpField.FLAG_INVALID, \"Multiply #28\");\n  876 | \n  877 |         test(field.newDfp(\"0\").multiply(pinf),\n  878 |              nan,\n  879 |              DfpField.FLAG_INVALID, \"Multiply #29\");\n  880 | \n  881 |         test(pinf.multiply(pinf),\n  882 |              pinf,\n  883 |              0, \"Multiply #30\");\n  884 | \n  885 |         test(ninf.multiply(pinf),\n  886 |              ninf,\n  887 |              0, \"Multiply #31\");\n  888 | \n  889 |         test(pinf.multiply(ninf),\n  890 |              ninf,\n  891 |              0, \"Multiply #32\");\n  892 | \n  893 |         test(ninf.multiply(ninf),\n  894 |              pinf,\n  895 |              0, \"Multiply #33\");\n  896 | \n  897 |         test(pinf.multiply(1),\n  898 |              pinf,\n  899 |              0, \"Multiply #34\");\n  900 | \n  901 |         test(pinf.multiply(0),\n  902 |              nan,\n  903 |              DfpField.FLAG_INVALID, \"Multiply #35\");\n  904 | \n  905 |         test(nan.multiply(1),\n  906 |              nan,\n  907 |              0, \"Multiply #36\");\n  908 | \n>>909 |         test(field.newDfp(\"1\").multiply(10000),\n  910 |              field.newDfp(\"10000\"),\n  911 |              0, \"Multiply #37\");\n  912 | \n  913 |         test(field.newDfp(\"2\").multiply(1000000),\n  914 |              field.newDfp(\"2000000\"),\n  915 |              0, \"Multiply #38\");\n  916 | \n  917 |         test(field.newDfp(\"1\").multiply(-1),\n  918 |              field.newDfp(\"-1\"),\n  919 |              0, \"Multiply #39\");\n  920 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.dfp.DfpField#getIEEEFlags()\nfile: src/main/java/org/apache/commons/math3/dfp/DfpField.java (lines 283-285)\n```java\n  283 | public int getIEEEFlags() {\n  284 |         return ieeeFlags;\n  285 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 944-996)\n```java\n  944 | private static int compare(final Dfp a, final Dfp b) {\n  945 |         // Ignore the sign of zero\n  946 |         if (a.mant[a.mant.length - 1] == 0 && b.mant[b.mant.length - 1] == 0 &&\n  947 |             a.nans == FINITE && b.nans == FINITE) {\n  948 |             return 0;\n  949 |         }\n  950 | \n  951 |         if (a.sign != b.sign) {\n  952 |             if (a.sign == -1) {\n  953 |                 return -1;\n  954 |             } else {\n  955 |                 return 1;\n  956 |             }\n  957 |         }\n  958 | \n  959 |         // deal with the infinities\n  960 |         if (a.nans == INFINITE && b.nans == FINITE) {\n  961 |             return a.sign;\n  962 |         }\n  963 | \n  964 |         if (a.nans == FINITE && b.nans == INFINITE) {\n  965 |             return -b.sign;\n  966 |         }\n  967 | \n  968 |         if (a.nans == INFINITE && b.nans == INFINITE) {\n  969 |             return 0;\n  970 |         }\n  971 | \n  972 |         // Handle special case when a or b is zero, by ignoring the exponents\n  973 |         if (b.mant[b.mant.length-1] != 0 && a.mant[b.mant.length-1] != 0) {\n  974 |             if (a.exp < b.exp) {\n  975 |                 return -a.sign;\n  976 |             }\n  977 | \n  978 |             if (a.exp > b.exp) {\n  979 |                 return a.sign;\n  980 |             }\n  981 |         }\n  982 | \n  983 |         // compare the mantissas\n  984 |         for (int i = a.mant.length - 1; i >= 0; i--) {\n  985 |             if (a.mant[i] > b.mant[i]) {\n  986 |                 return a.sign;\n  987 |             }\n  988 | \n      ... (7 lines omitted)\n  996 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.dfp.DfpField#newDfp(String)\nfile: src/main/java/org/apache/commons/math3/dfp/DfpField.java (lines 385-387)\n```java\n  385 | public Dfp newDfp(final String s) {\n  386 |         return new Dfp(this, s);\n  387 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.dfp.Dfp#multiplyFast(int)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 1611-1667)\n```java\n  1611 | private Dfp multiplyFast(final int x) {\n  1612 |         Dfp result = newInstance(this);\n  1613 | \n  1614 |         /* handle special cases */\n  1615 |         if (nans != FINITE) {\n  1616 |             if (isNaN()) {\n  1617 |                 return this;\n  1618 |             }\n  1619 | \n  1620 |             if (nans == INFINITE && x != 0) {\n  1621 |                 result = newInstance(this);\n  1622 |                 return result;\n  1623 |             }\n  1624 | \n  1625 |             if (nans == INFINITE && x == 0) {\n  1626 |                 field.setIEEEFlagsBits(DfpField.FLAG_INVALID);\n  1627 |                 result = newInstance(getZero());\n  1628 |                 result.nans = QNAN;\n  1629 |                 result = dotrap(DfpField.FLAG_INVALID, MULTIPLY_TRAP, newInstance(getZero()), result);\n  1630 |                 return result;\n  1631 |             }\n  1632 |         }\n  1633 | \n  1634 |         /* range check x */\n  1635 |         if (x < 0 || x >= RADIX) {\n  1636 |             field.setIEEEFlagsBits(DfpField.FLAG_INVALID);\n  1637 |             result = newInstance(getZero());\n  1638 |             result.nans = QNAN;\n  1639 |             result = dotrap(DfpField.FLAG_INVALID, MULTIPLY_TRAP, result, result);\n  1640 |             return result;\n  1641 |         }\n  1642 | \n  1643 |         int rh = 0;\n  1644 |         for (int i = 0; i < mant.length; i++) {\n  1645 |             final int r = mant[i] * x + rh;\n  1646 |             rh = r / RADIX;\n  1647 |             result.mant[i] = r - rh * RADIX;\n  1648 |         }\n  1649 | \n  1650 |         int lostdigit = 0;\n  1651 |         if (rh != 0) {\n       ... (15 lines omitted)\n  1667 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 209-250)\n```java\n  209 | protected Dfp(final DfpField field, long x) {\n  210 | \n  211 |         // initialize as if 0\n  212 |         mant = new int[field.getRadixDigits()];\n  213 |         nans = FINITE;\n  214 |         this.field = field;\n  215 | \n  216 |         boolean isLongMin = false;\n  217 |         if (x == Long.MIN_VALUE) {\n  218 |             // special case for Long.MIN_VALUE (-9223372036854775808)\n  219 |             // we must shift it before taking its absolute value\n  220 |             isLongMin = true;\n  221 |             ++x;\n  222 |         }\n  223 | \n  224 |         // set the sign\n  225 |         if (x < 0) {\n  226 |             sign = -1;\n  227 |             x = -x;\n  228 |         } else {\n  229 |             sign = 1;\n  230 |         }\n  231 | \n  232 |         exp = 0;\n  233 |         while (x != 0) {\n  234 |             System.arraycopy(mant, mant.length - exp, mant, mant.length - 1 - exp, exp);\n  235 |             mant[mant.length - 1] = (int) (x % RADIX);\n  236 |             x /= RADIX;\n  237 |             exp++;\n  238 |         }\n  239 | \n  240 |         if (isLongMin) {\n  241 |             // remove the shift added for Long.MIN_VALUE\n  242 |             // we know in this case that fixing the last digit is sufficient\n  243 |             for (int i = 0; i < mant.length - 1; i++) {\n  244 |                 if (mant[i] != 0) {\n  245 |                     mant[i]++;\n  246 |                     break;\n  247 |                 }\n  248 |             }\n  249 |         }\n  250 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.dfp.Dfp#divide(Dfp)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 1673-1881)\n```java\n  1673 | public Dfp divide(Dfp divisor) {\n  1674 |         int dividend[]; // current status of the dividend\n  1675 |         int quotient[]; // quotient\n  1676 |         int remainder[];// remainder\n  1677 |         int qd;         // current quotient digit we're working with\n  1678 |         int nsqd;       // number of significant quotient digits we have\n  1679 |         int trial=0;    // trial quotient digit\n  1680 |         int minadj;     // minimum adjustment\n  1681 |         boolean trialgood; // Flag to indicate a good trail digit\n  1682 |         int md=0;       // most sig digit in result\n  1683 |         int excp;       // exceptions\n  1684 | \n  1685 |         // make sure we don't mix number with different precision\n  1686 |         if (field.getRadixDigits() != divisor.field.getRadixDigits()) {\n  1687 |             field.setIEEEFlagsBits(DfpField.FLAG_INVALID);\n  1688 |             final Dfp result = newInstance(getZero());\n  1689 |             result.nans = QNAN;\n  1690 |             return dotrap(DfpField.FLAG_INVALID, DIVIDE_TRAP, divisor, result);\n  1691 |         }\n  1692 | \n  1693 |         Dfp result = newInstance(getZero());\n  1694 | \n  1695 |         /* handle special cases */\n  1696 |         if (nans != FINITE || divisor.nans != FINITE) {\n  1697 |             if (isNaN()) {\n  1698 |                 return this;\n  1699 |             }\n  1700 | \n  1701 |             if (divisor.isNaN()) {\n  1702 |                 return divisor;\n  1703 |             }\n  1704 | \n  1705 |             if (nans == INFINITE && divisor.nans == FINITE) {\n  1706 |                 result = newInstance(this);\n       ... (174 lines omitted)\n  1881 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.dfp.Dfp#multiply(Dfp)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 1496-1596)\n```java\n  1496 | public Dfp multiply(final Dfp x) {\n  1497 | \n  1498 |         // make sure we don't mix number with different precision\n  1499 |         if (field.getRadixDigits() != x.field.getRadixDigits()) {\n  1500 |             field.setIEEEFlagsBits(DfpField.FLAG_INVALID);\n  1501 |             final Dfp result = newInstance(getZero());\n  1502 |             result.nans = QNAN;\n  1503 |             return dotrap(DfpField.FLAG_INVALID, MULTIPLY_TRAP, x, result);\n  1504 |         }\n  1505 | \n  1506 |         Dfp result = newInstance(getZero());\n  1507 | \n  1508 |         /* handle special cases */\n  1509 |         if (nans != FINITE || x.nans != FINITE) {\n  1510 |             if (isNaN()) {\n  1511 |                 return this;\n  1512 |             }\n  1513 | \n  1514 |             if (x.isNaN()) {\n  1515 |                 return x;\n  1516 |             }\n  1517 | \n  1518 |             if (nans == INFINITE && x.nans == FINITE && x.mant[mant.length-1] != 0) {\n  1519 |                 result = newInstance(this);\n  1520 |                 result.sign = (byte) (sign * x.sign);\n  1521 |                 return result;\n  1522 |             }\n  1523 | \n  1524 |             if (x.nans == INFINITE && nans == FINITE && mant[mant.length-1] != 0) {\n  1525 |                 result = newInstance(x);\n  1526 |                 result.sign = (byte) (sign * x.sign);\n  1527 |                 return result;\n  1528 |             }\n  1529 | \n  1530 |             if (x.nans == INFINITE && nans == INFINITE) {\n  1531 |                 result = newInstance(this);\n  1532 |                 result.sign = (byte) (sign * x.sign);\n  1533 |                 return result;\n  1534 |             }\n  1535 | \n       ... (60 lines omitted)\n  1596 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 2232-2289)\n```java\n  2232 | public Dfp dotrap(int type, String what, Dfp oper, Dfp result) {\n  2233 |         Dfp def = result;\n  2234 | \n  2235 |         switch (type) {\n  2236 |             case DfpField.FLAG_INVALID:\n  2237 |                 def = newInstance(getZero());\n  2238 |                 def.sign = result.sign;\n  2239 |                 def.nans = QNAN;\n  2240 |                 break;\n  2241 | \n  2242 |             case DfpField.FLAG_DIV_ZERO:\n  2243 |                 if (nans == FINITE && mant[mant.length-1] != 0) {\n  2244 |                     // normal case, we are finite, non-zero\n  2245 |                     def = newInstance(getZero());\n  2246 |                     def.sign = (byte)(sign*oper.sign);\n  2247 |                     def.nans = INFINITE;\n  2248 |                 }\n  2249 | \n  2250 |                 if (nans == FINITE && mant[mant.length-1] == 0) {\n  2251 |                     //  0/0\n  2252 |                     def = newInstance(getZero());\n  2253 |                     def.nans = QNAN;\n  2254 |                 }\n  2255 | \n  2256 |                 if (nans == INFINITE || nans == QNAN) {\n  2257 |                     def = newInstance(getZero());\n  2258 |                     def.nans = QNAN;\n  2259 |                 }\n  2260 | \n  2261 |                 if (nans == INFINITE || nans == SNAN) {\n  2262 |                     def = newInstance(getZero());\n  2263 |                     def.nans = QNAN;\n  2264 |                 }\n  2265 |                 break;\n  2266 | \n  2267 |             case DfpField.FLAG_UNDERFLOW:\n  2268 |                 if ( (result.exp+mant.length) < MIN_EXP) {\n  2269 |                     def = newInstance(getZero());\n       ... (19 lines omitted)\n  2289 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.dfp.Dfp#multiply(int)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 1602-1604)\n```java\n  1602 | public Dfp multiply(final int x) {\n  1603 |             return multiplyFast(x);\n  1604 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()\nfile: src/main/java/org/apache/commons/math3/dfp/DfpField.java (lines 297-299)\n```java\n  297 | public void clearIEEEFlags() {\n  298 |         ieeeFlags = 0;\n  299 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 334-533)\n```java\n  334 | protected Dfp(final DfpField field, final String s) {\n  335 | \n  336 |         // initialize as if 0\n  337 |         mant = new int[field.getRadixDigits()];\n  338 |         sign = 1;\n  339 |         exp = 0;\n  340 |         nans = FINITE;\n  341 |         this.field = field;\n  342 | \n  343 |         boolean decimalFound = false;\n  344 |         final int rsize = 4;   // size of radix in decimal digits\n  345 |         final int offset = 4;  // Starting offset into Striped\n  346 |         final char[] striped = new char[getRadixDigits() * rsize + offset * 2];\n  347 | \n  348 |         // Check some special cases\n  349 |         if (s.equals(POS_INFINITY_STRING)) {\n  350 |             sign = (byte) 1;\n  351 |             nans = INFINITE;\n  352 |             return;\n  353 |         }\n  354 | \n  355 |         if (s.equals(NEG_INFINITY_STRING)) {\n  356 |             sign = (byte) -1;\n  357 |             nans = INFINITE;\n  358 |             return;\n  359 |         }\n  360 | \n  361 |         if (s.equals(NAN_STRING)) {\n  362 |             sign = (byte) 1;\n  363 |             nans = QNAN;\n  364 |             return;\n  365 |         }\n  366 | \n  367 |         // Check for scientific notation\n  368 |         int p = s.indexOf(\"e\");\n  369 |         if (p == -1) { // try upper case?\n  370 |             p = s.indexOf(\"E\");\n  371 |         }\n  372 | \n  373 |         final String fpdecimal;\n  374 |         int sciexp = 0;\n  375 |         if (p != -1) {\n  376 |             // scientific notation\n  377 |             fpdecimal = s.substring(0, p);\n  378 |             String fpexp = s.substring(p+1);\n      ... (154 lines omitted)\n  533 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.dfp.Dfp#round(int)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 1417-1490)\n```java\n  1417 | protected int round(int n) {\n  1418 |         boolean inc = false;\n  1419 |         switch (field.getRoundingMode()) {\n  1420 |             case ROUND_DOWN:\n  1421 |                 inc = false;\n  1422 |                 break;\n  1423 | \n  1424 |             case ROUND_UP:\n  1425 |                 inc = n != 0;       // round up if n!=0\n  1426 |                 break;\n  1427 | \n  1428 |             case ROUND_HALF_UP:\n  1429 |                 inc = n >= 5000;  // round half up\n  1430 |                 break;\n  1431 | \n  1432 |             case ROUND_HALF_DOWN:\n  1433 |                 inc = n > 5000;  // round half down\n  1434 |                 break;\n  1435 | \n  1436 |             case ROUND_HALF_EVEN:\n  1437 |                 inc = n > 5000 || (n == 5000 && (mant[0] & 1) == 1);  // round half-even\n  1438 |                 break;\n  1439 | \n  1440 |             case ROUND_HALF_ODD:\n  1441 |                 inc = n > 5000 || (n == 5000 && (mant[0] & 1) == 0);  // round half-odd\n  1442 |                 break;\n  1443 | \n  1444 |             case ROUND_CEIL:\n  1445 |                 inc = sign == 1 && n != 0;  // round ceil\n  1446 |                 break;\n  1447 | \n  1448 |             case ROUND_FLOOR:\n  1449 |             default:\n  1450 |                 inc = sign == -1 && n != 0;  // round floor\n  1451 |                 break;\n  1452 |         }\n  1453 | \n  1454 |         if (inc) {\n  1455 |             // increment if necessary\n  1456 |             int rh = 1;\n  1457 |             for (int i = 0; i < mant.length; i++) {\n  1458 |                 final int r = mant[i] + rh;\n  1459 |                 rh = r / RADIX;\n       ... (30 lines omitted)\n  1490 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.dfp.Dfp#<init>(Dfp)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 322-328)\n```java\n  322 | public Dfp(final Dfp d) {\n  323 |         mant  = d.mant.clone();\n  324 |         sign  = d.sign;\n  325 |         exp   = d.exp;\n  326 |         nans  = d.nans;\n  327 |         field = d.field;\n  328 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.dfp.Dfp#toString()\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 2052-2069)\n```java\n  2052 | @Override\n  2053 |     public String toString() {\n  2054 |         if (nans != FINITE) {\n  2055 |             // if non-finite exceptional cases\n  2056 |             if (nans == INFINITE) {\n  2057 |                 return (sign < 0) ? NEG_INFINITY_STRING : POS_INFINITY_STRING;\n  2058 |             } else {\n  2059 |                 return NAN_STRING;\n  2060 |             }\n  2061 |         }\n  2062 | \n  2063 |         if (exp > mant.length || exp < -1) {\n  2064 |             return dfp2sci();\n  2065 |         }\n  2066 | \n  2067 |         return dfp2string();\n  2068 | \n  2069 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 541-547)\n```java\n  541 | protected Dfp(final DfpField field, final byte sign, final byte nans) {\n  542 |         this.field = field;\n  543 |         this.mant    = new int[field.getRadixDigits()];\n  544 |         this.sign    = sign;\n  545 |         this.exp     = 0;\n  546 |         this.nans    = nans;\n  547 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.dfp.Dfp#equals(Object)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 901-915)\n```java\n  901 | @Override\n  902 |     public boolean equals(final Object other) {\n  903 | \n  904 |         if (other instanceof Dfp) {\n  905 |             final Dfp x = (Dfp) other;\n  906 |             if (isNaN() || x.isNaN() || field.getRadixDigits() != x.field.getRadixDigits()) {\n  907 |                 return false;\n  908 |             }\n  909 | \n  910 |             return compare(this, x) == 0;\n  911 |         }\n  912 | \n  913 |         return false;\n  914 | \n  915 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.dfp.Dfp#dfp2string()\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 2155-2223)\n```java\n  2155 | protected String dfp2string() {\n  2156 |         char buffer[] = new char[mant.length*4 + 20];\n  2157 |         int p = 1;\n  2158 |         int q;\n  2159 |         int e = exp;\n  2160 |         boolean pointInserted = false;\n  2161 | \n  2162 |         buffer[0] = ' ';\n  2163 | \n  2164 |         if (e <= 0) {\n  2165 |             buffer[p++] = '0';\n  2166 |             buffer[p++] = '.';\n  2167 |             pointInserted = true;\n  2168 |         }\n  2169 | \n  2170 |         while (e < 0) {\n  2171 |             buffer[p++] = '0';\n  2172 |             buffer[p++] = '0';\n  2173 |             buffer[p++] = '0';\n  2174 |             buffer[p++] = '0';\n  2175 |             e++;\n  2176 |         }\n  2177 | \n  2178 |         for (int i = mant.length - 1; i >= 0; i--) {\n  2179 |             buffer[p++] = (char) ((mant[i] / 1000) + '0');\n  2180 |             buffer[p++] = (char) (((mant[i] / 100) % 10) + '0');\n  2181 |             buffer[p++] = (char) (((mant[i] / 10) % 10) + '0');\n  2182 |             buffer[p++] = (char) (((mant[i]) % 10) + '0');\n  2183 |             if (--e == 0) {\n  2184 |                 buffer[p++] = '.';\n  2185 |                 pointInserted = true;\n  2186 |             }\n  2187 |         }\n  2188 | \n  2189 |         while (e > 0) {\n  2190 |             buffer[p++] = '0';\n  2191 |             buffer[p++] = '0';\n  2192 |             buffer[p++] = '0';\n  2193 |             buffer[p++] = '0';\n  2194 |             e--;\n  2195 |         }\n  2196 | \n  2197 |         if (!pointInserted) {\n  2198 |             // Ensure we have a radix point!\n  2199 |             buffer[p++] = '.';\n  2200 |         }\n  2201 | \n       ... (21 lines omitted)\n  2223 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 201-203)\n```java\n  201 | protected Dfp(final DfpField field, int x) {\n  202 |         this(field, (long) x);\n  203 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.dfp.Dfp#unequal(Dfp)\nfile: src/main/java/org/apache/commons/math3/dfp/Dfp.java (lines 930-936)\n```java\n  930 | public boolean unequal(final Dfp x) {\n  931 |         if (isNaN() || x.isNaN() || field.getRadixDigits() != x.field.getRadixDigits()) {\n  932 |             return false;\n  933 |         }\n  934 | \n  935 |         return greaterThan(x) || lessThan(x);\n  936 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)\nfile: src/main/java/org/apache/commons/math3/dfp/DfpField.java (lines 395-397)\n```java\n  395 | public Dfp newDfp(final byte sign, final byte nans) {\n  396 |         return new Dfp(this, sign, nans);\n  397 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 12576345370167661923,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "C02": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "C03": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "C04": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "C05": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "C06": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "C07": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "C08": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "C09": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "C10": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "C11": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "C12": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "C13": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "C14": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "C15": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "C16": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "C17": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "C18": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "C19": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "C20": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+     "label": "C20",
+     "reason": "The range check at L1635 (x >= RADIX) rejects the multiplier 10000 because RADIX is 10000, setting FLAG_INVALID and returning NaN at L1636-L1639, which matches the observed NaN with flags=1.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1635,
+       1636,
+       1639
+      ],
+      "in_candidate": [
+       1635,
+       1636,
+       1639
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+     "label": "C13",
+     "reason": "multiply(int) at L1603 forwards directly to multiplyFast, so the wrong NaN result for 1*10000 originates on this path.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1603
+      ],
+      "in_candidate": [
+       1603
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+     "label": "C01",
+     "reason": "The general multiply(Dfp) at L1496-L1596 is the alternative path if the int overload is not the problem, since the test could be checked through the Dfp-argument version.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1496,
+       1596
+      ],
+      "in_candidate": [
+       1496,
+       1596
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "d8c5cb406ad6aa1a12bb7c589714866b31a1d49e9bb7d387c1938dcfd80a31cc",
+     "cache_hit": false,
+     "cost_usd": 0.0015707,
+     "paid_usd": 0.0015707,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12987,
+      "output_tokens": 544,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.462,
+     "request_id": "req_011CheEqLu8C8DbKK7LBeLLc",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C20\",\"C13\",\"C01\",\"C06\",\"C17\",\"C11\",\"C10\",\"C19\",\"C15\",\"C12\",\"C02\",\"C07\",\"C08\",\"C03\",\"C14\",\"C04\",\"C09\",\"C16\",\"C18\",\"C05\"],\"top3_reasons\":[{\"candidate\":\"C20\",\"reason\":\"The range check at L1635 (x >= RADIX) rejects the multiplier 10000 because RADIX is 10000, setting FLAG_INVALID and returning NaN at L1636-L1639, which matches the observed NaN with flags=1.\"},{\"candidate\":\"C13\",\"reason\":\"multiply(int) at L1603 forwards directly to multiplyFast, so the wrong NaN result for 1*10000 originates on this path.\"},{\"candidate\":\"C01\",\"reason\":\"The general multiply(Dfp) at L1496-L1596 is the alternative path if the int overload is not the problem, since the test could be checked through the Dfp-argument version.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12987,
+    "output_tokens": 544
+   },
+   "cost_usd": 0.001571,
+   "paid_usd": 0.001571,
+   "latency_s": 3.462
+  },
+  {
+   "sample_index": 2,
+   "seed": 7866549336252629876,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "C02": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "C03": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "C04": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "C05": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "C06": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "C07": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "C08": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "C09": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "C10": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "C11": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "C12": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "C13": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "C14": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "C15": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "C16": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "C17": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "C18": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "C19": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "C20": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+     "label": "C17",
+     "reason": "multiplyFast(int) is the path taken by multiply(10000) and its loop at L1643-L1648 computes the digit products and carries, so a carry or digit-count bug here would yield NaN for 1*10000 (the range check at L1635 also fires for x>=RADIX, which is the likely trigger).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1635,
+       1643,
+       1648
+      ],
+      "in_candidate": [
+       1635,
+       1643,
+       1648
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+     "label": "C20",
+     "reason": "multiply(int) at L1603 delegates directly to multiplyFast without any handling of values larger than RADIX, so the failing integer multiply path originates here.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1603
+      ],
+      "in_candidate": [
+       1603
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+     "label": "C06",
+     "reason": "The general multiply(Dfp) at L1496-L1596 is the counterpart used for Dfp operands and shares the same special-case and normalization logic, so a defect in its shared handling could also produce NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1496,
+       1596
+      ],
+      "in_candidate": [
+       1496,
+       1596
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "00c8cad8b20cd0666a3821e4d162248e44dc0a967af6b473599377492d59a2d5",
+     "cache_hit": false,
+     "cost_usd": 0.0014712,
+     "paid_usd": 0.0014712,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12987,
+      "output_tokens": 345,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.319,
+     "request_id": "req_011CheEqbnLRaigwqitg6LDY",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C17\",\"C20\",\"C06\",\"C01\",\"C02\",\"C16\",\"C07\",\"C14\",\"C10\",\"C09\",\"C03\",\"C18\",\"C15\",\"C05\",\"C11\",\"C12\",\"C04\",\"C19\",\"C08\",\"C13\"],\"top3_reasons\":[{\"candidate\":\"C17\",\"reason\":\"multiplyFast(int) is the path taken by multiply(10000) and its loop at L1643-L1648 computes the digit products and carries, so a carry or digit-count bug here would yield NaN for 1*10000 (the range check at L1635 also fires for x>=RADIX, which is the likely trigger).\"},{\"candidate\":\"C20\",\"reason\":\"multiply(int) at L1603 delegates directly to multiplyFast without any handling of values larger than RADIX, so the failing integer multiply path originates here.\"},{\"candidate\":\"C06\",\"reason\":\"The general multiply(Dfp) at L1496-L1596 is the counterpart used for Dfp operands and shares the same special-case and normalization logic, so a defect in its shared handling could also produce NaN.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12987,
+    "output_tokens": 345
+   },
+   "cost_usd": 0.001471,
+   "paid_usd": 0.001471,
+   "latency_s": 2.319
+  },
+  {
+   "sample_index": 3,
+   "seed": 15698037581610630965,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "C02": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "C03": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "C04": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "C05": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "C06": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "C07": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "C08": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "C09": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "C10": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "C11": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "C12": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "C13": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "C14": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "C15": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "C16": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "C17": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "C18": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "C19": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "C20": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+     "label": "C10",
+     "reason": "multiply(int) at L1603 delegates to multiplyFast with no special handling, so the failing call 1.multiply(10000) enters the int path directly.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1603
+      ],
+      "in_candidate": [
+       1603
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+     "label": "C06",
+     "reason": "multiplyFast L1645-L1647 computes digit products with carry, and L1635 range-checks x against RADIX, so a multiplier of 10000 (>= RADIX) is rejected as NaN, matching the observed NaN result.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1635,
+       1645,
+       1647
+      ],
+      "in_candidate": [
+       1635,
+       1645,
+       1647
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+     "label": "C16",
+     "reason": "multiply(Dfp) L1496-L1596 is the general path that the int-based multiply should be consistent with, and its special-case handling at L1509-L1534 could also produce NaN for finite operands if mishandled.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1496,
+       1509,
+       1534,
+       1596
+      ],
+      "in_candidate": [
+       1496,
+       1509,
+       1534,
+       1596
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "367520a0cbaf3c8682d195ab2451b9b5f2d5b2f60cc11c3bb9d3618538d08c21",
+     "cache_hit": false,
+     "cost_usd": 0.0014602,
+     "paid_usd": 0.0014602,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12987,
+      "output_tokens": 323,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 1.965,
+     "request_id": "req_011CheEqmcS65YhMYA4csLLn",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C10\",\"C06\",\"C16\",\"C03\",\"C01\",\"C19\",\"C04\",\"C17\",\"C05\",\"C02\",\"C14\",\"C09\",\"C13\",\"C11\",\"C12\",\"C07\",\"C18\",\"C20\",\"C08\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C10\",\"reason\":\"multiply(int) at L1603 delegates to multiplyFast with no special handling, so the failing call 1.multiply(10000) enters the int path directly.\"},{\"candidate\":\"C06\",\"reason\":\"multiplyFast L1645-L1647 computes digit products with carry, and L1635 range-checks x against RADIX, so a multiplier of 10000 (>= RADIX) is rejected as NaN, matching the observed NaN result.\"},{\"candidate\":\"C16\",\"reason\":\"multiply(Dfp) L1496-L1596 is the general path that the int-based multiply should be consistent with, and its special-case handling at L1509-L1534 could also produce NaN for finite operands if mishandled.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12987,
+    "output_tokens": 323
+   },
+   "cost_usd": 0.00146,
+   "paid_usd": 0.00146,
+   "latency_s": 1.965
+  },
+  {
+   "sample_index": 4,
+   "seed": 6608526066132480756,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "C02": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "C03": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "C04": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "C05": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "C06": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "C07": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "C08": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "C09": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "C10": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "C11": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "C12": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)",
+    "C13": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "C14": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "C15": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "C16": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "C17": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "C18": "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "C19": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "C20": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(String)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,long)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,int)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#toString()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#newDfp(byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,byte,byte)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(Dfp)",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#getIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/DfpField.java::org.apache.commons.math3.dfp.DfpField#clearIEEEFlags()",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#equals(Object)",
+    "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#unequal(Dfp)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+     "label": "C06",
+     "reason": "Dfp.multiply(Dfp) handles the finite multiplication path (L1518-L1534 special cases and the omitted body) and is the core arithmetic used when multiply(int) delegates, so a defect in result normalization would yield NaN for 1*10000.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1518,
+       1534
+      ],
+      "in_candidate": [
+       1518,
+       1534
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+     "label": "C10",
+     "reason": "multiplyFast(int) computes the digit-by-digit product at L1644-L1648 and its range check at L1635-L1641 returns NaN for x outside [0,RADIX), which matches the failing NaN result for multiply(10000) since 10000 exceeds a single radix digit.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1635,
+       1641,
+       1644,
+       1648
+      ],
+      "in_candidate": [
+       1635,
+       1641,
+       1644,
+       1648
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(int)",
+     "label": "C08",
+     "reason": "multiply(int) at L1603 is a direct pass-through to multiplyFast, so the failing call routes straight into the suspicious range check, making it a plausible location for the wrong dispatch.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1603
+      ],
+      "in_candidate": [
+       1603
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "a8afa7e14101d4b539bab3ee223e5aaa623c7e8b668e5e6357a580d3374b681c",
+     "cache_hit": false,
+     "cost_usd": 0.0014822000000000001,
+     "paid_usd": 0.0014822000000000001,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12987,
+      "output_tokens": 367,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.75,
+     "request_id": "req_011CheEqv8PUXJKx3FcjGkfC",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C06\",\"C10\",\"C08\",\"C14\",\"C03\",\"C17\",\"C07\",\"C16\",\"C20\",\"C04\",\"C15\",\"C01\",\"C13\",\"C09\",\"C19\",\"C05\",\"C02\",\"C18\",\"C11\",\"C12\"],\"top3_reasons\":[{\"candidate\":\"C06\",\"reason\":\"Dfp.multiply(Dfp) handles the finite multiplication path (L1518-L1534 special cases and the omitted body) and is the core arithmetic used when multiply(int) delegates, so a defect in result normalization would yield NaN for 1*10000.\"},{\"candidate\":\"C10\",\"reason\":\"multiplyFast(int) computes the digit-by-digit product at L1644-L1648 and its range check at L1635-L1641 returns NaN for x outside [0,RADIX), which matches the failing NaN result for multiply(10000) since 10000 exceeds a single radix digit.\"},{\"candidate\":\"C08\",\"reason\":\"multiply(int) at L1603 is a direct pass-through to multiplyFast, so the failing call routes straight into the suspicious range check, making it a plausible location for the wrong dispatch.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12987,
+    "output_tokens": 367
+   },
+   "cost_usd": 0.001482,
+   "paid_usd": 0.001482,
+   "latency_s": 2.75
+  }
+ ],
+ "degradations": [
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiply(Dfp)",
+   "original_lines": 101,
+   "kept_lines": 41
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#multiplyFast(int)",
+   "original_lines": 57,
+   "kept_lines": 42
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#round(int)",
+   "original_lines": 74,
+   "kept_lines": 44
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dotrap(int,String,Dfp,Dfp)",
+   "original_lines": 58,
+   "kept_lines": 39
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#<init>(DfpField,String)",
+   "original_lines": 200,
+   "kept_lines": 46
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#compare(Dfp,Dfp)",
+   "original_lines": 53,
+   "kept_lines": 46
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#dfp2string()",
+   "original_lines": 69,
+   "kept_lines": 48
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/dfp/Dfp.java::org.apache.commons.math3.dfp.Dfp#divide(Dfp)",
+   "original_lines": 209,
+   "kept_lines": 35
+  },
+  {
+   "kind": "helpers_omitted_for_budget",
+   "stage": "context"
+  },
+  {
+   "kind": "context_over_budget",
+   "stage": "context",
+   "estimated_tokens": 12148,
+   "token_budget": 12000
+  }
+ ],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 64935,
+  "output_tokens": 1943,
+  "cost_usd": 0.007465,
+  "paid_usd_this_run": 0.007465,
+  "latency_s": 13.474,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

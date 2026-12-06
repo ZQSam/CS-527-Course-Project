@@ -68,6 +68,30 @@ class C {
             self.assertEqual(physical["ef"], 1)
             self.assertEqual(physical["statement_indices"], [0, 3])
 
+    def test_excluded_tests_stay_out_of_spectrum_but_in_gzoltar_reference(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "src").mkdir()
+            (root / "src/C.java").write_text("package p;\nclass C {\n int f(int x) {\n   if (x>0) return x;\n   return 0;\n }\n}")
+            index = SourceIndex(root, "src")
+            statements = [parse_statement(name) for name in ("p$C#f(int):4", "p$C#f(int):5")]
+            base = [{"test_id": "T::bad", "outcome": "FAIL", "covered": [0]},
+                    {"test_id": "T::good", "outcome": "PASS", "covered": [1]}]
+            order = {"test_id": "T::order", "outcome": "EXCLUDED", "instrumented_outcome": "FAIL", "covered": [1]}
+            lines, methods, diagnostics = score_coverage({"statements": statements, "tests": base}, index)
+            with_excluded = score_coverage({"statements": statements, "tests": base + [order]}, index)
+            self.assertEqual(with_excluded[0], lines)
+            self.assertEqual(with_excluded[1], methods)
+            self.assertEqual((with_excluded[2]["failing_tests"], with_excluded[2]["passing_tests"]), (1, 1))
+            # GZoltar's own report counted the excluded test as a failure.
+            reference = with_excluded[2]["original_column_ochiai"]
+            self.assertEqual(reference["p$C#f(int):4"], ochiai(1, 1, 0))
+            self.assertEqual(reference["p$C#f(int):5"], ochiai(1, 1, 1))
+            self.assertEqual(diagnostics["original_column_ochiai"]["p$C#f(int):5"], 0.0)
+            with self.assertRaisesRegex(ValueError, "instrumented failures"):
+                score_coverage({"statements": statements,
+                                "tests": base + [{**order, "instrumented_outcome": "PASS"}]}, index)
+
 
 if __name__ == "__main__":
     unittest.main()

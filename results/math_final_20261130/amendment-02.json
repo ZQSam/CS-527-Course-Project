@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "amendment_id": "amendment-02",
+  "cohort_id": "math-final-20261130",
+  "registered_at_utc": "2026-12-01T06:25:07.923009+00:00",
+  "base_revision": "c89ff4a465f04a4f25b1d2ee2440d6a683642ef6",
+  "amends": "results/math_final_20261130/preregistration.json",
+  "preregistration_sha256": "302012eed474be1c917b3b7a7b68ce908e4b64736d3f025d4de956fd0f058c90",
+  "follows": {
+    "amendment-01.json": "0b794ccddf0ac80d0c9948e829ffe1eeb3c4bfae95fdd8da177ffa1c93532cbe"
+  },
+  "approved_by": "Sam (Person A)",
+  "state_at_registration": "First reproduction attempt finished (18 reproduced, 12 failed). The first coverage attempt for the reproduced bugs was still running under the amendment-01 collector, which this amendment does not change. No retry had been run and no ranking had been inspected.",
+  "reason": "In math-final-20261130 the first reproduction attempt failed for 12 bugs, each only because org.apache.commons.math3.genetics.FixedElapsedTimeTest::testIsSatisfied failed in the full-suite run in addition to the trigger tests. The same test failed the first attempt of Math-18, 19 and 20 in math-20261129, all of which passed on their single retry. Lang-43 and Lang-50 failed the same way on StopWatchTest timing tests. In revisions where this test polls every 500 ms its 100 ms tolerance is broken by one extra polling round; later revisions (Math-1..17) poll every 50 ms. The outcome is a property of the test's timing, not of the bug, so a single whole-bug retry under the registered rule is likely to fail again for some of these bugs.",
+  "rule": "Reproduction stage (scripts/smoke_defects4j.py): every trigger test must still fail in the Defects4J full-suite run of the buggy version; a missing trigger failure still fails the bug. A non-trigger test that also fails in that run is rerun alone once with 'defects4j test -t'. If it passes alone, its full-suite failure is nondeterministic: it is listed in result.json as flaky_full_suite_failures with the isolated run kept in extra_failure_reruns, and the bug proceeds to the individual trigger checks as before. If it fails again alone, the bug fails as before. Handoff (scripts/build_batch_handoff.py): the model input lists only trigger-test failures, so a flaky test never appears as a failing test of the bug. Coverage is unchanged: a flaky test that passes under GZoltar is a passing test, as in every bug where it passed in the first place; one that fails under GZoltar is EXCLUDED by amendment 01.",
+  "unchanged": "Cohort, bug list, configs and their hashes, preregistration.json, amendment 01, image, Defects4J revision, test selection, coverage and SBFL code, retry rule, top_k, formulas, aggregation, and B's frozen rerank configuration are unchanged. A stored reproduction attempt whose full-suite failures equal its triggers takes the unchanged path (no reruns, no new fields), and the handoff filter keeps all of its failures (see regression check).",
+  "evidence": {
+    "first_attempt_reproduction": {
+      "summary": "results/math_final_20261130/reproduction/summary.json",
+      "run_id": "20261201T053356395306Z",
+      "reproduced": 18,
+      "failed": [
+        "Math-22",
+        "Math-23",
+        "Math-25",
+        "Math-27",
+        "Math-28",
+        "Math-29",
+        "Math-30",
+        "Math-31",
+        "Math-32",
+        "Math-33",
+        "Math-34",
+        "Math-35"
+      ],
+      "failed_attempts_whose_only_extra_failure_is_the_timing_test": [
+        "Math-18@20261130T062009757917Z",
+        "Math-19@20261130T062009757917Z",
+        "Math-20@20261130T062009757917Z",
+        "Math-22@20261201T053356395306Z",
+        "Math-23@20261201T053356395306Z",
+        "Math-25@20261201T053356395306Z",
+        "Math-27@20261201T053356395306Z",
+        "Math-28@20261201T053356395306Z",
+        "Math-29@20261201T053356395306Z",
+        "Math-30@20261201T053356395306Z",
+        "Math-31@20261201T053356395306Z",
+        "Math-32@20261201T053356395306Z",
+        "Math-33@20261201T053356395306Z",
+        "Math-34@20261201T053356395306Z",
+        "Math-35@20261201T053356395306Z"
+      ]
+    },
+    "timing_test": "org.apache.commons.math3.genetics.FixedElapsedTimeTest::testIsSatisfied",
+    "test_source": {
+      "note": "The test polls FixedElapsedTime every N ms until 3 s have passed and asserts the elapsed time is within 100 ms of 3 s; one extra polling round of 500 ms breaks it, 50 ms does not.",
+      "Math-1 checkout (math-20261129)": {
+        "sha256": "3bce96e8e3787dee02391f59f5f13bba53a7cde7bf8d23b5866709028c526093",
+        "sleep": [
+          "Thread.sleep(50);"
+        ]
+      },
+      "Math-18 checkout (math-20261129)": {
+        "sha256": "6a8826e9338b5fa0fb5c520b37388dd852b5421b256a568a6749ef9d8caaa018",
+        "sleep": [
+          "Thread.sleep(500);"
+        ]
+      },
+      "Math-22 checkout (math-final-20261130)": {
+        "sha256": "6a8826e9338b5fa0fb5c520b37388dd852b5421b256a568a6749ef9d8caaa018",
+        "sleep": [
+          "Thread.sleep(500);"
+        ]
+      },
+      "Math-36..50": "This test is not in all_tests for Math-36..50 (absent from those revisions)."
+    }
+  },
+  "changed_files": {
+    "scripts/smoke_defects4j.py": "check_full_test: rerun extra non-trigger failures alone; accept those that pass as flaky",
+    "scripts/build_batch_handoff.py": "model input failing_tests: keep trigger-test failures only",
+    "tests/test_reproduction.py": "unit tests for the rule"
+  },
+  "collector_sha256_at_registration": {
+    "fl/d4j.py": "5d3e8f3c5a37e2b3a46c5837cd0e523c33bc591d6ff8d727be87b2f6743017a6",
+    "fl/coverage.py": "962603f07ab65b4ad4546d5c5270fb24121de27ab7fb6c33d6265d045200a13b",
+    "fl/java.py": "cdb49410edfa318917b7e143efa0634482bc7bb76f5e5b413099c4cc4a237722",
+    "fl/sbfl.py": "d51ae8b07fe1fe0218412c1c9154cafa70f82a03014ca769e18dae80f8c3bb6f",
+    "scripts/smoke_defects4j.py": "3badd4931e7dbececb1432de6200def85906bb90d6544347a13787d2bc53d992",
+    "scripts/run_milestone2.py": "fe62d85f8756aa8d185d49cb12590a0549198690fe69aafde8832252a5fe8e90",
+    "docker/Dockerfile": "55d9abf3ce011639e80d39951f9136d774f717768be79080eb6ff01cb990e102"
+  },
+  "collector_sha256_after_amendment_01": {
+    "fl/d4j.py": "5d3e8f3c5a37e2b3a46c5837cd0e523c33bc591d6ff8d727be87b2f6743017a6",
+    "fl/coverage.py": "a1993c158fb0260288f5c9a7e6d41af9639d46aef8f5b21bd292c22f99d492c7",
+    "fl/java.py": "cdb49410edfa318917b7e143efa0634482bc7bb76f5e5b413099c4cc4a237722",
+    "fl/sbfl.py": "722855b8f7bbb24db451bd2bdc8a8cefbc7b239ba3b08015b625f7584c452fa5",
+    "scripts/smoke_defects4j.py": "3badd4931e7dbececb1432de6200def85906bb90d6544347a13787d2bc53d992",
+    "scripts/run_milestone2.py": "fe62d85f8756aa8d185d49cb12590a0549198690fe69aafde8832252a5fe8e90",
+    "docker/Dockerfile": "55d9abf3ce011639e80d39951f9136d774f717768be79080eb6ff01cb990e102"
+  },
+  "collector_sha256_amended": {
+    "fl/d4j.py": "5d3e8f3c5a37e2b3a46c5837cd0e523c33bc591d6ff8d727be87b2f6743017a6",
+    "fl/coverage.py": "a1993c158fb0260288f5c9a7e6d41af9639d46aef8f5b21bd292c22f99d492c7",
+    "fl/java.py": "cdb49410edfa318917b7e143efa0634482bc7bb76f5e5b413099c4cc4a237722",
+    "fl/sbfl.py": "722855b8f7bbb24db451bd2bdc8a8cefbc7b239ba3b08015b625f7584c452fa5",
+    "scripts/smoke_defects4j.py": "49bfa851bbc114175eafe30d7c248441eea3a90a27559ba2f928cdd2b1bd1770",
+    "scripts/run_milestone2.py": "fe62d85f8756aa8d185d49cb12590a0549198690fe69aafde8832252a5fe8e90",
+    "docker/Dockerfile": "55d9abf3ce011639e80d39951f9136d774f717768be79080eb6ff01cb990e102"
+  },
+  "regression_check": {
+    "path": "results/math_final_20261130/amendment-02/regression-check.json",
+    "sha256": "b900f2a0e88bf9658f1a8bead01fb430aede3a38dceca504ffa3404425752752",
+    "summary": {
+      "attempts_checked": 105,
+      "reproduced_attempts": 87,
+      "reproduced_unchanged": 87,
+      "reproduced_changed": [],
+      "failed_attempts_by_amended_path": {
+        "isolated_rerun_of_extra_failures": [
+          "Math-18@20261130T062009757917Z",
+          "Math-19@20261130T062009757917Z",
+          "Math-20@20261130T062009757917Z",
+          "Lang-43@20261130T235302724124Z",
+          "Lang-50@20261130T235302724124Z",
+          "Lang-50@20261201T034321079579Z",
+          "Math-22@20261201T053356395306Z",
+          "Math-23@20261201T053356395306Z",
+          "Math-25@20261201T053356395306Z",
+          "Math-27@20261201T053356395306Z",
+          "Math-28@20261201T053356395306Z",
+          "Math-29@20261201T053356395306Z",
+          "Math-30@20261201T053356395306Z",
+          "Math-31@20261201T053356395306Z",
+          "Math-32@20261201T053356395306Z",
+          "Math-33@20261201T053356395306Z",
+          "Math-34@20261201T053356395306Z",
+          "Math-35@20261201T053356395306Z"
+        ]
+      }
+    }
+  },
+  "reruns": [
+    {
+      "bugs": "any of the first-attempt reproduced bugs whose coverage failed operationally",
+      "stage": "coverage",
+      "how": "run_milestone2.py --bugs <ids>, before the reproduction retry below",
+      "counts_as": "the single operational retry for each of these bugs"
+    },
+    {
+      "bugs": [
+        "Math-22",
+        "Math-23",
+        "Math-25",
+        "Math-27",
+        "Math-28",
+        "Math-29",
+        "Math-30",
+        "Math-31",
+        "Math-32",
+        "Math-33",
+        "Math-34",
+        "Math-35"
+      ],
+      "stage": "reproduction, then coverage",
+      "how": "derived reproduction config under .work/retry/ with only bug_ids changed, run with the amended scripts/smoke_defects4j.py; then coverage --bugs for those reproduced",
+      "counts_as": "the single operational retry for each of these bugs"
+    }
+  ],
+  "not_covered": "lang-final-20261130 is not amended: Lang-50 used its single retry before this amendment and stays failed under the registered policy.",
+  "reporting": "Report every flaky_full_suite_failures entry per bug and that the amendment was made after the first Math reproduction attempt and before any retry or ranking inspection. Bugs still failing after their single rerun stay failed in the denominator; none is replaced or removed."
+}

@@ -1,0 +1,1438 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-haiku-v2-k20-s5",
+ "bug_id": "Math-41",
+ "input_sha256": "c62a43f3b6b297e9080dc8683135e8672c20e4552fa026570a924d2821a5ef12",
+ "status": "complete",
+ "created_at": "2026-12-03T05:39:37Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+   "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+   "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 7043,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+   "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+   "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+   "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+   "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+   "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+   "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])": 4.0,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)": 1.0,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)": 2.0,
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)": 8.4,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)": 3.4,
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)": 4.6,
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)": 6.6,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()": 11.0,
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)": 9.6,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()": 12.0,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()": 11.2,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()": 13.4,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()": 13.2,
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()": 17.0,
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)": 8.6,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()": 13.4,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()": 13.8,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)": 17.8,
+   "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()": 19.6,
+   "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])": 19.4
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])": 0.8944271909999159,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)": 0.0,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)": 0.0,
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)": 1.4966629547095764,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)": 0.48989794855663565,
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)": 1.2,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()": 2.898275349237888,
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)": 3.8781438859330635,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()": 2.449489742783178,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()": 1.5999999999999999,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()": 1.8547236990991407,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()": 3.1874754901018454,
+   "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()": 0.6324555320336759,
+   "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()": 1.624807680927192,
+   "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()": 0.7483314773547883,
+   "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)": 0.39999999999999997,
+   "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])": 0.4898979485566356
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.7768,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 8225066376891604457,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "C02": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "C03": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "C04": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "C05": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "C06": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "C07": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "C08": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "C09": "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "C10": "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "C11": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "C12": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "C13": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "C14": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "C15": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "C16": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "C17": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "C18": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "C19": "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "C20": "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+     "label": "C16",
+     "reason": "L519-L522 sums weights over the entire weights array instead of only the segment [begin, begin+length), so the weighted variance for a sub-segment is computed with wrong total weight, explaining the mismatch for offset segments.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       519,
+       522
+      ],
+      "in_candidate": [
+       519,
+       522
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+     "label": "C04",
+     "reason": "L324-L325 computes the mean over the segment and then calls the mean-based variance overload with begin and length, so segment handling depends on the faulty downstream variance computation at L506-L528.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       324,
+       325,
+       506,
+       528
+      ],
+      "in_candidate": [
+       324,
+       325
+      ],
+      "outside_candidate": [
+       506,
+       528
+      ],
+      "sibling_candidate": [
+       506,
+       528
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+     "label": "C01",
+     "reason": "L370 delegates to the segment overload with 0 and values.length, which is the whole-array path that the test compares against the segment result, so its differing value exposes the inconsistency.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       370
+      ],
+      "in_candidate": [
+       370
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "0d8140a44bac626e7f7ecf91ac1ab717894909546e0bb107c53045c876918e2f",
+     "cache_hit": false,
+     "cost_usd": 0.0008824000000000001,
+     "paid_usd": 0.0008824000000000001,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7259,
+      "output_tokens": 313,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.602,
+     "request_id": "req_011CheFiozigNcuESHeUb6kK",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C16\",\"C04\",\"C01\",\"C13\",\"C05\",\"C17\",\"C12\",\"C11\",\"C07\",\"C08\",\"C15\",\"C09\",\"C20\",\"C18\",\"C02\",\"C06\",\"C03\",\"C14\",\"C10\",\"C19\"],\"top3_reasons\":[{\"candidate\":\"C16\",\"reason\":\"L519-L522 sums weights over the entire weights array instead of only the segment [begin, begin+length), so the weighted variance for a sub-segment is computed with wrong total weight, explaining the mismatch for offset segments.\"},{\"candidate\":\"C04\",\"reason\":\"L324-L325 computes the mean over the segment and then calls the mean-based variance overload with begin and length, so segment handling depends on the faulty downstream variance computation at L506-L528.\"},{\"candidate\":\"C01\",\"reason\":\"L370 delegates to the segment overload with 0 and values.length, which is the whole-array path that the test compares against the segment result, so its differing value exposes the inconsistency.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7259,
+    "output_tokens": 313
+   },
+   "cost_usd": 0.000882,
+   "paid_usd": 0.000882,
+   "latency_s": 2.602,
+   "prompt_text": "Bug: Math-41 (1 failing test)\n\n## Failing test 1: org.apache.commons.math.stat.descriptive.moment.VarianceTest::testEvaluateArraySegmentWeighted\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<1.6644508338125354> but was:<0.31909161062727365>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math.stat.descriptive.UnivariateStatisticAbstractTest.testEvaluateArraySegmentWeighted(UnivariateStatisticAbstractTest.java:130)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  117 | @Test\n  118 |     public void testEvaluateArraySegmentWeighted() {\n  119 |         // See if this statistic computes weighted statistics\n  120 |         // If not, skip this test\n  121 |         UnivariateStatistic statistic = getUnivariateStatistic();\n  122 |         if (!(statistic instanceof WeightedEvaluation)) {\n  123 |             return;\n  124 |         }\n  125 |         final WeightedEvaluation stat = (WeightedEvaluation) getUnivariateStatistic();\n  126 |         final double[] arrayZero = new double[5];\n  127 |         final double[] weightZero = new double[5];\n  128 |         System.arraycopy(testArray, 0, arrayZero, 0, 5);\n  129 |         System.arraycopy(testWeightsArray, 0, weightZero, 0, 5);\n>>130 |         Assert.assertEquals(stat.evaluate(arrayZero, weightZero),\n  131 |                 stat.evaluate(testArray, testWeightsArray, 0, 5), 0);\n  132 |         final double[] arrayOne = new double[5];\n  133 |         final double[] weightOne = new double[5];\n  134 |         System.arraycopy(testArray, 5, arrayOne, 0, 5);\n  135 |         System.arraycopy(testWeightsArray, 5, weightOne, 0, 5);\n  136 |         Assert.assertEquals(stat.evaluate(arrayOne, weightOne),\n  137 |                 stat.evaluate(testArray, testWeightsArray, 5, 5), 0);\n  138 |         final double[] arrayEnd = new double[5];\n  139 |         final double[] weightEnd = new double[5];\n  140 |         System.arraycopy(testArray, testArray.length - 5, arrayEnd, 0, 5);\n  141 |         System.arraycopy(testWeightsArray, testArray.length - 5, weightEnd, 0, 5);\n  142 |         Assert.assertEquals(stat.evaluate(arrayEnd, weightEnd),\n  143 |                 stat.evaluate(testArray, testWeightsArray, testArray.length - 5, 5), 0);\n  144 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java (lines 369-371)\n```java\n  369 | public double evaluate(final double[] values, final double[] weights) {\n  370 |         return evaluate(values, weights, 0, values.length);\n  371 |     }\n```\n\n## C02\nmethod: org.apache.commons.math.stat.descriptive.moment.Variance#<init>()\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java (lines 97-99)\n```java\n  97 | public Variance() {\n  98 |         moment = new SecondMoment();\n  99 |     }\n```\n\n## C03\nmethod: org.apache.commons.math.stat.descriptive.summary.Sum#<init>()\nfile: src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java (lines 56-59)\n```java\n  56 | public Sum() {\n  57 |         n = 0;\n  58 |         value = 0;\n  59 |     }\n```\n\n## C04\nmethod: org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java (lines 313-329)\n```java\n  313 | public double evaluate(final double[] values, final double[] weights,\n  314 |                            final int begin, final int length) {\n  315 | \n  316 |         double var = Double.NaN;\n  317 | \n  318 |         if (test(values, weights,begin, length)) {\n  319 |             clear();\n  320 |             if (length == 1) {\n  321 |                 var = 0.0;\n  322 |             } else if (length > 1) {\n  323 |                 Mean mean = new Mean();\n  324 |                 double m = mean.evaluate(values, weights, begin, length);\n  325 |                 var = evaluate(values, weights, m, begin, length);\n  326 |             }\n  327 |         }\n  328 |         return var;\n  329 |     }\n```\n\n## C05\nmethod: org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java (lines 157-167)\n```java\n  157 | public double evaluate(final double[] values, final double[] weights,\n  158 |                            final int begin, final int length) {\n  159 |         double sum = Double.NaN;\n  160 |         if (test(values, weights, begin, length, true)) {\n  161 |             sum = 0.0;\n  162 |             for (int i = begin; i < begin + length; i++) {\n  163 |                 sum += values[i] * weights[i];\n  164 |             }\n  165 |         }\n  166 |         return sum;\n  167 |     }\n```\n\n## C06\nmethod: org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java (lines 59-62)\n```java\n  59 | public SecondMoment() {\n  60 |         super();\n  61 |         m2 = Double.NaN;\n  62 |     }\n```\n\n## C07\nmethod: org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java (lines 256-287)\n```java\n  256 | protected boolean test(final double[] values, final double[] weights, final int begin, final int length, final boolean allowEmpty){\n  257 | \n  258 |         if (weights == null) {\n  259 |             throw new NullArgumentException(LocalizedFormats.INPUT_ARRAY);\n  260 |         }\n  261 | \n  262 |         if (weights.length != values.length) {\n  263 |             throw new DimensionMismatchException(weights.length, values.length);\n  264 |         }\n  265 | \n  266 |         boolean containsPositiveWeight = false;\n  267 |         for (int i = begin; i < begin + length; i++) {\n  268 |             if (Double.isNaN(weights[i])) {\n  269 |                 throw new MathIllegalArgumentException(LocalizedFormats.NAN_ELEMENT_AT_INDEX, i);\n  270 |             }\n  271 |             if (Double.isInfinite(weights[i])) {\n  272 |                 throw new MathIllegalArgumentException(LocalizedFormats.INFINITE_ARRAY_ELEMENT, weights[i], i);\n  273 |             }\n  274 |             if (weights[i] < 0) {\n  275 |                 throw new MathIllegalArgumentException(LocalizedFormats.NEGATIVE_ELEMENT_AT_INDEX, i, weights[i]);\n  276 |             }\n  277 |             if (!containsPositiveWeight && weights[i] > 0.0) {\n  278 |                 containsPositiveWeight = true;\n  279 |             }\n  280 |         }\n  281 | \n  282 |         if (!containsPositiveWeight) {\n  283 |             throw new MathIllegalArgumentException(LocalizedFormats.WEIGHT_AT_LEAST_ONE_NON_ZERO);\n  284 |         }\n  285 | \n  286 |         return test(values, begin, length, allowEmpty);\n  287 |     }\n```\n\n## C08\nmethod: org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java (lines 161-186)\n```java\n  161 | protected boolean test(final double[] values, final int begin, final int length, final boolean allowEmpty){\n  162 | \n  163 |         if (values == null) {\n  164 |             throw new NullArgumentException(LocalizedFormats.INPUT_ARRAY);\n  165 |         }\n  166 | \n  167 |         if (begin < 0) {\n  168 |             throw new NotPositiveException(LocalizedFormats.START_POSITION, begin);\n  169 |         }\n  170 | \n  171 |         if (length < 0) {\n  172 |             throw new NotPositiveException(LocalizedFormats.LENGTH, length);\n  173 |         }\n  174 | \n  175 |         if (begin + length > values.length) {\n  176 |             throw new NumberIsTooLargeException(LocalizedFormats.SUBARRAY_ENDS_AFTER_ARRAY_END,\n  177 |                                                 begin + length, values.length, true);\n  178 |         }\n  179 | \n  180 |         if (length == 0 && !allowEmpty) {\n  181 |             return false;\n  182 |         }\n  183 | \n  184 |         return true;\n  185 | \n  186 |     }\n```\n\n## C09\nmethod: org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java (lines 115-121)\n```java\n  115 | @Override\n  116 |     public void clear() {\n  117 |         m1 = Double.NaN;\n  118 |         n = 0;\n  119 |         dev = Double.NaN;\n  120 |         nDev = Double.NaN;\n  121 |     }\n```\n\n## C10\nmethod: org.apache.commons.math.MathException#<init>()\nfile: src/main/java/org/apache/commons/math/MathException.java (lines 62-65)\n```java\n  62 | public MathException() {\n  63 |         this.pattern   = LocalizedFormats.SIMPLE_MESSAGE;\n  64 |         this.arguments = new Object[] { \"\" };\n  65 |     }\n```\n\n## C11\nmethod: org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java (lines 90-94)\n```java\n  90 | @Override\n  91 |     public void clear() {\n  92 |         super.clear();\n  93 |         m2 = Double.NaN;\n  94 |     }\n```\n\n## C12\nmethod: org.apache.commons.math.stat.descriptive.moment.Variance#clear()\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java (lines 202-207)\n```java\n  202 | @Override\n  203 |     public void clear() {\n  204 |         if (incMoment) {\n  205 |             moment.clear();\n  206 |         }\n  207 |     }\n```\n\n## C13\nmethod: org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java (lines 203-220)\n```java\n  203 | public double evaluate(final double[] values, final double[] weights,\n  204 |                            final int begin, final int length) {\n  205 |         if (test(values, weights, begin, length)) {\n  206 |             Sum sum = new Sum();\n  207 | \n  208 |             // Compute initial estimate using definitional formula\n  209 |             double sumw = sum.evaluate(weights,begin,length);\n  210 |             double xbarw = sum.evaluate(values, weights, begin, length) / sumw;\n  211 | \n  212 |             // Compute correction factor in second pass\n  213 |             double correction = 0;\n  214 |             for (int i = begin; i < begin + length; i++) {\n  215 |                 correction += weights[i] * (values[i] - xbarw);\n  216 |             }\n  217 |             return xbarw + (correction/sumw);\n  218 |         }\n  219 |         return Double.NaN;\n  220 |     }\n```\n\n## C14\nmethod: org.apache.commons.math.util.FastMath#sqrt(double)\nfile: src/main/java/org/apache/commons/math/util/FastMath.java (lines 374-376)\n```java\n  374 | public static double sqrt(final double a) {\n  375 |         return Math.sqrt(a);\n  376 |     }\n```\n\n## C15\nmethod: org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java (lines 217-223)\n```java\n  217 | protected boolean test(\n  218 |         final double[] values,\n  219 |         final double[] weights,\n  220 |         final int begin,\n  221 |         final int length) {\n  222 |         return test(values, weights, begin, length, false);\n  223 |     }\n```\n\n## C16\nmethod: org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java (lines 501-532)\n```java\n  501 | public double evaluate(final double[] values, final double[] weights,\n  502 |                            final double mean, final int begin, final int length) {\n  503 | \n  504 |         double var = Double.NaN;\n  505 | \n  506 |         if (test(values, weights, begin, length)) {\n  507 |             if (length == 1) {\n  508 |                 var = 0.0;\n  509 |             } else if (length > 1) {\n  510 |                 double accum = 0.0;\n  511 |                 double dev = 0.0;\n  512 |                 double accum2 = 0.0;\n  513 |                 for (int i = begin; i < begin + length; i++) {\n  514 |                     dev = values[i] - mean;\n  515 |                     accum += weights[i] * (dev * dev);\n  516 |                     accum2 += weights[i] * dev;\n  517 |                 }\n  518 | \n  519 |                 double sumWts = 0;\n  520 |                 for (int i = 0; i < weights.length; i++) {\n  521 |                     sumWts += weights[i];\n  522 |                 }\n  523 | \n  524 |                 if (isBiasCorrected) {\n  525 |                     var = (accum - (accum2 * accum2 / sumWts)) / (sumWts - 1.0);\n  526 |                 } else {\n  527 |                     var = (accum - (accum2 * accum2 / sumWts)) / sumWts;\n  528 |                 }\n  529 |             }\n  530 |         }\n  531 |         return var;\n  532 |     }\n```\n\n## C17\nmethod: org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)\nfile: src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java (lines 118-128)\n```java\n  118 | @Override\n  119 |     public double evaluate(final double[] values, final int begin, final int length) {\n  120 |         double sum = Double.NaN;\n  121 |         if (test(values, begin, length, true)) {\n  122 |             sum = 0.0;\n  123 |             for (int i = begin; i < begin + length; i++) {\n  124 |                 sum += values[i];\n  125 |             }\n  126 |         }\n  127 |         return sum;\n  128 |     }\n```\n\n## C18\nmethod: org.apache.commons.math.stat.descriptive.moment.Mean#<init>()\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java (lines 79-82)\n```java\n  79 | public Mean() {\n  80 |         incMoment = true;\n  81 |         moment = new FirstMoment();\n  82 |     }\n```\n\n## C19\nmethod: org.apache.commons.math.MathException#<init>(Localizable,Object[])\nfile: src/main/java/org/apache/commons/math/MathException.java (lines 75-78)\n```java\n  75 | public MathException(Localizable pattern, Object ... arguments) {\n  76 |       this.pattern   = pattern;\n  77 |       this.arguments = (arguments == null) ? new Object[0] : arguments.clone();\n  78 |     }\n```\n\n## C20\nmethod: org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()\nfile: src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java (lines 79-84)\n```java\n  79 | public FirstMoment() {\n  80 |         n = 0;\n  81 |         m1 = Double.NaN;\n  82 |         dev = Double.NaN;\n  83 |         nDev = Double.NaN;\n  84 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 7744529490701983547,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "C02": "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "C03": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "C04": "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "C05": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "C06": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "C07": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "C08": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "C09": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "C10": "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "C11": "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "C12": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "C13": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "C14": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "C15": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "C16": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "C17": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "C18": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "C19": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "C20": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+     "label": "C19",
+     "reason": "The weight-sum loop at L520-521 iterates over the entire weights array instead of the begin..begin+length window, so sumWts is wrong for sub-array calls, which matches the wrong variance value in the segment assertion at L130-143.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       130,
+       143,
+       520,
+       521
+      ],
+      "in_candidate": [
+       520,
+       521
+      ],
+      "outside_candidate": [
+       130,
+       143
+      ],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+     "label": "C03",
+     "reason": "L324-325 computes the mean over the segment and then delegates to the weighted evaluate at L325, so it passes the correct begin and length but relies on the faulty C19 computation.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       324,
+       325
+      ],
+      "in_candidate": [
+       324,
+       325
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+     "label": "C14",
+     "reason": "L209-217 computes the weighted mean with sum.evaluate over begin and length, and the correction loop at L214-216 respects the segment bounds, so it is likely correct and only feeds the variance.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       209,
+       214,
+       216,
+       217
+      ],
+      "in_candidate": [
+       209,
+       214,
+       216,
+       217
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "d075c62dfb80ff5fda2999425f0e0d76f301018d29337fd46880e95684eea4e5",
+     "cache_hit": false,
+     "cost_usd": 0.0010589,
+     "paid_usd": 0.0010589,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7259,
+      "output_tokens": 666,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.092,
+     "request_id": "req_011CheFj1CAENAe2A2whAf1d",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C19\",\"C03\",\"C14\",\"C17\",\"C06\",\"C15\",\"C12\",\"C18\",\"C05\",\"C08\",\"C04\",\"C09\",\"C10\",\"C13\",\"C01\",\"C07\",\"C20\",\"C16\",\"C02\",\"C11\"],\"top3_reasons\":[{\"candidate\":\"C19\",\"reason\":\"The weight-sum loop at L520-521 iterates over the entire weights array instead of the begin..begin+length window, so sumWts is wrong for sub-array calls, which matches the wrong variance value in the segment assertion at L130-143.\"},{\"candidate\":\"C03\",\"reason\":\"L324-325 computes the mean over the segment and then delegates to the weighted evaluate at L325, so it passes the correct begin and length but relies on the faulty C19 computation.\"},{\"candidate\":\"C14\",\"reason\":\"L209-217 computes the weighted mean with sum.evaluate over begin and length, and the correction loop at L214-216 respects the segment bounds, so it is likely correct and only feeds the variance.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7259,
+    "output_tokens": 666
+   },
+   "cost_usd": 0.001059,
+   "paid_usd": 0.001059,
+   "latency_s": 4.092
+  },
+  {
+   "sample_index": 2,
+   "seed": 16937865202060755309,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "C02": "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "C03": "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "C04": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "C05": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "C06": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "C07": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "C08": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "C09": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "C10": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "C11": "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "C12": "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "C13": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "C14": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "C15": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "C16": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "C17": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "C18": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "C19": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "C20": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+     "label": "C15",
+     "reason": "The weighted variance formula at L525-527 uses sumWts computed over the whole weights array (L520-522) instead of the segment, and the weighted sums at L515-516 use the segment, producing a wrong value for sub-array segments.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       515,
+       516,
+       520,
+       522,
+       525,
+       527
+      ],
+      "in_candidate": [
+       515,
+       516,
+       520,
+       522,
+       525,
+       527
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+     "label": "C07",
+     "reason": "The weighted evaluate(values,weights,begin,length) at L324-325 computes the mean over the segment and then delegates to the mean-based overload, which feeds into the incorrect weighted variance path, so the segment result diverges from the array-only call.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       324,
+       325
+      ],
+      "in_candidate": [
+       324,
+       325
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+     "label": "C06",
+     "reason": "L370 delegates to the segment overload with values.length, so the whole-array weighted path is exercised; it is only a thin wrapper and is unlikely to be the direct defect.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       370
+      ],
+      "in_candidate": [
+       370
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "ae4ffa4b1e32ac1248fce5a840710d5cee8cd064d2a36768142c5665c6035df5",
+     "cache_hit": false,
+     "cost_usd": 0.0008944000000000001,
+     "paid_usd": 0.0008944000000000001,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7259,
+      "output_tokens": 337,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.248,
+     "request_id": "req_011CheFjJjr3WZsEkoom4NCe",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C15\",\"C07\",\"C06\",\"C01\",\"C04\",\"C13\",\"C08\",\"C20\",\"C18\",\"C19\",\"C14\",\"C17\",\"C11\",\"C12\",\"C10\",\"C05\",\"C09\",\"C16\",\"C02\",\"C03\"],\"top3_reasons\":[{\"candidate\":\"C15\",\"reason\":\"The weighted variance formula at L525-527 uses sumWts computed over the whole weights array (L520-522) instead of the segment, and the weighted sums at L515-516 use the segment, producing a wrong value for sub-array segments.\"},{\"candidate\":\"C07\",\"reason\":\"The weighted evaluate(values,weights,begin,length) at L324-325 computes the mean over the segment and then delegates to the mean-based overload, which feeds into the incorrect weighted variance path, so the segment result diverges from the array-only call.\"},{\"candidate\":\"C06\",\"reason\":\"L370 delegates to the segment overload with values.length, so the whole-array weighted path is exercised; it is only a thin wrapper and is unlikely to be the direct defect.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7259,
+    "output_tokens": 337
+   },
+   "cost_usd": 0.000894,
+   "paid_usd": 0.000894,
+   "latency_s": 2.248
+  },
+  {
+   "sample_index": 3,
+   "seed": 10563944445777819066,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "C02": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "C03": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "C04": "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "C05": "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "C06": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "C07": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "C08": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "C09": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "C10": "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "C11": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "C12": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "C13": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "C14": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "C15": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "C16": "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "C17": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "C18": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "C19": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "C20": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+     "label": "C15",
+     "reason": "L520-L522 sum the weights over the whole array rather than the begin..begin+length segment used at L513-L517, so the segment variance is computed with the wrong total weight, matching the wrong value in the test.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       513,
+       517,
+       520,
+       522
+      ],
+      "in_candidate": [
+       513,
+       517,
+       520,
+       522
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+     "label": "C06",
+     "reason": "L324-L325 passes begin and length into the weighted mean and the weighted-with-mean overload, so it forwards the segment correctly and the defect is more likely downstream in C15.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       324,
+       325
+      ],
+      "in_candidate": [
+       324,
+       325
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+     "label": "C03",
+     "reason": "L209-L217 computes the weighted mean over the segment using sumw and the correction term, and the mean feeds the variance, so an error here would also shift the result.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       209,
+       217
+      ],
+      "in_candidate": [
+       209,
+       217
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "10a23cc201e2857cfe3bcbec822591489b1087c6785f9c11fd3e94a6071c228c",
+     "cache_hit": false,
+     "cost_usd": 0.0010194000000000002,
+     "paid_usd": 0.0010194000000000002,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7259,
+      "output_tokens": 587,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.143,
+     "request_id": "req_011CheFjUNYksmVsqiJbd9tL",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C15\",\"C06\",\"C03\",\"C20\",\"C19\",\"C18\",\"C14\",\"C08\",\"C11\",\"C17\",\"C02\",\"C07\",\"C01\",\"C13\",\"C04\",\"C16\",\"C09\",\"C12\",\"C10\",\"C05\"],\"top3_reasons\":[{\"candidate\":\"C15\",\"reason\":\"L520-L522 sum the weights over the whole array rather than the begin..begin+length segment used at L513-L517, so the segment variance is computed with the wrong total weight, matching the wrong value in the test.\"},{\"candidate\":\"C06\",\"reason\":\"L324-L325 passes begin and length into the weighted mean and the weighted-with-mean overload, so it forwards the segment correctly and the defect is more likely downstream in C15.\"},{\"candidate\":\"C03\",\"reason\":\"L209-L217 computes the weighted mean over the segment using sumw and the correction term, and the mean feeds the variance, so an error here would also shift the result.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7259,
+    "output_tokens": 587
+   },
+   "cost_usd": 0.001019,
+   "paid_usd": 0.001019,
+   "latency_s": 3.143
+  },
+  {
+   "sample_index": 4,
+   "seed": 6247656707996056037,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "C02": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "C03": "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "C04": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "C05": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "C06": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "C07": "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()",
+    "C08": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "C09": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "C10": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "C11": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "C12": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "C13": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "C14": "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "C15": "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "C16": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "C17": "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "C18": "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "C19": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "C20": "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[])",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],double[],int,int)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/AbstractUnivariateStatistic.java::org.apache.commons.math.stat.descriptive.AbstractUnivariateStatistic#test(double[],int,int,boolean)",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/SecondMoment.java::org.apache.commons.math.stat.descriptive.moment.SecondMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/moment/FirstMoment.java::org.apache.commons.math.stat.descriptive.moment.FirstMoment#clear()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#<init>()",
+    "src/main/java/org/apache/commons/math/stat/descriptive/summary/Sum.java::org.apache.commons.math.stat.descriptive.summary.Sum#evaluate(double[],int,int)",
+    "src/main/java/org/apache/commons/math/util/FastMath.java::org.apache.commons.math.util.FastMath#sqrt(double)",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>(Localizable,Object[])",
+    "src/main/java/org/apache/commons/math/MathException.java::org.apache.commons.math.MathException#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],double,int,int)",
+     "label": "C12",
+     "reason": "L520-522 sums weights over the whole weights array (0 to weights.length) instead of the segment begin..begin+length, so sumWts is wrong for segment calls and the variance diverges from the full-array result, matching the failing assertion.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       520,
+       522
+      ],
+      "in_candidate": [
+       520,
+       522
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Variance.java::org.apache.commons.math.stat.descriptive.moment.Variance#evaluate(double[],double[],int,int)",
+     "label": "C19",
+     "reason": "L324-325 computes the weighted mean and passes begin and length into the faulty C12 overload, so it propagates the bad segment handling, though its own logic is otherwise correct.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       324,
+       325
+      ],
+      "in_candidate": [
+       324,
+       325
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math/stat/descriptive/moment/Mean.java::org.apache.commons.math.stat.descriptive.moment.Mean#evaluate(double[],double[],int,int)",
+     "label": "C08",
+     "reason": "L209-217 correctly restricts the weight sum and correction to begin..begin+length, so it serves as a correct reference that highlights the inconsistency in C12.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       209,
+       217
+      ],
+      "in_candidate": [
+       209,
+       217
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "0319c8ede5567f4a36c3a835112da422f21a3f47915434b7d4213924cf12ff18",
+     "cache_hit": false,
+     "cost_usd": 0.0010429,
+     "paid_usd": 0.0010429,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7259,
+      "output_tokens": 634,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.479,
+     "request_id": "req_011CheFjhoBRbY7cWtm56Jyp",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C12\",\"C19\",\"C08\",\"C05\",\"C10\",\"C04\",\"C09\",\"C15\",\"C13\",\"C02\",\"C16\",\"C06\",\"C18\",\"C01\",\"C17\",\"C11\",\"C20\",\"C14\",\"C03\",\"C07\"],\"top3_reasons\":[{\"candidate\":\"C12\",\"reason\":\"L520-522 sums weights over the whole weights array (0 to weights.length) instead of the segment begin..begin+length, so sumWts is wrong for segment calls and the variance diverges from the full-array result, matching the failing assertion.\"},{\"candidate\":\"C19\",\"reason\":\"L324-325 computes the weighted mean and passes begin and length into the faulty C12 overload, so it propagates the bad segment handling, though its own logic is otherwise correct.\"},{\"candidate\":\"C08\",\"reason\":\"L209-217 correctly restricts the weight sum and correction to begin..begin+length, so it serves as a correct reference that highlights the inconsistency in C12.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7259,
+    "output_tokens": 634
+   },
+   "cost_usd": 0.001043,
+   "paid_usd": 0.001043,
+   "latency_s": 3.479
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 36295,
+  "output_tokens": 2537,
+  "cost_usd": 0.004897,
+  "paid_usd_this_run": 0.004897,
+  "latency_s": 15.564,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

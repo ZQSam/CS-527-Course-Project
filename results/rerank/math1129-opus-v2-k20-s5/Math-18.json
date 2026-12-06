@@ -1,0 +1,1481 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "math1129-opus-v2-k20-s5",
+ "bug_id": "Math-18",
+ "input_sha256": "81b02f78d1c9810719dae228b8ff290fdc3dfbfb3cf00da24eb20b12fbac6f3b",
+ "status": "complete",
+ "created_at": "2026-12-03T05:34:45Z",
+ "config": {
+  "model_key": "opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)"
+  ],
+  "dropped": [],
+  "truncated": [
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "original_lines": 146,
+    "kept_lines": 49
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "original_lines": 68,
+    "kept_lines": 50
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "original_lines": 67,
+    "kept_lines": 43
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "original_lines": 71,
+    "kept_lines": 56
+   }
+  ],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 12095,
+  "helpers_omitted_for_budget": true,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])": 11.0,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()": 6.6,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])": 3.2,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)": 10.4,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()": 14.0,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)": 14.6,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])": 1.8,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])": 1.2,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])": 6.2,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])": 4.2,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])": 5.2,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()": 7.6,
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])": 9.0,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)": 17.6,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)": 15.0,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)": 17.4,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)": 16.2,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])": 18.4,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)": 17.6,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)": 12.8
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])": 0.6324555320336759,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])": 0.39999999999999997,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)": 0.48989794855663565,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()": 2.5298221281347035,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)": 1.7435595774162693,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])": 0.4,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])": 0.4,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])": 0.0,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)": 2.244994432064365,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)": 1.0198039027185568,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)": 2.227105745132009,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])": 1.7435595774162693,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)": 1.3564659966250538,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)": 2.7129319932501073
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.8126,
+   "top1_agreement": 0.8,
+   "top1_mode": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 11481526301981058859,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+     "label": "C04",
+     "reason": "L931-L932 normalize the variable by the huge bound range (1e17), destroying numerical precision so the optimum near a bound cannot be represented accurately.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       931,
+       932
+      ],
+      "in_candidate": [
+       931,
+       932
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+     "label": "C12",
+     "reason": "L957-L958 decode multiplies by the huge range diff, so tiny encoded steps map to coarse values, which is consistent with the result of exactly 8.0.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       957,
+       958
+      ],
+      "in_candidate": [
+       957,
+       958
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+     "label": "C16",
+     "reason": "L588-L589 divide the initial sigma by the bound range, giving an extremely small step size in the normalized space when the bounds are huge.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       588,
+       589
+      ],
+      "in_candidate": [
+       588,
+       589
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "ade5fd55fd1b1118c277afc21cb6da86f617b4137125535bdc80d2da419515c4",
+     "cache_hit": false,
+     "cost_usd": 0.054124,
+     "paid_usd": 0.054124,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12161,
+      "output_tokens": 274,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.02,
+     "request_id": "req_011CheFLhq2Q2iVSiFfQrnaQ",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C04\",\"C12\",\"C16\",\"C02\",\"C09\",\"C19\",\"C05\",\"C07\",\"C10\",\"C03\",\"C17\",\"C01\",\"C08\",\"C06\",\"C11\",\"C13\",\"C14\",\"C15\",\"C18\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C04\",\"reason\":\"L931-L932 normalize the variable by the huge bound range (1e17), destroying numerical precision so the optimum near a bound cannot be represented accurately.\"},{\"candidate\":\"C12\",\"reason\":\"L957-L958 decode multiplies by the huge range diff, so tiny encoded steps map to coarse values, which is consistent with the result of exactly 8.0.\"},{\"candidate\":\"C16\",\"reason\":\"L588-L589 divide the initial sigma by the bound range, giving an extremely small step size in the normalized space when the bounds are huge.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12161,
+    "output_tokens": 274
+   },
+   "cost_usd": 0.054124,
+   "paid_usd": 0.054124,
+   "latency_s": 4.02,
+   "prompt_text": "Bug: Math-18 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.optimization.direct.CMAESOptimizerTest::testFitAccuracyDependsOnBoundary\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<11.099999999633335> but was:<8.0>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math3.optimization.direct.CMAESOptimizerTest.testFitAccuracyDependsOnBoundary(CMAESOptimizerTest.java:477)\n\t... 41 framework/runner frames omitted\n```\n### Test method source\n```java\n  438 | @Test\n  439 |     public void testFitAccuracyDependsOnBoundary() {\n  440 |         final CMAESOptimizer optimizer = new CMAESOptimizer();\n  441 |         final MultivariateFunction fitnessFunction = new MultivariateFunction() {\n  442 |                 public double value(double[] parameters) {\n  443 |                     final double target = 11.1;\n  444 |                     final double error = target - parameters[0];\n  445 |                     return error * error;\n  446 |                 }\n  447 |             };\n  448 | \n  449 |         final double[] start = { 1 };\n  450 |  \n  451 |         // No bounds.\n  452 |         PointValuePair result = optimizer.optimize(100000, fitnessFunction, GoalType.MINIMIZE,\n  453 |                                                    start);\n  454 |         final double resNoBound = result.getPoint()[0];\n  455 | \n  456 |         // Optimum is near the lower bound.\n  457 |         final double[] lower = { -20 };\n  458 |         final double[] upper = { 5e16 };\n  459 |         result = optimizer.optimize(100000, fitnessFunction, GoalType.MINIMIZE,\n  460 |                                     start, lower, upper);\n  461 |         final double resNearLo = result.getPoint()[0];\n  462 | \n  463 |         // Optimum is near the upper bound.\n  464 |         lower[0] = -5e16;\n  465 |         upper[0] = 20;\n  466 |         result = optimizer.optimize(100000, fitnessFunction, GoalType.MINIMIZE,\n  467 |                                     start, lower, upper);\n  468 |         final double resNearHi = result.getPoint()[0];\n  469 | \n  470 |         // System.out.println(\"resNoBound=\" + resNoBound +\n  471 |         //                    \" resNearLo=\" + resNearLo +\n  472 |         //                    \" resNearHi=\" + resNearHi);\n  473 | \n  474 |         // The two values currently differ by a substantial amount, indicating that\n  475 |         // the bounds definition can prevent reaching the optimum.\n  476 |         Assert.assertEquals(resNoBound, resNearLo, 1e-3);\n>>477 |         Assert.assertEquals(resNoBound, resNearHi, 1e-3);\n  478 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 245-247)\n```java\n  245 | public CMAESOptimizer() {\n  246 |         this(0);\n  247 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1013-1025)\n```java\n  1013 | private double[] repair(final double[] x) {\n  1014 |             double[] repaired = new double[x.length];\n  1015 |             for (int i = 0; i < x.length; i++) {\n  1016 |                 if (x[i] < 0) {\n  1017 |                     repaired[i] = 0;\n  1018 |                 } else if (x[i] > 1.0) {\n  1019 |                     repaired[i] = 1.0;\n  1020 |                 } else {\n  1021 |                     repaired[i] = x[i];\n  1022 |                 }\n  1023 |             }\n  1024 |             return repaired;\n  1025 |         }\n```\n\n## C03\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 715-781)\n```java\n  715 | private void updateCovariance(boolean hsig, final RealMatrix bestArx,\n  716 |             final RealMatrix arz, final int[] arindex, final RealMatrix xold) {\n  717 |         double negccov = 0;\n  718 |         if (ccov1 + ccovmu > 0) {\n  719 |             RealMatrix arpos = bestArx.subtract(repmat(xold, 1, mu))\n  720 |                     .scalarMultiply(1. / sigma); // mu difference vectors\n  721 |             RealMatrix roneu = pc.multiply(pc.transpose())\n  722 |                     .scalarMultiply(ccov1); // rank one update\n  723 |             // minor correction if hsig==false\n  724 |             double oldFac = hsig ? 0 : ccov1 * cc * (2. - cc);\n  725 |             oldFac += 1. - ccov1 - ccovmu;\n  726 |             if (isActiveCMA) {\n  727 |                 // Adapt covariance matrix C active CMA\n  728 |                 negccov = (1. - ccovmu) * 0.25 * mueff /\n  729 |                 (Math.pow(dimension + 2., 1.5) + 2. * mueff);\n  730 |                 double negminresidualvariance = 0.66;\n  731 |                 // keep at least 0.66 in all directions, small popsize are most\n  732 |                 // critical\n  733 |                 double negalphaold = 0.5; // where to make up for the variance\n  734 |                                           // loss,\n  735 |                 // prepare vectors, compute negative updating matrix Cneg\n  736 |                 int[] arReverseIndex = reverse(arindex);\n  737 |                 RealMatrix arzneg\n  738 |                     = selectColumns(arz, MathArrays.copyOf(arReverseIndex, mu));\n  739 |                 RealMatrix arnorms = sqrt(sumRows(square(arzneg)));\n  740 |                 int[] idxnorms = sortedIndices(arnorms.getRow(0));\n  741 |                 RealMatrix arnormsSorted = selectColumns(arnorms, idxnorms);\n  742 |                 int[] idxReverse = reverse(idxnorms);\n  743 |                 RealMatrix arnormsReverse = selectColumns(arnorms, idxReverse);\n  744 |                 arnorms = divide(arnormsReverse, arnormsSorted);\n  745 |                 int[] idxInv = inverse(idxnorms);\n  746 |                 RealMatrix arnormsInv = selectColumns(arnorms, idxInv);\n  747 |                 // check and set learning rate negccov\n  748 |                 double negcovMax = (1. - negminresidualvariance) /\n  749 |                         square(arnormsInv).multiply(weights).getEntry(0, 0);\n  750 |                 if (negccov > negcovMax) {\n  751 |                     negccov = negcovMax;\n  752 |                 }\n  753 |                 arzneg = times(arzneg, repmat(arnormsInv, dimension, 1));\n  754 |                 RealMatrix artmp = BD.multiply(arzneg);\n  755 |                 RealMatrix Cneg = artmp.multiply(diag(weights)).multiply(\n  756 |                         artmp.transpose());\n      ... (24 lines omitted)\n  781 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 925-935)\n```java\n  925 | public double[] encode(final double[] x) {\n  926 |             if (boundaries == null) {\n  927 |                 return x;\n  928 |             }\n  929 |             double[] res = new double[x.length];\n  930 |             for (int i = 0; i < x.length; i++) {\n  931 |                 double diff = boundaries[1][i] - boundaries[0][i];\n  932 |                 res[i] = (x[i] - boundaries[0][i]) / diff;\n  933 |             }\n  934 |             return res;\n  935 |         }\n```\n\n## C05\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 354-499)\n```java\n  354 | @Override\n  355 |     protected PointValuePair doOptimize() {\n  356 |         checkParameters();\n  357 |          // -------------------- Initialization --------------------------------\n  358 |         isMinimize = getGoalType().equals(GoalType.MINIMIZE);\n  359 |         final FitnessFunction fitfun = new FitnessFunction();\n  360 |         final double[] guess = fitfun.encode(getStartPoint());\n  361 |         // number of objective variables/problem dimension\n  362 |         dimension = guess.length;\n  363 |         initializeCMA(guess);\n  364 |         iterations = 0;\n  365 |         double bestValue = fitfun.value(guess);\n  366 |         push(fitnessHistory, bestValue);\n  367 |         PointValuePair optimum = new PointValuePair(getStartPoint(),\n  368 |                 isMinimize ? bestValue : -bestValue);\n  369 |         PointValuePair lastResult = null;\n  370 | \n  371 |         // -------------------- Generation Loop --------------------------------\n  372 | \n  373 |         generationLoop:\n  374 |             for (iterations = 1; iterations <= maxIterations; iterations++) {\n  375 |                 // Generate and evaluate lambda offspring\n  376 |                 RealMatrix arz = randn1(dimension, lambda);\n  377 |                 RealMatrix arx = zeros(dimension, lambda);\n  378 |                 double[] fitness = new double[lambda];\n  379 |                 // generate random offspring\n  380 |                 for (int k = 0; k < lambda; k++) {\n  381 |                     RealMatrix arxk = null;\n  382 |                     for (int i = 0; i < checkFeasableCount+1; i++) {\n  383 |                         if (diagonalOnly <= 0) {\n  384 |                             arxk = xmean.add(BD.multiply(arz.getColumnMatrix(k))\n  385 |                                     .scalarMultiply(sigma)); // m + sig * Normal(0,C)\n  386 |                         } else {\n  387 |                             arxk = xmean.add(times(diagD,arz.getColumnMatrix(k))\n  388 |                                     .scalarMultiply(sigma));\n  389 |                         }\n  390 |                         if (i >= checkFeasableCount || fitfun.isFeasible(arxk.getColumn(0))) {\n  391 |                             break;\n  392 |                         }\n  393 |                         // regenerate random arguments for row\n  394 |                         arz.setColumn(k, randn(dimension));\n  395 |                     }\n  396 |                     copyColumn(arxk, 0, arx, k);\n  397 |                     try {\n  398 |                         fitness[k] = fitfun.value(arx.getColumn(k)); // compute fitness\n  399 |                     } catch (TooManyEvaluationsException e) {\n  400 |                         break generationLoop;\n  401 |                     }\n      ... (97 lines omitted)\n  499 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1217-1225)\n```java\n  1217 | private static RealMatrix eye(int n, int m) {\n  1218 |         double[][] d = new double[n][m];\n  1219 |         for (int r = 0; r < n; r++) {\n  1220 |             if (r < m) {\n  1221 |                 d[r][r] = 1;\n  1222 |             }\n  1223 |         }\n  1224 |         return new Array2DRowRealMatrix(d, false);\n  1225 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 504-574)\n```java\n  504 | private void checkParameters() {\n  505 |         final double[] init = getStartPoint();\n  506 |         final double[] lB = getLowerBound();\n  507 |         final double[] uB = getUpperBound();\n  508 | \n  509 |         // Checks whether there is at least one finite bound value.\n  510 |         boolean hasFiniteBounds = false;\n  511 |         for (int i = 0; i < lB.length; i++) {\n  512 |             if (!Double.isInfinite(lB[i]) ||\n  513 |                 !Double.isInfinite(uB[i])) {\n  514 |                 hasFiniteBounds = true;\n  515 |                 break;\n  516 |             }\n  517 |         }\n  518 |         // Checks whether there is at least one infinite bound value.\n  519 |         boolean hasInfiniteBounds = false;\n  520 |         if (hasFiniteBounds) {\n  521 |             for (int i = 0; i < lB.length; i++) {\n  522 |                 if (Double.isInfinite(lB[i]) ||\n  523 |                     Double.isInfinite(uB[i])) {\n  524 |                     hasInfiniteBounds = true;\n  525 |                     break;\n  526 |                 }\n  527 |             }\n  528 | \n  529 |             if (hasInfiniteBounds) {\n  530 |                 // If there is at least one finite bound, none can be infinite,\n  531 |                 // because mixed cases are not supported by the current code.\n  532 |                 throw new MathUnsupportedOperationException();\n  533 |             } else {\n  534 |                 // Convert API to internal handling of boundaries.\n  535 |                 boundaries = new double[2][];\n  536 |                 boundaries[0] = lB;\n  537 |                 boundaries[1] = uB;\n  538 | \n  539 |                 // Abort early if the normalization will overflow (cf. \"encode\" method).\n  540 |                 for (int i = 0; i < lB.length; i++) {\n  541 |                     if (Double.isInfinite(boundaries[1][i] - boundaries[0][i])) {\n  542 |                         final double max = Double.MAX_VALUE + boundaries[0][i];\n  543 |                         final NumberIsTooLargeException e\n  544 |                             = new NumberIsTooLargeException(boundaries[1][i],\n  545 |                                                             max,\n  546 |                                                             true);\n  547 |                         e.getContext().addMessage(LocalizedFormats.OVERFLOW);\n  548 |                         e.getContext().addMessage(LocalizedFormats.INDEX, i);\n  549 | \n  550 |                         throw e;\n  551 |                     }\n  552 |                 }\n  553 |             }\n  554 |         } else {\n  555 |             // Convert API to internal handling of boundaries.\n  556 |             boundaries = null;\n  557 |         }\n  558 | \n      ... (15 lines omitted)\n  574 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 252-256)\n```java\n  252 | public CMAESOptimizer(int lambda) {\n  253 |         this(lambda, null, DEFAULT_MAXITERATIONS, DEFAULT_STOPFITNESS,\n  254 |              DEFAULT_ISACTIVECMA, DEFAULT_DIAGONALONLY,\n  255 |              DEFAULT_CHECKFEASABLECOUNT, DEFAULT_RANDOMGENERATOR, false);\n  256 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 967-979)\n```java\n  967 | public double value(final double[] point) {\n  968 |             double value;\n  969 |             if (boundaries != null && isRepairMode) {\n  970 |                 double[] repaired = repair(point);\n  971 |                 value = CMAESOptimizer.this\n  972 |                         .computeObjectiveValue(decode(repaired)) +\n  973 |                         penalty(point, repaired);\n  974 |             } else {\n  975 |                 value = CMAESOptimizer.this\n  976 |                         .computeObjectiveValue(decode(point));\n  977 |             }\n  978 |             return isMinimize ? value : -value;\n  979 |         }\n```\n\n## C10\nmethod: org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java (lines 91-141)\n```java\n   91 | public PointValuePair optimize(int maxEval, FUNC f, GoalType goalType,\n   92 |                                        double[] startPoint,\n   93 |                                        double[] lower, double[] upper) {\n   94 |         // Checks.\n   95 |         final int dim = startPoint.length;\n   96 |         if (lower != null) {\n   97 |             if (lower.length != dim) {\n   98 |                 throw new DimensionMismatchException(lower.length, dim);\n   99 |             }\n  100 |             for (int i = 0; i < dim; i++) {\n  101 |                 final double v = startPoint[i];\n  102 |                 final double lo = lower[i];\n  103 |                 if (v < lo) {\n  104 |                     throw new NumberIsTooSmallException(v, lo, true);\n  105 |                 }\n  106 |             }\n  107 |         }\n  108 |         if (upper != null) {\n  109 |             if (upper.length != dim) {\n  110 |                 throw new DimensionMismatchException(upper.length, dim);\n  111 |             }\n  112 |             for (int i = 0; i < dim; i++) {\n  113 |                 final double v = startPoint[i];\n  114 |                 final double hi = upper[i];\n  115 |                 if (v > hi) {\n  116 |                     throw new NumberIsTooLargeException(v, hi, true);\n  117 |                 }\n  118 |             }\n  119 |         }\n  120 | \n  121 |         // Initialization.\n  122 |         if (lower == null) {\n  123 |             lowerBound = new double[dim];\n  124 |             for (int i = 0; i < dim; i++) {\n  125 |                 lowerBound[i] = Double.NEGATIVE_INFINITY;\n  126 |             }\n  127 |         } else {\n  128 |             lowerBound = lower.clone();\n  129 |         }\n  130 |         if (upper == null) {\n  131 |             upperBound = new double[dim];\n  132 |             for (int i = 0; i < dim; i++) {\n  133 |                 upperBound[i] = Double.POSITIVE_INFINITY;\n  134 |             }\n  135 |         } else {\n  136 |             upperBound = upper.clone();\n  137 |         }\n  138 | \n  139 |         // Base class method performs the non bound-specific initializations.\n  140 |         return super.optimize(maxEval, f, goalType, startPoint);\n  141 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1193-1197)\n```java\n  1193 | private static void copyColumn(final RealMatrix m1, int col1, RealMatrix m2, int col2) {\n  1194 |         for (int i = 0; i < m1.getRowDimension(); i++) {\n  1195 |             m2.setEntry(i, col2, m1.getEntry(i, col1));\n  1196 |         }\n  1197 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 951-961)\n```java\n  951 | public double[] decode(final double[] x) {\n  952 |             if (boundaries == null) {\n  953 |                 return x;\n  954 |             }\n  955 |             double[] res = new double[x.length];\n  956 |             for (int i = 0; i < x.length; i++) {\n  957 |                 double diff = boundaries[1][i] - boundaries[0][i];\n  958 |                 res[i] = diff * x[i] + boundaries[0][i];\n  959 |             }\n  960 |             return res;\n  961 |         }\n```\n\n## C13\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1169-1183)\n```java\n  1169 | private static RealMatrix diag(final RealMatrix m) {\n  1170 |         if (m.getColumnDimension() == 1) {\n  1171 |             double[][] d = new double[m.getRowDimension()][m.getRowDimension()];\n  1172 |             for (int i = 0; i < m.getRowDimension(); i++) {\n  1173 |                 d[i][i] = m.getEntry(i, 0);\n  1174 |             }\n  1175 |             return new Array2DRowRealMatrix(d, false);\n  1176 |         } else {\n  1177 |             double[][] d = new double[m.getRowDimension()][1];\n  1178 |             for (int i = 0; i < m.getColumnDimension(); i++) {\n  1179 |                 d[i][0] = m.getEntry(i, i);\n  1180 |             }\n  1181 |             return new Array2DRowRealMatrix(d, false);\n  1182 |         }\n  1183 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1108-1116)\n```java\n  1108 | private static RealMatrix divide(final RealMatrix m, final RealMatrix n) {\n  1109 |         double[][] d = new double[m.getRowDimension()][m.getColumnDimension()];\n  1110 |         for (int r = 0; r < m.getRowDimension(); r++) {\n  1111 |             for (int c = 0; c < m.getColumnDimension(); c++) {\n  1112 |                 d[r][c] = m.getEntry(r, c) / n.getEntry(r, c);\n  1113 |             }\n  1114 |         }\n  1115 |         return new Array2DRowRealMatrix(d, false);\n  1116 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1275-1286)\n```java\n  1275 | private static double max(final RealMatrix m) {\n  1276 |         double max = -Double.MAX_VALUE;\n  1277 |         for (int r = 0; r < m.getRowDimension(); r++) {\n  1278 |             for (int c = 0; c < m.getColumnDimension(); c++) {\n  1279 |                 double e = m.getEntry(r, c);\n  1280 |                 if (max < e) {\n  1281 |                     max = e;\n  1282 |                 }\n  1283 |             }\n  1284 |         }\n  1285 |         return max;\n  1286 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 581-648)\n```java\n  581 | private void initializeCMA(double[] guess) {\n  582 |         if (lambda <= 0) {\n  583 |             lambda = 4 + (int) (3. * Math.log(dimension));\n  584 |         }\n  585 |         // initialize sigma\n  586 |         double[][] sigmaArray = new double[guess.length][1];\n  587 |         for (int i = 0; i < guess.length; i++) {\n  588 |             final double range = (boundaries == null) ? 1.0 : boundaries[1][i] - boundaries[0][i];\n  589 |             sigmaArray[i][0] = ((inputSigma == null) ? 0.3 : inputSigma[i]) / range;\n  590 |         }\n  591 |         RealMatrix insigma = new Array2DRowRealMatrix(sigmaArray, false);\n  592 |         sigma = max(insigma); // overall standard deviation\n  593 | \n  594 |         // initialize termination criteria\n  595 |         stopTolUpX = 1e3 * max(insigma);\n  596 |         stopTolX = 1e-11 * max(insigma);\n  597 |         stopTolFun = 1e-12;\n  598 |         stopTolHistFun = 1e-13;\n  599 | \n  600 |         // initialize selection strategy parameters\n  601 |         mu = lambda / 2; // number of parents/points for recombination\n  602 |         logMu2 = Math.log(mu + 0.5);\n  603 |         weights = log(sequence(1, mu, 1)).scalarMultiply(-1.).scalarAdd(logMu2);\n  604 |         double sumw = 0;\n  605 |         double sumwq = 0;\n  606 |         for (int i = 0; i < mu; i++) {\n  607 |             double w = weights.getEntry(i, 0);\n  608 |             sumw += w;\n  609 |             sumwq += w * w;\n  610 |         }\n  611 |         weights = weights.scalarMultiply(1. / sumw);\n  612 |         mueff = sumw * sumw / sumwq; // variance-effectiveness of sum w_i x_i\n  613 | \n  614 |         // initialize dynamic strategy parameters and constants\n  615 |         cc = (4. + mueff / dimension) /\n  616 |                 (dimension + 4. + 2. * mueff / dimension);\n  617 |         cs = (mueff + 2.) / (dimension + mueff + 3.);\n  618 |         damps = (1. + 2. * Math.max(0, Math.sqrt((mueff - 1.) /\n  619 |                 (dimension + 1.)) - 1.)) *\n  620 |                 Math.max(0.3, 1. - dimension /\n  621 |                         (1e-6 + Math.min(maxIterations, getMaxEvaluations() /\n  622 |                                 lambda))) + cs; // minor increment\n  623 |         ccov1 = 2. / ((dimension + 1.3) * (dimension + 1.3) + mueff);\n  624 |         ccovmu = Math.min(1 - ccov1, 2. * (mueff - 2. + 1. / mueff) /\n  625 |                 ((dimension + 2.) * (dimension + 2.) + mueff));\n  626 |         ccov1Sep = Math.min(1, ccov1 * (dimension + 1.5) / 3.);\n  627 |         ccovmuSep = Math.min(1 - ccov1, ccovmu * (dimension + 1.5) / 3.);\n  628 |         chiN = Math.sqrt(dimension) *\n  629 |                 (1. - 1. / (4. * dimension) + 1 / (21. * dimension * dimension));\n      ... (18 lines omitted)\n  648 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java (lines 84-88)\n```java\n  84 | @Override\n  85 |     public PointValuePair optimize(int maxEval, FUNC f, GoalType goalType,\n  86 |                                        double[] startPoint) {\n  87 |         return optimize(maxEval, f, goalType, startPoint, null, null);\n  88 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1337-1343)\n```java\n  1337 | private static int[] inverse(final int[] indices) {\n  1338 |         int[] inverse = new int[indices.length];\n  1339 |         for (int i = 0; i < indices.length; i++) {\n  1340 |             inverse[indices[i]] = i;\n  1341 |         }\n  1342 |         return inverse;\n  1343 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1032-1039)\n```java\n  1032 | private double penalty(final double[] x, final double[] repaired) {\n  1033 |             double penalty = 0;\n  1034 |             for (int i = 0; i < x.length; i++) {\n  1035 |                 double diff = Math.abs(x[i] - repaired[i]);\n  1036 |                 penalty += diff * valueRange;\n  1037 |             }\n  1038 |             return isMinimize ? penalty : -penalty;\n  1039 |         }\n```\n\n## C20\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1048-1056)\n```java\n  1048 | private static RealMatrix log(final RealMatrix m) {\n  1049 |         double[][] d = new double[m.getRowDimension()][m.getColumnDimension()];\n  1050 |         for (int r = 0; r < m.getRowDimension(); r++) {\n  1051 |             for (int c = 0; c < m.getColumnDimension(); c++) {\n  1052 |                 d[r][c] = Math.log(m.getEntry(r, c));\n  1053 |             }\n  1054 |         }\n  1055 |         return new Array2DRowRealMatrix(d, false);\n  1056 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 15978808589406865774,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+     "label": "C04",
+     "reason": "L931-L932 normalize by the huge bound range (1e17), destroying precision of the encoded point so the optimizer cannot resolve the optimum near the finite bound.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       931,
+       932
+      ],
+      "in_candidate": [
+       931,
+       932
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+     "label": "C06",
+     "reason": "L957-L958 decode multiplies by the enormous range diff, so small normalized steps map to coarse steps (result 8.0 instead of 11.1).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       957,
+       958
+      ],
+      "in_candidate": [
+       957,
+       958
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+     "label": "C10",
+     "reason": "L588-L589 scales sigma by the bound range, yielding a tiny normalized sigma and stop tolerances (L595-L596) tied to that loss of precision.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       588,
+       589,
+       595,
+       596
+      ],
+      "in_candidate": [
+       588,
+       589,
+       595,
+       596
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "0e6d8f47161ba0385be3d73786183b7b4ca51c0f24edaa47cef479f27bc7b8ed",
+     "cache_hit": false,
+     "cost_usd": 0.054364,
+     "paid_usd": 0.054364,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12161,
+      "output_tokens": 286,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.178,
+     "request_id": "req_011CheFLzuSW9fomWXMoYDgR",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C04\",\"C06\",\"C10\",\"C19\",\"C14\",\"C02\",\"C07\",\"C17\",\"C03\",\"C16\",\"C05\",\"C15\",\"C11\",\"C09\",\"C08\",\"C12\",\"C13\",\"C18\",\"C01\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C04\",\"reason\":\"L931-L932 normalize by the huge bound range (1e17), destroying precision of the encoded point so the optimizer cannot resolve the optimum near the finite bound.\"},{\"candidate\":\"C06\",\"reason\":\"L957-L958 decode multiplies by the enormous range diff, so small normalized steps map to coarse steps (result 8.0 instead of 11.1).\"},{\"candidate\":\"C10\",\"reason\":\"L588-L589 scales sigma by the bound range, yielding a tiny normalized sigma and stop tolerances (L595-L596) tied to that loss of precision.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12161,
+    "output_tokens": 286
+   },
+   "cost_usd": 0.054364,
+   "paid_usd": 0.054364,
+   "latency_s": 4.178
+  },
+  {
+   "sample_index": 2,
+   "seed": 11133042012900756596,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+     "label": "C14",
+     "reason": "L957-L958 decode scales normalized [0,1] values by a huge range (1e16+) so precision near the bound is lost, yielding coarse results like 8.0 instead of 11.1.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       957,
+       958
+      ],
+      "in_candidate": [
+       957,
+       958
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+     "label": "C13",
+     "reason": "L931-L932 encode normalizes by the bound range, mapping the whole search into [0,1] and destroying resolution when bounds are very wide.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       931,
+       932
+      ],
+      "in_candidate": [
+       931,
+       932
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+     "label": "C18",
+     "reason": "L588-L589 divides sigma by the huge bound range, making the initial step and stop tolerances (L595-L596) inappropriate for the wide-bound case.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       588,
+       589,
+       595,
+       596
+      ],
+      "in_candidate": [
+       588,
+       589,
+       595,
+       596
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "3c097839126544fb33f4b484b1f4accac9bf9a75a5d826cec6bb5f68accafc17",
+     "cache_hit": false,
+     "cost_usd": 0.054384,
+     "paid_usd": 0.054384,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12161,
+      "output_tokens": 287,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.219,
+     "request_id": "req_011CheFMJpwmzWbhVVhfcLVZ",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C14\",\"C13\",\"C18\",\"C02\",\"C03\",\"C12\",\"C16\",\"C09\",\"C08\",\"C19\",\"C06\",\"C05\",\"C17\",\"C15\",\"C01\",\"C07\",\"C04\",\"C10\",\"C11\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C14\",\"reason\":\"L957-L958 decode scales normalized [0,1] values by a huge range (1e16+) so precision near the bound is lost, yielding coarse results like 8.0 instead of 11.1.\"},{\"candidate\":\"C13\",\"reason\":\"L931-L932 encode normalizes by the bound range, mapping the whole search into [0,1] and destroying resolution when bounds are very wide.\"},{\"candidate\":\"C18\",\"reason\":\"L588-L589 divides sigma by the huge bound range, making the initial step and stop tolerances (L595-L596) inappropriate for the wide-bound case.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12161,
+    "output_tokens": 287
+   },
+   "cost_usd": 0.054384,
+   "paid_usd": 0.054384,
+   "latency_s": 4.219
+  },
+  {
+   "sample_index": 3,
+   "seed": 14534927269969683636,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+     "label": "C15",
+     "reason": "L931-L932 normalize each coordinate into [0,1] by dividing by the huge bound range (1e17), so precision near the optimum is lost; the fix is to stop this normalization encoding.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       931,
+       932
+      ],
+      "in_candidate": [
+       931,
+       932
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+     "label": "C16",
+     "reason": "L957-L958 multiply by the huge range diff when decoding, amplifying tiny normalized steps into large jumps and yielding coarse results like 8.0.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       957,
+       958
+      ],
+      "in_candidate": [
+       957,
+       958
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+     "label": "C11",
+     "reason": "L1016-L1019 repair against the normalized [0,1] box instead of the actual bounds, tied to the faulty normalization scheme.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1016,
+       1019
+      ],
+      "in_candidate": [
+       1016,
+       1019
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "1f89b7c1a7c73b9fbdcaedf4cbec6da7c746ee7ccccd46077f0041aa0003da1e",
+     "cache_hit": false,
+     "cost_usd": 0.054364,
+     "paid_usd": 0.054364,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12161,
+      "output_tokens": 286,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.929,
+     "request_id": "req_011CheFMcx7pTewPshuCojGf",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C15\",\"C16\",\"C11\",\"C19\",\"C08\",\"C04\",\"C06\",\"C12\",\"C02\",\"C05\",\"C14\",\"C10\",\"C01\",\"C03\",\"C07\",\"C09\",\"C13\",\"C17\",\"C18\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C15\",\"reason\":\"L931-L932 normalize each coordinate into [0,1] by dividing by the huge bound range (1e17), so precision near the optimum is lost; the fix is to stop this normalization encoding.\"},{\"candidate\":\"C16\",\"reason\":\"L957-L958 multiply by the huge range diff when decoding, amplifying tiny normalized steps into large jumps and yielding coarse results like 8.0.\"},{\"candidate\":\"C11\",\"reason\":\"L1016-L1019 repair against the normalized [0,1] box instead of the actual bounds, tied to the faulty normalization scheme.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12161,
+    "output_tokens": 286
+   },
+   "cost_usd": 0.054364,
+   "paid_usd": 0.054364,
+   "latency_s": 3.929
+  },
+  {
+   "sample_index": 4,
+   "seed": 14534853798564130833,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#penalty(double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#divide(RealMatrix,RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#copyColumn(RealMatrix,int,RealMatrix,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#inverse(int[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+     "label": "C01",
+     "reason": "L931-L932 normalize the variable by the huge bound range (~5e16), so the encoded value loses precision and the optimizer cannot resolve the optimum near the finite bound (result 8.0 instead of 11.1).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       931,
+       932
+      ],
+      "in_candidate": [
+       931,
+       932
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+     "label": "C15",
+     "reason": "L957-L958 decode with diff*x+lower over a ~5e16 range, which magnifies the round-off introduced by the normalization; it is the counterpart that would change along with encode.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       957,
+       958
+      ],
+      "in_candidate": [
+       957,
+       958
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+     "label": "C18",
+     "reason": "L588-L589 divide the initial sigma by the huge range, giving a tiny normalized step size that ties accuracy to the boundary scaling.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       588,
+       589
+      ],
+      "in_candidate": [
+       588,
+       589
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "1cc972a0580df9cab384007af3fd78723d7375ab7acccb25552a2332f604054d",
+     "cache_hit": false,
+     "cost_usd": 0.054744,
+     "paid_usd": 0.054744,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12161,
+      "output_tokens": 305,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 6.299,
+     "request_id": "req_011CheFMumehfoVyjDSXTFyV",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C01\",\"C15\",\"C18\",\"C04\",\"C17\",\"C08\",\"C12\",\"C20\",\"C05\",\"C19\",\"C13\",\"C16\",\"C14\",\"C11\",\"C09\",\"C06\",\"C02\",\"C03\",\"C07\",\"C10\"],\"top3_reasons\":[{\"candidate\":\"C01\",\"reason\":\"L931-L932 normalize the variable by the huge bound range (~5e16), so the encoded value loses precision and the optimizer cannot resolve the optimum near the finite bound (result 8.0 instead of 11.1).\"},{\"candidate\":\"C15\",\"reason\":\"L957-L958 decode with diff*x+lower over a ~5e16 range, which magnifies the round-off introduced by the normalization; it is the counterpart that would change along with encode.\"},{\"candidate\":\"C18\",\"reason\":\"L588-L589 divide the initial sigma by the huge range, giving a tiny normalized step size that ties accuracy to the boundary scaling.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12161,
+    "output_tokens": 305
+   },
+   "cost_usd": 0.054744,
+   "paid_usd": 0.054744,
+   "latency_s": 6.299
+  }
+ ],
+ "degradations": [
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+   "original_lines": 146,
+   "kept_lines": 49
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+   "original_lines": 68,
+   "kept_lines": 50
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#updateCovariance(boolean,RealMatrix,RealMatrix,int[],RealMatrix)",
+   "original_lines": 67,
+   "kept_lines": 43
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+   "original_lines": 71,
+   "kept_lines": 56
+  },
+  {
+   "kind": "helpers_omitted_for_budget",
+   "stage": "context"
+  },
+  {
+   "kind": "context_over_budget",
+   "stage": "context",
+   "estimated_tokens": 12095,
+   "token_budget": 12000
+  }
+ ],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 60805,
+  "output_tokens": 1438,
+  "cost_usd": 0.27198,
+  "paid_usd_this_run": 0.27198,
+  "latency_s": 22.645,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

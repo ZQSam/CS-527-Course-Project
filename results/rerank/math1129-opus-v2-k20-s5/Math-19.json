@@ -1,0 +1,1433 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "math1129-opus-v2-k20-s5",
+ "bug_id": "Math-19",
+ "input_sha256": "c92f42aa86d22298e68becbeecd1b3d747818bb1655bd533bad92b36137f82c5",
+ "status": "complete",
+ "created_at": "2026-12-03T05:35:03Z",
+ "config": {
+  "model_key": "opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+   "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)"
+  ],
+  "dropped": [],
+  "truncated": [
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "original_lines": 146,
+    "kept_lines": 78
+   }
+  ],
+  "stack_marked_candidates": [
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])"
+  ],
+  "estimated_tokens": 11986,
+  "helpers_omitted_for_budget": true,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+   "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+   "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+   "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()": 11.0,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)": 10.4,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])": 5.4,
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()": 17.8,
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()": 18.0,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])": 3.2,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])": 2.0,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])": 8.0,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])": 5.6,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()": 1.0,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)": 14.4,
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)": 18.0,
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)": 17.8,
+   "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)": 18.4,
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])": 6.6,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)": 12.8,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()": 4.2,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)": 13.6,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)": 12.0,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)": 9.8
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)": 1.8547236990991407,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])": 1.019803902718557,
+   "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()": 1.8330302779823362,
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])": 0.39999999999999997,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])": 0.0,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])": 0.0,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()": 0.0,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)": 1.2,
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)": 1.4696938456699067,
+   "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)": 1.1661903789690602,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)": 1.0198039027185568,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)": 0.9797958971132713
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.8484,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 8542253068320886314,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "C02": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "C06": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "C07": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "C11": "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "C14": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C15": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+     "label": "C18",
+     "reason": "At L539 the comment says to abort early if normalization overflows, but no check throwing NumberIsTooLargeException for an infinite upper-minus-lower range exists there.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       539
+      ],
+      "in_candidate": [
+       539
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+     "label": "C09",
+     "reason": "L918-919 compute diff = upper - lower, which overflows to Infinity here, producing NaN without any guard.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       918,
+       919
+      ],
+      "in_candidate": [
+       918,
+       919
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+     "label": "C10",
+     "reason": "L360 encodes the start point and L365 evaluates it without validating the overflowed range, so the NaN reaches the user function.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       360,
+       365
+      ],
+      "in_candidate": [
+       360,
+       365
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       365
+      ]
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "ff654790c50cd5971a720d100583f5c0e1f384285acf9d916f940301a3679b5a",
+     "cache_hit": false,
+     "cost_usd": 0.052372,
+     "paid_usd": 0.052372,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11803,
+      "output_tokens": 258,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.868,
+     "request_id": "req_011CheFNNpLpYKCi6vZsLVCD",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C18\",\"C09\",\"C10\",\"C19\",\"C16\",\"C13\",\"C08\",\"C03\",\"C01\",\"C12\",\"C04\",\"C05\",\"C17\",\"C20\",\"C15\",\"C14\",\"C02\",\"C06\",\"C07\",\"C11\"],\"top3_reasons\":[{\"candidate\":\"C18\",\"reason\":\"At L539 the comment says to abort early if normalization overflows, but no check throwing NumberIsTooLargeException for an infinite upper-minus-lower range exists there.\"},{\"candidate\":\"C09\",\"reason\":\"L918-919 compute diff = upper - lower, which overflows to Infinity here, producing NaN without any guard.\"},{\"candidate\":\"C10\",\"reason\":\"L360 encodes the start point and L365 evaluates it without validating the overflowed range, so the NaN reaches the user function.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11803,
+    "output_tokens": 258
+   },
+   "cost_usd": 0.052372,
+   "paid_usd": 0.052372,
+   "latency_s": 3.868,
+   "prompt_text": "Bug: Math-19 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.optimization.direct.CMAESOptimizerTest::testBoundaryRangeTooLarge\n### Error and stack trace (filtered)\n```\njava.lang.Exception: Unexpected exception, expected<org.apache.commons.math3.exception.NumberIsTooLargeException> but was<org.apache.commons.math3.exception.MathIllegalStateException>\nCaused by: org.apache.commons.math3.exception.MathIllegalStateException: illegal state\n\tat org.apache.commons.math3.optimization.direct.CMAESOptimizerTest$2.value(CMAESOptimizerTest.java:414)\n\t... 17 framework/runner frames omitted\n```\n### Test method source\n```java\n  408 | @Test(expected=NumberIsTooLargeException.class)\n  409 |     public void testBoundaryRangeTooLarge() {\n  410 |         final CMAESOptimizer optimizer = new CMAESOptimizer();\n  411 |         final MultivariateFunction fitnessFunction = new MultivariateFunction() {\n  412 |                 public double value(double[] parameters) {\n  413 |                     if (Double.isNaN(parameters[0])) {\n>>414 |                         throw new MathIllegalStateException();\n  415 |                     }\n  416 |                     final double target = 1;\n  417 |                     final double error = target - parameters[0];\n  418 |                     return error * error;\n  419 |                 }\n  420 |             };\n  421 | \n  422 |         final double[] start = { 0 };\n  423 | \n  424 |         // The difference between upper and lower bounds is used to used\n  425 |         // normalize the variables: In case of overflow, NaN is produced.\n  426 |         final double max = Double.MAX_VALUE / 2;\n  427 |         final double tooLarge = FastMath.nextUp(max);\n  428 |         final double[] lower = { -tooLarge };\n  429 |         final double[] upper = { tooLarge };\n>>430 |         final double[] result = optimizer.optimize(10000, fitnessFunction, GoalType.MINIMIZE,\n  431 |                                                    start, lower, upper).getPoint();\n  432 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1260-1271)\n```java\n  1260 | private static double max(final RealMatrix m) {\n  1261 |         double max = -Double.MAX_VALUE;\n  1262 |         for (int r = 0; r < m.getRowDimension(); r++) {\n  1263 |             for (int c = 0; c < m.getColumnDimension(); c++) {\n  1264 |                 double e = m.getEntry(r, c);\n  1265 |                 if (max < e) {\n  1266 |                     max = e;\n  1267 |                 }\n  1268 |             }\n  1269 |         }\n  1270 |         return max;\n  1271 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()\nfile: src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java (lines 136-138)\n```java\n  136 | public String getLocalizedMessage() {\n  137 |         return getMessage(Locale.getDefault());\n  138 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 998-1010)\n```java\n   998 | private double[] repair(final double[] x) {\n   999 |             double[] repaired = new double[x.length];\n  1000 |             for (int i = 0; i < x.length; i++) {\n  1001 |                 if (x[i] < 0) {\n  1002 |                     repaired[i] = 0;\n  1003 |                 } else if (x[i] > 1.0) {\n  1004 |                     repaired[i] = 1.0;\n  1005 |                 } else {\n  1006 |                     repaired[i] = x[i];\n  1007 |                 }\n  1008 |             }\n  1009 |             return repaired;\n  1010 |         }\n```\n\n## C04\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1154-1168)\n```java\n  1154 | private static RealMatrix diag(final RealMatrix m) {\n  1155 |         if (m.getColumnDimension() == 1) {\n  1156 |             double[][] d = new double[m.getRowDimension()][m.getRowDimension()];\n  1157 |             for (int i = 0; i < m.getRowDimension(); i++) {\n  1158 |                 d[i][i] = m.getEntry(i, 0);\n  1159 |             }\n  1160 |             return new Array2DRowRealMatrix(d, false);\n  1161 |         } else {\n  1162 |             double[][] d = new double[m.getRowDimension()][1];\n  1163 |             for (int i = 0; i < m.getColumnDimension(); i++) {\n  1164 |                 d[i][0] = m.getEntry(i, i);\n  1165 |             }\n  1166 |             return new Array2DRowRealMatrix(d, false);\n  1167 |         }\n  1168 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1202-1210)\n```java\n  1202 | private static RealMatrix eye(int n, int m) {\n  1203 |         double[][] d = new double[n][m];\n  1204 |         for (int r = 0; r < n; r++) {\n  1205 |             if (r < m) {\n  1206 |                 d[r][r] = 1;\n  1207 |             }\n  1208 |         }\n  1209 |         return new Array2DRowRealMatrix(d, false);\n  1210 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)\nfile: src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java (lines 146-148)\n```java\n  146 | public String getMessage(final Locale locale) {\n  147 |         return buildMessage(locale, \": \");\n  148 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)\nfile: src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java (lines 169-187)\n```java\n  169 | private String buildMessage(Locale locale,\n  170 |                                 String separator) {\n  171 |         final StringBuilder sb = new StringBuilder();\n  172 |         int count = 0;\n  173 |         final int len = msgPatterns.size();\n  174 |         for (int i = 0; i < len; i++) {\n  175 |             final Localizable pat = msgPatterns.get(i);\n  176 |             final Object[] args = msgArguments.get(i);\n  177 |             final MessageFormat fmt = new MessageFormat(pat.getLocalizedString(locale),\n  178 |                                                         locale);\n  179 |             sb.append(fmt.format(args));\n  180 |             if (++count < len) {\n  181 |                 // Add a separator if there are other messages.\n  182 |                 sb.append(separator);\n  183 |             }\n  184 |         }\n  185 | \n  186 |         return sb.toString();\n  187 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java (lines 91-141)\n```java\n   91 | public PointValuePair optimize(int maxEval, FUNC f, GoalType goalType,\n   92 |                                        double[] startPoint,\n   93 |                                        double[] lower, double[] upper) {\n   94 |         // Checks.\n   95 |         final int dim = startPoint.length;\n   96 |         if (lower != null) {\n   97 |             if (lower.length != dim) {\n   98 |                 throw new DimensionMismatchException(lower.length, dim);\n   99 |             }\n  100 |             for (int i = 0; i < dim; i++) {\n  101 |                 final double v = startPoint[i];\n  102 |                 final double lo = lower[i];\n  103 |                 if (v < lo) {\n  104 |                     throw new NumberIsTooSmallException(v, lo, true);\n  105 |                 }\n  106 |             }\n  107 |         }\n  108 |         if (upper != null) {\n  109 |             if (upper.length != dim) {\n  110 |                 throw new DimensionMismatchException(upper.length, dim);\n  111 |             }\n  112 |             for (int i = 0; i < dim; i++) {\n  113 |                 final double v = startPoint[i];\n  114 |                 final double hi = upper[i];\n  115 |                 if (v > hi) {\n  116 |                     throw new NumberIsTooLargeException(v, hi, true);\n  117 |                 }\n  118 |             }\n  119 |         }\n  120 | \n  121 |         // Initialization.\n  122 |         if (lower == null) {\n  123 |             lowerBound = new double[dim];\n  124 |             for (int i = 0; i < dim; i++) {\n  125 |                 lowerBound[i] = Double.NEGATIVE_INFINITY;\n  126 |             }\n  127 |         } else {\n  128 |             lowerBound = lower.clone();\n  129 |         }\n  130 |         if (upper == null) {\n  131 |             upperBound = new double[dim];\n  132 |             for (int i = 0; i < dim; i++) {\n  133 |                 upperBound[i] = Double.POSITIVE_INFINITY;\n  134 |             }\n  135 |         } else {\n  136 |             upperBound = upper.clone();\n  137 |         }\n  138 | \n  139 |         // Base class method performs the non bound-specific initializations.\n>>140 |         return super.optimize(maxEval, f, goalType, startPoint);\n  141 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 912-922)\n```java\n  912 | public double[] encode(final double[] x) {\n  913 |             if (boundaries == null) {\n  914 |                 return x;\n  915 |             }\n  916 |             double[] res = new double[x.length];\n  917 |             for (int i = 0; i < x.length; i++) {\n  918 |                 double diff = boundaries[1][i] - boundaries[0][i];\n  919 |                 res[i] = (x[i] - boundaries[0][i]) / diff;\n  920 |             }\n  921 |             return res;\n  922 |         }\n```\n\n## C10\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 354-499)\n```java\n  354 | @Override\n  355 |     protected PointValuePair doOptimize() {\n  356 |         checkParameters();\n  357 |          // -------------------- Initialization --------------------------------\n  358 |         isMinimize = getGoalType().equals(GoalType.MINIMIZE);\n  359 |         final FitnessFunction fitfun = new FitnessFunction();\n  360 |         final double[] guess = fitfun.encode(getStartPoint());\n  361 |         // number of objective variables/problem dimension\n  362 |         dimension = guess.length;\n  363 |         initializeCMA(guess);\n  364 |         iterations = 0;\n>>365 |         double bestValue = fitfun.value(guess);\n  366 |         push(fitnessHistory, bestValue);\n  367 |         PointValuePair optimum = new PointValuePair(getStartPoint(),\n  368 |                 isMinimize ? bestValue : -bestValue);\n  369 |         PointValuePair lastResult = null;\n  370 | \n  371 |         // -------------------- Generation Loop --------------------------------\n  372 | \n  373 |         generationLoop:\n  374 |             for (iterations = 1; iterations <= maxIterations; iterations++) {\n  375 |                 // Generate and evaluate lambda offspring\n  376 |                 RealMatrix arz = randn1(dimension, lambda);\n  377 |                 RealMatrix arx = zeros(dimension, lambda);\n  378 |                 double[] fitness = new double[lambda];\n  379 |                 // generate random offspring\n  380 |                 for (int k = 0; k < lambda; k++) {\n  381 |                     RealMatrix arxk = null;\n  382 |                     for (int i = 0; i < checkFeasableCount+1; i++) {\n  383 |                         if (diagonalOnly <= 0) {\n  384 |                             arxk = xmean.add(BD.multiply(arz.getColumnMatrix(k))\n  385 |                                     .scalarMultiply(sigma)); // m + sig * Normal(0,C)\n  386 |                         } else {\n  387 |                             arxk = xmean.add(times(diagD,arz.getColumnMatrix(k))\n  388 |                                     .scalarMultiply(sigma));\n  389 |                         }\n  390 |                         if (i >= checkFeasableCount || fitfun.isFeasible(arxk.getColumn(0))) {\n  391 |                             break;\n  392 |                         }\n  393 |                         // regenerate random arguments for row\n  394 |                         arz.setColumn(k, randn(dimension));\n  395 |                     }\n  396 |                     copyColumn(arxk, 0, arx, k);\n  397 |                     try {\n  398 |                         fitness[k] = fitfun.value(arx.getColumn(k)); // compute fitness\n  399 |                     } catch (TooManyEvaluationsException e) {\n  400 |                         break generationLoop;\n  401 |                     }\n  402 |                 }\n  403 |                 // Sort by fitness and compute weighted mean into xmean\n  404 |                 int[] arindex = sortedIndices(fitness);\n  405 |                 // Calculate new xmean, this is selection and recombination\n  406 |                 RealMatrix xold = xmean; // for speed up of Eq. (2) and (3)\n  407 |                 RealMatrix bestArx = selectColumns(arx, MathArrays.copyOf(arindex, mu));\n  408 |                 xmean = bestArx.multiply(weights);\n  409 |                 RealMatrix bestArz = selectColumns(arz, MathArrays.copyOf(arindex, mu));\n  410 |                 RealMatrix zmean = bestArz.multiply(weights);\n  411 |                 boolean hsig = updateEvolutionPaths(zmean, xold);\n  412 |                 if (diagonalOnly <= 0) {\n  413 |                     updateCovariance(hsig, bestArx, arz, arindex, xold);\n  414 |                 } else {\n  415 |                     updateCovarianceDiagonalOnly(hsig, bestArz, xold);\n  416 |                 }\n  417 |                 // Adapt step size sigma - Eq. (5)\n  418 |                 sigma *= Math.exp(Math.min(1.0,(normps/chiN - 1.)*cs/damps));\n  419 |                 double bestFitness = fitness[arindex[0]];\n  420 |                 double worstFitness = fitness[arindex[arindex.length-1]];\n  421 |                 if (bestValue > bestFitness) {\n  422 |                     bestValue = bestFitness;\n  423 |                     lastResult = optimum;\n  424 |                     optimum = new PointValuePair(\n  425 |                             fitfun.repairAndDecode(bestArx.getColumn(0)),\n  426 |                             isMinimize ? bestFitness : -bestFitness);\n  427 |                     if (getConvergenceChecker() != null && lastResult != null) {\n  428 |                         if (getConvergenceChecker().converged(iterations, optimum, lastResult)) {\n  429 |                             break generationLoop;\n  430 |                         }\n      ... (68 lines omitted)\n  499 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)\nfile: src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java (lines 378-396)\n```java\n  378 | public String getLocalizedString(final Locale locale) {\n  379 |         try {\n  380 |             final String path = LocalizedFormats.class.getName().replaceAll(\"\\\\.\", \"/\");\n  381 |             ResourceBundle bundle =\n  382 |                     ResourceBundle.getBundle(\"assets/\" + path, locale);\n  383 |             if (bundle.getLocale().getLanguage().equals(locale.getLanguage())) {\n  384 |                 // the value of the resource is the translated format\n  385 |                 return bundle.getString(toString());\n  386 |             }\n  387 | \n  388 |         } catch (MissingResourceException mre) {\n  389 |             // do nothing here\n  390 |         }\n  391 | \n  392 |         // either the locale is not supported or the resource is unknown\n  393 |         // don't translate and fall back to using the source format\n  394 |         return sourceFormat;\n  395 | \n  396 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 1033-1041)\n```java\n  1033 | private static RealMatrix log(final RealMatrix m) {\n  1034 |         double[][] d = new double[m.getRowDimension()][m.getColumnDimension()];\n  1035 |         for (int r = 0; r < m.getRowDimension(); r++) {\n  1036 |             for (int c = 0; c < m.getColumnDimension(); c++) {\n  1037 |                 d[r][c] = Math.log(m.getEntry(r, c));\n  1038 |             }\n  1039 |         }\n  1040 |         return new Array2DRowRealMatrix(d, false);\n  1041 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 954-966)\n```java\n  954 | public double value(final double[] point) {\n  955 |             double value;\n  956 |             if (boundaries != null && isRepairMode) {\n  957 |                 double[] repaired = repair(point);\n>>958 |                 value = CMAESOptimizer.this\n  959 |                         .computeObjectiveValue(decode(repaired)) +\n  960 |                         penalty(point, repaired);\n  961 |             } else {\n  962 |                 value = CMAESOptimizer.this\n  963 |                         .computeObjectiveValue(decode(point));\n  964 |             }\n  965 |             return isMinimize ? value : -value;\n  966 |         }\n```\n\n## C14\nmethod: org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()\nfile: src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java (lines 84-87)\n```java\n  84 | @Override\n  85 |     public String getLocalizedMessage() {\n  86 |         return context.getLocalizedMessage();\n  87 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.util.FastMath#nextUp(double)\nfile: src/main/java/org/apache/commons/math3/util/FastMath.java (lines 766-768)\n```java\n  766 | public static double nextUp(final double a) {\n  767 |         return nextAfter(a, Double.POSITIVE_INFINITY);\n  768 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 568-635)\n```java\n  568 | private void initializeCMA(double[] guess) {\n  569 |         if (lambda <= 0) {\n  570 |             lambda = 4 + (int) (3. * Math.log(dimension));\n  571 |         }\n  572 |         // initialize sigma\n  573 |         double[][] sigmaArray = new double[guess.length][1];\n  574 |         for (int i = 0; i < guess.length; i++) {\n  575 |             final double range =  (boundaries == null) ? 1.0 : boundaries[1][i] - boundaries[0][i];\n  576 |             sigmaArray[i][0]   = ((inputSigma == null) ? 0.3 : inputSigma[i]) / range;\n  577 |         }\n  578 |         RealMatrix insigma = new Array2DRowRealMatrix(sigmaArray, false);\n  579 |         sigma = max(insigma); // overall standard deviation\n  580 | \n  581 |         // initialize termination criteria\n  582 |         stopTolUpX = 1e3 * max(insigma);\n  583 |         stopTolX = 1e-11 * max(insigma);\n  584 |         stopTolFun = 1e-12;\n  585 |         stopTolHistFun = 1e-13;\n  586 | \n  587 |         // initialize selection strategy parameters\n  588 |         mu = lambda / 2; // number of parents/points for recombination\n  589 |         logMu2 = Math.log(mu + 0.5);\n  590 |         weights = log(sequence(1, mu, 1)).scalarMultiply(-1.).scalarAdd(logMu2);\n  591 |         double sumw = 0;\n  592 |         double sumwq = 0;\n  593 |         for (int i = 0; i < mu; i++) {\n  594 |             double w = weights.getEntry(i, 0);\n  595 |             sumw += w;\n  596 |             sumwq += w * w;\n  597 |         }\n  598 |         weights = weights.scalarMultiply(1. / sumw);\n  599 |         mueff = sumw * sumw / sumwq; // variance-effectiveness of sum w_i x_i\n  600 | \n  601 |         // initialize dynamic strategy parameters and constants\n  602 |         cc = (4. + mueff / dimension) /\n  603 |                 (dimension + 4. + 2. * mueff / dimension);\n  604 |         cs = (mueff + 2.) / (dimension + mueff + 3.);\n  605 |         damps = (1. + 2. * Math.max(0, Math.sqrt((mueff - 1.) /\n  606 |                 (dimension + 1.)) - 1.)) *\n  607 |                 Math.max(0.3, 1. - dimension /\n  608 |                         (1e-6 + Math.min(maxIterations, getMaxEvaluations() /\n  609 |                                 lambda))) + cs; // minor increment\n  610 |         ccov1 = 2. / ((dimension + 1.3) * (dimension + 1.3) + mueff);\n  611 |         ccovmu = Math.min(1 - ccov1, 2. * (mueff - 2. + 1. / mueff) /\n  612 |                 ((dimension + 2.) * (dimension + 2.) + mueff));\n  613 |         ccov1Sep = Math.min(1, ccov1 * (dimension + 1.5) / 3.);\n  614 |         ccovmuSep = Math.min(1 - ccov1, ccovmu * (dimension + 1.5) / 3.);\n  615 |         chiN = Math.sqrt(dimension) *\n  616 |                 (1. - 1. / (4. * dimension) + 1 / (21. * dimension * dimension));\n  617 |         // intialize CMA internal values - updated each generation\n  618 |         xmean = MatrixUtils.createColumnRealMatrix(guess); // objective\n  619 |                                                            // variables\n  620 |         diagD = insigma.scalarMultiply(1. / sigma);\n  621 |         diagC = square(diagD);\n  622 |         pc = zeros(dimension, 1); // evolution paths for C and sigma\n  623 |         ps = zeros(dimension, 1); // B defines the coordinate system\n  624 |         normps = ps.getFrobeniusNorm();\n  625 | \n  626 |         B = eye(dimension, dimension);\n  627 |         D = ones(dimension, 1); // diagonal D defines the scaling\n  628 |         BD = times(B, repmat(diagD.transpose(), dimension, 1));\n  629 |         C = B.multiply(diag(square(D)).multiply(B.transpose())); // covariance\n  630 |         historySize = 10 + (int) (3. * 10. * dimension / lambda);\n  631 |         fitnessHistory = new double[historySize]; // history of fitness values\n  632 |         for (int i = 0; i < historySize; i++) {\n  633 |             fitnessHistory[i] = Double.MAX_VALUE;\n  634 |         }\n  635 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 245-247)\n```java\n  245 | public CMAESOptimizer() {\n  246 |         this(0);\n  247 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 504-561)\n```java\n  504 | private void checkParameters() {\n  505 |         final double[] init = getStartPoint();\n  506 |         final double[] lB = getLowerBound();\n  507 |         final double[] uB = getUpperBound();\n  508 | \n  509 |         // Checks whether there is at least one finite bound value.\n  510 |         boolean hasFiniteBounds = false;\n  511 |         for (int i = 0; i < lB.length; i++) {\n  512 |             if (!Double.isInfinite(lB[i]) ||\n  513 |                 !Double.isInfinite(uB[i])) {\n  514 |                 hasFiniteBounds = true;\n  515 |                 break;\n  516 |             }\n  517 |         }\n  518 |         // Checks whether there is at least one infinite bound value.\n  519 |         boolean hasInfiniteBounds = false;\n  520 |         if (hasFiniteBounds) {\n  521 |             for (int i = 0; i < lB.length; i++) {\n  522 |                 if (Double.isInfinite(lB[i]) ||\n  523 |                     Double.isInfinite(uB[i])) {\n  524 |                     hasInfiniteBounds = true;\n  525 |                     break;\n  526 |                 }\n  527 |             }\n  528 | \n  529 |             if (hasInfiniteBounds) {\n  530 |                 // If there is at least one finite bound, none can be infinite,\n  531 |                 // because mixed cases are not supported by the current code.\n  532 |                 throw new MathUnsupportedOperationException();\n  533 |             } else {\n  534 |                 // Convert API to internal handling of boundaries.\n  535 |                 boundaries = new double[2][];\n  536 |                 boundaries[0] = lB;\n  537 |                 boundaries[1] = uB;\n  538 | \n  539 |                 // Abort early if the normalization will overflow (cf. \"encode\" method).\n  540 |             }\n  541 |         } else {\n  542 |             // Convert API to internal handling of boundaries.\n  543 |             boundaries = null;\n  544 |         }\n  545 | \n  546 |         if (inputSigma != null) {\n  547 |             if (inputSigma.length != init.length) {\n  548 |                 throw new DimensionMismatchException(inputSigma.length, init.length);\n  549 |             }\n  550 |             for (int i = 0; i < init.length; i++) {\n  551 |                 if (inputSigma[i] < 0) {\n  552 |                     throw new NotPositiveException(inputSigma[i]);\n  553 |                 }\n  554 |                 if (boundaries != null) {\n  555 |                     if (inputSigma[i] > boundaries[1][i] - boundaries[0][i]) {\n  556 |                         throw new OutOfRangeException(inputSigma[i], 0, boundaries[1][i] - boundaries[0][i]);\n  557 |                     }\n  558 |                 }\n  559 |             }\n  560 |         }\n  561 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 938-948)\n```java\n  938 | public double[] decode(final double[] x) {\n  939 |             if (boundaries == null) {\n  940 |                 return x;\n  941 |             }\n  942 |             double[] res = new double[x.length];\n  943 |             for (int i = 0; i < x.length; i++) {\n  944 |                 double diff = boundaries[1][i] - boundaries[0][i];\n  945 |                 res[i] = diff * x[i] + boundaries[0][i];\n  946 |             }\n  947 |             return res;\n  948 |         }\n```\n\n## C20\nmethod: org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)\nfile: src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java (lines 252-256)\n```java\n  252 | public CMAESOptimizer(int lambda) {\n  253 |         this(lambda, null, DEFAULT_MAXITERATIONS, DEFAULT_STOPFITNESS,\n  254 |              DEFAULT_ISACTIVECMA, DEFAULT_DIAGONALONLY,\n  255 |              DEFAULT_CHECKFEASABLECOUNT, DEFAULT_RANDOMGENERATOR, false);\n  256 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 10900008337416651483,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C02": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C03": "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "C11": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "C14": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "C16": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "C19": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+     "label": "C17",
+     "reason": "L539 has only a comment about aborting early on normalization overflow but no check throwing NumberIsTooLargeException when uB-lB overflows to infinity.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       539
+      ],
+      "in_candidate": [
+       539
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+     "label": "C07",
+     "reason": "L918-L919 compute diff = upper-lower which overflows to Infinity, producing NaN-normalized coordinates without validation.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       918,
+       919
+      ],
+      "in_candidate": [
+       918,
+       919
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+     "label": "C18",
+     "reason": "L944-L945 multiply an infinite diff by the encoded value, yielding NaN parameters passed to the user function.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       944,
+       945
+      ],
+      "in_candidate": [
+       944,
+       945
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "dba628e19ff09f2d90982edddb56df0bec4e5e353648ac1a37f7417c3d1beb1f",
+     "cache_hit": false,
+     "cost_usd": 0.052372,
+     "paid_usd": 0.052372,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11803,
+      "output_tokens": 258,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.645,
+     "request_id": "req_011CheFNfL1qUuHCULCqHE7B",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C17\",\"C07\",\"C18\",\"C10\",\"C04\",\"C20\",\"C01\",\"C08\",\"C12\",\"C06\",\"C15\",\"C13\",\"C09\",\"C05\",\"C19\",\"C02\",\"C03\",\"C11\",\"C14\",\"C16\"],\"top3_reasons\":[{\"candidate\":\"C17\",\"reason\":\"L539 has only a comment about aborting early on normalization overflow but no check throwing NumberIsTooLargeException when uB-lB overflows to infinity.\"},{\"candidate\":\"C07\",\"reason\":\"L918-L919 compute diff = upper-lower which overflows to Infinity, producing NaN-normalized coordinates without validation.\"},{\"candidate\":\"C18\",\"reason\":\"L944-L945 multiply an infinite diff by the encoded value, yielding NaN parameters passed to the user function.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11803,
+    "output_tokens": 258
+   },
+   "cost_usd": 0.052372,
+   "paid_usd": 0.052372,
+   "latency_s": 3.645
+  },
+  {
+   "sample_index": 2,
+   "seed": 6085820339984526666,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C05": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "C09": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C10": "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C11": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "C17": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "C18": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+     "label": "C01",
+     "reason": "At L539-540 the comment says to abort early if normalization will overflow, but no check throwing NumberIsTooLargeException for an infinite uB-lB range is present.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       539,
+       540
+      ],
+      "in_candidate": [
+       539,
+       540
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+     "label": "C12",
+     "reason": "L918-919 computes diff = upper - lower, which overflows to infinity for the test's bounds, producing a NaN-normalized guess.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       918,
+       919
+      ],
+      "in_candidate": [
+       918,
+       919
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+     "label": "C14",
+     "reason": "L944-945 multiplies the infinite diff by x, yielding NaN parameters that reach the user function.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       944,
+       945
+      ],
+      "in_candidate": [
+       944,
+       945
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "c2335aebe3a981da09d2c590e7dc0293f69f259b58f68e75054d95386b9ac5f1",
+     "cache_hit": false,
+     "cost_usd": 0.052392,
+     "paid_usd": 0.052392,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11803,
+      "output_tokens": 259,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.585,
+     "request_id": "req_011CheFNvu8kBAUriwD7TDsk",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C01\",\"C12\",\"C14\",\"C06\",\"C04\",\"C13\",\"C03\",\"C20\",\"C08\",\"C15\",\"C02\",\"C17\",\"C07\",\"C19\",\"C16\",\"C05\",\"C09\",\"C10\",\"C11\",\"C18\"],\"top3_reasons\":[{\"candidate\":\"C01\",\"reason\":\"At L539-540 the comment says to abort early if normalization will overflow, but no check throwing NumberIsTooLargeException for an infinite uB-lB range is present.\"},{\"candidate\":\"C12\",\"reason\":\"L918-919 computes diff = upper - lower, which overflows to infinity for the test's bounds, producing a NaN-normalized guess.\"},{\"candidate\":\"C14\",\"reason\":\"L944-945 multiplies the infinite diff by x, yielding NaN parameters that reach the user function.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11803,
+    "output_tokens": 259
+   },
+   "cost_usd": 0.052392,
+   "paid_usd": 0.052392,
+   "latency_s": 3.585
+  },
+  {
+   "sample_index": 3,
+   "seed": 6894369842377783247,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "C02": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "C04": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "C07": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "C11": "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "C18": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "C20": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+     "label": "C03",
+     "reason": "L539-540 has only a comment 'Abort early if the normalization will overflow' with no check throwing NumberIsTooLargeException when uB-lB overflows to infinity.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       539,
+       540
+      ],
+      "in_candidate": [
+       539,
+       540
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+     "label": "C06",
+     "reason": "L918-919 divides by diff which overflows to Infinity for huge bounds, producing NaN/0 without any guard.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       918,
+       919
+      ],
+      "in_candidate": [
+       918,
+       919
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+     "label": "C19",
+     "reason": "L944-945 computes diff*x with infinite diff, yielding NaN passed to the user function.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       944,
+       945
+      ],
+      "in_candidate": [
+       944,
+       945
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "369a5922b313de7c7c6dfdefa9ceede7d919fa81df4c13d2c6f1e30d1ae75ab5",
+     "cache_hit": false,
+     "cost_usd": 0.052272,
+     "paid_usd": 0.052272,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11803,
+      "output_tokens": 253,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.703,
+     "request_id": "req_011CheFPCFsaCJyfcjMm3QQr",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C03\",\"C06\",\"C19\",\"C14\",\"C16\",\"C15\",\"C08\",\"C01\",\"C13\",\"C10\",\"C09\",\"C12\",\"C05\",\"C17\",\"C18\",\"C07\",\"C20\",\"C02\",\"C04\",\"C11\"],\"top3_reasons\":[{\"candidate\":\"C03\",\"reason\":\"L539-540 has only a comment 'Abort early if the normalization will overflow' with no check throwing NumberIsTooLargeException when uB-lB overflows to infinity.\"},{\"candidate\":\"C06\",\"reason\":\"L918-919 divides by diff which overflows to Infinity for huge bounds, producing NaN/0 without any guard.\"},{\"candidate\":\"C19\",\"reason\":\"L944-945 computes diff*x with infinite diff, yielding NaN passed to the user function.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11803,
+    "output_tokens": 253
+   },
+   "cost_usd": 0.052272,
+   "paid_usd": 0.052272,
+   "latency_s": 3.703
+  },
+  {
+   "sample_index": 4,
+   "seed": 14593897069698986490,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "C05": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "C06": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "C09": "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "C13": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "C16": "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "C17": "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#initializeCMA(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#value(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/BaseAbstractMultivariateSimpleBoundsOptimizer.java::org.apache.commons.math3.optimization.direct.BaseAbstractMultivariateSimpleBoundsOptimizer#optimize(int,MultivariateFunction,GoalType,double[],double[],double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#repair(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#max(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>(int)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#<init>()",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#log(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#diag(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#eye(int,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#nextUp(double)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getMessage(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/LocalizedFormats.java::org.apache.commons.math3.exception.util.LocalizedFormats#getLocalizedString(Locale)",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#getLocalizedMessage()",
+    "src/main/java/org/apache/commons/math3/exception/util/ExceptionContext.java::org.apache.commons.math3.exception.util.ExceptionContext#buildMessage(Locale,String)",
+    "src/main/java/org/apache/commons/math3/exception/MathIllegalStateException.java::org.apache.commons.math3.exception.MathIllegalStateException#getLocalizedMessage()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#checkParameters()",
+     "label": "C18",
+     "reason": "L539-540 has a comment about aborting early on normalization overflow but no check throwing NumberIsTooLargeException when uB-lB overflows to infinity.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       539,
+       540
+      ],
+      "in_candidate": [
+       539,
+       540
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#encode(double[])",
+     "label": "C03",
+     "reason": "L918-919 computes diff = upper-lower which overflows to Infinity, producing NaN-prone normalized values without validation.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       918,
+       919
+      ],
+      "in_candidate": [
+       918,
+       919
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer$FitnessFunction#decode(double[])",
+     "label": "C02",
+     "reason": "L944-945 multiplies by an infinite diff, producing NaN parameters passed to the user function.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       944,
+       945
+      ],
+      "in_candidate": [
+       944,
+       945
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "8f2019607d98fdd17909f657059e92205676c05ea8717393e409c405f502b1d1",
+     "cache_hit": false,
+     "cost_usd": 0.052232,
+     "paid_usd": 0.052232,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 11803,
+      "output_tokens": 251,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.784,
+     "request_id": "req_011CheFPU6ctsqfwmJ1fBHDi",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C18\",\"C03\",\"C02\",\"C10\",\"C19\",\"C08\",\"C15\",\"C14\",\"C20\",\"C01\",\"C04\",\"C11\",\"C12\",\"C07\",\"C05\",\"C06\",\"C09\",\"C13\",\"C16\",\"C17\"],\"top3_reasons\":[{\"candidate\":\"C18\",\"reason\":\"L539-540 has a comment about aborting early on normalization overflow but no check throwing NumberIsTooLargeException when uB-lB overflows to infinity.\"},{\"candidate\":\"C03\",\"reason\":\"L918-919 computes diff = upper-lower which overflows to Infinity, producing NaN-prone normalized values without validation.\"},{\"candidate\":\"C02\",\"reason\":\"L944-945 multiplies by an infinite diff, producing NaN parameters passed to the user function.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 11803,
+    "output_tokens": 251
+   },
+   "cost_usd": 0.052232,
+   "paid_usd": 0.052232,
+   "latency_s": 3.784
+  }
+ ],
+ "degradations": [
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/optimization/direct/CMAESOptimizer.java::org.apache.commons.math3.optimization.direct.CMAESOptimizer#doOptimize()",
+   "original_lines": 146,
+   "kept_lines": 78
+  },
+  {
+   "kind": "helpers_omitted_for_budget",
+   "stage": "context"
+  }
+ ],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 1,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 59015,
+  "output_tokens": 1279,
+  "cost_usd": 0.26164,
+  "paid_usd_this_run": 0.26164,
+  "latency_s": 18.585,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

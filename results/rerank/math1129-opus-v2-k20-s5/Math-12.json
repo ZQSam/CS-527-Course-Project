@@ -1,0 +1,1410 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "math1129-opus-v2-k20-s5",
+ "bug_id": "Math-12",
+ "input_sha256": "bef2dbda9e66144cc33e3283827e159e77befd193bbc25459b5b95de2d2b5aa7",
+ "status": "complete",
+ "created_at": "2026-12-03T05:32:37Z",
+ "config": {
+  "model_key": "opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 8942,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+   "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+   "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+   "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()": 4.8,
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()": 4.4,
+   "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)": 5.4,
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)": 10.2,
+   "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)": 12.4,
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()": 11.6,
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()": 12.6,
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)": 10.0,
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)": 9.0,
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)": 6.2,
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()": 1.0,
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()": 3.4,
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()": 5.6,
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)": 14.4,
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)": 16.8,
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)": 13.2,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)": 19.4,
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)": 16.4,
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)": 13.6,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)": 19.6
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()": 2.3151673805580453,
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()": 1.8547236990991407,
+   "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)": 2.0591260281974,
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)": 3.1240998703626617,
+   "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)": 2.33238075793812,
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()": 3.5552777669262356,
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()": 3.5552777669262356,
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)": 2.6832815729997477,
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)": 2.6832815729997477,
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)": 2.85657137141714,
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()": 0.0,
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()": 1.8547236990991407,
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()": 2.33238075793812,
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)": 2.244994432064365,
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)": 1.6,
+   "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)": 1.469693845669907,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)": 1.7435595774162693,
+   "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)": 2.727636339397171,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)": 0.4898979485566356
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.68,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 1801168521134677912,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "C02": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "C03": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "C04": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "C05": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "C06": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "C07": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "C08": "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "C09": "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "C10": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "C11": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "C12": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "C13": "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "C14": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "C15": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "C16": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "C17": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "C18": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "C19": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "C20": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+     "label": "C06",
+     "reason": "L101/L108 cache a second gaussian in the field nextGaussian, which is likely transient or not serialized, so the clone loses the cached value and diverges, matching the failures that all use nextGaussian (L311, L256, L417).",
+     "evidence": {
+      "status": "partial",
+      "cited_lines": [
+       101,
+       108,
+       256,
+       311,
+       417
+      ],
+      "in_candidate": [
+       101,
+       108
+      ],
+      "outside_candidate": [
+       256,
+       311,
+       417
+      ],
+      "sibling_candidate": [],
+      "unverified": [
+       256,
+       311,
+       417
+      ],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+     "label": "C16",
+     "reason": "L86-L103 depend on generator state (v, index), so any state not preserved across serialization would make the clone's output differ.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       86,
+       103
+      ],
+      "in_candidate": [
+       86,
+       103
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+     "label": "C20",
+     "reason": "L87-L88 consume generator bits, and those come from serialized state that must match between the original and the clone.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       87,
+       88
+      ],
+      "in_candidate": [
+       87,
+       88
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "1d5a7408b29255d21843e875eead2f87025b4960deb10cda3d974c7bd8526674",
+     "cache_hit": false,
+     "cost_usd": 0.04252,
+     "paid_usd": 0.04252,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9270,
+      "output_tokens": 272,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.173,
+     "request_id": "req_011CheFBTGfysDxVSYYGnXUr",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C06\",\"C16\",\"C20\",\"C13\",\"C05\",\"C01\",\"C04\",\"C03\",\"C09\",\"C02\",\"C19\",\"C15\",\"C08\",\"C17\",\"C18\",\"C07\",\"C10\",\"C12\",\"C11\",\"C14\"],\"top3_reasons\":[{\"candidate\":\"C06\",\"reason\":\"L101/L108 cache a second gaussian in the field nextGaussian, which is likely transient or not serialized, so the clone loses the cached value and diverges, matching the failures that all use nextGaussian (L311, L256, L417).\"},{\"candidate\":\"C16\",\"reason\":\"L86-L103 depend on generator state (v, index), so any state not preserved across serialization would make the clone's output differ.\"},{\"candidate\":\"C20\",\"reason\":\"L87-L88 consume generator bits, and those come from serialized state that must match between the original and the clone.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9270,
+    "output_tokens": 272
+   },
+   "cost_usd": 0.04252,
+   "paid_usd": 0.04252,
+   "latency_s": 4.173,
+   "prompt_text": "Bug: Math-12 (3 failing tests)\n\n## Failing test 1: org.apache.commons.math3.distribution.GammaDistributionTest::testDistributionClone\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<10.688186123440644> but was:<13.675503685260901>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math3.distribution.RealDistributionAbstractTest.testDistributionClone(RealDistributionAbstractTest.java:394)\n\t... 42 framework/runner frames omitted\n```\n### Test method source\n```java\n  379 | @Test\n  380 |     public void testDistributionClone()\n  381 |         throws IOException,\n  382 |                ClassNotFoundException {\n  383 |         // Construct a distribution and initialize its internal random\n  384 |         // generator, using a fixed seed for deterministic results.\n  385 |         distribution.reseedRandomGenerator(123);\n  386 |         distribution.sample();\n  387 | \n  388 |         // Clone the distribution.\n  389 |         final RealDistribution cloned = deepClone();\n  390 | \n  391 |         // Make sure they still produce the same samples.\n  392 |         final double s1 = distribution.sample();\n  393 |         final double s2 = cloned.sample();\n>>394 |         Assert.assertEquals(s1, s2, 0d);\n  395 |     }\n```\n\n## Failing test 2: org.apache.commons.math3.distribution.LogNormalDistributionTest::testDistributionClone\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<23.951334711900845> but was:<1.9236285029185378>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math3.distribution.RealDistributionAbstractTest.testDistributionClone(RealDistributionAbstractTest.java:394)\n\t... 42 framework/runner frames omitted\n```\n### Test method source\n```java\n  379 | @Test\n  380 |     public void testDistributionClone()\n  381 |         throws IOException,\n  382 |                ClassNotFoundException {\n  383 |         // Construct a distribution and initialize its internal random\n  384 |         // generator, using a fixed seed for deterministic results.\n  385 |         distribution.reseedRandomGenerator(123);\n  386 |         distribution.sample();\n  387 | \n  388 |         // Clone the distribution.\n  389 |         final RealDistribution cloned = deepClone();\n  390 | \n  391 |         // Make sure they still produce the same samples.\n  392 |         final double s1 = distribution.sample();\n  393 |         final double s2 = cloned.sample();\n>>394 |         Assert.assertEquals(s1, s2, 0d);\n  395 |     }\n```\n\n## Failing test 3: org.apache.commons.math3.distribution.NormalDistributionTest::testDistributionClone\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<3.176024051402272> but was:<0.6542132477988758>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math3.distribution.RealDistributionAbstractTest.testDistributionClone(RealDistributionAbstractTest.java:394)\n\t... 42 framework/runner frames omitted\n```\n### Test method source\n```java\n  379 | @Test\n  380 |     public void testDistributionClone()\n  381 |         throws IOException,\n  382 |                ClassNotFoundException {\n  383 |         // Construct a distribution and initialize its internal random\n  384 |         // generator, using a fixed seed for deterministic results.\n  385 |         distribution.reseedRandomGenerator(123);\n  386 |         distribution.sample();\n  387 | \n  388 |         // Clone the distribution.\n  389 |         final RealDistribution cloned = deepClone();\n  390 | \n  391 |         // Make sure they still produce the same samples.\n  392 |         final double s1 = distribution.sample();\n  393 |         final double s2 = cloned.sample();\n>>394 |         Assert.assertEquals(s1, s2, 0d);\n  395 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.random.Well19937c#<init>(long)\nfile: src/main/java/org/apache/commons/math3/random/Well19937c.java (lines 78-80)\n```java\n  78 | public Well19937c(long seed) {\n  79 |         super(K, M1, M2, M3, seed);\n  80 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)\nfile: src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java (lines 647-649)\n```java\n  647 | public void reSeed(long seed) {\n  648 |        getRan().setSeed(seed);\n  649 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.distribution.LogNormalDistribution#sample()\nfile: src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java (lines 309-313)\n```java\n  309 | @Override\n  310 |     public double sample()  {\n  311 |         final double n = random.nextGaussian();\n  312 |         return FastMath.exp(scale + shape * n);\n  313 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.distribution.NormalDistribution#sample()\nfile: src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java (lines 254-257)\n```java\n  254 | @Override\n  255 |     public double sample()  {\n  256 |         return standardDeviation * random.nextGaussian() + mean;\n  257 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)\nfile: src/main/java/org/apache/commons/math3/random/AbstractWell.java (lines 131-133)\n```java\n  131 | protected AbstractWell(final int k, final int m1, final int m2, final int m3, final long seed) {\n  132 |         this(k, m1, m2, m3, new int[] { (int) (seed >>> 32), (int) (seed & 0xffffffffl) });\n  133 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()\nfile: src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java (lines 98-117)\n```java\n   98 | public double nextGaussian() {\n   99 | \n  100 |         final double random;\n  101 |         if (Double.isNaN(nextGaussian)) {\n  102 |             // generate a new pair of gaussian numbers\n  103 |             final double x = nextDouble();\n  104 |             final double y = nextDouble();\n  105 |             final double alpha = 2 * FastMath.PI * x;\n  106 |             final double r      = FastMath.sqrt(-2 * FastMath.log(y));\n  107 |             random       = r * FastMath.cos(alpha);\n  108 |             nextGaussian = r * FastMath.sin(alpha);\n  109 |         } else {\n  110 |             // use the second element of the pair already generated\n  111 |             random = nextGaussian;\n  112 |             nextGaussian = Double.NaN;\n  113 |         }\n  114 | \n  115 |         return random;\n  116 | \n  117 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)\nfile: src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java (lines 84-87)\n```java\n  84 | public NormalDistribution(double mean, double sd, double inverseCumAccuracy)\n  85 |         throws NotStrictlyPositiveException {\n  86 |         this(new Well19937c(), mean, sd, inverseCumAccuracy);\n  87 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.random.RandomDataImpl#reSeed(long)\nfile: src/main/java/org/apache/commons/math3/random/RandomDataImpl.java (lines 460-462)\n```java\n  460 | public void reSeed(long seed) {\n  461 |         delegate.reSeed(seed);\n  462 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.distribution.GammaDistribution#sample()\nfile: src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java (lines 372-436)\n```java\n  372 | @Override\n  373 |     public double sample()  {\n  374 |         if (shape < 1) {\n  375 |             // [1]: p. 228, Algorithm GS\n  376 | \n  377 |             while (true) {\n  378 |                 // Step 1:\n  379 |                 final double u = random.nextDouble();\n  380 |                 final double bGS = 1 + shape / FastMath.E;\n  381 |                 final double p = bGS * u;\n  382 | \n  383 |                 if (p <= 1) {\n  384 |                     // Step 2:\n  385 | \n  386 |                     final double x = FastMath.pow(p, 1 / shape);\n  387 |                     final double u2 = random.nextDouble();\n  388 | \n  389 |                     if (u2 > FastMath.exp(-x)) {\n  390 |                         // Reject\n  391 |                         continue;\n  392 |                     } else {\n  393 |                         return scale * x;\n  394 |                     }\n  395 |                 } else {\n  396 |                     // Step 3:\n  397 | \n  398 |                     final double x = -1 * FastMath.log((bGS - p) / shape);\n  399 |                     final double u2 = random.nextDouble();\n  400 | \n  401 |                     if (u2 > FastMath.pow(x, shape - 1)) {\n  402 |                         // Reject\n  403 |                         continue;\n  404 |                     } else {\n  405 |                         return scale * x;\n  406 |                     }\n  407 |                 }\n  408 |             }\n  409 |         }\n  410 | \n  411 |         // Now shape >= 1\n  412 | \n  413 |         final double d = shape - 0.333333333333333333;\n  414 |         final double c = 1 / (3 * FastMath.sqrt(d));\n  415 | \n  416 |         while (true) {\n  417 |             final double x = random.nextGaussian();\n  418 |             final double v = (1 + c * x) * (1 + c * x) * (1 + c * x);\n  419 | \n  420 |             if (v <= 0) {\n  421 |                 continue;\n  422 |             }\n  423 | \n  424 |             final double x2 = x * x;\n  425 |             final double u = random.nextDouble();\n  426 | \n  427 |             // Squeeze\n  428 |             if (u < 1 - 0.0331 * x2 * x2) {\n  429 |                 return scale * d * v;\n  430 |             }\n  431 | \n  432 |             if (FastMath.log(u) < 0.5 * x2 + d * (1 - v + FastMath.log(v))) {\n  433 |                 return scale * d * v;\n  434 |             }\n  435 |         }\n  436 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)\nfile: src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java (lines 69-72)\n```java\n  69 | public NormalDistribution(double mean, double sd)\n  70 |         throws NotStrictlyPositiveException {\n  71 |         this(mean, sd, DEFAULT_INVERSE_ABSOLUTE_ACCURACY);\n  72 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.util.FastMath#cos(double)\nfile: src/main/java/org/apache/commons/math3/util/FastMath.java (lines 2292-2338)\n```java\n  2292 | public static double cos(double x) {\n  2293 |         int quadrant = 0;\n  2294 | \n  2295 |         /* Take absolute value of the input */\n  2296 |         double xa = x;\n  2297 |         if (x < 0) {\n  2298 |             xa = -xa;\n  2299 |         }\n  2300 | \n  2301 |         if (xa != xa || xa == Double.POSITIVE_INFINITY) {\n  2302 |             return Double.NaN;\n  2303 |         }\n  2304 | \n  2305 |         /* Perform any argument reduction */\n  2306 |         double xb = 0;\n  2307 |         if (xa > 3294198.0) {\n  2308 |             // PI * (2**20)\n  2309 |             // Argument too big for CodyWaite reduction.  Must use\n  2310 |             // PayneHanek.\n  2311 |             double reduceResults[] = new double[3];\n  2312 |             reducePayneHanek(xa, reduceResults);\n  2313 |             quadrant = ((int) reduceResults[0]) & 3;\n  2314 |             xa = reduceResults[1];\n  2315 |             xb = reduceResults[2];\n  2316 |         } else if (xa > 1.5707963267948966) {\n  2317 |             final CodyWaite cw = new CodyWaite(xa);\n  2318 |             quadrant = cw.getK() & 3;\n  2319 |             xa = cw.getRemA();\n  2320 |             xb = cw.getRemB();\n  2321 |         }\n  2322 | \n  2323 |         //if (negative)\n  2324 |         //  quadrant = (quadrant + 2) % 4;\n  2325 | \n  2326 |         switch (quadrant) {\n  2327 |             case 0:\n  2328 |                 return cosQ(xa, xb);\n  2329 |             case 1:\n  2330 |                 return -sinQ(xa, xb);\n  2331 |             case 2:\n  2332 |                 return -cosQ(xa, xb);\n  2333 |             case 3:\n  2334 |                 return sinQ(xa, xb);\n  2335 |             default:\n  2336 |                 return Double.NaN;\n  2337 |         }\n  2338 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)\nfile: src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java (lines 96-99)\n```java\n  96 | public LogNormalDistribution(double scale, double shape)\n  97 |         throws NotStrictlyPositiveException {\n  98 |         this(scale, shape, DEFAULT_INVERSE_ABSOLUTE_ACCURACY);\n  99 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)\nfile: src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java (lines 245-248)\n```java\n  245 | public void reseedRandomGenerator(long seed) {\n  246 |         random.setSeed(seed);\n  247 |         randomData.reSeed(seed);\n  248 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.util.FastMath#sin(double)\nfile: src/main/java/org/apache/commons/math3/util/FastMath.java (lines 2225-2284)\n```java\n  2225 | public static double sin(double x) {\n  2226 |         boolean negative = false;\n  2227 |         int quadrant = 0;\n  2228 |         double xa;\n  2229 |         double xb = 0.0;\n  2230 | \n  2231 |         /* Take absolute value of the input */\n  2232 |         xa = x;\n  2233 |         if (x < 0) {\n  2234 |             negative = true;\n  2235 |             xa = -xa;\n  2236 |         }\n  2237 | \n  2238 |         /* Check for zero and negative zero */\n  2239 |         if (xa == 0.0) {\n  2240 |             long bits = Double.doubleToLongBits(x);\n  2241 |             if (bits < 0) {\n  2242 |                 return -0.0;\n  2243 |             }\n  2244 |             return 0.0;\n  2245 |         }\n  2246 | \n  2247 |         if (xa != xa || xa == Double.POSITIVE_INFINITY) {\n  2248 |             return Double.NaN;\n  2249 |         }\n  2250 | \n  2251 |         /* Perform any argument reduction */\n  2252 |         if (xa > 3294198.0) {\n  2253 |             // PI * (2**20)\n  2254 |             // Argument too big for CodyWaite reduction.  Must use\n  2255 |             // PayneHanek.\n  2256 |             double reduceResults[] = new double[3];\n  2257 |             reducePayneHanek(xa, reduceResults);\n  2258 |             quadrant = ((int) reduceResults[0]) & 3;\n  2259 |             xa = reduceResults[1];\n  2260 |             xb = reduceResults[2];\n  2261 |         } else if (xa > 1.5707963267948966) {\n  2262 |             final CodyWaite cw = new CodyWaite(xa);\n  2263 |             quadrant = cw.getK() & 3;\n  2264 |             xa = cw.getRemA();\n  2265 |             xb = cw.getRemB();\n  2266 |         }\n  2267 | \n  2268 |         if (negative) {\n  2269 |             quadrant ^= 2;  // Flip bit 1\n  2270 |         }\n  2271 | \n  2272 |         switch (quadrant) {\n  2273 |             case 0:\n  2274 |                 return sinQ(xa, xb);\n  2275 |             case 1:\n  2276 |                 return cosQ(xa, xb);\n  2277 |             case 2:\n  2278 |                 return -sinQ(xa, xb);\n  2279 |             case 3:\n  2280 |                 return -cosQ(xa, xb);\n  2281 |             default:\n  2282 |                 return Double.NaN;\n  2283 |         }\n  2284 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.random.RandomDataGenerator#initRan()\nfile: src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java (lines 724-726)\n```java\n  724 | private void initRan() {\n  725 |         rand = new Well19937c(System.currentTimeMillis() + System.identityHashCode(this));\n  726 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.random.Well19937c#next(int)\nfile: src/main/java/org/apache/commons/math3/random/Well19937c.java (lines 83-113)\n```java\n   83 | @Override\n   84 |     protected int next(final int bits) {\n   85 | \n   86 |         final int indexRm1 = iRm1[index];\n   87 |         final int indexRm2 = iRm2[index];\n   88 | \n   89 |         final int v0       = v[index];\n   90 |         final int vM1      = v[i1[index]];\n   91 |         final int vM2      = v[i2[index]];\n   92 |         final int vM3      = v[i3[index]];\n   93 | \n   94 |         final int z0 = (0x80000000 & v[indexRm1]) ^ (0x7FFFFFFF & v[indexRm2]);\n   95 |         final int z1 = (v0 ^ (v0 << 25))  ^ (vM1 ^ (vM1 >>> 27));\n   96 |         final int z2 = (vM2 >>> 9) ^ (vM3 ^ (vM3 >>> 1));\n   97 |         final int z3 = z1      ^ z2;\n   98 |         int z4 = z0 ^ (z1 ^ (z1 << 9)) ^ (z2 ^ (z2 << 21)) ^ (z3 ^ (z3 >>> 21));\n   99 | \n  100 |         v[index]     = z3;\n  101 |         v[indexRm1]  = z4;\n  102 |         v[indexRm2] &= 0x80000000;\n  103 |         index        = indexRm1;\n  104 | \n  105 | \n  106 |         // add Matsumoto-Kurita tempering\n  107 |         // to get a maximally-equidistributed generator\n  108 |         z4 = z4 ^ ((z4 <<  7) & 0xe46e1700);\n  109 |         z4 = z4 ^ ((z4 << 15) & 0x9b868000);\n  110 | \n  111 |         return z4 >>> (32 - bits);\n  112 | \n  113 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)\nfile: src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java (lines 110-113)\n```java\n  110 | public LogNormalDistribution(double scale, double shape, double inverseCumAccuracy)\n  111 |         throws NotStrictlyPositiveException {\n  112 |         this(new Well19937c(), scale, shape, inverseCumAccuracy);\n  113 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)\nfile: src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java (lines 125-139)\n```java\n  125 | public LogNormalDistribution(RandomGenerator rng,\n  126 |                                  double scale,\n  127 |                                  double shape,\n  128 |                                  double inverseCumAccuracy)\n  129 |         throws NotStrictlyPositiveException {\n  130 |         super(rng);\n  131 | \n  132 |         if (shape <= 0) {\n  133 |             throw new NotStrictlyPositiveException(LocalizedFormats.SHAPE, shape);\n  134 |         }\n  135 | \n  136 |         this.scale = scale;\n  137 |         this.shape = shape;\n  138 |         this.solverAbsoluteAccuracy = inverseCumAccuracy;\n  139 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.random.RandomDataGenerator#getRan()\nfile: src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java (lines 713-718)\n```java\n  713 | private RandomGenerator getRan() {\n  714 |         if (rand == null) {\n  715 |             initRan();\n  716 |         }\n  717 |         return rand;\n  718 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()\nfile: src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java (lines 86-90)\n```java\n  86 | public double nextDouble() {\n  87 |         final long high = ((long) next(26)) << 26;\n  88 |         final int  low  = next(26);\n  89 |         return (high | low) * 0x1.0p-52d;\n  90 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 13614151455027534548,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "C02": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "C03": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "C04": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "C05": "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "C06": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "C07": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "C08": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "C09": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "C10": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "C11": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "C12": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "C13": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "C14": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "C15": "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "C16": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "C17": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "C18": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "C19": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "C20": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+     "label": "C12",
+     "reason": "L101-L112 cache a second gaussian in the nextGaussian field, and setSeed/clone state handling can leave this cached value stale or inconsistent; all three failing distributions sample via nextGaussian, so original and clone diverge.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       101,
+       112
+      ],
+      "in_candidate": [
+       101,
+       112
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+     "label": "C01",
+     "reason": "L246 reseeds the random generator, but the cached nextGaussian state is not explicitly cleared, so reseed does not fully reset the gaussian state.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       246
+      ],
+      "in_candidate": [
+       246
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+     "label": "C10",
+     "reason": "L256 draws from random.nextGaussian, so the cached-pair state directly determines whether the original and cloned NormalDistribution produce matching samples.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       256
+      ],
+      "in_candidate": [
+       256
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "d86ee94f9e8deee044d3b8bb2f4a8b6b0cbb022f1b47e9c076e46dc28e9c4a7a",
+     "cache_hit": false,
+     "cost_usd": 0.04312,
+     "paid_usd": 0.04312,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9270,
+      "output_tokens": 302,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.953,
+     "request_id": "req_011CheFBm6UHFD1wg8PdHoci",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C12\",\"C01\",\"C10\",\"C19\",\"C05\",\"C16\",\"C03\",\"C18\",\"C15\",\"C17\",\"C20\",\"C13\",\"C08\",\"C11\",\"C07\",\"C09\",\"C02\",\"C04\",\"C06\",\"C14\"],\"top3_reasons\":[{\"candidate\":\"C12\",\"reason\":\"L101-L112 cache a second gaussian in the nextGaussian field, and setSeed/clone state handling can leave this cached value stale or inconsistent; all three failing distributions sample via nextGaussian, so original and clone diverge.\"},{\"candidate\":\"C01\",\"reason\":\"L246 reseeds the random generator, but the cached nextGaussian state is not explicitly cleared, so reseed does not fully reset the gaussian state.\"},{\"candidate\":\"C10\",\"reason\":\"L256 draws from random.nextGaussian, so the cached-pair state directly determines whether the original and cloned NormalDistribution produce matching samples.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9270,
+    "output_tokens": 302
+   },
+   "cost_usd": 0.04312,
+   "paid_usd": 0.04312,
+   "latency_s": 3.953
+  },
+  {
+   "sample_index": 2,
+   "seed": 3910158659643899497,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "C02": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "C03": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "C04": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "C05": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "C06": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "C07": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "C08": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "C09": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "C10": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "C11": "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "C12": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "C13": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "C14": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "C15": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "C16": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "C17": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "C18": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "C19": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "C20": "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+     "label": "C08",
+     "reason": "L101-L112 cache state in the nextGaussian field, which is likely transient or reset on deserialization (not declared in this listing), so a cloned generator loses its cached second Gaussian and diverges from the original.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       101,
+       112
+      ],
+      "in_candidate": [
+       101,
+       112
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+     "label": "C14",
+     "reason": "L256 draws from random.nextGaussian(), whose cached-pair state is not preserved across cloning, so the normal sample diverges between original and clone.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       256
+      ],
+      "in_candidate": [
+       256
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+     "label": "C18",
+     "reason": "L311 relies on random.nextGaussian(), inheriting the same lost-cache divergence after deserialization.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       311
+      ],
+      "in_candidate": [
+       311
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "be0c4867fe17708bf9891717a894c4a32f784bf9743946ae6652c60db2e01e00",
+     "cache_hit": false,
+     "cost_usd": 0.04266,
+     "paid_usd": 0.04266,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9270,
+      "output_tokens": 279,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.711,
+     "request_id": "req_011CheFC42CpAyo199exWvMC",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C08\",\"C14\",\"C18\",\"C01\",\"C15\",\"C07\",\"C11\",\"C12\",\"C04\",\"C09\",\"C20\",\"C06\",\"C19\",\"C05\",\"C13\",\"C16\",\"C10\",\"C03\",\"C02\",\"C17\"],\"top3_reasons\":[{\"candidate\":\"C08\",\"reason\":\"L101-L112 cache state in the nextGaussian field, which is likely transient or reset on deserialization (not declared in this listing), so a cloned generator loses its cached second Gaussian and diverges from the original.\"},{\"candidate\":\"C14\",\"reason\":\"L256 draws from random.nextGaussian(), whose cached-pair state is not preserved across cloning, so the normal sample diverges between original and clone.\"},{\"candidate\":\"C18\",\"reason\":\"L311 relies on random.nextGaussian(), inheriting the same lost-cache divergence after deserialization.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9270,
+    "output_tokens": 279
+   },
+   "cost_usd": 0.04266,
+   "paid_usd": 0.04266,
+   "latency_s": 3.711
+  },
+  {
+   "sample_index": 3,
+   "seed": 9663641886392028514,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "C02": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "C03": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "C04": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "C05": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "C06": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "C07": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "C08": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "C09": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "C10": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "C11": "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "C12": "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "C13": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "C14": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "C15": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "C16": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "C17": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "C18": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "C19": "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "C20": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+     "label": "C04",
+     "reason": "nextGaussian caches a pair (L101, L108-L112) and setSeed/serialization handling of the cached nextGaussian field is inconsistent, so after reseed or clone the cached gaussian differs; all three failing distributions use nextGaussian.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       101,
+       108,
+       112
+      ],
+      "in_candidate": [
+       101,
+       108,
+       112
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+     "label": "C20",
+     "reason": "L256 draws from random.nextGaussian(), whose cached state diverges between original and clone, producing different samples.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       256
+      ],
+      "in_candidate": [
+       256
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+     "label": "C03",
+     "reason": "L311 uses random.nextGaussian(), exposing the same cached-gaussian state discrepancy after cloning.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       311
+      ],
+      "in_candidate": [
+       311
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "ea49ec3074b6a0cbb292016682e505747d62d328a3ce6e8aa3650af873013199",
+     "cache_hit": false,
+     "cost_usd": 0.04274,
+     "paid_usd": 0.04274,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9270,
+      "output_tokens": 283,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.068,
+     "request_id": "req_011CheFCKz9S6S8SSdk8f774",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C04\",\"C20\",\"C03\",\"C12\",\"C07\",\"C01\",\"C11\",\"C08\",\"C18\",\"C17\",\"C14\",\"C10\",\"C09\",\"C16\",\"C06\",\"C19\",\"C05\",\"C02\",\"C13\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C04\",\"reason\":\"nextGaussian caches a pair (L101, L108-L112) and setSeed/serialization handling of the cached nextGaussian field is inconsistent, so after reseed or clone the cached gaussian differs; all three failing distributions use nextGaussian.\"},{\"candidate\":\"C20\",\"reason\":\"L256 draws from random.nextGaussian(), whose cached state diverges between original and clone, producing different samples.\"},{\"candidate\":\"C03\",\"reason\":\"L311 uses random.nextGaussian(), exposing the same cached-gaussian state discrepancy after cloning.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9270,
+    "output_tokens": 283
+   },
+   "cost_usd": 0.04274,
+   "paid_usd": 0.04274,
+   "latency_s": 4.068
+  },
+  {
+   "sample_index": 4,
+   "seed": 14424153278068366612,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "C02": "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "C03": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "C04": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "C05": "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "C06": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "C07": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "C08": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "C09": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "C10": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "C11": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "C12": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "C13": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "C14": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "C15": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "C16": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)",
+    "C17": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "C18": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "C19": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "C20": "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+    "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#reseedRandomGenerator(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>(long)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double,double)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#reSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#getRan()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#initRan()",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(RandomGenerator,double,double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/distribution/LogNormalDistribution.java::org.apache.commons.math3.distribution.LogNormalDistribution#<init>(double,double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#sin(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#cos(double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextGaussian()",
+     "label": "C03",
+     "reason": "L101-L112 cache the second Gaussian of a pair in the nextGaussian field, which clone/serialization does not preserve (likely transient), so the clone's next sample differs after one sample() consumed the first of the pair.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       101,
+       112
+      ],
+      "in_candidate": [
+       101,
+       112
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/GammaDistribution.java::org.apache.commons.math3.distribution.GammaDistribution#sample()",
+     "label": "C01",
+     "reason": "L417 relies on random.nextGaussian(), whose cached state is lost on deep clone, so the cloned Gamma sample diverges.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       417
+      ],
+      "in_candidate": [
+       417
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/NormalDistribution.java::org.apache.commons.math3.distribution.NormalDistribution#sample()",
+     "label": "C14",
+     "reason": "L256 uses random.nextGaussian(), exposing the non-serialized cached Gaussian state between original and clone.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       256
+      ],
+      "in_candidate": [
+       256
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "f5b64a8b08be2a938d0b2476e37a920e491992c76213464a71ea940c2ddb27b2",
+     "cache_hit": false,
+     "cost_usd": 0.0427,
+     "paid_usd": 0.0427,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9270,
+      "output_tokens": 281,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.216,
+     "request_id": "req_011CheFCdNARS2pHug6AcUej",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C03\",\"C01\",\"C14\",\"C06\",\"C11\",\"C13\",\"C05\",\"C15\",\"C08\",\"C18\",\"C20\",\"C10\",\"C02\",\"C12\",\"C19\",\"C09\",\"C17\",\"C07\",\"C04\",\"C16\"],\"top3_reasons\":[{\"candidate\":\"C03\",\"reason\":\"L101-L112 cache the second Gaussian of a pair in the nextGaussian field, which clone/serialization does not preserve (likely transient), so the clone's next sample differs after one sample() consumed the first of the pair.\"},{\"candidate\":\"C01\",\"reason\":\"L417 relies on random.nextGaussian(), whose cached state is lost on deep clone, so the cloned Gamma sample diverges.\"},{\"candidate\":\"C14\",\"reason\":\"L256 uses random.nextGaussian(), exposing the non-serialized cached Gaussian state between original and clone.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9270,
+    "output_tokens": 281
+   },
+   "cost_usd": 0.0427,
+   "paid_usd": 0.0427,
+   "latency_s": 4.216
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 14,
+  "partial": 1,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 0.9333,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 46350,
+  "output_tokens": 1417,
+  "cost_usd": 0.21374,
+  "paid_usd_this_run": 0.21374,
+  "latency_s": 20.121,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

@@ -1,0 +1,1527 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "math1129-haiku-v2-k20-s5",
+ "bug_id": "Math-10",
+ "input_sha256": "83de08da403ac6ddaca597b4831446866d21bbe5695e8debd167cb2b7a3aa6a7",
+ "status": "complete",
+ "created_at": "2026-12-03T05:25:38Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)"
+  ],
+  "dropped": [],
+  "truncated": [
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "original_lines": 39,
+    "kept_lines": 31
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "original_lines": 48,
+    "kept_lines": 31
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "original_lines": 43,
+    "kept_lines": 40
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "original_lines": 140,
+    "kept_lines": 42
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "original_lines": 97,
+    "kept_lines": 28
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "original_lines": 49,
+    "kept_lines": 28
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "original_lines": 58,
+    "kept_lines": 37
+   },
+   {
+    "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "original_lines": 41,
+    "kept_lines": 30
+   }
+  ],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 12381,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)": 1.0,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)": 5.0,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)": 6.4,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)": 2.0,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)": 3.0,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)": 5.2,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)": 12.2,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)": 10.2,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])": 13.2,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)": 13.4,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])": 13.0,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])": 17.6,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)": 5.6,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)": 9.4,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)": 13.2,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)": 11.6,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)": 19.4,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()": 17.2,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)": 17.2,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)": 14.2
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)": 0.0,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)": 1.5491933384829668,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)": 0.8,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)": 0.0,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)": 0.0,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)": 4.166533331199932,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)": 3.9698866482558417,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])": 1.9390719429665317,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)": 0.8,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])": 1.6733200530681511,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])": 1.9595917942265424,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)": 1.019803902718557,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)": 0.8,
+   "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)": 2.7129319932501077,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)": 3.4985711369071804,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()": 1.469693845669907,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)": 1.7204650534085253,
+   "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)": 2.1354156504062622
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.7095,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 255732048639842719,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "C02": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "C03": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "C04": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "C06": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "C07": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "C08": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "C09": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "C11": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "C12": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "C13": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "C14": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "C15": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "C16": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "C17": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "C18": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "C20": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+     "label": "C05",
+     "reason": "L1394 takes the x>=0 branch for x=+0, then L1397-L1398 computes y/(r+x) with r+x=0 and no zero-case handling, so the NaN originates in this method's branch logic.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1394,
+       1397,
+       1398
+      ],
+      "in_candidate": [
+       1394,
+       1397,
+       1398
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+     "label": "C01",
+     "reason": "L797 computes the reciprocal of rhs=0 via pow(-1), producing infinity, and L798 multiplies it by lhs=0, yielding NaN for the 0/0 case.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       797,
+       798
+      ],
+      "in_candidate": [
+       797,
+       798
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+     "label": "C16",
+     "reason": "L894-L898 computes 1.0/operand for a zero operand with negative n, generating infinite derivative terms that later multiply with zeros to give NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       894,
+       898
+      ],
+      "in_candidate": [
+       894,
+       898
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "9c569aee3dc7d3f6199c266cb395d3e0884f2075034dedc146b67d9e4ccf8a04",
+     "cache_hit": false,
+     "cost_usd": 0.0016386,
+     "paid_usd": 0.0016386,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12676,
+      "output_tokens": 742,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.828,
+     "request_id": "req_011CheEeTUCyBST9L3KNZr7M",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C05\",\"C01\",\"C16\",\"C09\",\"C19\",\"C08\",\"C02\",\"C13\",\"C07\",\"C14\",\"C03\",\"C12\",\"C10\",\"C06\",\"C04\",\"C11\",\"C17\",\"C18\",\"C20\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C05\",\"reason\":\"L1394 takes the x>=0 branch for x=+0, then L1397-L1398 computes y/(r+x) with r+x=0 and no zero-case handling, so the NaN originates in this method's branch logic.\"},{\"candidate\":\"C01\",\"reason\":\"L797 computes the reciprocal of rhs=0 via pow(-1), producing infinity, and L798 multiplies it by lhs=0, yielding NaN for the 0/0 case.\"},{\"candidate\":\"C16\",\"reason\":\"L894-L898 computes 1.0/operand for a zero operand with negative n, generating infinite derivative terms that later multiply with zeros to give NaN.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12676,
+    "output_tokens": 742
+   },
+   "cost_usd": 0.001639,
+   "paid_usd": 0.001639,
+   "latency_s": 4.828,
+   "prompt_text": "Bug: Math-10 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.analysis.differentiation.DerivativeStructureTest::testAtan2SpecialCases\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<0.0> but was:<NaN>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math3.analysis.differentiation.DerivativeStructureTest.testAtan2SpecialCases(DerivativeStructureTest.java:816)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  810 | @Test\n  811 |     public void testAtan2SpecialCases() {\n  812 | \n  813 |         DerivativeStructure pp =\n  814 |                 DerivativeStructure.atan2(new DerivativeStructure(2, 2, 1, +0.0),\n  815 |                                           new DerivativeStructure(2, 2, 1, +0.0));\n>>816 |         Assert.assertEquals(0, pp.getValue(), 1.0e-15);\n  817 |         Assert.assertEquals(+1, FastMath.copySign(1, pp.getValue()), 1.0e-15);\n  818 | \n  819 |         DerivativeStructure pn =\n  820 |                 DerivativeStructure.atan2(new DerivativeStructure(2, 2, 1, +0.0),\n  821 |                                           new DerivativeStructure(2, 2, 1, -0.0));\n  822 |         Assert.assertEquals(FastMath.PI, pn.getValue(), 1.0e-15);\n  823 | \n  824 |         DerivativeStructure np =\n  825 |                 DerivativeStructure.atan2(new DerivativeStructure(2, 2, 1, -0.0),\n  826 |                                           new DerivativeStructure(2, 2, 1, +0.0));\n  827 |         Assert.assertEquals(0, np.getValue(), 1.0e-15);\n  828 |         Assert.assertEquals(-1, FastMath.copySign(1, np.getValue()), 1.0e-15);\n  829 | \n  830 |         DerivativeStructure nn =\n  831 |                 DerivativeStructure.atan2(new DerivativeStructure(2, 2, 1, -0.0),\n  832 |                                           new DerivativeStructure(2, 2, 1, -0.0));\n  833 |         Assert.assertEquals(-FastMath.PI, nn.getValue(), 1.0e-15);\n  834 | \n  835 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 793-799)\n```java\n  793 | public void divide(final double[] lhs, final int lhsOffset,\n  794 |                        final double[] rhs, final int rhsOffset,\n  795 |                        final double[] result, final int resultOffset) {\n  796 |         final double[] reciprocal = new double[getSize()];\n  797 |         pow(rhs, lhsOffset, -1, reciprocal, 0);\n  798 |         multiply(lhs, lhsOffset, reciprocal, 0, result, resultOffset);\n  799 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 1323-1370)\n```java\n  1323 | public void atan(final double[] operand, final int operandOffset,\n  1324 |                      final double[] result, final int resultOffset) {\n  1325 | \n  1326 |         // create the function value and derivatives\n  1327 |         double[] function = new double[1 + order];\n  1328 |         final double x = operand[operandOffset];\n  1329 |         function[0] = FastMath.atan(x);\n  1330 |         if (order > 0) {\n  1331 |             // the nth order derivative of atan has the form:\n  1332 |             // dn(atan(x)/dxn = Q_n(x) / (1 + x^2)^n\n  1333 |             // where Q_n(x) is a degree n-1 polynomial with same parity as n-1\n  1334 |             // Q_1(x) = 1, Q_2(x) = -2x, Q_3(x) = 6x^2 - 2 ...\n  1335 |             // the general recurrence relation for Q_n is:\n  1336 |             // Q_n(x) = (1+x^2) Q_(n-1)'(x) - 2(n-1) x Q_(n-1)(x)\n  1337 |             // as per polynomial parity, we can store coefficients of both Q_(n-1) and Q_n in the same array\n  1338 |             final double[] q = new double[order];\n  1339 |             q[0] = 1;\n  1340 |             final double x2    = x * x;\n  1341 |             final double f     = 1.0 / (1 + x2);\n  1342 |             double coeff = f;\n  1343 |             function[1] = coeff * q[0];\n  1344 |             for (int n = 2; n <= order; ++n) {\n  1345 | \n  1346 |                 // update and evaluate polynomial Q_n(x)\n  1347 |                 double v = 0;\n  1348 |                 q[n - 1] = -n * q[n - 2];\n  1349 |                 for (int k = n - 1; k >= 0; k -= 2) {\n  1350 |                     v = v * x2 + q[k];\n  1351 |                     if (k > 2) {\n  1352 |                         q[k - 2] = (k - 1) * q[k - 1] + (k - 1 - 2 * n) * q[k - 3];\n       ... (17 lines omitted)\n  1370 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 734-740)\n```java\n  734 | public void add(final double[] lhs, final int lhsOffset,\n  735 |                     final double[] rhs, final int rhsOffset,\n  736 |                     final double[] result, final int resultOffset) {\n  737 |         for (int i = 0; i < getSize(); ++i) {\n  738 |             result[resultOffset + i] = lhs[lhsOffset + i] + rhs[rhsOffset + i];\n  739 |         }\n  740 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 185-225)\n```java\n  185 | public static DSCompiler getCompiler(int parameters, int order) {\n  186 | \n  187 |         // get the cached compilers\n  188 |         final DSCompiler[][] cache = compilers.get();\n  189 |         if (cache != null && cache.length > parameters && cache[parameters].length > order) {\n  190 |             if (cache[parameters][order] != null) {\n  191 |                 // the compiler has already been created\n  192 |                 return cache[parameters][order];\n  193 |             }\n  194 |         }\n  195 | \n  196 |         // we need to create more compilers\n  197 |         final int maxParameters = FastMath.max(parameters, cache == null ? 0 : cache.length);\n  198 |         final int maxOrder      = FastMath.max(order,     cache == null ? 0 : cache[0].length);\n  199 |         final DSCompiler[][] newCache = new DSCompiler[maxParameters + 1][maxOrder + 1];\n  200 | \n  201 |         if (cache != null) {\n  202 |             // preserve the already created compilers\n  203 |             for (int i = 0; i < cache.length; ++i) {\n  204 |                 System.arraycopy(cache[i], 0, newCache[i], 0, cache[i].length);\n  205 |             }\n  206 |         }\n  207 | \n  208 |         // create the array in increasing diagonal order\n  209 |         for (int diag = 0; diag <= parameters + order; ++diag) {\n  210 |             for (int o = FastMath.max(0, diag - parameters); o <= FastMath.min(order, diag); ++o) {\n  211 |                 final int p = diag - o;\n  212 |                 if (newCache[p][o] == null) {\n  213 |                     final DSCompiler valueCompiler      = (p == 0) ? null : newCache[p - 1][o];\n      ... (11 lines omitted)\n  225 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 1382-1420)\n```java\n  1382 | public void atan2(final double[] y, final int yOffset,\n  1383 |                       final double[] x, final int xOffset,\n  1384 |                       final double[] result, final int resultOffset) {\n  1385 | \n  1386 |         // compute r = sqrt(x^2+y^2)\n  1387 |         double[] tmp1 = new double[getSize()];\n  1388 |         multiply(x, xOffset, x, xOffset, tmp1, 0);      // x^2\n  1389 |         double[] tmp2 = new double[getSize()];\n  1390 |         multiply(y, yOffset, y, yOffset, tmp2, 0);      // y^2\n  1391 |         add(tmp1, 0, tmp2, 0, tmp2, 0);                 // x^2 + y^2\n  1392 |         rootN(tmp2, 0, 2, tmp1, 0);                     // r = sqrt(x^2 + y^2)\n  1393 | \n  1394 |         if (x[xOffset] >= 0) {\n  1395 | \n  1396 |             // compute atan2(y, x) = 2 atan(y / (r + x))\n  1397 |             add(tmp1, 0, x, xOffset, tmp2, 0);          // r + x\n  1398 |             divide(y, yOffset, tmp2, 0, tmp1, 0);       // y /(r + x)\n  1399 |             atan(tmp1, 0, tmp2, 0);                     // atan(y / (r + x))\n  1400 |             for (int i = 0; i < tmp2.length; ++i) {\n  1401 |                 result[resultOffset + i] = 2 * tmp2[i]; // 2 * atan(y / (r + x))\n  1402 |             }\n  1403 | \n  1404 |         } else {\n  1405 | \n  1406 |             // compute atan2(y, x) = +/- pi - 2 atan(y / (r - x))\n  1407 |             subtract(tmp1, 0, x, xOffset, tmp2, 0);     // r - x\n  1408 |             divide(y, yOffset, tmp2, 0, tmp1, 0);       // y /(r - x)\n  1409 |             atan(tmp1, 0, tmp2, 0);                     // atan(y / (r - x))\n  1410 |             result[resultOffset] =\n  1411 |                     ((tmp2[0] <= 0) ? -FastMath.PI : FastMath.PI) - 2 * tmp2[0]; // +/-pi - 2 * atan(y / (r - x))\n       ... (8 lines omitted)\n  1420 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 404-500)\n```java\n  404 | private static int[][][] compileCompositionIndirection(final int parameters, final int order,\n  405 |                                                         final DSCompiler valueCompiler,\n  406 |                                                         final DSCompiler derivativeCompiler,\n  407 |                                                         final int[][] sizes,\n  408 |                                                         final int[][] derivativesIndirection) {\n  409 | \n  410 |         if ((parameters == 0) || (order == 0)) {\n  411 |             return new int[][][] { { { 1, 0 } } };\n  412 |         }\n  413 | \n  414 |         final int vSize = valueCompiler.compIndirection.length;\n  415 |         final int dSize = derivativeCompiler.compIndirection.length;\n  416 |         final int[][][] compIndirection = new int[vSize + dSize][][];\n  417 | \n  418 |         // the composition rules from the value part can be reused as is\n  419 |         System.arraycopy(valueCompiler.compIndirection, 0, compIndirection, 0, vSize);\n  420 | \n  421 |         // the composition rules for the derivative part are deduced by\n  422 |         // differentiation the rules from the underlying compiler once\n  423 |         // with respect to the parameter this compiler handles and the\n  424 |         // underlying one did not handle\n  425 |         for (int i = 0; i < dSize; ++i) {\n  426 |             List<int[]> row = new ArrayList<int[]>();\n  427 |             for (int[] term : derivativeCompiler.compIndirection[i]) {\n  428 | \n  429 |                 // handle term p * f_k(g(x)) * g_l1(x) * g_l2(x) * ... * g_lp(x)\n  430 | \n      ... (69 lines omitted)\n  500 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.util.FastMath#atan(double,double,boolean)\nfile: src/main/java/org/apache/commons/math3/util/FastMath.java (lines 2432-2571)\n```java\n  2432 | private static double atan(double xa, double xb, boolean leftPlane) {\n  2433 |         boolean negate = false;\n  2434 |         int idx;\n  2435 | \n  2436 |         if (xa == 0.0) { // Matches +/- 0.0; return correct sign\n  2437 |             return leftPlane ? copySign(Math.PI, xa) : xa;\n  2438 |         }\n  2439 | \n  2440 |         if (xa < 0) {\n  2441 |             // negative\n  2442 |             xa = -xa;\n  2443 |             xb = -xb;\n  2444 |             negate = true;\n  2445 |         }\n  2446 | \n  2447 |         if (xa > 1.633123935319537E16) { // Very large input\n  2448 |             return (negate ^ leftPlane) ? (-Math.PI * F_1_2) : (Math.PI * F_1_2);\n  2449 |         }\n  2450 | \n  2451 |         /* Estimate the closest tabulated arctan value, compute eps = xa-tangentTable */\n  2452 |         if (xa < 1) {\n  2453 |             idx = (int) (((-1.7168146928204136 * xa * xa + 8.0) * xa) + 0.5);\n  2454 |         } else {\n  2455 |             final double oneOverXa = 1 / xa;\n  2456 |             idx = (int) (-((-1.7168146928204136 * oneOverXa * oneOverXa + 8.0) * oneOverXa) + 13.07);\n  2457 |         }\n  2458 |         double epsA = xa - TANGENT_TABLE_A[idx];\n  2459 |         double epsB = -(epsA - xa + TANGENT_TABLE_A[idx]);\n  2460 |         epsB += xb - TANGENT_TABLE_B[idx];\n  2461 | \n  2462 |         double temp = epsA + epsB;\n  2463 |         epsB = -(temp - epsA - epsB);\n  2464 |         epsA = temp;\n  2465 | \n  2466 |         /* Compute eps = eps / (1.0 + xa*tangent) */\n  2467 |         temp = xa * HEX_40000000;\n  2468 |         double ya = xa + temp - temp;\n  2469 |         double yb = xb + xa - ya;\n  2470 |         xa = ya;\n  2471 |         xb += yb;\n  2472 | \n       ... (98 lines omitted)\n  2571 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 768-781)\n```java\n  768 | public void multiply(final double[] lhs, final int lhsOffset,\n  769 |                          final double[] rhs, final int rhsOffset,\n  770 |                          final double[] result, final int resultOffset) {\n  771 |         for (int i = 0; i < multIndirection.length; ++i) {\n  772 |             final int[][] mappingI = multIndirection[i];\n  773 |             double r = 0;\n  774 |             for (int j = 0; j < mappingI.length; ++j) {\n  775 |                 r += mappingI[j][0] *\n  776 |                      lhs[lhsOffset + mappingI[j][1]] *\n  777 |                      rhs[rhsOffset + mappingI[j][2]];\n  778 |             }\n  779 |             result[resultOffset + i] = r;\n  780 |         }\n  781 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java (lines 754-760)\n```java\n  754 | public static DerivativeStructure atan2(final DerivativeStructure y, final DerivativeStructure x)\n  755 |         throws DimensionMismatchException {\n  756 |         y.compiler.checkCompatibility(x.compiler);\n  757 |         final DerivativeStructure result = new DerivativeStructure(y.compiler);\n  758 |         y.compiler.atan2(y.data, 0, x.data, 0, result.data, 0);\n  759 |         return result;\n  760 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 306-325)\n```java\n  306 | private static int[] compileLowerIndirection(final int parameters, final int order,\n  307 |                                               final DSCompiler valueCompiler,\n  308 |                                               final DSCompiler derivativeCompiler) {\n  309 | \n  310 |         if (parameters == 0 || order <= 1) {\n  311 |             return new int[] { 0 };\n  312 |         }\n  313 | \n  314 |         // this is an implementation of definition 6 in Dan Kalman's paper.\n  315 |         final int vSize = valueCompiler.lowerIndirection.length;\n  316 |         final int dSize = derivativeCompiler.lowerIndirection.length;\n  317 |         final int[] lowerIndirection = new int[vSize + dSize];\n  318 |         System.arraycopy(valueCompiler.lowerIndirection, 0, lowerIndirection, 0, vSize);\n  319 |         for (int i = 0; i < dSize; ++i) {\n  320 |             lowerIndirection[vSize + i] = valueCompiler.getSize() + derivativeCompiler.lowerIndirection[i];\n  321 |         }\n  322 | \n  323 |         return lowerIndirection;\n  324 | \n  325 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.util.FastMath#pow(double,int)\nfile: src/main/java/org/apache/commons/math3/util/FastMath.java (lines 1611-1668)\n```java\n  1611 | public static double pow(double d, int e) {\n  1612 | \n  1613 |         if (e == 0) {\n  1614 |             return 1.0;\n  1615 |         } else if (e < 0) {\n  1616 |             e = -e;\n  1617 |             d = 1.0 / d;\n  1618 |         }\n  1619 | \n  1620 |         // split d as two 26 bits numbers\n  1621 |         // beware the following expressions must NOT be simplified, they rely on floating point arithmetic properties\n  1622 |         final int splitFactor = 0x8000001;\n  1623 |         final double cd       = splitFactor * d;\n  1624 |         final double d1High   = cd - (cd - d);\n  1625 |         final double d1Low    = d - d1High;\n  1626 | \n  1627 |         // prepare result\n  1628 |         double resultHigh = 1;\n  1629 |         double resultLow  = 0;\n  1630 | \n  1631 |         // d^(2p)\n  1632 |         double d2p     = d;\n  1633 |         double d2pHigh = d1High;\n  1634 |         double d2pLow  = d1Low;\n  1635 | \n  1636 |         while (e != 0) {\n  1637 | \n  1638 |             if ((e & 0x1) != 0) {\n  1639 |                 // accurate multiplication result = result * d^(2p) using Veltkamp TwoProduct algorithm\n  1640 |                 // beware the following expressions must NOT be simplified, they rely on floating point arithmetic properties\n  1641 |                 final double tmpHigh = resultHigh * d2p;\n  1642 |                 final double cRH     = splitFactor * resultHigh;\n  1643 |                 final double rHH     = cRH - (cRH - resultHigh);\n  1644 |                 final double rHL     = resultHigh - rHH;\n  1645 |                 final double tmpLow  = rHL * d2pLow - (((tmpHigh - rHH * d2pHigh) - rHL * d2pHigh) - rHH * d2pLow);\n  1646 |                 resultHigh = tmpHigh;\n       ... (21 lines omitted)\n  1668 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 340-388)\n```java\n  340 | private static int[][][] compileMultiplicationIndirection(final int parameters, final int order,\n  341 |                                                            final DSCompiler valueCompiler,\n  342 |                                                            final DSCompiler derivativeCompiler,\n  343 |                                                            final int[] lowerIndirection) {\n  344 | \n  345 |         if ((parameters == 0) || (order == 0)) {\n  346 |             return new int[][][] { { { 1, 0, 0 } } };\n  347 |         }\n  348 | \n  349 |         // this is an implementation of definition 3 in Dan Kalman's paper.\n  350 |         final int vSize = valueCompiler.multIndirection.length;\n  351 |         final int dSize = derivativeCompiler.multIndirection.length;\n  352 |         final int[][][] multIndirection = new int[vSize + dSize][][];\n  353 | \n  354 |         System.arraycopy(valueCompiler.multIndirection, 0, multIndirection, 0, vSize);\n  355 | \n  356 |         for (int i = 0; i < dSize; ++i) {\n  357 |             final int[][] dRow = derivativeCompiler.multIndirection[i];\n  358 |             List<int[]> row = new ArrayList<int[]>();\n  359 |             for (int j = 0; j < dRow.length; ++j) {\n  360 |                 row.add(new int[] { dRow[j][0], lowerIndirection[dRow[j][1]], vSize + dRow[j][2] });\n  361 |                 row.add(new int[] { dRow[j][0], vSize + dRow[j][1], lowerIndirection[dRow[j][2]] });\n  362 |             }\n  363 | \n  364 |             // combine terms with similar derivation orders\n  365 |             final List<int[]> combined = new ArrayList<int[]>(row.size());\n  366 |             for (int j = 0; j < row.size(); ++j) {\n      ... (21 lines omitted)\n  388 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.util.FastMath#atan(double)\nfile: src/main/java/org/apache/commons/math3/util/FastMath.java (lines 2422-2424)\n```java\n  2422 | public static double atan(double x) {\n  2423 |         return atan(x, 0.0, false);\n  2424 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 1710-1725)\n```java\n  1710 | public void compose(final double[] operand, final int operandOffset, final double[] f,\n  1711 |                         final double[] result, final int resultOffset) {\n  1712 |         for (int i = 0; i < compIndirection.length; ++i) {\n  1713 |             final int[][] mappingI = compIndirection[i];\n  1714 |             double r = 0;\n  1715 |             for (int j = 0; j < mappingI.length; ++j) {\n  1716 |                 final int[] mappingIJ = mappingI[j];\n  1717 |                 double product = mappingIJ[0] * f[mappingIJ[1]];\n  1718 |                 for (int k = 2; k < mappingIJ.length; ++k) {\n  1719 |                     product *= operand[operandOffset + mappingIJ[k]];\n  1720 |                 }\n  1721 |                 r += product;\n  1722 |             }\n  1723 |             result[resultOffset + i] = r;\n  1724 |         }\n  1725 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java (lines 108-122)\n```java\n  108 | public DerivativeStructure(final int parameters, final int order,\n  109 |                                final int index, final double value)\n  110 |         throws NumberIsTooLargeException {\n  111 |         this(parameters, order, value);\n  112 | \n  113 |         if (index >= parameters) {\n  114 |             throw new NumberIsTooLargeException(index, parameters, false);\n  115 |         }\n  116 | \n  117 |         if (order > 0) {\n  118 |             // the derivative of the variable with respect to itself is 1.\n  119 |             data[DSCompiler.getCompiler(index, order).getSize()] = 1.0;\n  120 |         }\n  121 | \n  122 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 869-911)\n```java\n  869 | public void pow(final double[] operand, final int operandOffset, final int n,\n  870 |                     final double[] result, final int resultOffset) {\n  871 | \n  872 |         if (n == 0) {\n  873 |             // special case, x^0 = 1 for all x\n  874 |             result[resultOffset] = 1.0;\n  875 |             Arrays.fill(result, resultOffset + 1, resultOffset + getSize(), 0);\n  876 |             return;\n  877 |         }\n  878 | \n  879 |         // create the power function value and derivatives\n  880 |         // [x^n, nx^(n-1), n(n-1)x^(n-2), ... ]\n  881 |         double[] function = new double[1 + order];\n  882 | \n  883 |         if (n > 0) {\n  884 |             // strictly positive power\n  885 |             final int maxOrder = FastMath.min(order, n);\n  886 |             double xk = FastMath.pow(operand[operandOffset], n - maxOrder);\n  887 |             for (int i = maxOrder; i > 0; --i) {\n  888 |                 function[i] = xk;\n  889 |                 xk *= operand[operandOffset];\n  890 |             }\n  891 |             function[0] = xk;\n  892 |         } else {\n  893 |             // strictly negative power\n  894 |             final double inv = 1.0 / operand[operandOffset];\n  895 |             double xk = FastMath.pow(inv, -n);\n  896 |             for (int i = 0; i <= order; ++i) {\n  897 |                 function[i] = xk;\n  898 |                 xk *= inv;\n  899 |             }\n  900 |         }\n  901 | \n  902 |         double coefficient = n;\n  903 |         for (int i = 1; i <= order; ++i) {\n  904 |             function[i] *= coefficient;\n  905 |             coefficient *= n - i;\n  906 |         }\n  907 | \n      ... (3 lines omitted)\n  911 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java (lines 230-232)\n```java\n  230 | public double getValue() {\n  231 |         return data[0];\n  232 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 1752-1760)\n```java\n  1752 | public void checkCompatibility(final DSCompiler compiler)\n  1753 |             throws DimensionMismatchException {\n  1754 |         if (parameters != compiler.parameters) {\n  1755 |             throw new DimensionMismatchException(parameters, compiler.parameters);\n  1756 |         }\n  1757 |         if (order != compiler.order) {\n  1758 |             throw new DimensionMismatchException(order, compiler.order);\n  1759 |         }\n  1760 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 942-969)\n```java\n  942 | public void rootN(final double[] operand, final int operandOffset, final int n,\n  943 |                       final double[] result, final int resultOffset) {\n  944 | \n  945 |         // create the function value and derivatives\n  946 |         // [x^(1/n), (1/n)x^((1/n)-1), (1-n)/n^2x^((1/n)-2), ... ]\n  947 |         double[] function = new double[1 + order];\n  948 |         double xk;\n  949 |         if (n == 2) {\n  950 |             function[0] = FastMath.sqrt(operand[operandOffset]);\n  951 |             xk          = 0.5 / function[0];\n  952 |         } else if (n == 3) {\n  953 |             function[0] = FastMath.cbrt(operand[operandOffset]);\n  954 |             xk          = 1.0 / (3.0 * function[0] * function[0]);\n  955 |         } else {\n  956 |             function[0] = FastMath.pow(operand[operandOffset], 1.0 / n);\n  957 |             xk          = 1.0 / (n * FastMath.pow(function[0], n - 1));\n  958 |         }\n  959 |         final double nReciprocal = 1.0 / n;\n  960 |         final double xReciprocal = 1.0 / operand[operandOffset];\n  961 |         for (int i = 1; i <= order; ++i) {\n  962 |             function[i] = xk;\n  963 |             xk *= xReciprocal * (nReciprocal - i);\n  964 |         }\n  965 | \n  966 |         // apply function composition\n  967 |         compose(operand, operandOffset, function, result, resultOffset);\n  968 | \n  969 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])\nfile: src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java (lines 600-606)\n```java\n  600 | private static int convertIndex(final int index,\n  601 |                                     final int srcP, final int[][] srcDerivativesIndirection,\n  602 |                                     final int destP, final int destO, final int[][] destSizes) {\n  603 |         int[] orders = new int[destP];\n  604 |         System.arraycopy(srcDerivativesIndirection[index], 0, orders, 0, FastMath.min(srcP, destP));\n  605 |         return getPartialDerivativeIndex(destP, destO, destSizes, orders);\n  606 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 2826324970298104483,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "C02": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "C03": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "C04": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "C06": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "C07": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "C08": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "C09": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "C11": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "C12": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "C14": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "C15": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "C16": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "C17": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "C18": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "C20": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+     "label": "C19",
+     "reason": "With x=+0 and y=+0, r+x is 0, so L1398 computes y/(r+x) as 0/0, which produces NaN that then flows into the atan result at L1401 instead of returning 0.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1398,
+       1401
+      ],
+      "in_candidate": [
+       1398,
+       1401
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+     "label": "C05",
+     "reason": "L797 takes the reciprocal of a zero denominator via pow(-1), giving infinity, and L798 multiplies the zero numerator by that infinity, yielding NaN for the 0/0 case.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       797,
+       798
+      ],
+      "in_candidate": [
+       797,
+       798
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+     "label": "C11",
+     "reason": "For a zero operand with n=-1, L894 computes inv = 1.0/0 = infinity, and the derivative terms at L898 and L904 then propagate infinities that combine with zeros into NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       894,
+       898,
+       904
+      ],
+      "in_candidate": [
+       894,
+       898,
+       904
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "e50217b71e022b7b7a22c220249e01575b1622f92f8ba855c35a9c93c39d956f",
+     "cache_hit": false,
+     "cost_usd": 0.0016781,
+     "paid_usd": 0.0016781,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12676,
+      "output_tokens": 821,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.259,
+     "request_id": "req_011CheEepAuhPrCQEBF1chKR",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C19\",\"C05\",\"C11\",\"C09\",\"C12\",\"C16\",\"C07\",\"C15\",\"C02\",\"C20\",\"C14\",\"C18\",\"C10\",\"C03\",\"C17\",\"C04\",\"C13\",\"C08\",\"C06\",\"C01\"],\"top3_reasons\":[{\"candidate\":\"C19\",\"reason\":\"With x=+0 and y=+0, r+x is 0, so L1398 computes y/(r+x) as 0/0, which produces NaN that then flows into the atan result at L1401 instead of returning 0.\"},{\"candidate\":\"C05\",\"reason\":\"L797 takes the reciprocal of a zero denominator via pow(-1), giving infinity, and L798 multiplies the zero numerator by that infinity, yielding NaN for the 0/0 case.\"},{\"candidate\":\"C11\",\"reason\":\"For a zero operand with n=-1, L894 computes inv = 1.0/0 = infinity, and the derivative terms at L898 and L904 then propagate infinities that combine with zeros into NaN.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12676,
+    "output_tokens": 821
+   },
+   "cost_usd": 0.001678,
+   "paid_usd": 0.001678,
+   "latency_s": 4.259
+  },
+  {
+   "sample_index": 2,
+   "seed": 8657105430504398770,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "C02": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "C03": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "C04": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "C05": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "C06": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "C07": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "C08": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "C09": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "C11": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "C12": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "C14": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "C15": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "C16": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "C17": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "C18": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "C20": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+     "label": "C09",
+     "reason": "With x=+0 and y=+0, r is 0, so L1397-L1398 compute r+x = 0 and then divide y by zero, producing NaN instead of the expected 0 at the x>=0 branch (L1394).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1394,
+       1397,
+       1398
+      ],
+      "in_candidate": [
+       1394,
+       1397,
+       1398
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+     "label": "C19",
+     "reason": "L796-L798 divide computes the reciprocal of a zero denominator via pow(-1) and multiplies by lhs, so 0 divided by 0 becomes 0*Infinity = NaN with no zero-denominator guard.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       796,
+       798
+      ],
+      "in_candidate": [
+       796,
+       798
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+     "label": "C12",
+     "reason": "L894-L895 build the reciprocal 1.0/operand for negative powers, so a zero operand yields Infinity, which then feeds NaN into the division path used by atan2.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       894,
+       895
+      ],
+      "in_candidate": [
+       894,
+       895
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "535eb5a0779cf414211eee3e7273d48fca2180c85306f0f0d8be637171ba4dab",
+     "cache_hit": false,
+     "cost_usd": 0.0016721000000000001,
+     "paid_usd": 0.0016721000000000001,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12676,
+      "output_tokens": 809,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.101,
+     "request_id": "req_011CheEf8NnjzF4XYAJPATNS",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C09\",\"C19\",\"C12\",\"C02\",\"C01\",\"C13\",\"C05\",\"C08\",\"C03\",\"C17\",\"C04\",\"C16\",\"C15\",\"C18\",\"C07\",\"C11\",\"C20\",\"C10\",\"C06\",\"C14\"],\"top3_reasons\":[{\"candidate\":\"C09\",\"reason\":\"With x=+0 and y=+0, r is 0, so L1397-L1398 compute r+x = 0 and then divide y by zero, producing NaN instead of the expected 0 at the x>=0 branch (L1394).\"},{\"candidate\":\"C19\",\"reason\":\"L796-L798 divide computes the reciprocal of a zero denominator via pow(-1) and multiplies by lhs, so 0 divided by 0 becomes 0*Infinity = NaN with no zero-denominator guard.\"},{\"candidate\":\"C12\",\"reason\":\"L894-L895 build the reciprocal 1.0/operand for negative powers, so a zero operand yields Infinity, which then feeds NaN into the division path used by atan2.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12676,
+    "output_tokens": 809
+   },
+   "cost_usd": 0.001672,
+   "paid_usd": 0.001672,
+   "latency_s": 4.101
+  },
+  {
+   "sample_index": 3,
+   "seed": 15322193562579196380,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "C02": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "C03": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "C04": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "C06": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "C07": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "C08": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "C09": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "C11": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "C12": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "C14": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "C15": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "C16": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "C17": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "C18": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "C20": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+     "label": "C02",
+     "reason": "With x=+0.0 and y=+0.0 the branch at L1394 takes the x>=0 path, so L1397-L1398 compute y/(r+x) as 0/0 with no special case for zero inputs, producing NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1394,
+       1397,
+       1398
+      ],
+      "in_candidate": [
+       1394,
+       1397,
+       1398
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+     "label": "C08",
+     "reason": "L797-L798 compute division as lhs times the reciprocal from pow(rhs,-1), so a zero denominator yields infinity multiplied by zero, which gives NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       797,
+       798
+      ],
+      "in_candidate": [
+       797,
+       798
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+     "label": "C07",
+     "reason": "For n=-1 the strictly negative branch at L894-L895 computes 1.0/operand (1/0 = Infinity), which then propagates into the derivative terms and makes the result NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       894,
+       895
+      ],
+      "in_candidate": [
+       894,
+       895
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "a40b0abd9e312809c1393cba32f896cdc5515c927d8ce38b0f584f1e28a1acf2",
+     "cache_hit": false,
+     "cost_usd": 0.0016201000000000002,
+     "paid_usd": 0.0016201000000000002,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12676,
+      "output_tokens": 705,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.119,
+     "request_id": "req_011CheEfSi71xHckeoy7rW2k",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C02\",\"C08\",\"C07\",\"C11\",\"C19\",\"C09\",\"C18\",\"C05\",\"C13\",\"C01\",\"C03\",\"C04\",\"C10\",\"C12\",\"C15\",\"C16\",\"C17\",\"C20\",\"C14\",\"C06\"],\"top3_reasons\":[{\"candidate\":\"C02\",\"reason\":\"With x=+0.0 and y=+0.0 the branch at L1394 takes the x>=0 path, so L1397-L1398 compute y/(r+x) as 0/0 with no special case for zero inputs, producing NaN.\"},{\"candidate\":\"C08\",\"reason\":\"L797-L798 compute division as lhs times the reciprocal from pow(rhs,-1), so a zero denominator yields infinity multiplied by zero, which gives NaN.\"},{\"candidate\":\"C07\",\"reason\":\"For n=-1 the strictly negative branch at L894-L895 computes 1.0/operand (1/0 = Infinity), which then propagates into the derivative terms and makes the result NaN.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12676,
+    "output_tokens": 705
+   },
+   "cost_usd": 0.00162,
+   "paid_usd": 0.00162,
+   "latency_s": 4.119
+  },
+  {
+   "sample_index": 4,
+   "seed": 2654903258235600338,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "C02": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "C03": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "C04": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "C05": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "C06": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "C07": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "C08": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "C09": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "C10": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "C11": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "C12": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "C13": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "C14": "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()",
+    "C15": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "C16": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "C17": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "C18": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "C19": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "C20": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#rootN(double[],int,int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#atan2(DerivativeStructure,DerivativeStructure)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#multiply(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compose(double[],int,double[],double[],int)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double)",
+    "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#add(double[],int,double[],int,double[],int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileLowerIndirection(int,int,DSCompiler,DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#convertIndex(int,int,int[][],int,int,int[][])",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#<init>(int,int,int,double)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#checkCompatibility(DSCompiler)",
+    "src/main/java/org/apache/commons/math3/analysis/differentiation/DerivativeStructure.java::org.apache.commons.math3.analysis.differentiation.DerivativeStructure#getValue()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+     "label": "C11",
+     "reason": "L1394 takes the x>=0 branch for x=+0, then L1397-L1399 divide y by r+x, which is zero here, so the zero-denominator path produces NaN that propagates to the result.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1394,
+       1397,
+       1399
+      ],
+      "in_candidate": [
+       1394,
+       1397,
+       1399
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#divide(double[],int,double[],int,double[],int)",
+     "label": "C07",
+     "reason": "L797 computes the reciprocal with pow(rhs,-1) on a zero denominator, giving infinity, and L798 then multiplies that by a zero numerator, yielding NaN.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       797,
+       798
+      ],
+      "in_candidate": [
+       797,
+       798
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+     "label": "C10",
+     "reason": "L894-L898 build the negative-power branch from inv=1/operand, which is infinite when the operand is zero, so the derivative terms become NaN for the y/(r+x) division.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       894,
+       898
+      ],
+      "in_candidate": [
+       894,
+       898
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "8401e5fe92b34745b2b83bf0a5e69c48a5e37a41c218be7e5b81625d7def3909",
+     "cache_hit": false,
+     "cost_usd": 0.0016851000000000001,
+     "paid_usd": 0.0016851000000000001,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 12676,
+      "output_tokens": 835,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.734,
+     "request_id": "req_011CheEfjYdM11WZgJV1cebN",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C11\",\"C07\",\"C10\",\"C01\",\"C03\",\"C17\",\"C18\",\"C12\",\"C09\",\"C02\",\"C15\",\"C05\",\"C08\",\"C16\",\"C13\",\"C20\",\"C19\",\"C06\",\"C04\",\"C14\"],\"top3_reasons\":[{\"candidate\":\"C11\",\"reason\":\"L1394 takes the x>=0 branch for x=+0, then L1397-L1399 divide y by r+x, which is zero here, so the zero-denominator path produces NaN that propagates to the result.\"},{\"candidate\":\"C07\",\"reason\":\"L797 computes the reciprocal with pow(rhs,-1) on a zero denominator, giving infinity, and L798 then multiplies that by a zero numerator, yielding NaN.\"},{\"candidate\":\"C10\",\"reason\":\"L894-L898 build the negative-power branch from inv=1/operand, which is infinite when the operand is zero, so the derivative terms become NaN for the y/(r+x) division.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 12676,
+    "output_tokens": 835
+   },
+   "cost_usd": 0.001685,
+   "paid_usd": 0.001685,
+   "latency_s": 4.734
+  }
+ ],
+ "degradations": [
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan2(double[],int,double[],int,double[],int)",
+   "original_lines": 39,
+   "kept_lines": 31
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#atan(double[],int,double[],int)",
+   "original_lines": 48,
+   "kept_lines": 31
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#pow(double[],int,int,double[],int)",
+   "original_lines": 43,
+   "kept_lines": 40
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#atan(double,double,boolean)",
+   "original_lines": 140,
+   "kept_lines": 42
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileCompositionIndirection(int,int,DSCompiler,DSCompiler,int[][],int[][])",
+   "original_lines": 97,
+   "kept_lines": 28
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#compileMultiplicationIndirection(int,int,DSCompiler,DSCompiler,int[])",
+   "original_lines": 49,
+   "kept_lines": 28
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/util/FastMath.java::org.apache.commons.math3.util.FastMath#pow(double,int)",
+   "original_lines": 58,
+   "kept_lines": 37
+  },
+  {
+   "kind": "method_truncated",
+   "stage": "context",
+   "method_id": "src/main/java/org/apache/commons/math3/analysis/differentiation/DSCompiler.java::org.apache.commons.math3.analysis.differentiation.DSCompiler#getCompiler(int,int)",
+   "original_lines": 41,
+   "kept_lines": 30
+  },
+  {
+   "kind": "context_over_budget",
+   "stage": "context",
+   "estimated_tokens": 12381,
+   "token_budget": 12000
+  }
+ ],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 63380,
+  "output_tokens": 3912,
+  "cost_usd": 0.008294,
+  "paid_usd_this_run": 0.008294,
+  "latency_s": 22.041,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

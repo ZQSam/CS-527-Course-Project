@@ -1,0 +1,1444 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-haiku-v2-k20-s5",
+ "bug_id": "Math-21",
+ "input_sha256": "dd51fba8d29f2a5317be55d5577c144448cfa85aa2402424d4d50a1f1e4f09ce",
+ "status": "complete",
+ "created_at": "2026-12-03T05:35:42Z",
+ "config": {
+  "model_key": "haiku",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+   "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+   "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+   "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 9448,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+   "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+   "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+   "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+   "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+   "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+   "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+   "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+   "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)": 1.0,
+   "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()": 2.0,
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)": 7.8,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()": 6.2,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()": 11.2,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)": 11.0,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)": 10.2,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)": 8.2,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)": 6.0,
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)": 17.2,
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)": 12.6,
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)": 16.6,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()": 6.0,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)": 10.0,
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)": 7.2,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)": 11.6,
+   "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)": 18.0,
+   "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()": 18.2,
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])": 13.0,
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)": 16.0
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)": 0.0,
+   "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()": 0.0,
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)": 2.039607805437114,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()": 1.7204650534085255,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()": 3.655133376499413,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)": 3.63318042491699,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)": 4.578209256903839,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)": 3.867815921162743,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)": 3.3466401061363023,
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)": 2.315167380558045,
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)": 4.758150901348127,
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)": 2.727636339397171,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()": 3.286335345030997,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)": 2.9664793948382653,
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)": 0.9797958971132712,
+   "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)": 1.8547236990991407,
+   "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)": 1.7888543819998317,
+   "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()": 2.2271057451320084,
+   "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])": 5.366563145999495,
+   "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)": 1.4142135623730951
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.5116,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 13284563268912464093,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "C02": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "C03": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "C04": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "C05": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "C06": "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "C07": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "C08": "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "C09": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "C10": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "C11": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "C12": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "C13": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "C14": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "C15": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "C16": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "C17": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "C18": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "C19": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "C20": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+     "label": "C16",
+     "reason": "The pivoted Cholesky loop updates the working matrix at L128-L133 and decides rank at L98-L116, so an error in the pivot selection (L83-L85) or the elimination update would produce a wrong root for the zero-padded and full-rank inputs.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       83,
+       85,
+       98,
+       116,
+       128,
+       133
+      ],
+      "in_candidate": [
+       83,
+       85,
+       98,
+       116,
+       128,
+       133
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+     "label": "C20",
+     "reason": "getRootMatrix at L160 only returns the root field, so it is unlikely to be the defect unless the constructor's stored root is wrong.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       160
+      ],
+      "in_candidate": [
+       160
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+     "label": "C03",
+     "reason": "The triple loop at L151-L153 computes the product used to rebuild the matrix in both tests, so a faulty multiply would distort the reconstruction error check.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       151,
+       153
+      ],
+      "in_candidate": [
+       151,
+       153
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "f06f8e3b3d79319c73147ade0f15923cadc4d0826a4c10be35214edcce01fd4d",
+     "cache_hit": false,
+     "cost_usd": 0.0013616,
+     "paid_usd": 0.0013616,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9781,
+      "output_tokens": 767,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.159,
+     "request_id": "req_011CheFRF3MnKDNznpJ8YT4D",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C16\",\"C20\",\"C03\",\"C02\",\"C12\",\"C19\",\"C10\",\"C05\",\"C18\",\"C01\",\"C14\",\"C04\",\"C15\",\"C07\",\"C11\",\"C13\",\"C17\",\"C09\",\"C06\",\"C08\"],\"top3_reasons\":[{\"candidate\":\"C16\",\"reason\":\"The pivoted Cholesky loop updates the working matrix at L128-L133 and decides rank at L98-L116, so an error in the pivot selection (L83-L85) or the elimination update would produce a wrong root for the zero-padded and full-rank inputs.\"},{\"candidate\":\"C20\",\"reason\":\"getRootMatrix at L160 only returns the root field, so it is unlikely to be the defect unless the constructor's stored root is wrong.\"},{\"candidate\":\"C03\",\"reason\":\"The triple loop at L151-L153 computes the product used to rebuild the matrix in both tests, so a faulty multiply would distort the reconstruction error check.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9781,
+    "output_tokens": 767
+   },
+   "cost_usd": 0.001362,
+   "paid_usd": 0.001362,
+   "latency_s": 4.159,
+   "prompt_text": "Bug: Math-21 (2 failing tests)\n\n## Failing test 1: org.apache.commons.math3.linear.RectangularCholeskyDecompositionTest::testMath789\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: expected:<0.0> but was:<0.0180652917341963>\n\tat org.junit.Assert.fail(Assert.java:88)\n\tat org.junit.Assert.failNotEquals(Assert.java:743)\n\tat org.junit.Assert.assertEquals(Assert.java:494)\n\tat org.junit.Assert.assertEquals(Assert.java:592)\n\tat org.apache.commons.math3.linear.RectangularCholeskyDecompositionTest.testMath789(RectangularCholeskyDecompositionTest.java:108)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n   75 | @Test\n   76 |     public void testMath789() {\n   77 | \n   78 |         final RealMatrix m1 = MatrixUtils.createRealMatrix(new double[][]{\n   79 |             {0.013445532, 0.010394690, 0.009881156, 0.010499559},\n   80 |             {0.010394690, 0.023006616, 0.008196856, 0.010732709},\n   81 |             {0.009881156, 0.008196856, 0.019023866, 0.009210099},\n   82 |             {0.010499559, 0.010732709, 0.009210099, 0.019107243}\n   83 |         });\n   84 |         RealMatrix root1 = new RectangularCholeskyDecomposition(m1, 1.0e-10).getRootMatrix();\n   85 |         RealMatrix rebuiltM1 = root1.multiply(root1.transpose());\n   86 |         Assert.assertEquals(0.0, m1.subtract(rebuiltM1).getNorm(), 1.0e-16);\n   87 | \n   88 |         final RealMatrix m2 = MatrixUtils.createRealMatrix(new double[][]{\n   89 |             {0.0, 0.0, 0.0, 0.0, 0.0},\n   90 |             {0.0, 0.013445532, 0.010394690, 0.009881156, 0.010499559},\n   91 |             {0.0, 0.010394690, 0.023006616, 0.008196856, 0.010732709},\n   92 |             {0.0, 0.009881156, 0.008196856, 0.019023866, 0.009210099},\n   93 |             {0.0, 0.010499559, 0.010732709, 0.009210099, 0.019107243}\n   94 |         });\n   95 |         RealMatrix root2 = new RectangularCholeskyDecomposition(m2, 1.0e-10).getRootMatrix();\n   96 |         RealMatrix rebuiltM2 = root2.multiply(root2.transpose());\n   97 |         Assert.assertEquals(0.0, m2.subtract(rebuiltM2).getNorm(), 1.0e-16);\n   98 | \n   99 |         final RealMatrix m3 = MatrixUtils.createRealMatrix(new double[][]{\n  100 |             {0.013445532, 0.010394690, 0.0, 0.009881156, 0.010499559},\n  101 |             {0.010394690, 0.023006616, 0.0, 0.008196856, 0.010732709},\n  102 |             {0.0, 0.0, 0.0, 0.0, 0.0},\n  103 |             {0.009881156, 0.008196856, 0.0, 0.019023866, 0.009210099},\n  104 |             {0.010499559, 0.010732709, 0.0, 0.009210099, 0.019107243}\n  105 |         });\n  106 |         RealMatrix root3 = new RectangularCholeskyDecomposition(m3, 1.0e-10).getRootMatrix();\n  107 |         RealMatrix rebuiltM3 = root3.multiply(root3.transpose());\n>>108 |         Assert.assertEquals(0.0, m3.subtract(rebuiltM3).getNorm(), 1.0e-16);\n  109 | \n  110 |     }\n```\n\n## Failing test 2: org.apache.commons.math3.linear.RectangularCholeskyDecompositionTest::testFullRank\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError\n\tat org.junit.Assert.fail(Assert.java:86)\n\tat org.junit.Assert.assertTrue(Assert.java:41)\n\tat org.junit.Assert.assertTrue(Assert.java:52)\n\tat org.apache.commons.math3.linear.RectangularCholeskyDecompositionTest.testFullRank(RectangularCholeskyDecompositionTest.java:71)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  50 | @Test\n  51 |     public void testFullRank() {\n  52 | \n  53 |         RealMatrix base = MatrixUtils.createRealMatrix(new double[][] {\n  54 |             { 0.1159548705,      0.,           0.,           0.      },\n  55 |             { 0.0896442724, 0.1223540781,      0.,           0.      },\n  56 |             { 0.0852155322, 4.558668e-3,  0.1083577299,      0.      },\n  57 |             { 0.0905486674, 0.0213768077, 0.0128878333, 0.1014155693 }\n  58 |         });\n  59 | \n  60 |         RealMatrix m = base.multiply(base.transpose());\n  61 | \n  62 |         RectangularCholeskyDecomposition d =\n  63 |                 new RectangularCholeskyDecomposition(m, 1.0e-10);\n  64 | \n  65 |         RealMatrix root = d.getRootMatrix();\n  66 |         RealMatrix rebuiltM = root.multiply(root.transpose());\n  67 |         Assert.assertEquals(0.0, m.subtract(rebuiltM).getNorm(), 1.0e-15);\n  68 | \n  69 |         // the pivoted Cholesky decomposition is *not* unique. Here, the root is\n  70 |         // not equal to the original trianbular base matrix\n>>71 |         Assert.assertTrue(root.subtract(base).getNorm() > 0.3);\n  72 | \n  73 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)\nfile: src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java (lines 859-861)\n```java\n  859 | public double walkInOptimizedOrder(final RealMatrixPreservingVisitor visitor) {\n  860 |         return walkInRowOrder(visitor);\n  861 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.linear.AbstractRealMatrix#transpose()\nfile: src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java (lines 588-603)\n```java\n  588 | public RealMatrix transpose() {\n  589 |         final int nRows = getRowDimension();\n  590 |         final int nCols = getColumnDimension();\n  591 |         final RealMatrix out = createMatrix(nCols, nRows);\n  592 |         walkInOptimizedOrder(new DefaultRealMatrixPreservingVisitor() {\n  593 | \n  594 |             /** {@inheritDoc} */\n  595 |             @Override\n  596 |             public void visit(final int row, final int column, final double value) {\n  597 |                 out.setEntry(column, row, value);\n  598 |             }\n  599 | \n  600 |         });\n  601 | \n  602 |         return out;\n  603 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)\nfile: src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java (lines 140-159)\n```java\n  140 | public RealMatrix multiply(final RealMatrix m) {\n  141 |         // Safety check.\n  142 |         MatrixUtils.checkMultiplicationCompatible(this, m);\n  143 | \n  144 |         final int nRows = getRowDimension();\n  145 |         final int nCols = m.getColumnDimension();\n  146 |         final int nSum  = getColumnDimension();\n  147 |         final RealMatrix out = createMatrix(nRows, nCols);\n  148 |         for (int row = 0; row < nRows; ++row) {\n  149 |             for (int col = 0; col < nCols; ++col) {\n  150 |                 double sum = 0;\n  151 |                 for (int i = 0; i < nSum; ++i) {\n  152 |                     sum += getEntry(row, i) * m.getEntry(i, col);\n  153 |                 }\n  154 |                 out.setEntry(row, col, sum);\n  155 |             }\n  156 |         }\n  157 | \n  158 |         return out;\n  159 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])\nfile: src/main/java/org/apache/commons/math3/linear/MatrixUtils.java (lines 127-136)\n```java\n  127 | public static RealMatrix createRealMatrix(double[][] data)\n  128 |         throws NullArgumentException, DimensionMismatchException,\n  129 |         NoDataException {\n  130 |         if (data == null ||\n  131 |             data[0] == null) {\n  132 |             throw new NullArgumentException();\n  133 |         }\n  134 |         return (data.length * data[0].length <= 4096) ?\n  135 |                 new Array2DRowRealMatrix(data) : new BlockRealMatrix(data);\n  136 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)\nfile: src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java (lines 390-402)\n```java\n  390 | @Override\n  391 |     public double walkInRowOrder(final RealMatrixPreservingVisitor visitor) {\n  392 |         final int rows    = getRowDimension();\n  393 |         final int columns = getColumnDimension();\n  394 |         visitor.start(rows, columns, 0, rows - 1, 0, columns - 1);\n  395 |         for (int i = 0; i < rows; ++i) {\n  396 |             final double[] rowI = data[i];\n  397 |             for (int j = 0; j < columns; ++j) {\n  398 |                 visitor.visit(i, j, rowI[j]);\n  399 |             }\n  400 |         }\n  401 |         return visitor.end();\n  402 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)\nfile: src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java (lines 32-34)\n```java\n  32 | public void start(int rows, int columns,\n  33 |                       int startRow, int endRow, int startColumn, int endColumn) {\n  34 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)\nfile: src/main/java/org/apache/commons/math3/linear/MatrixUtils.java (lines 521-528)\n```java\n  521 | public static void checkSubtractionCompatible(final AnyMatrix left, final AnyMatrix right)\n  522 |         throws MatrixDimensionMismatchException {\n  523 |         if ((left.getRowDimension()    != right.getRowDimension()) ||\n  524 |             (left.getColumnDimension() != right.getColumnDimension())) {\n  525 |             throw new MatrixDimensionMismatchException(left.getRowDimension(), left.getColumnDimension(),\n  526 |                                                        right.getRowDimension(), right.getColumnDimension());\n  527 |         }\n  528 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()\nfile: src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java (lines 40-42)\n```java\n  40 | public double end() {\n  41 |         return 0;\n  42 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)\nfile: src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java (lines 262-268)\n```java\n  262 | public void visit(final int row, final int column, final double value) {\n  263 |                 columnSum += FastMath.abs(value);\n  264 |                 if (row == endRow) {\n  265 |                     maxColSum = FastMath.max(maxColSum, columnSum);\n  266 |                     columnSum = 0;\n  267 |                 }\n  268 |             }\n```\n\n## C10\nmethod: org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()\nfile: src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java (lines 240-275)\n```java\n  240 | public double getNorm() {\n  241 |         return walkInColumnOrder(new RealMatrixPreservingVisitor() {\n  242 | \n  243 |             /** Last row index. */\n  244 |             private double endRow;\n  245 | \n  246 |             /** Sum of absolute values on one column. */\n  247 |             private double columnSum;\n  248 | \n  249 |             /** Maximal sum across all columns. */\n  250 |             private double maxColSum;\n  251 | \n  252 |             /** {@inheritDoc} */\n  253 |             public void start(final int rows, final int columns,\n  254 |                               final int startRow, final int endRow,\n  255 |                               final int startColumn, final int endColumn) {\n  256 |                 this.endRow = endRow;\n  257 |                 columnSum   = 0;\n  258 |                 maxColSum   = 0;\n  259 |             }\n  260 | \n  261 |             /** {@inheritDoc} */\n  262 |             public void visit(final int row, final int column, final double value) {\n  263 |                 columnSum += FastMath.abs(value);\n  264 |                 if (row == endRow) {\n  265 |                     maxColSum = FastMath.max(maxColSum, columnSum);\n  266 |                     columnSum = 0;\n  267 |                 }\n  268 |             }\n  269 | \n  270 |             /** {@inheritDoc} */\n  271 |             public double end() {\n  272 |                 return maxColSum;\n  273 |             }\n  274 |         });\n  275 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)\nfile: src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java (lines 135-139)\n```java\n  135 | @Override\n  136 |     public RealMatrix createMatrix(final int rowDimension,\n  137 |                                    final int columnDimension) {\n  138 |         return new Array2DRowRealMatrix(rowDimension, columnDimension);\n  139 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)\nfile: src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java (lines 595-598)\n```java\n  595 | @Override\n  596 |             public void visit(final int row, final int column, final double value) {\n  597 |                 out.setEntry(column, row, value);\n  598 |             }\n```\n\n## C13\nmethod: org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)\nfile: src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java (lines 253-259)\n```java\n  253 | public void start(final int rows, final int columns,\n  254 |                               final int startRow, final int endRow,\n  255 |                               final int startColumn, final int endColumn) {\n  256 |                 this.endRow = endRow;\n  257 |                 columnSum   = 0;\n  258 |                 maxColSum   = 0;\n  259 |             }\n```\n\n## C14\nmethod: org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)\nfile: src/main/java/org/apache/commons/math3/linear/MatrixUtils.java (lines 80-83)\n```java\n  80 | public static RealMatrix createRealMatrix(final int rows, final int columns) {\n  81 |         return (rows * columns <= 4096) ?\n  82 |                 new Array2DRowRealMatrix(rows, columns) : new BlockRealMatrix(rows, columns);\n  83 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)\nfile: src/main/java/org/apache/commons/math3/linear/MatrixUtils.java (lines 538-545)\n```java\n  538 | public static void checkMultiplicationCompatible(final AnyMatrix left, final AnyMatrix right)\n  539 |         throws DimensionMismatchException {\n  540 | \n  541 |         if (left.getColumnDimension() != right.getRowDimension()) {\n  542 |             throw new DimensionMismatchException(left.getColumnDimension(),\n  543 |                                                  right.getRowDimension());\n  544 |         }\n  545 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)\nfile: src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java (lines 62-151)\n```java\n   62 | public RectangularCholeskyDecomposition(RealMatrix matrix, double small)\n   63 |         throws NonPositiveDefiniteMatrixException {\n   64 | \n   65 |         final int order = matrix.getRowDimension();\n   66 |         final double[][] c = matrix.getData();\n   67 |         final double[][] b = new double[order][order];\n   68 | \n   69 |         int[] swap  = new int[order];\n   70 |         int[] index = new int[order];\n   71 |         for (int i = 0; i < order; ++i) {\n   72 |             index[i] = i;\n   73 |         }\n   74 | \n   75 |         int r = 0;\n   76 |         for (boolean loop = true; loop;) {\n   77 | \n   78 |             // find maximal diagonal element\n   79 |             swap[r] = r;\n   80 |             for (int i = r + 1; i < order; ++i) {\n   81 |                 int ii  = index[i];\n   82 |                 int isi = index[swap[i]];\n   83 |                 if (c[ii][ii] > c[isi][isi]) {\n   84 |                     swap[r] = i;\n   85 |                 }\n   86 |             }\n   87 | \n   88 | \n   89 |             // swap elements\n   90 |             if (swap[r] != r) {\n   91 |                 int tmp = index[r];\n   92 |                 index[r] = index[swap[r]];\n   93 |                 index[swap[r]] = tmp;\n   94 |             }\n   95 | \n   96 |             // check diagonal element\n   97 |             int ir = index[r];\n   98 |             if (c[ir][ir] < small) {\n   99 | \n  100 |                 if (r == 0) {\n  101 |                     throw new NonPositiveDefiniteMatrixException(c[ir][ir], ir, small);\n  102 |                 }\n  103 | \n  104 |                 // check remaining diagonal elements\n  105 |                 for (int i = r; i < order; ++i) {\n  106 |                     if (c[index[i]][index[i]] < -small) {\n  107 |                         // there is at least one sufficiently negative diagonal element,\n  108 |                         // the symmetric positive semidefinite matrix is wrong\n  109 |                         throw new NonPositiveDefiniteMatrixException(c[index[i]][index[i]], i, small);\n  110 |                     }\n  111 |                 }\n  112 | \n  113 |                 // all remaining diagonal elements are close to zero, we consider we have\n  114 |                 // found the rank of the symmetric positive semidefinite matrix\n  115 |                 ++r;\n  116 |                 loop = false;\n  117 | \n  118 |             } else {\n  119 | \n  120 |                 // transform the matrix\n  121 |                 final double sqrt = FastMath.sqrt(c[ir][ir]);\n  122 |                 b[r][r] = sqrt;\n  123 |                 final double inverse  = 1 / sqrt;\n  124 |                 for (int i = r + 1; i < order; ++i) {\n  125 |                     final int ii = index[i];\n  126 |                     final double e = inverse * c[ii][ir];\n  127 |                     b[i][r] = e;\n  128 |                     c[ii][ii] -= e * e;\n  129 |                     for (int j = r + 1; j < i; ++j) {\n  130 |                         final int ij = index[j];\n  131 |                         final double f = c[ii][ij] - e * b[j][r];\n  132 |                         c[ii][ij] = f;\n  133 |                         c[ij][ii] = f;\n  134 |                     }\n  135 |                 }\n  136 | \n  137 |                 // prepare next iteration\n  138 |                 loop = ++r < order;\n  139 |             }\n  140 |         }\n  141 | \n  142 |         // build the root matrix\n  143 |         rank = r;\n  144 |         root = MatrixUtils.createRealMatrix(order, r);\n  145 |         for (int i = 0; i < order; ++i) {\n  146 |             for (int j = 0; j < r; ++j) {\n  147 |                 root.setEntry(index[i], j, b[i][j]);\n  148 |             }\n  149 |         }\n  150 | \n  151 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()\nfile: src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java (lines 271-273)\n```java\n  271 | public double end() {\n  272 |                 return maxColSum;\n  273 |             }\n```\n\n## C18\nmethod: org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)\nfile: src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java (lines 454-465)\n```java\n  454 | @Override\n  455 |     public double walkInColumnOrder(final RealMatrixPreservingVisitor visitor) {\n  456 |         final int rows    = getRowDimension();\n  457 |         final int columns = getColumnDimension();\n  458 |         visitor.start(rows, columns, 0, rows - 1, 0, columns - 1);\n  459 |         for (int j = 0; j < columns; ++j) {\n  460 |             for (int i = 0; i < rows; ++i) {\n  461 |                 visitor.visit(i, j, data[i][j]);\n  462 |             }\n  463 |         }\n  464 |         return visitor.end();\n  465 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)\nfile: src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java (lines 95-109)\n```java\n   95 | public RealMatrix subtract(final RealMatrix m) {\n   96 |         // Safety check.\n   97 |         MatrixUtils.checkSubtractionCompatible(this, m);\n   98 | \n   99 |         final int rowCount    = getRowDimension();\n  100 |         final int columnCount = getColumnDimension();\n  101 |         final RealMatrix out = createMatrix(rowCount, columnCount);\n  102 |         for (int row = 0; row < rowCount; ++row) {\n  103 |             for (int col = 0; col < columnCount; ++col) {\n  104 |                 out.setEntry(row, col, getEntry(row, col) - m.getEntry(row, col));\n  105 |             }\n  106 |         }\n  107 | \n  108 |         return out;\n  109 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()\nfile: src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java (lines 159-161)\n```java\n  159 | public RealMatrix getRootMatrix() {\n  160 |         return root;\n  161 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 11016360061370971269,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "C02": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "C03": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "C04": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "C05": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "C06": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "C07": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "C08": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "C09": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "C10": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "C11": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "C12": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "C13": "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "C14": "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "C15": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "C16": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "C17": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "C18": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "C19": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "C20": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+     "label": "C08",
+     "reason": "The pivoted elimination loop in the constructor controls rank and the remaining diagonal updates (L98 threshold check, L128 and L131-133 symmetric updates), which directly determine the root matrix that both failing tests check.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       98,
+       128,
+       131,
+       133
+      ],
+      "in_candidate": [
+       98,
+       128,
+       131,
+       133
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+     "label": "C05",
+     "reason": "getRootMatrix returns the root field unchanged (L160), so any error in how root is built in the constructor is exposed here, though the defect is not in this getter itself.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       160
+      ],
+      "in_candidate": [
+       160
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+     "label": "C17",
+     "reason": "transpose is used to build root.transpose() in both tests, and its visit writes out.setEntry(column, row, value) at L597, so an indexing error there would corrupt the reconstruction check.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       597
+      ],
+      "in_candidate": [
+       597
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "c8f12cd63aa114c8baf71e072682296be9b4061012d1f06aa573322cae47e73b",
+     "cache_hit": false,
+     "cost_usd": 0.0013846,
+     "paid_usd": 0.0013846,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9781,
+      "output_tokens": 813,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.394,
+     "request_id": "req_011CheFRYUbieCBqV34yusFM",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C08\",\"C05\",\"C17\",\"C06\",\"C18\",\"C19\",\"C04\",\"C12\",\"C02\",\"C03\",\"C01\",\"C16\",\"C07\",\"C20\",\"C10\",\"C09\",\"C11\",\"C15\",\"C14\",\"C13\"],\"top3_reasons\":[{\"candidate\":\"C08\",\"reason\":\"The pivoted elimination loop in the constructor controls rank and the remaining diagonal updates (L98 threshold check, L128 and L131-133 symmetric updates), which directly determine the root matrix that both failing tests check.\"},{\"candidate\":\"C05\",\"reason\":\"getRootMatrix returns the root field unchanged (L160), so any error in how root is built in the constructor is exposed here, though the defect is not in this getter itself.\"},{\"candidate\":\"C17\",\"reason\":\"transpose is used to build root.transpose() in both tests, and its visit writes out.setEntry(column, row, value) at L597, so an indexing error there would corrupt the reconstruction check.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9781,
+    "output_tokens": 813
+   },
+   "cost_usd": 0.001385,
+   "paid_usd": 0.001385,
+   "latency_s": 4.394
+  },
+  {
+   "sample_index": 2,
+   "seed": 18118802996695961062,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "C02": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "C03": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "C04": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "C05": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "C06": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "C07": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "C08": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "C09": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "C10": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "C11": "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "C12": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "C13": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "C14": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "C15": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "C16": "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "C17": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "C18": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "C19": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "C20": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+     "label": "C20",
+     "reason": "The constructor's pivoting and rank-detection logic (L98-L116, and the copy into root at L144-L149) produces the wrong root for near-singular and zero-row inputs, which is where MATH-789 and the full-rank root expectation diverge.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       98,
+       116,
+       144,
+       149
+      ],
+      "in_candidate": [
+       98,
+       116,
+       144,
+       149
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+     "label": "C12",
+     "reason": "getRootMatrix returns the root field directly (L160), so any wrong root built in the constructor is exposed here, though the defect is likely upstream.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       160
+      ],
+      "in_candidate": [
+       160
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+     "label": "C03",
+     "reason": "createRealMatrix(double[][]) at L134-L135 builds the test matrices and the choice of matrix type matters less, but it is a shared entry point for the test inputs, so it is a weaker suspect.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       134,
+       135
+      ],
+      "in_candidate": [
+       134,
+       135
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "e468029683198130090f4873a0e328e0902119b0b5dc396a3dd704ce12625bb9",
+     "cache_hit": false,
+     "cost_usd": 0.0011385999999999998,
+     "paid_usd": 0.0011385999999999998,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9781,
+      "output_tokens": 321,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.093,
+     "request_id": "req_011CheFRsKAecaTEYayBP2iu",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C20\",\"C12\",\"C03\",\"C09\",\"C01\",\"C13\",\"C02\",\"C19\",\"C15\",\"C07\",\"C04\",\"C06\",\"C08\",\"C17\",\"C18\",\"C10\",\"C11\",\"C16\",\"C05\",\"C14\"],\"top3_reasons\":[{\"candidate\":\"C20\",\"reason\":\"The constructor's pivoting and rank-detection logic (L98-L116, and the copy into root at L144-L149) produces the wrong root for near-singular and zero-row inputs, which is where MATH-789 and the full-rank root expectation diverge.\"},{\"candidate\":\"C12\",\"reason\":\"getRootMatrix returns the root field directly (L160), so any wrong root built in the constructor is exposed here, though the defect is likely upstream.\"},{\"candidate\":\"C03\",\"reason\":\"createRealMatrix(double[][]) at L134-L135 builds the test matrices and the choice of matrix type matters less, but it is a shared entry point for the test inputs, so it is a weaker suspect.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9781,
+    "output_tokens": 321
+   },
+   "cost_usd": 0.001139,
+   "paid_usd": 0.001139,
+   "latency_s": 2.093
+  },
+  {
+   "sample_index": 3,
+   "seed": 4230655267624092248,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "C02": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "C03": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "C04": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "C05": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "C06": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "C07": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "C08": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "C09": "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "C10": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "C11": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "C12": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "C13": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "C14": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "C15": "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "C16": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "C17": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "C18": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "C19": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "C20": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+     "label": "C04",
+     "reason": "The pivoted Cholesky loop at L98-L116 treats diagonal elements below small as zero and stops, and the in-place update at L128-L133 mutates c, so the rank/root construction at L144-L149 can produce a wrong root for rank-deficient input (Math-789).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       98,
+       116,
+       128,
+       133,
+       144,
+       149
+      ],
+      "in_candidate": [
+       98,
+       116,
+       128,
+       133,
+       144,
+       149
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+     "label": "C17",
+     "reason": "getRootMatrix at L160 returns the root field computed in the constructor, so any bug in the root built at L144-L149 surfaces directly through this accessor.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       144,
+       149,
+       160
+      ],
+      "in_candidate": [
+       160
+      ],
+      "outside_candidate": [
+       144,
+       149
+      ],
+      "sibling_candidate": [
+       144,
+       149
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+     "label": "C13",
+     "reason": "getNorm's visitor at L263-L267 resets columnSum only when row equals endRow, and a faulty norm would make the zero-residual assertion at L108 fail, so this is a plausible contributor.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       108,
+       263,
+       267
+      ],
+      "in_candidate": [
+       263,
+       267
+      ],
+      "outside_candidate": [
+       108
+      ],
+      "sibling_candidate": [
+       108
+      ],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "3e5cf54c1a283aaf9cade687683b965778871b1bbae91170e6b409b082eae75d",
+     "cache_hit": false,
+     "cost_usd": 0.0011455999999999999,
+     "paid_usd": 0.0011455999999999999,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9781,
+      "output_tokens": 335,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 2.942,
+     "request_id": "req_011CheFS2HRzdESyGy3YzUhh",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C04\",\"C17\",\"C13\",\"C03\",\"C20\",\"C06\",\"C14\",\"C11\",\"C01\",\"C08\",\"C12\",\"C10\",\"C07\",\"C09\",\"C15\",\"C05\",\"C18\",\"C19\",\"C16\",\"C02\"],\"top3_reasons\":[{\"candidate\":\"C04\",\"reason\":\"The pivoted Cholesky loop at L98-L116 treats diagonal elements below small as zero and stops, and the in-place update at L128-L133 mutates c, so the rank/root construction at L144-L149 can produce a wrong root for rank-deficient input (Math-789).\"},{\"candidate\":\"C17\",\"reason\":\"getRootMatrix at L160 returns the root field computed in the constructor, so any bug in the root built at L144-L149 surfaces directly through this accessor.\"},{\"candidate\":\"C13\",\"reason\":\"getNorm's visitor at L263-L267 resets columnSum only when row equals endRow, and a faulty norm would make the zero-residual assertion at L108 fail, so this is a plausible contributor.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9781,
+    "output_tokens": 335
+   },
+   "cost_usd": 0.001146,
+   "paid_usd": 0.001146,
+   "latency_s": 2.942
+  },
+  {
+   "sample_index": 4,
+   "seed": 3122335235191340413,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "C02": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "C03": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "C04": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "C05": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "C06": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "C07": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "C08": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "C09": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "C10": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "C11": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "C12": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "C13": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "C14": "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "C15": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "C16": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "C17": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "C18": "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "C19": "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "C20": "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+    "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#transpose()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#subtract(RealMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#getNorm()",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInColumnOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#walkInRowOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#walkInOptimizedOrder(RealMatrixPreservingVisitor)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@592:30#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#visit(int,int,double)",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#end()",
+    "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix$anonymous@241:34#start(int,int,int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/linear/Array2DRowRealMatrix.java::org.apache.commons.math3.linear.Array2DRowRealMatrix#createMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(int,int)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#createRealMatrix(double[][])",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkMultiplicationCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/MatrixUtils.java::org.apache.commons.math3.linear.MatrixUtils#checkSubtractionCompatible(AnyMatrix,AnyMatrix)",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#end()",
+    "src/main/java/org/apache/commons/math3/linear/DefaultRealMatrixPreservingVisitor.java::org.apache.commons.math3.linear.DefaultRealMatrixPreservingVisitor#start(int,int,int,int,int,int)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#<init>(RealMatrix,double)",
+     "label": "C12",
+     "reason": "The max-diagonal pivot search at L80-L86 reads index[swap[i]] for rows i>r where swap[i] is stale, rather than the currently chosen pivot swap[r], so the wrong pivot is selected and the root is built incorrectly for the zero-padded matrices (L82, L98-L115).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       80,
+       82,
+       86,
+       98,
+       115
+      ],
+      "in_candidate": [
+       80,
+       82,
+       86,
+       98,
+       115
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/RectangularCholeskyDecomposition.java::org.apache.commons.math3.linear.RectangularCholeskyDecomposition#getRootMatrix()",
+     "label": "C02",
+     "reason": "getRootMatrix at L160 simply returns the root field computed by the constructor, so any wrong root in testMath789 and testFullRank originates in the constructor rather than here.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       160
+      ],
+      "in_candidate": [
+       160
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/linear/AbstractRealMatrix.java::org.apache.commons.math3.linear.AbstractRealMatrix#multiply(RealMatrix)",
+     "label": "C08",
+     "reason": "multiply at L146-L154 computes the rebuilt matrix root*root^T used in both assertions, but it is a generic, correct triple loop, so it is only a weak suspect.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       146,
+       154
+      ],
+      "in_candidate": [
+       146,
+       154
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "10dc8eb532ef01c1400168a72151d1fea355322c600adf0be853c9256295afc8",
+     "cache_hit": false,
+     "cost_usd": 0.0014115999999999998,
+     "paid_usd": 0.0014115999999999998,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 9781,
+      "output_tokens": 867,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.789,
+     "request_id": "req_011CheFSEpjDr9879qLsxqo6",
+     "response_model": "claude-haiku-5-5",
+     "raw_response": "{\"ranking\":[\"C12\",\"C02\",\"C08\",\"C04\",\"C05\",\"C06\",\"C19\",\"C03\",\"C10\",\"C09\",\"C15\",\"C13\",\"C17\",\"C16\",\"C14\",\"C07\",\"C11\",\"C01\",\"C18\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C12\",\"reason\":\"The max-diagonal pivot search at L80-L86 reads index[swap[i]] for rows i>r where swap[i] is stale, rather than the currently chosen pivot swap[r], so the wrong pivot is selected and the root is built incorrectly for the zero-padded matrices (L82, L98-L115).\"},{\"candidate\":\"C02\",\"reason\":\"getRootMatrix at L160 simply returns the root field computed by the constructor, so any wrong root in testMath789 and testFullRank originates in the constructor rather than here.\"},{\"candidate\":\"C08\",\"reason\":\"multiply at L146-L154 computes the rebuilt matrix root*root^T used in both assertions, but it is a generic, correct triple loop, so it is only a weak suspect.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 9781,
+    "output_tokens": 867
+   },
+   "cost_usd": 0.001412,
+   "paid_usd": 0.001412,
+   "latency_s": 4.789
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 48905,
+  "output_tokens": 3103,
+  "cost_usd": 0.006444,
+  "paid_usd_this_run": 0.006444,
+  "latency_s": 18.377,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

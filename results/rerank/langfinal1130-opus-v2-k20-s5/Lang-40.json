@@ -1,0 +1,1405 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "langfinal1130-opus-v2-k20-s5",
+ "bug_id": "Lang-40",
+ "input_sha256": "fcf4f9bb994d107efe658017a3bc254a067d0b4407738dc7d10c073303fc5184",
+ "status": "complete",
+ "created_at": "2026-12-03T05:19:06Z",
+ "config": {
+  "model_key": "opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+   "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 5408,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+   "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)"
+  ],
+  "mean": [
+   "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+   "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)"
+  ],
+  "single": [
+   "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+   "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)": 1.0,
+   "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)": 2.0,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()": 16.6,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)": 3.0,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)": 5.0,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)": 4.0,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)": 11.6,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)": 9.4,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)": 14.0,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)": 15.6,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)": 8.6,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)": 10.0,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)": 12.2,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)": 15.4,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)": 12.4,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)": 11.4,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)": 16.6,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)": 13.6,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)": 14.6,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)": 13.0
+  },
+  "std": {
+   "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)": 0.0,
+   "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)": 0.0,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()": 5.351635264103861,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)": 0.0,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)": 0.0,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)": 0.0,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)": 3.2619012860600183,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)": 2.65329983228432,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)": 1.7888543819998317,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)": 3.8781438859330635,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)": 2.870540018881465,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)": 5.019960159204453,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)": 4.019950248448356,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)": 1.9595917942265424,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)": 3.555277766926235,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)": 3.3823069050575527,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)": 3.0724582991474434,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)": 3.3823069050575527,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)": 3.1368774282716245,
+   "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)": 4.242640687119285
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.5053,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)"
+   ],
+   "0.25": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)"
+   ],
+   "0.50": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)"
+   ],
+   "0.75": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)"
+   ],
+   "1.00": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)"
+   ],
+   "0.25": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()"
+   ],
+   "0.50": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()"
+   ],
+   "0.75": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()"
+   ],
+   "1.00": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 15632166933333963355,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)"
+   ],
+   "labels": {
+    "C01": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "C02": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "C03": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "C04": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "C05": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "C06": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "C07": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "C08": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "C09": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "C10": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "C11": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "C12": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "C13": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "C14": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "C15": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "C16": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "C17": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "C18": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "C19": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "C20": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+     "label": "C10",
+     "reason": "L1048 uses toUpperCase(), which maps ß to SS, so containsIgnoreCase(\"ß\",\"SS\") wrongly returns true instead of using a region-matches style case-insensitive comparison.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1048
+      ],
+      "in_candidate": [
+       1048
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+     "label": "C04",
+     "reason": "L1018 performs the plain indexOf on the already-uppercased strings supplied by containsIgnoreCase, so it is involved but not itself defective.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1018
+      ],
+      "in_candidate": [
+       1018
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+     "label": "C16",
+     "reason": "L3778-3798 is generic array insertion logic, which is unrelated to the string case comparison exercised by the test.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       3778,
+       3798
+      ],
+      "in_candidate": [
+       3778,
+       3798
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "91869cd4f05429d88ec5f2805283eee72c8a7765ada8f2802cd39816796b3d1a",
+     "cache_hit": false,
+     "cost_usd": 0.02918,
+     "paid_usd": 0.02918,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 5870,
+      "output_tokens": 285,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.83,
+     "request_id": "req_011CheE9kZZFBT1FWxxNH1Ei",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C10\",\"C04\",\"C16\",\"C02\",\"C14\",\"C17\",\"C19\",\"C01\",\"C05\",\"C06\",\"C07\",\"C08\",\"C09\",\"C11\",\"C12\",\"C13\",\"C15\",\"C18\",\"C20\",\"C03\"],\"top3_reasons\":[{\"candidate\":\"C10\",\"reason\":\"L1048 uses toUpperCase(), which maps ß to SS, so containsIgnoreCase(\\\"ß\\\",\\\"SS\\\") wrongly returns true instead of using a region-matches style case-insensitive comparison.\"},{\"candidate\":\"C04\",\"reason\":\"L1018 performs the plain indexOf on the already-uppercased strings supplied by containsIgnoreCase, so it is involved but not itself defective.\"},{\"candidate\":\"C16\",\"reason\":\"L3778-3798 is generic array insertion logic, which is unrelated to the string case comparison exercised by the test.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 5870,
+    "output_tokens": 285
+   },
+   "cost_usd": 0.02918,
+   "paid_usd": 0.02918,
+   "latency_s": 3.83,
+   "prompt_text": "Bug: Lang-40 (1 failing test)\n\n## Failing test 1: org.apache.commons.lang.StringUtilsEqualsIndexOfTest::testContainsIgnoreCase_LocaleIndependence\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError: en: 0 ß SS\n\tat junit.framework.Assert.fail(Assert.java:57)\n\tat junit.framework.Assert.assertTrue(Assert.java:22)\n\tat junit.framework.Assert.assertFalse(Assert.java:39)\n\tat junit.framework.TestCase.assertFalse(TestCase.java:210)\n\tat org.apache.commons.lang.StringUtilsEqualsIndexOfTest.testContainsIgnoreCase_LocaleIndependence(StringUtilsEqualsIndexOfTest.java:341)\n\t... 34 framework/runner frames omitted\n```\n### Test method source\n```java\n  316 | public void testContainsIgnoreCase_LocaleIndependence() {\n  317 |         Locale orig = Locale.getDefault();\n  318 | \n  319 |         Locale[] locales = { Locale.ENGLISH, new Locale(\"tr\"), Locale.getDefault() };\n  320 | \n  321 |         String[][] tdata = { \n  322 |             { \"i\", \"I\" },\n  323 |             { \"I\", \"i\" },\n  324 |             { \"\\u03C2\", \"\\u03C3\" },\n  325 |             { \"\\u03A3\", \"\\u03C2\" },\n  326 |             { \"\\u03A3\", \"\\u03C3\" },\n  327 |         };\n  328 | \n  329 |         String[][] fdata = { \n  330 |             { \"\\u00DF\", \"SS\" },\n  331 |         };\n  332 | \n  333 |         try {\n  334 |             for (int i = 0; i < locales.length; i++) {\n  335 |                 Locale.setDefault(locales[i]);\n  336 |                 for (int j = 0; j < tdata.length; j++) {\n  337 |                     assertTrue(Locale.getDefault() + \": \" + j + \" \" + tdata[j][0] + \" \" + tdata[j][1], StringUtils\n  338 |                             .containsIgnoreCase(tdata[j][0], tdata[j][1]));\n  339 |                 }\n  340 |                 for (int j = 0; j < fdata.length; j++) {\n>>341 |                     assertFalse(Locale.getDefault() + \": \" + j + \" \" + fdata[j][0] + \" \" + fdata[j][1], StringUtils\n  342 |                             .containsIgnoreCase(fdata[j][0], fdata[j][1]));\n  343 |                 }\n  344 |             }\n  345 |         } finally {\n  346 |             Locale.setDefault(orig);\n  347 |         }\n  348 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.lang.ArrayUtils#add(float[],int,float)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3732-3734)\n```java\n  3732 | public static float[] add(float[] array, int index, float element) {\n  3733 |         return (float[]) add(array, index, Float.valueOf(element), Float.TYPE);\n  3734 |     }\n```\n\n## C02\nmethod: org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3505-3516)\n```java\n  3505 | @SuppressWarnings(\"unchecked\")\n  3506 |     public static <T> T[] add(T[] array, int index, T element) {\n  3507 |         Class<?> clss = null;\n  3508 |         if (array != null) {\n  3509 |             clss = array.getClass().getComponentType();\n  3510 |         } else if (element != null) {\n  3511 |             clss = element.getClass();\n  3512 |         } else {\n  3513 |             return (T[]) new Object[] { null };\n  3514 |         }\n  3515 |         return (T[]) add(array, index, element, clss);\n  3516 |     }\n```\n\n## C03\nmethod: org.apache.commons.lang.ArrayUtils#<init>()\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 143-145)\n```java\n  143 | public ArrayUtils() {\n  144 |       super();\n  145 |     }\n```\n\n## C04\nmethod: org.apache.commons.lang.StringUtils#contains(String,String)\nfile: src/java/org/apache/commons/lang/StringUtils.java (lines 1014-1019)\n```java\n  1014 | public static boolean contains(String str, String searchStr) {\n  1015 |         if (str == null || searchStr == null) {\n  1016 |             return false;\n  1017 |         }\n  1018 |         return str.indexOf(searchStr) >= 0;\n  1019 |     }\n```\n\n## C05\nmethod: org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3545-3547)\n```java\n  3545 | public static boolean[] add(boolean[] array, int index, boolean element) {\n  3546 |         return (boolean[]) add(array, index, Boolean.valueOf(element), Boolean.TYPE);\n  3547 |     }\n```\n\n## C06\nmethod: org.apache.commons.lang.ArrayUtils#add(double[],double)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3344-3348)\n```java\n  3344 | public static double[] add(double[] array, double element) {\n  3345 |         double[] newArray = (double[])copyArrayGrow1(array, Double.TYPE);\n  3346 |         newArray[newArray.length - 1] = element;\n  3347 |         return newArray;\n  3348 |     }\n```\n\n## C07\nmethod: org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3608-3610)\n```java\n  3608 | public static byte[] add(byte[] array, int index, byte element) {\n  3609 |         return (byte[]) add(array, index, Byte.valueOf(element), Byte.TYPE);\n  3610 |     }\n```\n\n## C08\nmethod: org.apache.commons.lang.ArrayUtils#add(double[],int,double)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3763-3765)\n```java\n  3763 | public static double[] add(double[] array, int index, double element) {\n  3764 |         return (double[]) add(array, index, Double.valueOf(element), Double.TYPE);\n  3765 |     }\n```\n\n## C09\nmethod: org.apache.commons.lang.ArrayUtils#add(byte[],byte)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3290-3294)\n```java\n  3290 | public static byte[] add(byte[] array, byte element) {\n  3291 |         byte[] newArray = (byte[])copyArrayGrow1(array, Byte.TYPE);\n  3292 |         newArray[newArray.length - 1] = element;\n  3293 |         return newArray;\n  3294 |     }\n```\n\n## C10\nmethod: org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)\nfile: src/java/org/apache/commons/lang/StringUtils.java (lines 1044-1049)\n```java\n  1044 | public static boolean containsIgnoreCase(String str, String searchStr) {\n  1045 |         if (str == null || searchStr == null) {\n  1046 |             return false;\n  1047 |         }\n  1048 |         return contains(str.toUpperCase(), searchStr.toUpperCase());\n  1049 |     }\n```\n\n## C11\nmethod: org.apache.commons.lang.ArrayUtils#add(long[],int,long)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3701-3703)\n```java\n  3701 | public static long[] add(long[] array, int index, long element) {\n  3702 |         return (long[]) add(array, index, Long.valueOf(element), Long.TYPE);\n  3703 |     }\n```\n\n## C12\nmethod: org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3263-3267)\n```java\n  3263 | public static boolean[] add(boolean[] array, boolean element) {\n  3264 |         boolean[] newArray = (boolean[])copyArrayGrow1(array, Boolean.TYPE);\n  3265 |         newArray[newArray.length - 1] = element;\n  3266 |         return newArray;\n  3267 |     }\n```\n\n## C13\nmethod: org.apache.commons.lang.ArrayUtils#add(long[],long)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3425-3429)\n```java\n  3425 | public static long[] add(long[] array, long element) {\n  3426 |         long[] newArray = (long[])copyArrayGrow1(array, Long.TYPE);\n  3427 |         newArray[newArray.length - 1] = element;\n  3428 |         return newArray;\n  3429 |     }\n```\n\n## C14\nmethod: org.apache.commons.lang.ArrayUtils#add(Object[],Object)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3234-3240)\n```java\n  3234 | @SuppressWarnings(\"unchecked\")\n  3235 |     public static <T> T[] add(T[] array, T element) {\n  3236 |         Class<?> type = array != null ? array.getClass() : (element != null ? element.getClass() : Object.class);\n  3237 |         T[] newArray = (T[]) copyArrayGrow1(array, type);\n  3238 |         newArray[newArray.length - 1] = element;\n  3239 |         return newArray;\n  3240 |     }\n```\n\n## C15\nmethod: org.apache.commons.lang.ArrayUtils#add(int[],int,int)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3670-3672)\n```java\n  3670 | public static int[] add(int[] array, int index, int element) {\n  3671 |         return (int[]) add(array, index, Integer.valueOf(element), Integer.TYPE);\n  3672 |     }\n```\n\n## C16\nmethod: org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3778-3798)\n```java\n  3778 | private static Object add(Object array, int index, Object element, Class<?> clss) {\n  3779 |         if (array == null) {\n  3780 |             if (index != 0) {\n  3781 |                 throw new IndexOutOfBoundsException(\"Index: \" + index + \", Length: 0\");\n  3782 |             }\n  3783 |             Object joinedArray = Array.newInstance(clss, 1);\n  3784 |             Array.set(joinedArray, 0, element);\n  3785 |             return joinedArray;\n  3786 |         }\n  3787 |         int length = Array.getLength(array);\n  3788 |         if (index > length || index < 0) {\n  3789 |             throw new IndexOutOfBoundsException(\"Index: \" + index + \", Length: \" + length);\n  3790 |         }\n  3791 |         Object result = Array.newInstance(clss, length + 1);\n  3792 |         System.arraycopy(array, 0, result, 0, index);\n  3793 |         Array.set(result, index, element);\n  3794 |         if (index < length) {\n  3795 |             System.arraycopy(array, index, result, index + 1, length - index);\n  3796 |         }\n  3797 |         return result;\n  3798 |     }\n```\n\n## C17\nmethod: org.apache.commons.lang.ArrayUtils#add(char[],int,char)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3577-3579)\n```java\n  3577 | public static char[] add(char[] array, int index, char element) {\n  3578 |         return (char[]) add(array, index, Character.valueOf(element), Character.TYPE);\n  3579 |     }\n```\n\n## C18\nmethod: org.apache.commons.lang.ArrayUtils#add(float[],float)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3371-3375)\n```java\n  3371 | public static float[] add(float[] array, float element) {\n  3372 |         float[] newArray = (float[])copyArrayGrow1(array, Float.TYPE);\n  3373 |         newArray[newArray.length - 1] = element;\n  3374 |         return newArray;\n  3375 |     }\n```\n\n## C19\nmethod: org.apache.commons.lang.ArrayUtils#add(char[],char)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3317-3321)\n```java\n  3317 | public static char[] add(char[] array, char element) {\n  3318 |         char[] newArray = (char[])copyArrayGrow1(array, Character.TYPE);\n  3319 |         newArray[newArray.length - 1] = element;\n  3320 |         return newArray;\n  3321 |     }\n```\n\n## C20\nmethod: org.apache.commons.lang.ArrayUtils#add(int[],int)\nfile: src/java/org/apache/commons/lang/ArrayUtils.java (lines 3398-3402)\n```java\n  3398 | public static int[] add(int[] array, int element) {\n  3399 |         int[] newArray = (int[])copyArrayGrow1(array, Integer.TYPE);\n  3400 |         newArray[newArray.length - 1] = element;\n  3401 |         return newArray;\n  3402 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 8289352334131723210,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)"
+   ],
+   "labels": {
+    "C01": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "C02": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "C03": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "C04": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "C05": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "C06": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "C07": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "C08": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "C09": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "C10": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "C11": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "C12": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "C13": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "C14": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "C15": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "C16": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "C17": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "C18": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "C19": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "C20": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+     "label": "C02",
+     "reason": "L1048 uses toUpperCase on both strings, so 'ß' becomes 'SS' and matches, which is locale/length-changing and makes the test's assertFalse fail.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1048
+      ],
+      "in_candidate": [
+       1048
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+     "label": "C18",
+     "reason": "L1018 performs the plain indexOf on the already-uppercased strings, so it only propagates the wrong result produced by its caller.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1018
+      ],
+      "in_candidate": [
+       1018
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+     "label": "C07",
+     "reason": "L1791-L1795 is array insertion logic unrelated to string case comparison.",
+     "evidence": {
+      "status": "ungrounded",
+      "cited_lines": [
+       1791,
+       1795
+      ],
+      "in_candidate": [],
+      "outside_candidate": [
+       1791,
+       1795
+      ],
+      "sibling_candidate": [],
+      "unverified": [
+       1791,
+       1795
+      ],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "e1214b4a41badd87b1318f8f75e4743139bd4b794aa163611cc86e10130b796f",
+     "cache_hit": false,
+     "cost_usd": 0.02852,
+     "paid_usd": 0.02852,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 5870,
+      "output_tokens": 252,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.435,
+     "request_id": "req_011CheEA2ymv3BYpRfPiddf7",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C02\",\"C18\",\"C07\",\"C13\",\"C16\",\"C01\",\"C03\",\"C04\",\"C05\",\"C06\",\"C08\",\"C09\",\"C10\",\"C11\",\"C12\",\"C14\",\"C15\",\"C17\",\"C19\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C02\",\"reason\":\"L1048 uses toUpperCase on both strings, so 'ß' becomes 'SS' and matches, which is locale/length-changing and makes the test's assertFalse fail.\"},{\"candidate\":\"C18\",\"reason\":\"L1018 performs the plain indexOf on the already-uppercased strings, so it only propagates the wrong result produced by its caller.\"},{\"candidate\":\"C07\",\"reason\":\"L1791-L1795 is array insertion logic unrelated to string case comparison.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 5870,
+    "output_tokens": 252
+   },
+   "cost_usd": 0.02852,
+   "paid_usd": 0.02852,
+   "latency_s": 3.435
+  },
+  {
+   "sample_index": 2,
+   "seed": 12983652206539533271,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)"
+   ],
+   "labels": {
+    "C01": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "C02": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "C03": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "C04": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "C05": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "C06": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "C07": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "C08": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "C09": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "C10": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "C11": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "C12": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "C13": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "C14": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "C15": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "C16": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "C17": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "C18": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "C19": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "C20": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+     "label": "C19",
+     "reason": "L1048 uses toUpperCase(), which maps ß to SS, so containsIgnoreCase(\"ß\",\"SS\") wrongly returns true; it should use a regionMatches ignore-case comparison instead.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1048
+      ],
+      "in_candidate": [
+       1048
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+     "label": "C05",
+     "reason": "L1018 performs a plain indexOf on the upper-cased strings passed in by containsIgnoreCase, so it is involved in the call but is not itself wrong.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1018
+      ],
+      "in_candidate": [
+       1018
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+     "label": "C03",
+     "reason": "L1791-L1795 is generic array insertion logic and is unrelated to string case handling.",
+     "evidence": {
+      "status": "ungrounded",
+      "cited_lines": [
+       1791,
+       1795
+      ],
+      "in_candidate": [],
+      "outside_candidate": [
+       1791,
+       1795
+      ],
+      "sibling_candidate": [],
+      "unverified": [
+       1791,
+       1795
+      ],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "4638bd5595b26e6d4a261b67a2de23c1c829d94620a8d9cc83e974c25b8ce86b",
+     "cache_hit": false,
+     "cost_usd": 0.02912,
+     "paid_usd": 0.02912,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 5870,
+      "output_tokens": 282,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.996,
+     "request_id": "req_011CheEAHepqHYkjZw2wXz4i",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C19\",\"C05\",\"C03\",\"C09\",\"C16\",\"C02\",\"C13\",\"C04\",\"C18\",\"C01\",\"C06\",\"C07\",\"C08\",\"C10\",\"C11\",\"C12\",\"C14\",\"C15\",\"C20\",\"C17\"],\"top3_reasons\":[{\"candidate\":\"C19\",\"reason\":\"L1048 uses toUpperCase(), which maps ß to SS, so containsIgnoreCase(\\\"ß\\\",\\\"SS\\\") wrongly returns true; it should use a regionMatches ignore-case comparison instead.\"},{\"candidate\":\"C05\",\"reason\":\"L1018 performs a plain indexOf on the upper-cased strings passed in by containsIgnoreCase, so it is involved in the call but is not itself wrong.\"},{\"candidate\":\"C03\",\"reason\":\"L1791-L1795 is generic array insertion logic and is unrelated to string case handling.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 5870,
+    "output_tokens": 282
+   },
+   "cost_usd": 0.02912,
+   "paid_usd": 0.02912,
+   "latency_s": 3.996
+  },
+  {
+   "sample_index": 3,
+   "seed": 11094103103288259968,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)"
+   ],
+   "labels": {
+    "C01": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "C02": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "C03": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "C04": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "C05": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "C06": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "C07": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "C08": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "C09": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "C10": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "C11": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "C12": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "C13": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "C14": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "C15": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "C16": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "C17": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "C18": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "C19": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "C20": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+     "label": "C07",
+     "reason": "L1048 uses toUpperCase(), which turns ß into \"SS\", making containsIgnoreCase(\"ß\",\"SS\") wrongly return true; it should use regionMatches with ignoreCase instead.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1048
+      ],
+      "in_candidate": [
+       1048
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+     "label": "C03",
+     "reason": "L1018 performs a plain indexOf on the already upper-cased strings, so it is the helper that reports the false match, though the fault originates in the caller.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1018
+      ],
+      "in_candidate": [
+       1018
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+     "label": "C10",
+     "reason": "L1791-L1795 hold the generic array-insert logic, which has no involvement in string case comparison.",
+     "evidence": {
+      "status": "ungrounded",
+      "cited_lines": [
+       1791,
+       1795
+      ],
+      "in_candidate": [],
+      "outside_candidate": [
+       1791,
+       1795
+      ],
+      "sibling_candidate": [],
+      "unverified": [
+       1791,
+       1795
+      ],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "55affe78c82ce7cc423553e1c3025ddb0b88a8cce2a3b352cca883d616d53621",
+     "cache_hit": false,
+     "cost_usd": 0.02918,
+     "paid_usd": 0.02918,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 5870,
+      "output_tokens": 285,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.934,
+     "request_id": "req_011CheEAania7TvAF16KsRsp",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C07\",\"C03\",\"C10\",\"C13\",\"C14\",\"C04\",\"C17\",\"C01\",\"C02\",\"C05\",\"C06\",\"C08\",\"C09\",\"C11\",\"C12\",\"C15\",\"C16\",\"C18\",\"C19\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C07\",\"reason\":\"L1048 uses toUpperCase(), which turns \\u00df into \\\"SS\\\", making containsIgnoreCase(\\\"\\u00df\\\",\\\"SS\\\") wrongly return true; it should use regionMatches with ignoreCase instead.\"},{\"candidate\":\"C03\",\"reason\":\"L1018 performs a plain indexOf on the already upper-cased strings, so it is the helper that reports the false match, though the fault originates in the caller.\"},{\"candidate\":\"C10\",\"reason\":\"L1791-L1795 hold the generic array-insert logic, which has no involvement in string case comparison.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 5870,
+    "output_tokens": 285
+   },
+   "cost_usd": 0.02918,
+   "paid_usd": 0.02918,
+   "latency_s": 3.934
+  },
+  {
+   "sample_index": 4,
+   "seed": 13526454523946541345,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)"
+   ],
+   "labels": {
+    "C01": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "C02": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "C03": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "C04": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "C05": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "C06": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "C07": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "C08": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "C09": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "C10": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "C11": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "C12": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "C13": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "C14": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "C15": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "C16": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "C17": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "C18": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "C19": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)",
+    "C20": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+    "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],int,Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object[],Object)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],int,boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int,int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(boolean[],boolean)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],int,byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(char[],int,char)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(int[],int)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(byte[],byte)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],int,double)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(float[],int,float)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#<init>()",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(long[],int,long)",
+    "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(double[],double)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#containsIgnoreCase(String,String)",
+     "label": "C15",
+     "reason": "L1048 uses toUpperCase, which maps ß to SS, so containsIgnoreCase(\"ß\",\"SS\") wrongly returns true; it should use regionMatches with ignoreCase instead.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1048
+      ],
+      "in_candidate": [
+       1048
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang/StringUtils.java::org.apache.commons.lang.StringUtils#contains(String,String)",
+     "label": "C09",
+     "reason": "L1018 performs the indexOf on the already-uppercased strings passed in from containsIgnoreCase, so it is part of the faulty path but not itself wrong.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       1018
+      ],
+      "in_candidate": [
+       1018
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/java/org/apache/commons/lang/ArrayUtils.java::org.apache.commons.lang.ArrayUtils#add(Object,int,Object,Class)",
+     "label": "C03",
+     "reason": "L1791-L1795 is general array insertion logic, unrelated to string case-insensitive matching.",
+     "evidence": {
+      "status": "ungrounded",
+      "cited_lines": [
+       1791,
+       1795
+      ],
+      "in_candidate": [],
+      "outside_candidate": [
+       1791,
+       1795
+      ],
+      "sibling_candidate": [],
+      "unverified": [
+       1791,
+       1795
+      ],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "732d02b9eb0f7caea0a500331dcdd6467e3fc5b32097523e58af8c6c3a96e25c",
+     "cache_hit": false,
+     "cost_usd": 0.02912,
+     "paid_usd": 0.02912,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 5870,
+      "output_tokens": 282,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.831,
+     "request_id": "req_011CheEAsckbre9To2ZZRuhN",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C15\",\"C09\",\"C03\",\"C20\",\"C13\",\"C01\",\"C02\",\"C04\",\"C05\",\"C06\",\"C07\",\"C08\",\"C10\",\"C11\",\"C12\",\"C14\",\"C16\",\"C17\",\"C18\",\"C19\"],\"top3_reasons\":[{\"candidate\":\"C15\",\"reason\":\"L1048 uses toUpperCase, which maps ß to SS, so containsIgnoreCase(\\\"ß\\\",\\\"SS\\\") wrongly returns true; it should use regionMatches with ignoreCase instead.\"},{\"candidate\":\"C09\",\"reason\":\"L1018 performs the indexOf on the already-uppercased strings passed in from containsIgnoreCase, so it is part of the faulty path but not itself wrong.\"},{\"candidate\":\"C03\",\"reason\":\"L1791-L1795 is general array insertion logic, unrelated to string case-insensitive matching.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 5870,
+    "output_tokens": 282
+   },
+   "cost_usd": 0.02912,
+   "paid_usd": 0.02912,
+   "latency_s": 3.831
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 11,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 4,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 0.7333,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 29350,
+  "output_tokens": 1386,
+  "cost_usd": 0.14512,
+  "paid_usd_this_run": 0.14512,
+  "latency_s": 19.026,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

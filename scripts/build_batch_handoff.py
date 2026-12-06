@@ -79,7 +79,10 @@ def verify_and_extract(repository, result, limit):
     candidates = [{key: {**methods[row["method_id"]], **row}[key] for key in CANDIDATE_FIELDS}
                   for row in ranked[:limit]]
     test_index = SourceIndex(work, baseline["metadata"]["dir.src.tests"])
-    failures = [extract_failing_test(test_index, value) for value in baseline["full_test"]["failures"]]
+    # Amendment 02: a full-suite failure accepted as flaky is not a failing test of the bug.
+    triggers = set(baseline["metadata"]["tests.trigger"])
+    failures = [extract_failing_test(test_index, value) for value in baseline["full_test"]["failures"]
+                if value["test_id"] in triggers]
     versions = read(evidence.parent / "versions.json")
     dependencies = read(evidence.parent / "python-dependencies.json")
     for package, version in dependencies["pins"].items():
@@ -107,9 +110,15 @@ def build(repository, cohort_path, results_path, destination):
     root = repo_path(repository, results_path)
     registration = read(root / "preregistration.json")
     cohort = read(repo_path(repository, cohort_path))
+    tag = cohort["project"].lower()
     require(cohort == registration["cohort"], "Preregistered cohort was modified")
     for path, expected in registration["config_sha256"].items():
         require(digest(repo_path(repository, path).read_bytes()) == expected, "Preregistered configuration changed")
+    # Registered amendments travel with the preregistration they amend.
+    amendments = sorted(root.glob("amendment-*.json"))
+    for amendment in amendments:
+        require(read(amendment)["preregistration_sha256"] == digest((root / "preregistration.json").read_bytes()),
+                f"{amendment.name} does not amend this preregistration")
     requested = cohort["requested"]
     reproduction, failure_r, evidence_r = collect_attempts(repository, results_path + "/reproduction", requested, "reproduction")
     coverage, failure_c, evidence_c = collect_attempts(repository, results_path + "/coverage", requested, "coverage")
@@ -138,6 +147,10 @@ def build(repository, cohort_path, results_path, destination):
         put(b_root, "README.md", b"# B inputs\n\nRead index.json. bugs lists ready inputs; requested_bugs and failures.jsonl retain the full registered population.\nPreserve method IDs and the frozen B configuration. No fixed code or labels are included.\n")
         put(c_root, "README.md", b"# C batch data\n\nRead index.json; paths are relative to this profile.\ncohort.json was frozen before collection. status.json includes every requested bug.\nUse the repository's scripts/prepare_sample.py --release <batch release.json> --profile C.\nThe old three-case C adapter is pinned to the pilot and must be extended by C for this batch.\nSource snapshots are for label mapping, not complete buildable checkouts.\n")
         put(c_root, "preregistration.json", (root / "preregistration.json").read_bytes())
+        for amendment in amendments:
+            put(c_root, amendment.name, amendment.read_bytes())
+            if (root / amendment.stem).is_dir():
+                copy(repository, c_root, results_path + "/" + amendment.stem)
         write_json(c_root / "versions.json", versions)
         copy(repository, c_root, results_path + "/environment")
         for path in evidence_r + evidence_c:
@@ -203,21 +216,22 @@ def build(repository, cohort_path, results_path, destination):
         validations = {"B": validate_b_profile(b_root), "C": validate_c_profile(c_root, check_source=True)}
         for bug in ready:
             require((b_root / (bug + ".json")).read_bytes() == (c_root / "model_inputs" / (bug + ".json")).read_bytes(), "B/C inputs differ")
-        c_zip = staging / "person-a-lang-C.zip"
+        c_zip = staging / f"person-a-{tag}-C.zip"
         create_archive(c_root, c_zip)
         local_archives = repository / "output/handoff" / cohort_id
         local_archives.mkdir(parents=True, exist_ok=True)
-        b_zip = local_archives / "person-a-lang-B.zip"
+        b_zip = local_archives / f"person-a-{tag}-B.zip"
         create_archive(b_root, b_zip)
         out.mkdir(parents=True)
         shutil.copytree(b_root, out / "B")
-        shutil.copyfile(c_zip, out / "person-a-lang-C.zip")
+        shutil.copyfile(c_zip, out / f"person-a-{tag}-C.zip")
         shutil.copyfile(c_zip, local_archives / c_zip.name)
     release = {"schema_version": "1.0", "release_id": cohort_id, "requested_bugs": requested, "bugs": ready,
         "failed_bugs": failed, "registration_sha256": digest((root / "preregistration.json").read_bytes()),
+        "amendment_sha256": {amendment.name: digest(amendment.read_bytes()) for amendment in amendments},
         "B": {"directory": destination + "/B", "manifest_sha256": digest((out / "B/manifest.json").read_bytes())},
-        "C": {"archive": destination + "/person-a-lang-C.zip", "sha256": digest((out / "person-a-lang-C.zip").read_bytes()),
-              "size_bytes": (out / "person-a-lang-C.zip").stat().st_size,
+        "C": {"archive": destination + f"/person-a-{tag}-C.zip", "sha256": digest((out / f"person-a-{tag}-C.zip").read_bytes()),
+              "size_bytes": (out / f"person-a-{tag}-C.zip").stat().st_size,
               "directory": ".work/batches/" + cohort_id + "/C"}}
     write_json(out / "release.json", release)
     write_json(root / "versions.json", versions)
@@ -231,19 +245,19 @@ def build(repository, cohort_path, results_path, destination):
         "requested": requested, "successful": ready, "failed": failed, "records": statuses,
         "failure_attempts": len(failures), "release": release,
         "local_archives": {"B": b_zip.relative_to(repository).as_posix(),
-                           "C": (local_archives / "person-a-lang-C.zip").relative_to(repository).as_posix()},
+                           "C": (local_archives / f"person-a-{tag}-C.zip").relative_to(repository).as_posix()},
         "selection": "Frozen before new baseline runs; no replacements or performance-based exclusions",
         "evaluation": "Labels, split assignment and evaluation remain with Person C; no new model calls"}
     write_json(root / "summary.json", summary)
     def link(path):
         return os.path.relpath(repository / path, root).replace(os.sep, "/")
-    report = ["# Person A: preregistered Lang expansion", "", f"Cohort: `{cohort_id}`", "",
+    report = [f"# Person A: preregistered {cohort['project']} cohort", "", f"Cohort: `{cohort_id}`", "",
               "Selection was frozen before collection. All registered bugs remain in the status list regardless of rank or failure.", "",
               "| Bug | Reproduction | Coverage | Handoff | Passing tests | Failing tests | Methods |",
               "| --- | --- | --- | --- | ---: | ---: | ---: |"]
     for row in statuses:
         report.append(f"| {row['bug_id']} | {row['reproduction_status']} | {row['coverage_status']} | {row['handoff_status']} | {row.get('passing_tests', '-')} | {row.get('failing_tests', '-')} | {row.get('parsed_methods', '-')} |")
-    report.extend(["", f"[B inputs]({link(destination + '/B/index.json')}) · [C ZIP]({link(destination + '/person-a-lang-C.zip')})",
+    report.extend(["", f"[B inputs]({link(destination + '/B/index.json')}) · [C ZIP]({link(destination + f'/person-a-{tag}-C.zip')})",
                    "", "[Preregistration](preregistration.json) · [Versions](versions.json) · [Failures](failures.jsonl) · [Artifact audit](artifact-audit.json)",
                    "", "C's original three-case adapter is pilot-pinned; C needs to extend it for this new cohort. No performance results or patch labels were consulted for selection.", ""])
     (root / "report.md").write_text("\n".join(report), encoding="utf-8")

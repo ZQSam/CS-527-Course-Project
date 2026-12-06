@@ -1,0 +1,1413 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "math1129-opus-v2-k20-s5",
+ "bug_id": "Math-8",
+ "input_sha256": "a5db2a0c5ef0b2cc95f0ca06edf363862444e4230f8297761a98aafc7a261a01",
+ "status": "complete",
+ "created_at": "2026-12-03T05:31:18Z",
+ "config": {
+  "model_key": "opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+   "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+   "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+   "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+   "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)"
+  ],
+  "estimated_tokens": 6753,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+   "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+   "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+   "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+   "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+   "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+   "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+   "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+   "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+   "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+   "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+   "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+   "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)": 4.0,
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)": 1.0,
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()": 2.0,
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])": 7.4,
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])": 8.4,
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)": 3.0,
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)": 6.4,
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)": 11.0,
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()": 10.0,
+   "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()": 7.6,
+   "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)": 11.2,
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()": 18.6,
+   "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()": 18.4,
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)": 16.0,
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])": 16.8,
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)": 16.8,
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()": 13.8,
+   "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()": 6.0,
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])": 15.8,
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()": 15.8
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)": 0.0,
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)": 0.0,
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()": 0.0,
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])": 1.7435595774162693,
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])": 1.7435595774162693,
+   "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)": 0.0,
+   "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)": 1.4966629547095764,
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)": 0.9797958971132713,
+   "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()": 1.3564659966250536,
+   "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()": 2.727636339397171,
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)": 1.6733200530681511,
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])": 0.9797958971132713,
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)": 1.8330302779823358,
+   "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()": 1.1661903789690602,
+   "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()": 1.0954451150103321,
+   "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])": 2.0396078054371136,
+   "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()": 1.8330302779823362
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.8063,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 18266505953808333620,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "C02": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "C03": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "C04": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "C05": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "C06": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "C07": "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "C08": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "C09": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "C10": "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "C11": "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "C12": "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "C13": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "C14": "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "C15": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "C16": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "C17": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "C18": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "C19": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "C20": "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+     "label": "C15",
+     "reason": "L187 creates the output array using the runtime class of the first singleton, so storing a sample of a different subclass at L190 throws ArrayStoreException.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       187,
+       190
+      ],
+      "in_candidate": [
+       187,
+       190
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       190
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+     "label": "C02",
+     "reason": "L163 returns a singleton of any runtime type (the second anonymous class here), which cannot be stored in the array typed by the first element.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       163
+      ],
+      "in_candidate": [
+       163
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+     "label": "C03",
+     "reason": "L94 stores heterogeneous keys into singletons without recording a common component type, which leaves sample(int) to guess the array type.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       94
+      ],
+      "in_candidate": [
+       94
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "fbb3058922668a890fb928c01d34bfe5f90f3afbe4de9be8975ec3279ff452a2",
+     "cache_hit": false,
+     "cost_usd": 0.033988,
+     "paid_usd": 0.033988,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7212,
+      "output_tokens": 257,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.543,
+     "request_id": "req_011CheF5q9eBpAQAfgsYn1o1",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C15\",\"C02\",\"C03\",\"C17\",\"C20\",\"C01\",\"C07\",\"C11\",\"C14\",\"C10\",\"C13\",\"C09\",\"C16\",\"C18\",\"C19\",\"C08\",\"C05\",\"C04\",\"C06\",\"C12\"],\"top3_reasons\":[{\"candidate\":\"C15\",\"reason\":\"L187 creates the output array using the runtime class of the first singleton, so storing a sample of a different subclass at L190 throws ArrayStoreException.\"},{\"candidate\":\"C02\",\"reason\":\"L163 returns a singleton of any runtime type (the second anonymous class here), which cannot be stored in the array typed by the first element.\"},{\"candidate\":\"C03\",\"reason\":\"L94 stores heterogeneous keys into singletons without recording a common component type, which leaves sample(int) to guess the array type.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7212,
+    "output_tokens": 257
+   },
+   "cost_usd": 0.033988,
+   "paid_usd": 0.033988,
+   "latency_s": 3.543,
+   "prompt_text": "Bug: Math-8 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.distribution.DiscreteRealDistributionTest::testIssue942\n### Error and stack trace (filtered)\n```\njava.lang.ArrayStoreException: org.apache.commons.math3.distribution.DiscreteRealDistributionTest$2\n\tat org.apache.commons.math3.distribution.DiscreteDistribution.sample(DiscreteDistribution.java:190)\n\tat org.apache.commons.math3.distribution.DiscreteRealDistributionTest.testIssue942(DiscreteRealDistributionTest.java:212)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  207 | @Test\n  208 |     public void testIssue942() {\n  209 |         List<Pair<Object,Double>> list = new ArrayList<Pair<Object, Double>>();\n  210 |         list.add(new Pair<Object, Double>(new Object() {}, new Double(0)));\n  211 |         list.add(new Pair<Object, Double>(new Object() {}, new Double(1)));\n>>212 |         Assert.assertEquals(1, new DiscreteDistribution<Object>(list).sample(1).length);\n  213 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)\nfile: src/main/java/org/apache/commons/math3/util/MathArrays.java (lines 1247-1277)\n```java\n  1247 | public static double[] normalizeArray(double[] values, double normalizedSum)\n  1248 |          throws MathIllegalArgumentException, MathArithmeticException {\n  1249 |          if (Double.isInfinite(normalizedSum)) {\n  1250 |              throw new MathIllegalArgumentException(LocalizedFormats.NORMALIZE_INFINITE);\n  1251 |          }\n  1252 |          if (Double.isNaN(normalizedSum)) {\n  1253 |              throw new MathIllegalArgumentException(LocalizedFormats.NORMALIZE_NAN);\n  1254 |          }\n  1255 |          double sum = 0d;\n  1256 |          final int len = values.length;\n  1257 |          double[] out = new double[len];\n  1258 |          for (int i = 0; i < len; i++) {\n  1259 |              if (Double.isInfinite(values[i])) {\n  1260 |                  throw new MathIllegalArgumentException(LocalizedFormats.INFINITE_ARRAY_ELEMENT, values[i], i);\n  1261 |              }\n  1262 |              if (!Double.isNaN(values[i])) {\n  1263 |                  sum += values[i];\n  1264 |              }\n  1265 |          }\n  1266 |          if (sum == 0) {\n  1267 |              throw new MathArithmeticException(LocalizedFormats.ARRAY_SUMS_TO_ZERO);\n  1268 |          }\n  1269 |          for (int i = 0; i < len; i++) {\n  1270 |              if (Double.isNaN(values[i])) {\n  1271 |                  out[i] = Double.NaN;\n  1272 |              } else {\n  1273 |                  out[i] = values[i] * normalizedSum / sum;\n  1274 |              }\n  1275 |          }\n  1276 |          return out;\n  1277 |      }\n```\n\n## C02\nmethod: org.apache.commons.math3.distribution.DiscreteDistribution#sample()\nfile: src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java (lines 156-171)\n```java\n  156 | public T sample() {\n  157 |         final double randomValue = random.nextDouble();\n  158 |         double sum = 0;\n  159 | \n  160 |         for (int i = 0; i < probabilities.length; i++) {\n  161 |             sum += probabilities[i];\n  162 |             if (randomValue < sum) {\n  163 |                 return singletons.get(i);\n  164 |             }\n  165 |         }\n  166 | \n  167 |         /* This should never happen, but it ensures we will return a correct\n  168 |          * object in case the loop above has some floating point inequality\n  169 |          * problem on the final iteration. */\n  170 |         return singletons.get(singletons.size() - 1);\n  171 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)\nfile: src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java (lines 85-102)\n```java\n   85 | public DiscreteDistribution(final RandomGenerator rng, final List<Pair<T, Double>> samples)\n   86 |         throws NotPositiveException, MathArithmeticException, MathIllegalArgumentException {\n   87 |         random = rng;\n   88 | \n   89 |         singletons = new ArrayList<T>(samples.size());\n   90 |         final double[] probs = new double[samples.size()];\n   91 | \n   92 |         for (int i = 0; i < samples.size(); i++) {\n   93 |             final Pair<T, Double> sample = samples.get(i);\n   94 |             singletons.add(sample.getKey());\n   95 |             if (sample.getValue() < 0) {\n   96 |                 throw new NotPositiveException(sample.getValue());\n   97 |             }\n   98 |             probs[i] = sample.getValue();\n   99 |         }\n  100 | \n  101 |         probabilities = MathArrays.normalizeArray(probs, 1.0);\n  102 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.random.BitsStreamGenerator#<init>()\nfile: src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java (lines 40-42)\n```java\n  40 | public BitsStreamGenerator() {\n  41 |         nextGaussian = Double.NaN;\n  42 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.random.AbstractWell#setSeed(long)\nfile: src/main/java/org/apache/commons/math3/random/AbstractWell.java (lines 177-180)\n```java\n  177 | @Override\n  178 |     public void setSeed(final long seed) {\n  179 |         setSeed(new int[] { (int) (seed >>> 32), (int) (seed & 0xffffffffl) });\n  180 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.random.RandomDataGenerator#<init>()\nfile: src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java (lines 131-132)\n```java\n  131 | public RandomDataGenerator() {\n  132 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.util.Pair#getValue()\nfile: src/main/java/org/apache/commons/math3/util/Pair.java (lines 73-75)\n```java\n  73 | public V getValue() {\n  74 |         return value;\n  75 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.random.AbstractWell#setSeed(int[])\nfile: src/main/java/org/apache/commons/math3/random/AbstractWell.java (lines 152-170)\n```java\n  152 | @Override\n  153 |     public void setSeed(final int[] seed) {\n  154 |         if (seed == null) {\n  155 |             setSeed(System.currentTimeMillis() + System.identityHashCode(this));\n  156 |             return;\n  157 |         }\n  158 | \n  159 |         System.arraycopy(seed, 0, v, 0, Math.min(seed.length, v.length));\n  160 | \n  161 |         if (seed.length < v.length) {\n  162 |             for (int i = seed.length; i < v.length; ++i) {\n  163 |                 final long l = v[i - seed.length];\n  164 |                 v[i] = (int) ((1812433253l * (l ^ (l >> 30)) + i) & 0xffffffffL);\n  165 |             }\n  166 |         }\n  167 | \n  168 |         index = 0;\n  169 |         clear();  // Clear normal deviate cache\n  170 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.random.Well19937c#next(int)\nfile: src/main/java/org/apache/commons/math3/random/Well19937c.java (lines 83-113)\n```java\n   83 | @Override\n   84 |     protected int next(final int bits) {\n   85 | \n   86 |         final int indexRm1 = iRm1[index];\n   87 |         final int indexRm2 = iRm2[index];\n   88 | \n   89 |         final int v0       = v[index];\n   90 |         final int vM1      = v[i1[index]];\n   91 |         final int vM2      = v[i2[index]];\n   92 |         final int vM3      = v[i3[index]];\n   93 | \n   94 |         final int z0 = (0x80000000 & v[indexRm1]) ^ (0x7FFFFFFF & v[indexRm2]);\n   95 |         final int z1 = (v0 ^ (v0 << 25))  ^ (vM1 ^ (vM1 >>> 27));\n   96 |         final int z2 = (vM2 >>> 9) ^ (vM3 ^ (vM3 >>> 1));\n   97 |         final int z3 = z1      ^ z2;\n   98 |         int z4 = z0 ^ (z1 ^ (z1 << 9)) ^ (z2 ^ (z2 << 21)) ^ (z3 ^ (z3 >>> 21));\n   99 | \n  100 |         v[index]     = z3;\n  101 |         v[indexRm1]  = z4;\n  102 |         v[indexRm2] &= 0x80000000;\n  103 |         index        = indexRm1;\n  104 | \n  105 | \n  106 |         // add Matsumoto-Kurita tempering\n  107 |         // to get a maximally-equidistributed generator\n  108 |         z4 = z4 ^ ((z4 <<  7) & 0xe46e1700);\n  109 |         z4 = z4 ^ ((z4 << 15) & 0x9b868000);\n  110 | \n  111 |         return z4 >>> (32 - bits);\n  112 | \n  113 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)\nfile: src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java (lines 76-78)\n```java\n  76 | protected AbstractRealDistribution(RandomGenerator rng) {\n  77 |         random = rng;\n  78 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])\nfile: src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java (lines 84-99)\n```java\n  84 | public DiscreteRealDistribution(final RandomGenerator rng,\n  85 |                                     final double[] singletons, final double[] probabilities)\n  86 |         throws DimensionMismatchException, NotPositiveException, MathArithmeticException, MathIllegalArgumentException {\n  87 |         super(rng);\n  88 |         if (singletons.length != probabilities.length) {\n  89 |             throw new DimensionMismatchException(probabilities.length, singletons.length);\n  90 |         }\n  91 | \n  92 |         List<Pair<Double, Double>> samples = new ArrayList<Pair<Double, Double>>(singletons.length);\n  93 | \n  94 |         for (int i = 0; i < singletons.length; i++) {\n  95 |             samples.add(new Pair<Double, Double>(singletons[i], probabilities[i]));\n  96 |         }\n  97 | \n  98 |         innerDistribution = new DiscreteDistribution<Double>(rng, samples);\n  99 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.random.RandomDataImpl#<init>()\nfile: src/main/java/org/apache/commons/math3/random/RandomDataImpl.java (lines 114-116)\n```java\n  114 | public RandomDataImpl() {\n  115 |         delegate = new RandomDataGenerator();\n  116 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()\nfile: src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java (lines 89-93)\n```java\n  89 | public double nextDouble() {\n  90 |         final long high = ((long) next(26)) << 26;\n  91 |         final int  low  = next(26);\n  92 |         return (high | low) * 0x1.0p-52d;\n  93 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])\nfile: src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java (lines 64-67)\n```java\n  64 | public DiscreteRealDistribution(final double[] singletons, final double[] probabilities)\n  65 |         throws DimensionMismatchException, NotPositiveException, MathArithmeticException, MathIllegalArgumentException {\n  66 |         this(new Well19937c(), singletons, probabilities);\n  67 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)\nfile: src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java (lines 181-195)\n```java\n  181 | public T[] sample(int sampleSize) throws NotStrictlyPositiveException {\n  182 |         if (sampleSize <= 0) {\n  183 |             throw new NotStrictlyPositiveException(LocalizedFormats.NUMBER_OF_SAMPLES,\n  184 |                     sampleSize);\n  185 |         }\n  186 | \n  187 |         final T[]out = (T[]) java.lang.reflect.Array.newInstance(singletons.get(0).getClass(), sampleSize);\n  188 | \n  189 |         for (int i = 0; i < sampleSize; i++) {\n>>190 |             out[i] = sample();\n  191 |         }\n  192 | \n  193 |         return out;\n  194 | \n  195 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.random.Well19937c#<init>()\nfile: src/main/java/org/apache/commons/math3/random/Well19937c.java (lines 56-58)\n```java\n  56 | public Well19937c() {\n  57 |         super(K, M1, M2, M3);\n  58 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)\nfile: src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java (lines 67-70)\n```java\n  67 | public DiscreteDistribution(final List<Pair<T, Double>> samples)\n  68 |         throws NotPositiveException, MathArithmeticException, MathIllegalArgumentException {\n  69 |         this(new Well19937c(), samples);\n  70 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)\nfile: src/main/java/org/apache/commons/math3/random/AbstractWell.java (lines 71-73)\n```java\n  71 | protected AbstractWell(final int k, final int m1, final int m2, final int m3) {\n  72 |         this(k, m1, m2, m3, null);\n  73 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])\nfile: src/main/java/org/apache/commons/math3/random/AbstractWell.java (lines 94-122)\n```java\n   94 | protected AbstractWell(final int k, final int m1, final int m2, final int m3, final int[] seed) {\n   95 | \n   96 |         // the bits pool contains k bits, k = r w - p where r is the number\n   97 |         // of w bits blocks, w is the block size (always 32 in the original paper)\n   98 |         // and p is the number of unused bits in the last block\n   99 |         final int w = 32;\n  100 |         final int r = (k + w - 1) / w;\n  101 |         this.v      = new int[r];\n  102 |         this.index  = 0;\n  103 | \n  104 |         // precompute indirection index tables. These tables are used for optimizing access\n  105 |         // they allow saving computations like \"(j + r - 2) % r\" with costly modulo operations\n  106 |         iRm1 = new int[r];\n  107 |         iRm2 = new int[r];\n  108 |         i1   = new int[r];\n  109 |         i2   = new int[r];\n  110 |         i3   = new int[r];\n  111 |         for (int j = 0; j < r; ++j) {\n  112 |             iRm1[j] = (j + r - 1) % r;\n  113 |             iRm2[j] = (j + r - 2) % r;\n  114 |             i1[j]   = (j + m1)    % r;\n  115 |             i2[j]   = (j + m2)    % r;\n  116 |             i3[j]   = (j + m3)    % r;\n  117 |         }\n  118 | \n  119 |         // initialize the pool content\n  120 |         setSeed(seed);\n  121 | \n  122 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.util.Pair#getKey()\nfile: src/main/java/org/apache/commons/math3/util/Pair.java (lines 64-66)\n```java\n  64 | public K getKey() {\n  65 |         return key;\n  66 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 266171975477136927,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "C02": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "C03": "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "C04": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "C05": "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "C06": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "C07": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "C08": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "C09": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "C10": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "C11": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "C12": "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "C13": "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "C14": "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "C15": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "C16": "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "C17": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "C18": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "C19": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "C20": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+     "label": "C11",
+     "reason": "L187 creates the output array using the runtime class of the first singleton, so storing a sample of a different anonymous subclass at L190 throws ArrayStoreException.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       187,
+       190
+      ],
+      "in_candidate": [
+       187,
+       190
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       190
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+     "label": "C10",
+     "reason": "L163 returns singletons of varying concrete classes, which are fed into the narrowly typed array in sample(int); it is related but not the defect itself.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       163
+      ],
+      "in_candidate": [
+       163
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+     "label": "C18",
+     "reason": "L89-L94 store singletons without recording a common element type, leaving sample(int) to guess the array component class.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       89,
+       94
+      ],
+      "in_candidate": [
+       89,
+       94
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "5aa5b93313a45cbc2b3787fc297fe142f4409bff8f2d59d3685362fd943d4360",
+     "cache_hit": false,
+     "cost_usd": 0.034028,
+     "paid_usd": 0.034028,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7212,
+      "output_tokens": 259,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.996,
+     "request_id": "req_011CheF66FEZCvoC4JmWwVxE",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C11\",\"C10\",\"C18\",\"C17\",\"C13\",\"C05\",\"C02\",\"C16\",\"C12\",\"C01\",\"C09\",\"C03\",\"C04\",\"C06\",\"C07\",\"C08\",\"C15\",\"C19\",\"C14\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C11\",\"reason\":\"L187 creates the output array using the runtime class of the first singleton, so storing a sample of a different anonymous subclass at L190 throws ArrayStoreException.\"},{\"candidate\":\"C10\",\"reason\":\"L163 returns singletons of varying concrete classes, which are fed into the narrowly typed array in sample(int); it is related but not the defect itself.\"},{\"candidate\":\"C18\",\"reason\":\"L89-L94 store singletons without recording a common element type, leaving sample(int) to guess the array component class.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7212,
+    "output_tokens": 259
+   },
+   "cost_usd": 0.034028,
+   "paid_usd": 0.034028,
+   "latency_s": 3.996
+  },
+  {
+   "sample_index": 2,
+   "seed": 8530591759798936505,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "C02": "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "C03": "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "C04": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "C05": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "C06": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "C07": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "C08": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "C09": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "C10": "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "C11": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "C12": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "C13": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "C14": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "C15": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "C16": "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "C17": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "C18": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "C19": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "C20": "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+     "label": "C19",
+     "reason": "L187 creates the array using the runtime class of singletons.get(0) (anonymous DiscreteRealDistributionTest$1), so storing a $2 instance at L190 throws ArrayStoreException.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       187,
+       190
+      ],
+      "in_candidate": [
+       187,
+       190
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       190
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+     "label": "C08",
+     "reason": "L163 returns a singleton of a different subclass than the first, which is the value whose store into the array fails at C19's assignment.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       163
+      ],
+      "in_candidate": [
+       163
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+     "label": "C15",
+     "reason": "L89-L94 build the singletons list without recording the element type, so sample(int) has to infer the array type from the first element.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       89,
+       94
+      ],
+      "in_candidate": [
+       89,
+       94
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "609912ff65064041f3b20965fb745eace26154bac082da3fcbfdb1cec5b4b236",
+     "cache_hit": false,
+     "cost_usd": 0.034228,
+     "paid_usd": 0.034228,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7212,
+      "output_tokens": 269,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.792,
+     "request_id": "req_011CheF6PP8PN13qNKfLTnpv",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C19\",\"C08\",\"C15\",\"C13\",\"C03\",\"C02\",\"C10\",\"C16\",\"C04\",\"C07\",\"C17\",\"C20\",\"C01\",\"C05\",\"C06\",\"C09\",\"C11\",\"C12\",\"C14\",\"C18\"],\"top3_reasons\":[{\"candidate\":\"C19\",\"reason\":\"L187 creates the array using the runtime class of singletons.get(0) (anonymous DiscreteRealDistributionTest$1), so storing a $2 instance at L190 throws ArrayStoreException.\"},{\"candidate\":\"C08\",\"reason\":\"L163 returns a singleton of a different subclass than the first, which is the value whose store into the array fails at C19's assignment.\"},{\"candidate\":\"C15\",\"reason\":\"L89-L94 build the singletons list without recording the element type, so sample(int) has to infer the array type from the first element.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7212,
+    "output_tokens": 269
+   },
+   "cost_usd": 0.034228,
+   "paid_usd": 0.034228,
+   "latency_s": 3.792
+  },
+  {
+   "sample_index": 3,
+   "seed": 3085525901946103002,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "C02": "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "C03": "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "C04": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "C05": "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "C06": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "C07": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "C08": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "C09": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "C10": "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "C11": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "C12": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "C13": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "C14": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "C15": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "C16": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "C17": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "C18": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "C19": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "C20": "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+     "label": "C12",
+     "reason": "L187 creates the output array using the runtime class of singletons.get(0), so storing a sample of a different anonymous subclass at L190 throws ArrayStoreException.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       187,
+       190
+      ],
+      "in_candidate": [
+       187,
+       190
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       190
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+     "label": "C09",
+     "reason": "L163 returns the second singleton (the first has probability 0), and that element's class differs from the array's component type.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       163
+      ],
+      "in_candidate": [
+       163
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+     "label": "C19",
+     "reason": "L89-L94 store the singletons with heterogeneous runtime classes and do not record a common element type for later array creation.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       89,
+       94
+      ],
+      "in_candidate": [
+       89,
+       94
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "61df71ae8978d822aa5930bd9ae681765d2e2bc6469a2427fd308145d82cd8d2",
+     "cache_hit": false,
+     "cost_usd": 0.033848,
+     "paid_usd": 0.033848,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7212,
+      "output_tokens": 250,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.371,
+     "request_id": "req_011CheF6fahTk1ff7tiW8LFs",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C12\",\"C09\",\"C19\",\"C16\",\"C14\",\"C01\",\"C03\",\"C10\",\"C05\",\"C02\",\"C11\",\"C13\",\"C04\",\"C07\",\"C08\",\"C15\",\"C17\",\"C18\",\"C06\",\"C20\"],\"top3_reasons\":[{\"candidate\":\"C12\",\"reason\":\"L187 creates the output array using the runtime class of singletons.get(0), so storing a sample of a different anonymous subclass at L190 throws ArrayStoreException.\"},{\"candidate\":\"C09\",\"reason\":\"L163 returns the second singleton (the first has probability 0), and that element's class differs from the array's component type.\"},{\"candidate\":\"C19\",\"reason\":\"L89-L94 store the singletons with heterogeneous runtime classes and do not record a common element type for later array creation.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7212,
+    "output_tokens": 250
+   },
+   "cost_usd": 0.033848,
+   "paid_usd": 0.033848,
+   "latency_s": 3.371
+  },
+  {
+   "sample_index": 4,
+   "seed": 4837493153805350221,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "C02": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "C03": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "C04": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "C05": "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "C06": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "C07": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "C08": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "C09": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "C10": "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "C11": "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "C12": "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "C13": "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "C14": "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()",
+    "C15": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "C16": "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "C17": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "C18": "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "C19": "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "C20": "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(List)",
+    "src/main/java/org/apache/commons/math3/util/MathArrays.java::org.apache.commons.math3.util.MathArrays#normalizeArray(double[],double)",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getKey()",
+    "src/main/java/org/apache/commons/math3/util/Pair.java::org.apache.commons.math3.util.Pair#getValue()",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#nextDouble()",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#next(int)",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(RandomGenerator,double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/DiscreteRealDistribution.java::org.apache.commons.math3.distribution.DiscreteRealDistribution#<init>(double[],double[])",
+    "src/main/java/org/apache/commons/math3/distribution/AbstractRealDistribution.java::org.apache.commons.math3.distribution.AbstractRealDistribution#<init>(RandomGenerator)",
+    "src/main/java/org/apache/commons/math3/random/Well19937c.java::org.apache.commons.math3.random.Well19937c#<init>()",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int)",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#<init>(int,int,int,int,int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(int[])",
+    "src/main/java/org/apache/commons/math3/random/AbstractWell.java::org.apache.commons.math3.random.AbstractWell#setSeed(long)",
+    "src/main/java/org/apache/commons/math3/random/BitsStreamGenerator.java::org.apache.commons.math3.random.BitsStreamGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataGenerator.java::org.apache.commons.math3.random.RandomDataGenerator#<init>()",
+    "src/main/java/org/apache/commons/math3/random/RandomDataImpl.java::org.apache.commons.math3.random.RandomDataImpl#<init>()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample(int)",
+     "label": "C17",
+     "reason": "L187 creates the array using the runtime class of the first singleton, so storing a sample of a different anonymous subclass at L190 throws ArrayStoreException.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       187,
+       190
+      ],
+      "in_candidate": [
+       187,
+       190
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": [
+       190
+      ]
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#sample()",
+     "label": "C08",
+     "reason": "L163 returns the singleton with nonzero probability (the second anonymous class), which is the element whose type conflicts with the array created in sample(int).",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       163
+      ],
+      "in_candidate": [
+       163
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/distribution/DiscreteDistribution.java::org.apache.commons.math3.distribution.DiscreteDistribution#<init>(RandomGenerator,List)",
+     "label": "C07",
+     "reason": "L89-L94 store singletons without recording a common element type, leaving sample(int) to guess the array type from the first element.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       89,
+       94
+      ],
+      "in_candidate": [
+       89,
+       94
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "0807348c1264d4d8c0f38563b67ded6ac42b2bd350feec86474572d16f289013",
+     "cache_hit": false,
+     "cost_usd": 0.034068,
+     "paid_usd": 0.034068,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 7212,
+      "output_tokens": 261,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.24,
+     "request_id": "req_011CheF6v2c97xyxV9Dhesgn",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C17\",\"C08\",\"C07\",\"C09\",\"C01\",\"C11\",\"C05\",\"C20\",\"C16\",\"C19\",\"C10\",\"C13\",\"C15\",\"C06\",\"C03\",\"C02\",\"C18\",\"C04\",\"C12\",\"C14\"],\"top3_reasons\":[{\"candidate\":\"C17\",\"reason\":\"L187 creates the array using the runtime class of the first singleton, so storing a sample of a different anonymous subclass at L190 throws ArrayStoreException.\"},{\"candidate\":\"C08\",\"reason\":\"L163 returns the singleton with nonzero probability (the second anonymous class), which is the element whose type conflicts with the array created in sample(int).\"},{\"candidate\":\"C07\",\"reason\":\"L89-L94 store singletons without recording a common element type, leaving sample(int) to guess the array type from the first element.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 7212,
+    "output_tokens": 261
+   },
+   "cost_usd": 0.034068,
+   "paid_usd": 0.034068,
+   "latency_s": 3.24
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 5,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 36060,
+  "output_tokens": 1296,
+  "cost_usd": 0.17016,
+  "paid_usd_this_run": 0.17016,
+  "latency_s": 17.942,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

@@ -1,0 +1,1389 @@
+{
+ "schema_version": "1.1",
+ "artifact_kind": "rerank_result",
+ "run_id": "mathfinal1130-opus-v2-k20-s5",
+ "bug_id": "Math-33",
+ "input_sha256": "bf65c7ee48e3990ed965d86b268f78d6ff0edcf045e09c80af886d151d86b381",
+ "status": "complete",
+ "created_at": "2026-12-03T05:44:37Z",
+ "config": {
+  "model_key": "opus",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "num_samples": 5,
+  "effective_num_samples": 5,
+  "transport": "messages",
+  "candidate_set": "all",
+  "prompt_sha256": "9b6ef534651a87e5595d30e7047fb93348024228a4a4d87b9aa007ade316d72b",
+  "code": {
+   "git_revision": "3cbd4e23dd1b7015ac95eb09a28f6ca936b00bc7",
+   "git_dirty": false,
+   "code_sha256": "8aca713913e872a45cac8c1755f4e215b6e5297e4a4ef1d5109183738da7da54"
+  },
+  "sampling": {
+   "num_samples": 5,
+   "base_seed": 527,
+   "order": "shuffle",
+   "adaptive": {
+    "enabled": false,
+    "single_sample_max_shown": 2
+   }
+  },
+  "context": {
+   "token_budget": 12000,
+   "chars_per_token": 2.4,
+   "drop_zero_score": false,
+   "show_sbfl_scores": false,
+   "max_jdk_frames": 4,
+   "max_project_frames": 12,
+   "include_test_helpers": true,
+   "max_helper_lines": 40,
+   "max_full_tests": 3,
+   "per_candidate_overhead_chars": 40
+  },
+  "validation": {
+   "max_attempts": 2
+  },
+  "fusion": {
+   "method": "weighted_rank",
+   "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "primary_weight": 0.5,
+   "rrf_k": 60
+  }
+ },
+ "context": {
+  "shown": [
+   "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+   "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()"
+  ],
+  "dropped": [],
+  "truncated": [],
+  "stack_marked_candidates": [],
+  "estimated_tokens": 10128,
+  "helpers_omitted_for_budget": false,
+  "helpers_included": false
+ },
+ "rankings": {
+  "sbfl": [
+   "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+   "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()"
+  ],
+  "mean": [
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+   "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+  ],
+  "single": [
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+   "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+   "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+   "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+  ]
+ },
+ "mean_rank_stats": {
+  "samples_used": 5,
+  "mean": {
+   "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()": 17.2,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()": 6.6,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()": 1.0,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)": 11.8,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)": 9.0,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)": 15.6,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()": 16.6,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)": 4.0,
+   "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])": 18.6,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()": 9.8,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)": 7.2,
+   "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)": 12.4,
+   "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()": 20.0,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)": 9.0,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)": 4.0,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)": 4.2,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)": 13.8,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()": 2.0,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)": 12.8,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()": 14.4
+  },
+  "std": {
+   "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()": 1.32664991614216,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()": 0.0,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)": 1.32664991614216,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)": 0.6324555320336759,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)": 1.2,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()": 0.7999999999999999,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)": 1.2649110640673518,
+   "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])": 0.4898979485566356,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()": 4.308131845707604,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)": 0.9797958971132712,
+   "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)": 3.32264954516723,
+   "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()": 0.0,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)": 1.6733200530681511,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)": 0.8944271909999159,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)": 0.39999999999999997,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()": 0.0,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)": 0.7483314773547882,
+   "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()": 1.624807680927192
+  },
+  "stability": {
+   "pairwise_kendall_tau_mean": 0.8105,
+   "top1_agreement": 1.0,
+   "top1_mode": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()"
+  }
+ },
+ "fused": {
+  "method": "weighted_rank",
+  "weights": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "mean": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ]
+  },
+  "single": {
+   "0.00": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()"
+   ],
+   "0.25": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()"
+   ],
+   "0.50": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()"
+   ],
+   "0.75": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "1.00": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ]
+  }
+ },
+ "samples": [
+  {
+   "sample_index": 0,
+   "seed": 15816045790300831087,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "C06": "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+     "label": "C01",
+     "reason": "L338 uses maxUlps instead of epsilon when deciding positive-cost columns to drop, so tiny positive round-off entries are kept, which leaves a wrong phase-2 tableau.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       338
+      ],
+      "in_candidate": [
+       338
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+     "label": "C15",
+     "reason": "L384 is the optimality check using epsilon, and it interacts with the tolerance mismatch at the drop phase that yields a wrong final solution.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       384
+      ],
+      "in_candidate": [
+       384
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+     "label": "C14",
+     "reason": "L74 selects the pivot column using maxUlps comparison, so near-zero negative entries could drive incorrect pivots.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       74
+      ],
+      "in_candidate": [
+       74
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "065e54da432deb73f86c9e8a04f6ff1cd40bf8d8b7e00d163bbb817f4c1742c2",
+     "cache_hit": false,
+     "cost_usd": 0.047096,
+     "paid_usd": 0.047096,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 10389,
+      "output_tokens": 277,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.912,
+     "request_id": "req_011CheG6cp8SY8Wg764CLrpp",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C01\",\"C15\",\"C14\",\"C05\",\"C04\",\"C18\",\"C08\",\"C10\",\"C03\",\"C06\",\"C20\",\"C02\",\"C07\",\"C09\",\"C19\",\"C12\",\"C13\",\"C17\",\"C16\",\"C11\"],\"top3_reasons\":[{\"candidate\":\"C01\",\"reason\":\"L338 uses maxUlps instead of epsilon when deciding positive-cost columns to drop, so tiny positive round-off entries are kept, which leaves a wrong phase-2 tableau.\"},{\"candidate\":\"C15\",\"reason\":\"L384 is the optimality check using epsilon, and it interacts with the tolerance mismatch at the drop phase that yields a wrong final solution.\"},{\"candidate\":\"C14\",\"reason\":\"L74 selects the pivot column using maxUlps comparison, so near-zero negative entries could drive incorrect pivots.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 10389,
+    "output_tokens": 277
+   },
+   "cost_usd": 0.047096,
+   "paid_usd": 0.047096,
+   "latency_s": 3.912,
+   "prompt_text": "Bug: Math-33 (1 failing test)\n\n## Failing test 1: org.apache.commons.math3.optimization.linear.SimplexSolverTest::testMath781\n### Error and stack trace (filtered)\n```\njunit.framework.AssertionFailedError\n\tat org.junit.Assert.fail(Assert.java:86)\n\tat org.junit.Assert.assertTrue(Assert.java:41)\n\tat org.junit.Assert.assertTrue(Assert.java:52)\n\tat org.apache.commons.math3.optimization.linear.SimplexSolverTest.testMath781(SimplexSolverTest.java:45)\n\t... 40 framework/runner frames omitted\n```\n### Test method source\n```java\n  32 | @Test\n  33 |     public void testMath781() {\n  34 |         LinearObjectiveFunction f = new LinearObjectiveFunction(new double[] { 2, 6, 7 }, 0);\n  35 | \n  36 |         ArrayList<LinearConstraint> constraints = new ArrayList<LinearConstraint>();\n  37 |         constraints.add(new LinearConstraint(new double[] { 1, 2, 1 }, Relationship.LEQ, 2));\n  38 |         constraints.add(new LinearConstraint(new double[] { -1, 1, 1 }, Relationship.LEQ, -1));\n  39 |         constraints.add(new LinearConstraint(new double[] { 2, -3, 1 }, Relationship.LEQ, -1));\n  40 | \n  41 |         double epsilon = 1e-6;\n  42 |         SimplexSolver solver = new SimplexSolver();\n  43 |         PointValuePair solution = solver.optimize(f, constraints, GoalType.MAXIMIZE, false);\n  44 | \n>>45 |         Assert.assertTrue(Precision.compareTo(solution.getPoint()[0], 0.0d, epsilon) > 0);\n  46 |         Assert.assertTrue(Precision.compareTo(solution.getPoint()[1], 0.0d, epsilon) > 0);\n  47 |         Assert.assertTrue(Precision.compareTo(solution.getPoint()[2], 0.0d, epsilon) < 0);\n  48 |         Assert.assertEquals(2.0d, solution.getValue(), epsilon);\n  49 |     }\n```\n\n# Candidate methods (20)\n\n## C01\nmethod: org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java (lines 327-367)\n```java\n  327 | protected void dropPhase1Objective() {\n  328 |         if (getNumObjectiveFunctions() == 1) {\n  329 |             return;\n  330 |         }\n  331 | \n  332 |         List<Integer> columnsToDrop = new ArrayList<Integer>();\n  333 |         columnsToDrop.add(0);\n  334 | \n  335 |         // positive cost non-artificial variables\n  336 |         for (int i = getNumObjectiveFunctions(); i < getArtificialVariableOffset(); i++) {\n  337 |             final double entry = tableau.getEntry(0, i);\n  338 |             if (Precision.compareTo(entry, 0d, maxUlps) > 0) {\n  339 |                 columnsToDrop.add(i);\n  340 |             }\n  341 |         }\n  342 | \n  343 |         // non-basic artificial variables\n  344 |         for (int i = 0; i < getNumArtificialVariables(); i++) {\n  345 |           int col = i + getArtificialVariableOffset();\n  346 |           if (getBasicRow(col) == null) {\n  347 |             columnsToDrop.add(col);\n  348 |           }\n  349 |         }\n  350 | \n  351 |         double[][] matrix = new double[getHeight() - 1][getWidth() - columnsToDrop.size()];\n  352 |         for (int i = 1; i < getHeight(); i++) {\n  353 |           int col = 0;\n  354 |           for (int j = 0; j < getWidth(); j++) {\n  355 |             if (!columnsToDrop.contains(j)) {\n  356 |               matrix[i - 1][col++] = tableau.getEntry(i, j);\n  357 |             }\n  358 |           }\n  359 |         }\n  360 | \n  361 |         for (int i = columnsToDrop.size() - 1; i >= 0; i--) {\n  362 |           columnLabels.remove((int) columnsToDrop.get(i));\n  363 |         }\n  364 | \n  365 |         this.tableau = new Array2DRowRealMatrix(matrix);\n  366 |         this.numArtificialVariables = 0;\n  367 |     }\n```\n\n## C02\nmethod: org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java (lines 454-458)\n```java\n  454 | protected void subtractRow(final int minuendRow, final int subtrahendRow,\n  455 |                                final double multiple) {\n  456 |         tableau.setRowVector(minuendRow, tableau.getRowVector(minuendRow)\n  457 |             .subtract(tableau.getRowVector(subtrahendRow).mapMultiply(multiple)));\n  458 |     }\n```\n\n## C03\nmethod: org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java (lines 178-239)\n```java\n  178 | protected RealMatrix createTableau(final boolean maximize) {\n  179 | \n  180 |         // create a matrix of the correct size\n  181 |         int width = numDecisionVariables + numSlackVariables +\n  182 |         numArtificialVariables + getNumObjectiveFunctions() + 1; // + 1 is for RHS\n  183 |         int height = constraints.size() + getNumObjectiveFunctions();\n  184 |         Array2DRowRealMatrix matrix = new Array2DRowRealMatrix(height, width);\n  185 | \n  186 |         // initialize the objective function rows\n  187 |         if (getNumObjectiveFunctions() == 2) {\n  188 |             matrix.setEntry(0, 0, -1);\n  189 |         }\n  190 |         int zIndex = (getNumObjectiveFunctions() == 1) ? 0 : 1;\n  191 |         matrix.setEntry(zIndex, zIndex, maximize ? 1 : -1);\n  192 |         RealVector objectiveCoefficients =\n  193 |             maximize ? f.getCoefficients().mapMultiply(-1) : f.getCoefficients();\n  194 |         copyArray(objectiveCoefficients.toArray(), matrix.getDataRef()[zIndex]);\n  195 |         matrix.setEntry(zIndex, width - 1,\n  196 |             maximize ? f.getConstantTerm() : -1 * f.getConstantTerm());\n  197 | \n  198 |         if (!restrictToNonNegative) {\n  199 |             matrix.setEntry(zIndex, getSlackVariableOffset() - 1,\n  200 |                 getInvertedCoefficientSum(objectiveCoefficients));\n  201 |         }\n  202 | \n  203 |         // initialize the constraint rows\n  204 |         int slackVar = 0;\n  205 |         int artificialVar = 0;\n  206 |         for (int i = 0; i < constraints.size(); i++) {\n  207 |             LinearConstraint constraint = constraints.get(i);\n  208 |             int row = getNumObjectiveFunctions() + i;\n  209 | \n  210 |             // decision variable coefficients\n  211 |             copyArray(constraint.getCoefficients().toArray(), matrix.getDataRef()[row]);\n  212 | \n  213 |             // x-\n  214 |             if (!restrictToNonNegative) {\n  215 |                 matrix.setEntry(row, getSlackVariableOffset() - 1,\n  216 |                     getInvertedCoefficientSum(constraint.getCoefficients()));\n  217 |             }\n  218 | \n  219 |             // RHS\n  220 |             matrix.setEntry(row, width - 1, constraint.getValue());\n  221 | \n  222 |             // slack variables\n  223 |             if (constraint.getRelationship() == Relationship.LEQ) {\n  224 |                 matrix.setEntry(row, getSlackVariableOffset() + slackVar++, 1);  // slack\n  225 |             } else if (constraint.getRelationship() == Relationship.GEQ) {\n  226 |                 matrix.setEntry(row, getSlackVariableOffset() + slackVar++, -1); // excess\n  227 |             }\n  228 | \n  229 |             // artificial variables\n  230 |             if ((constraint.getRelationship() == Relationship.EQ) ||\n  231 |                     (constraint.getRelationship() == Relationship.GEQ)) {\n  232 |                 matrix.setEntry(0, getArtificialVariableOffset() + artificialVar, 1);\n  233 |                 matrix.setEntry(row, getArtificialVariableOffset() + artificialVar++, 1);\n  234 |                 matrix.setRowVector(0, matrix.getRowVector(0).subtract(matrix.getRowVector(row)));\n  235 |             }\n  236 |         }\n  237 | \n  238 |         return matrix;\n  239 |     }\n```\n\n## C04\nmethod: org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java (lines 165-181)\n```java\n  165 | protected void solvePhase1(final SimplexTableau tableau)\n  166 |         throws MaxCountExceededException, UnboundedSolutionException, NoFeasibleSolutionException {\n  167 | \n  168 |         // make sure we're in Phase 1\n  169 |         if (tableau.getNumArtificialVariables() == 0) {\n  170 |             return;\n  171 |         }\n  172 | \n  173 |         while (!tableau.isOptimal()) {\n  174 |             doIteration(tableau);\n  175 |         }\n  176 | \n  177 |         // if W is not zero then we have no feasible solution\n  178 |         if (!Precision.equals(tableau.getEntry(0, tableau.getRhsOffset()), 0d, epsilon)) {\n  179 |             throw new NoFeasibleSolutionException();\n  180 |         }\n  181 |     }\n```\n\n## C05\nmethod: org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java (lines 88-126)\n```java\n   88 | private Integer getPivotRow(SimplexTableau tableau, final int col) {\n   89 |         // create a list of all the rows that tie for the lowest score in the minimum ratio test\n   90 |         List<Integer> minRatioPositions = new ArrayList<Integer>();\n   91 |         double minRatio = Double.MAX_VALUE;\n   92 |         for (int i = tableau.getNumObjectiveFunctions(); i < tableau.getHeight(); i++) {\n   93 |             final double rhs = tableau.getEntry(i, tableau.getWidth() - 1);\n   94 |             final double entry = tableau.getEntry(i, col);\n   95 | \n   96 |             if (Precision.compareTo(entry, 0d, maxUlps) > 0) {\n   97 |                 final double ratio = rhs / entry;\n   98 |                 final int cmp = Precision.compareTo(ratio, minRatio, maxUlps);\n   99 |                 if (cmp == 0) {\n  100 |                     minRatioPositions.add(i);\n  101 |                 } else if (cmp < 0) {\n  102 |                     minRatio = ratio;\n  103 |                     minRatioPositions = new ArrayList<Integer>();\n  104 |                     minRatioPositions.add(i);\n  105 |                 }\n  106 |             }\n  107 |         }\n  108 | \n  109 |         if (minRatioPositions.size() == 0) {\n  110 |           return null;\n  111 |         } else if (minRatioPositions.size() > 1) {\n  112 |           // there's a degeneracy as indicated by a tie in the minimum ratio test\n  113 |           // check if there's an artificial variable that can be forced out of the basis\n  114 |           for (Integer row : minRatioPositions) {\n  115 |             for (int i = 0; i < tableau.getNumArtificialVariables(); i++) {\n  116 |               int column = i + tableau.getArtificialVariableOffset();\n  117 |               final double entry = tableau.getEntry(row, column);\n  118 |               if (Precision.equals(entry, 1d, maxUlps) &&\n  119 |                   row.equals(tableau.getBasicRow(column))) {\n  120 |                 return row;\n  121 |               }\n  122 |             }\n  123 |           }\n  124 |         }\n  125 |         return minRatioPositions.get(0);\n  126 |     }\n```\n\n## C06\nmethod: org.apache.commons.math3.util.Precision#compareTo(double,double,int)\nfile: src/main/java/org/apache/commons/math3/util/Precision.java (lines 114-121)\n```java\n  114 | public static int compareTo(final double x, final double y, final int maxUlps) {\n  115 |         if (equals(x, y, maxUlps)) {\n  116 |             return 0;\n  117 |         } else if (x < y) {\n  118 |             return -1;\n  119 |         }\n  120 |         return 1;\n  121 |     }\n```\n\n## C07\nmethod: org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java (lines 438-442)\n```java\n  438 | protected void divideRow(final int dividendRow, final double divisor) {\n  439 |         for (int j = 0; j < getWidth(); j++) {\n  440 |             tableau.setEntry(dividendRow, j, tableau.getEntry(dividendRow, j) / divisor);\n  441 |         }\n  442 |     }\n```\n\n## C08\nmethod: org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java (lines 396-427)\n```java\n  396 | protected PointValuePair getSolution() {\n  397 |       int negativeVarColumn = columnLabels.indexOf(NEGATIVE_VAR_COLUMN_LABEL);\n  398 |       Integer negativeVarBasicRow = negativeVarColumn > 0 ? getBasicRow(negativeVarColumn) : null;\n  399 |       double mostNegative = negativeVarBasicRow == null ? 0 : getEntry(negativeVarBasicRow, getRhsOffset());\n  400 | \n  401 |       Set<Integer> basicRows = new HashSet<Integer>();\n  402 |       double[] coefficients = new double[getOriginalNumDecisionVariables()];\n  403 |       for (int i = 0; i < coefficients.length; i++) {\n  404 |           int colIndex = columnLabels.indexOf(\"x\" + i);\n  405 |           if (colIndex < 0) {\n  406 |             coefficients[i] = 0;\n  407 |             continue;\n  408 |           }\n  409 |           Integer basicRow = getBasicRow(colIndex);\n  410 |           if (basicRow != null && basicRow == 0) {\n  411 |               // if the basic row is found to be the objective function row\n  412 |               // set the coefficient to 0 -> this case handles unconstrained\n  413 |               // variables that are still part of the objective function\n  414 |               coefficients[i] = 0;\n  415 |           } else if (basicRows.contains(basicRow)) {\n  416 |               // if multiple variables can take a given value\n  417 |               // then we choose the first and set the rest equal to 0\n  418 |               coefficients[i] = 0 - (restrictToNonNegative ? 0 : mostNegative);\n  419 |           } else {\n  420 |               basicRows.add(basicRow);\n  421 |               coefficients[i] =\n  422 |                   (basicRow == null ? 0 : getEntry(basicRow, getRhsOffset())) -\n  423 |                   (restrictToNonNegative ? 0 : mostNegative);\n  424 |           }\n  425 |       }\n  426 |       return new PointValuePair(coefficients, f.getValue(coefficients));\n  427 |     }\n```\n\n## C09\nmethod: org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java (lines 259-267)\n```java\n  259 | private LinearConstraint normalize(final LinearConstraint constraint) {\n  260 |         if (constraint.getValue() < 0) {\n  261 |             return new LinearConstraint(constraint.getCoefficients().mapMultiply(-1),\n  262 |                                         constraint.getRelationship().oppositeRelationship(),\n  263 |                                         -1 * constraint.getValue());\n  264 |         }\n  265 |         return new LinearConstraint(constraint.getCoefficients(),\n  266 |                                     constraint.getRelationship(), constraint.getValue());\n  267 |     }\n```\n\n## C10\nmethod: org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java (lines 310-321)\n```java\n  310 | protected Integer getBasicRow(final int col) {\n  311 |         Integer row = null;\n  312 |         for (int i = 0; i < getHeight(); i++) {\n  313 |             final double entry = getEntry(i, col);\n  314 |             if (Precision.equals(entry, 1d, maxUlps) && (row == null)) {\n  315 |                 row = i;\n  316 |             } else if (!Precision.equals(entry, 0d, maxUlps)) {\n  317 |                 return null;\n  318 |             }\n  319 |         }\n  320 |         return row;\n  321 |     }\n```\n\n## C11\nmethod: org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()\nfile: src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java (lines 125-130)\n```java\n  125 | protected void incrementIterationsCounter()\n  126 |         throws MaxCountExceededException {\n  127 |         if (++iterations > maxIterations) {\n  128 |             throw new MaxCountExceededException(maxIterations);\n  129 |         }\n  130 |     }\n```\n\n## C12\nmethod: org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java (lines 507-509)\n```java\n  507 | protected final int getArtificialVariableOffset() {\n  508 |         return getNumObjectiveFunctions() + numDecisionVariables + numSlackVariables;\n  509 |     }\n```\n\n## C13\nmethod: org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java (lines 297-303)\n```java\n  297 | protected static double getInvertedCoefficientSum(final RealVector coefficients) {\n  298 |         double sum = 0;\n  299 |         for (double coefficient : coefficients.toArray()) {\n  300 |             sum -= coefficient;\n  301 |         }\n  302 |         return sum;\n  303 |     }\n```\n\n## C14\nmethod: org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java (lines 69-80)\n```java\n  69 | private Integer getPivotColumn(SimplexTableau tableau) {\n  70 |         double minValue = 0;\n  71 |         Integer minPos = null;\n  72 |         for (int i = tableau.getNumObjectiveFunctions(); i < tableau.getWidth() - 1; i++) {\n  73 |             final double entry = tableau.getEntry(0, i);\n  74 |             if (Precision.compareTo(entry, minValue, maxUlps) < 0) {\n  75 |                 minValue = entry;\n  76 |                 minPos = i;\n  77 |             }\n  78 |         }\n  79 |         return minPos;\n  80 |     }\n```\n\n## C15\nmethod: org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java (lines 381-389)\n```java\n  381 | boolean isOptimal() {\n  382 |         for (int i = getNumObjectiveFunctions(); i < getWidth() - 1; i++) {\n  383 |             final double entry = tableau.getEntry(0, i);\n  384 |             if (Precision.compareTo(entry, 0d, epsilon) < 0) {\n  385 |                 return false;\n  386 |             }\n  387 |         }\n  388 |         return true;\n  389 |     }\n```\n\n## C16\nmethod: org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])\nfile: src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java (lines 91-93)\n```java\n  91 | public double getValue(final double[] point) {\n  92 |         return coefficients.dotProduct(new ArrayRealVector(point, false)) + constantTerm;\n  93 |     }\n```\n\n## C17\nmethod: org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java (lines 153-171)\n```java\n  153 | protected void initializeColumnLabels() {\n  154 |       if (getNumObjectiveFunctions() == 2) {\n  155 |         columnLabels.add(\"W\");\n  156 |       }\n  157 |       columnLabels.add(\"Z\");\n  158 |       for (int i = 0; i < getOriginalNumDecisionVariables(); i++) {\n  159 |         columnLabels.add(\"x\" + i);\n  160 |       }\n  161 |       if (!restrictToNonNegative) {\n  162 |         columnLabels.add(NEGATIVE_VAR_COLUMN_LABEL);\n  163 |       }\n  164 |       for (int i = 0; i < getNumSlackVariables(); i++) {\n  165 |         columnLabels.add(\"s\" + i);\n  166 |       }\n  167 |       for (int i = 0; i < getNumArtificialVariables(); i++) {\n  168 |         columnLabels.add(\"a\" + i);\n  169 |       }\n  170 |       columnLabels.add(\"RHS\");\n  171 |     }\n```\n\n## C18\nmethod: org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java (lines 184-202)\n```java\n  184 | @Override\n  185 |     public PointValuePair doOptimize()\n  186 |         throws MaxCountExceededException, UnboundedSolutionException, NoFeasibleSolutionException {\n  187 |         final SimplexTableau tableau =\n  188 |             new SimplexTableau(getFunction(),\n  189 |                                getConstraints(),\n  190 |                                getGoalType(),\n  191 |                                restrictToNonNegative(),\n  192 |                                epsilon,\n  193 |                                maxUlps);\n  194 | \n  195 |         solvePhase1(tableau);\n  196 |         tableau.dropPhase1Objective();\n  197 | \n  198 |         while (!tableau.isOptimal()) {\n  199 |             doIteration(tableau);\n  200 |         }\n  201 |         return tableau.getSolution();\n  202 |     }\n```\n\n## C19\nmethod: org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()\nfile: src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java (lines 56-65)\n```java\n  56 | public Relationship oppositeRelationship() {\n  57 |         switch (this) {\n  58 |         case LEQ :\n  59 |             return GEQ;\n  60 |         case GEQ :\n  61 |             return LEQ;\n  62 |         default :\n  63 |             return EQ;\n  64 |         }\n  65 |     }\n```\n\n## C20\nmethod: org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)\nfile: src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java (lines 134-156)\n```java\n  134 | protected void doIteration(final SimplexTableau tableau)\n  135 |         throws MaxCountExceededException, UnboundedSolutionException {\n  136 | \n  137 |         incrementIterationsCounter();\n  138 | \n  139 |         Integer pivotCol = getPivotColumn(tableau);\n  140 |         Integer pivotRow = getPivotRow(tableau, pivotCol);\n  141 |         if (pivotRow == null) {\n  142 |             throw new UnboundedSolutionException();\n  143 |         }\n  144 | \n  145 |         // set the pivot element to 1\n  146 |         double pivotVal = tableau.getEntry(pivotRow, pivotCol);\n  147 |         tableau.divideRow(pivotRow, pivotVal);\n  148 | \n  149 |         // set the rest of the pivot column to 0\n  150 |         for (int i = 0; i < tableau.getHeight(); i++) {\n  151 |             if (i != pivotRow) {\n  152 |                 double multiplier = tableau.getEntry(i, pivotCol);\n  153 |                 tableau.subtractRow(i, pivotRow, multiplier);\n  154 |             }\n  155 |         }\n  156 |     }\n```\n\nRank all 20 candidates (C01..C20) as JSON; cite candidate line numbers as L<number> in each reason."
+  },
+  {
+   "sample_index": 1,
+   "seed": 16186784973690781174,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "C19": "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+     "label": "C04",
+     "reason": "L338 uses maxUlps instead of epsilon when deciding which positive-cost columns to drop, so tiny positive numerical noise in phase-1 row is not detected and columns are kept incorrectly, producing a wrong final solution.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       338
+      ],
+      "in_candidate": [
+       338
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+     "label": "C12",
+     "reason": "L384 decides optimality with an epsilon comparison; inconsistency with drop/pivot tolerances could stop iterations early and yield a wrong point.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       384
+      ],
+      "in_candidate": [
+       384
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+     "label": "C14",
+     "reason": "L74 selects the pivot column with a maxUlps comparison, which could pick noise entries or be inconsistent with isOptimal's epsilon.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       74
+      ],
+      "in_candidate": [
+       74
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "aa56de45dfa4eaaebcbd8ef4793b6eb510b11ebca709f3dbe59d4dc16ddbb664",
+     "cache_hit": false,
+     "cost_usd": 0.047576,
+     "paid_usd": 0.047576,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 10389,
+      "output_tokens": 301,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.924,
+     "request_id": "req_011CheG6ubRvqRGHoUcRY1Xy",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C04\",\"C12\",\"C14\",\"C13\",\"C18\",\"C03\",\"C05\",\"C11\",\"C10\",\"C16\",\"C19\",\"C07\",\"C17\",\"C09\",\"C02\",\"C15\",\"C01\",\"C20\",\"C06\",\"C08\"],\"top3_reasons\":[{\"candidate\":\"C04\",\"reason\":\"L338 uses maxUlps instead of epsilon when deciding which positive-cost columns to drop, so tiny positive numerical noise in phase-1 row is not detected and columns are kept incorrectly, producing a wrong final solution.\"},{\"candidate\":\"C12\",\"reason\":\"L384 decides optimality with an epsilon comparison; inconsistency with drop/pivot tolerances could stop iterations early and yield a wrong point.\"},{\"candidate\":\"C14\",\"reason\":\"L74 selects the pivot column with a maxUlps comparison, which could pick noise entries or be inconsistent with isOptimal's epsilon.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 10389,
+    "output_tokens": 301
+   },
+   "cost_usd": 0.047576,
+   "paid_usd": 0.047576,
+   "latency_s": 3.924
+  },
+  {
+   "sample_index": 2,
+   "seed": 12761352177665829450,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "C16": "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+     "label": "C01",
+     "reason": "L338 uses maxUlps instead of epsilon when deciding which positive-cost columns to drop after phase 1, so tiny positive residuals are kept and the phase-2 solution is wrong.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       338
+      ],
+      "in_candidate": [
+       338
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+     "label": "C20",
+     "reason": "L384 decides optimality with an epsilon tolerance, which must agree with the column-dropping tolerance; any inconsistency affects which solution is reported.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       384
+      ],
+      "in_candidate": [
+       384
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+     "label": "C03",
+     "reason": "L173-L178 drive phase 1 and check feasibility with epsilon, and their result determines the tableau state passed to dropPhase1Objective.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       173,
+       178
+      ],
+      "in_candidate": [
+       173,
+       178
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "39cb87bc7b2d5bec244afdc6c99c604364c7537af8cbe384635fe2bc7f1d3017",
+     "cache_hit": false,
+     "cost_usd": 0.047316,
+     "paid_usd": 0.047316,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 10389,
+      "output_tokens": 288,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.85,
+     "request_id": "req_011CheG7CKWHMvfBNC19nExh",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C01\",\"C20\",\"C03\",\"C02\",\"C11\",\"C14\",\"C08\",\"C09\",\"C17\",\"C13\",\"C18\",\"C07\",\"C19\",\"C10\",\"C06\",\"C04\",\"C05\",\"C12\",\"C16\",\"C15\"],\"top3_reasons\":[{\"candidate\":\"C01\",\"reason\":\"L338 uses maxUlps instead of epsilon when deciding which positive-cost columns to drop after phase 1, so tiny positive residuals are kept and the phase-2 solution is wrong.\"},{\"candidate\":\"C20\",\"reason\":\"L384 decides optimality with an epsilon tolerance, which must agree with the column-dropping tolerance; any inconsistency affects which solution is reported.\"},{\"candidate\":\"C03\",\"reason\":\"L173-L178 drive phase 1 and check feasibility with epsilon, and their result determines the tableau state passed to dropPhase1Objective.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 10389,
+    "output_tokens": 288
+   },
+   "cost_usd": 0.047316,
+   "paid_usd": 0.047316,
+   "latency_s": 3.85
+  },
+  {
+   "sample_index": 3,
+   "seed": 7858516390218034636,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "C09": "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "C20": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+     "label": "C01",
+     "reason": "L338 compares phase-1 objective entries using maxUlps instead of epsilon, so tiny positive round-off costs are not treated as zero, and those columns are wrongly kept or dropped, corrupting phase 2.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       338
+      ],
+      "in_candidate": [
+       338
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+     "label": "C14",
+     "reason": "L384 decides optimality with an epsilon comparison that may be inconsistent with the ulps-based comparisons used elsewhere.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       384
+      ],
+      "in_candidate": [
+       384
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+     "label": "C13",
+     "reason": "L173-L178 drive phase 1 and test feasibility, so a wrong termination here leads to a bad starting tableau.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       173,
+       178
+      ],
+      "in_candidate": [
+       173,
+       178
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "97ce2e6c56d2794554770d5bbfeaefc66e16307a64ea9b304a7629ceaba8603c",
+     "cache_hit": false,
+     "cost_usd": 0.047176,
+     "paid_usd": 0.047176,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 10389,
+      "output_tokens": 281,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 4.025,
+     "request_id": "req_011CheG7Uky85TLeXFhpHhPY",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C01\",\"C14\",\"C13\",\"C10\",\"C02\",\"C03\",\"C11\",\"C17\",\"C04\",\"C15\",\"C09\",\"C20\",\"C08\",\"C05\",\"C18\",\"C16\",\"C19\",\"C06\",\"C07\",\"C12\"],\"top3_reasons\":[{\"candidate\":\"C01\",\"reason\":\"L338 compares phase-1 objective entries using maxUlps instead of epsilon, so tiny positive round-off costs are not treated as zero, and those columns are wrongly kept or dropped, corrupting phase 2.\"},{\"candidate\":\"C14\",\"reason\":\"L384 decides optimality with an epsilon comparison that may be inconsistent with the ulps-based comparisons used elsewhere.\"},{\"candidate\":\"C13\",\"reason\":\"L173-L178 drive phase 1 and test feasibility, so a wrong termination here leads to a bad starting tableau.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 10389,
+    "output_tokens": 281
+   },
+   "cost_usd": 0.047176,
+   "paid_usd": 0.047176,
+   "latency_s": 4.025
+  },
+  {
+   "sample_index": 4,
+   "seed": 985214456140428285,
+   "order_mode": "shuffle",
+   "display_order": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)"
+   ],
+   "labels": {
+    "C01": "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "C02": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "C03": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "C04": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "C05": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "C06": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "C07": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "C08": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "C09": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "C10": "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "C11": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "C12": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "C13": "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()",
+    "C14": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "C15": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "C16": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "C17": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "C18": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "C19": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "C20": "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)"
+   },
+   "status": "ok",
+   "issues": [],
+   "llm_ranking_shown": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "filled_from_sbfl": [],
+   "ranking": [
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotRow(SimplexTableau,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#getPivotColumn(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getBasicRow(int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getSolution()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#createTableau(boolean)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doIteration(SimplexTableau)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#normalize(LinearConstraint)",
+    "src/main/java/org/apache/commons/math3/util/Precision.java::org.apache.commons.math3.util.Precision#compareTo(double,double,int)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#subtractRow(int,int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#divideRow(int,double)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getInvertedCoefficientSum(RealVector)",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#getArtificialVariableOffset()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#initializeColumnLabels()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/Relationship.java::org.apache.commons.math3.optimization.linear.Relationship#oppositeRelationship()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#doOptimize()",
+    "src/main/java/org/apache/commons/math3/optimization/linear/LinearObjectiveFunction.java::org.apache.commons.math3.optimization.linear.LinearObjectiveFunction#getValue(double[])",
+    "src/main/java/org/apache/commons/math3/optimization/linear/AbstractLinearOptimizer.java::org.apache.commons.math3.optimization.linear.AbstractLinearOptimizer#incrementIterationsCounter()"
+   ],
+   "top3_reasons": [
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#dropPhase1Objective()",
+     "label": "C08",
+     "reason": "L338 uses maxUlps instead of epsilon when deciding which positive-cost columns to drop, so tiny round-off positive entries are not recognized as zero, and columns that should be kept are dropped, leading to a wrong solution.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       338
+      ],
+      "in_candidate": [
+       338
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexTableau.java::org.apache.commons.math3.optimization.linear.SimplexTableau#isOptimal()",
+     "label": "C06",
+     "reason": "L384 is the optimality test using epsilon; any inconsistency with the tolerance used elsewhere directly affects which phase-1 result the solver ends with.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       384
+      ],
+      "in_candidate": [
+       384
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    },
+    {
+     "method_id": "src/main/java/org/apache/commons/math3/optimization/linear/SimplexSolver.java::org.apache.commons.math3.optimization.linear.SimplexSolver#solvePhase1(SimplexTableau)",
+     "label": "C15",
+     "reason": "L173-L178 drive phase 1 to optimality and check feasibility, which determines the tableau that dropPhase1Objective receives.",
+     "evidence": {
+      "status": "grounded",
+      "cited_lines": [
+       173,
+       178
+      ],
+      "in_candidate": [
+       173,
+       178
+      ],
+      "outside_candidate": [],
+      "sibling_candidate": [],
+      "unverified": [],
+      "stack_marked": []
+     }
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 0,
+     "cache_key": "cebce7f4dec9c3ffebdfb3c8db54a7f6479a1c7850c6ac202b3cc232b4133382",
+     "cache_hit": false,
+     "cost_usd": 0.047496,
+     "paid_usd": 0.047496,
+     "status": "ok",
+     "issues": [],
+     "stop_reason": "end_turn",
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 10389,
+      "output_tokens": 297,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+     },
+     "latency_s": 3.17,
+     "request_id": "req_011CheG7n4nG4tkF6ZbEEZ6V",
+     "response_model": "claude-opus-5-5",
+     "raw_response": "{\"ranking\":[\"C08\",\"C06\",\"C15\",\"C02\",\"C04\",\"C12\",\"C18\",\"C07\",\"C19\",\"C17\",\"C20\",\"C11\",\"C03\",\"C09\",\"C14\",\"C05\",\"C01\",\"C16\",\"C10\",\"C13\"],\"top3_reasons\":[{\"candidate\":\"C08\",\"reason\":\"L338 uses maxUlps instead of epsilon when deciding which positive-cost columns to drop, so tiny round-off positive entries are not recognized as zero, and columns that should be kept are dropped, leading to a wrong solution.\"},{\"candidate\":\"C06\",\"reason\":\"L384 is the optimality test using epsilon; any inconsistency with the tolerance used elsewhere directly affects which phase-1 result the solver ends with.\"},{\"candidate\":\"C15\",\"reason\":\"L173-L178 drive phase 1 to optimality and check feasibility, which determines the tableau that dropPhase1Objective receives.\"}]}"
+    }
+   ],
+   "usage": {
+    "input_tokens": 10389,
+    "output_tokens": 297
+   },
+   "cost_usd": 0.047496,
+   "paid_usd": 0.047496,
+   "latency_s": 3.17
+  }
+ ],
+ "degradations": [],
+ "evidence_summary": {
+  "reasons": 15,
+  "grounded": 15,
+  "partial": 0,
+  "test_only": 0,
+  "ungrounded": 0,
+  "no_citation": 0,
+  "cites_stack_line": 0,
+  "grounded_rate": 1.0,
+  "citation_rate": 1.0
+ },
+ "cost": {
+  "calls": 5,
+  "cache_hits": 0,
+  "input_tokens": 51945,
+  "output_tokens": 1444,
+  "cost_usd": 0.23666,
+  "paid_usd_this_run": 0.23666,
+  "latency_s": 18.881,
+  "estimated_cost_usd": 0.0
+ },
+ "errors": []
+}

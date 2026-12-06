@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "amendment_id": "amendment-01",
+  "cohort_id": "math-final-20261130",
+  "registered_at_utc": "2026-12-01T02:38:16.006681+00:00",
+  "base_revision": "02cb24f86403964c45535aee55b0ff0091f9c962",
+  "amends": "results/math_final_20261130/preregistration.json",
+  "preregistration_sha256": "302012eed474be1c917b3b7a7b68ce908e4b64736d3f025d4de956fd0f058c90",
+  "approved_by": "Sam (Person A)",
+  "state_at_registration": "Registered before any Math-21..50 collection; nothing has been collected for this cohort.",
+  "reason": "In lang-final-20261130, 11 bugs (Lang-42, 44-49, 51-54) failed coverage with 'Instrumented failures differ from Defects4J': the trigger tests failed as expected, plus the same five org.apache.commons.lang.EntitiesPerformanceTest methods (testEscapeArray, testLookupArray, testLookupHash, testLookupTree, testUnescapeArray) failed with NullPointerException. These methods read static fields that only sibling testBuild* methods assign, so they pass when Defects4J runs the class as a whole and fail when GZoltar runs each test method on its own. Defects4J already stubbed out nine sibling methods of this class as flaky for these revisions but not these five. In the same run, Lang-52 also had the timing test org.apache.commons.lang.time.StopWatchTest::testStopWatchSimple fail under instrumentation. A rerun under the registered collector would fail the same way on the five order-dependent methods, so the failure is a property of the collector's strict check, not of the bugs. Replaying the stored raw files of the 11 failed attempts under the amended rule (normalization only, no scoring) passes for all 11; see regression check.",
+  "rule": "A selected test that fails in the GZoltar per-test instrumented run but is not one of the bug's Defects4J failing tests (which the reproduction stage requires to equal the trigger tests, so the test passed in the Defects4J full-suite run) has no valid outcome label. It is kept in coverage.json with outcome EXCLUDED, instrumented_outcome FAIL, its raw coverage and stack trace, and listed in validation.excluded_instrumentation_only_failures; it is left out of the Ochiai/DStar spectrum (neither passing nor failing). It still counts as failing in the raw-column check against GZoltar's own Ochiai report, because that report includes it. Every Defects4J failing test must still fail under instrumentation; a missing failure, an incomplete run, or no remaining failing test still fails the bug.",
+  "unchanged": "Cohort, bug list, configs and their hashes, preregistration.json, image, Defects4J revision, test selection (Defects4J all_tests), retry rule, top_k, formulas, aggregation, and B's frozen rerank configuration are unchanged. For a bug whose instrumented failures equal the Defects4J failures, the amended code writes byte-identical coverage, validation and rankings (see regression check).",
+  "changed_files": {
+    "fl/coverage.py": "normalize_raw: exclude instrumentation-only failures instead of raising",
+    "fl/sbfl.py": "score_coverage: skip EXCLUDED tests in the spectrum; keep them in the GZoltar raw-column check",
+    "scripts/build_batch_handoff.py": "package amendment-*.json (and its evidence directory) for C; list them in release.json",
+    "tests/test_coverage.py, tests/test_sbfl.py": "unit tests for the rule"
+  },
+  "collector_sha256_at_registration": {
+    "fl/d4j.py": "5d3e8f3c5a37e2b3a46c5837cd0e523c33bc591d6ff8d727be87b2f6743017a6",
+    "fl/coverage.py": "962603f07ab65b4ad4546d5c5270fb24121de27ab7fb6c33d6265d045200a13b",
+    "fl/java.py": "cdb49410edfa318917b7e143efa0634482bc7bb76f5e5b413099c4cc4a237722",
+    "fl/sbfl.py": "d51ae8b07fe1fe0218412c1c9154cafa70f82a03014ca769e18dae80f8c3bb6f",
+    "scripts/smoke_defects4j.py": "3badd4931e7dbececb1432de6200def85906bb90d6544347a13787d2bc53d992",
+    "scripts/run_milestone2.py": "fe62d85f8756aa8d185d49cb12590a0549198690fe69aafde8832252a5fe8e90",
+    "docker/Dockerfile": "55d9abf3ce011639e80d39951f9136d774f717768be79080eb6ff01cb990e102"
+  },
+  "collector_sha256_amended": {
+    "fl/d4j.py": "5d3e8f3c5a37e2b3a46c5837cd0e523c33bc591d6ff8d727be87b2f6743017a6",
+    "fl/coverage.py": "a1993c158fb0260288f5c9a7e6d41af9639d46aef8f5b21bd292c22f99d492c7",
+    "fl/java.py": "cdb49410edfa318917b7e143efa0634482bc7bb76f5e5b413099c4cc4a237722",
+    "fl/sbfl.py": "722855b8f7bbb24db451bd2bdc8a8cefbc7b239ba3b08015b625f7584c452fa5",
+    "scripts/smoke_defects4j.py": "3badd4931e7dbececb1432de6200def85906bb90d6544347a13787d2bc53d992",
+    "scripts/run_milestone2.py": "fe62d85f8756aa8d185d49cb12590a0549198690fe69aafde8832252a5fe8e90",
+    "docker/Dockerfile": "55d9abf3ce011639e80d39951f9136d774f717768be79080eb6ff01cb990e102"
+  },
+  "regression_check": {
+    "path": "results/lang_final_20261130/amendment-01/regression-check.json",
+    "sha256": "c61d0133c776d147308ab6198558d1b79909373005b65a60fe9ce859309ddd2b",
+    "summary": {
+      "completed_results_checked": 57,
+      "all_identical": 57,
+      "different": [],
+      "failed_replayed": 11,
+      "failed_now_passing_normalization": 11
+    }
+  },
+  "reruns": [],
+  "reporting": "Report every excluded test per bug (validation.excluded_instrumentation_only_failures) and state that SBFL scores for those bugs omit them. Bugs still failing after their single rerun stay failed in the denominator; none is replaced or removed."
+}
